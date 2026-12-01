@@ -9,23 +9,22 @@
 # home transation(s)
 # file delineation
 
+globals()
+{
 g=0
 newline=$'\n'
 ansiarray=('\033[48;5;236m[%d] %s\033[0m\n' '\033[48;5;239m[%d] %s\033[0m\n')
-filearg=$1
-
-configtrigger=
-CLIPBOARDCOMMAND='pbcopy||copy.exe||termux-clipboard-set||wl-copy||xclip selection clipboard'
+#filearg=$1
+#CLIPBOARDCOMMAND='pbcopy||copy.exe||termux-clipboard-set||wl-copy||xclip selection clipboard'
 mapfile -t bibleindex < /data/data/com.termux/files/home/ebible/booktools/index.txt
 indexmap=("" $(awk '{print $1}' /data/data/com.termux/files/home/ebible/booktools/fixedindex.txt|uniq))
 awkindex=/data/data/com.termux/files/home/ebible/booktools/fixedindex.txt
-
-
 bibleindex=("" "${bibleindex[@]}")
-formats=(1 1)
-#((${sentenceformat==1})) && formatnewline="$newline"
-#((${sentenceformat==0})) && whitespace=" "
-
+fingerprintcheck=$(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
+#formats=(1 1)
+((sentenceformat==1)) && sentencesep="$newline"
+((sentenceformat==0)) && sentencesep=" "
+}
 
 biblesearch()
 {
@@ -69,7 +68,6 @@ echo ${refCOPY[@]} #debug
 done
 
 grepcommand+="${grepAND::$((${#grepAND}-1))}"
-
 grepOUTstage="$(eval "$grepcommand|sed 's/:/@@/1;s/:/@@/1'")"
 mapfile -t grepOUT <<< "$grepOUTstage"
 
@@ -93,7 +91,6 @@ outputREF+=('${output'"$o"'[@]}')
 done
 
 for n in "${outputREF[@]}";do
-  #printf "%s\n" "$n"
   eval "h=(\"$n\")"
   if [[ ${h[0]} != $filecheck ]];then
      filecheck="${h[0]}"
@@ -105,7 +102,7 @@ for n in "${outputREF[@]}";do
   ((p++))
 done
 else
-  printf "\n%s" "===============" "no results, check if below command looks correct:" 
+  printf "\n%s" "=================" "no results, check if below command looks correct:" 
   printf "\n%s\n" "command: $grepcommand" "=================" #debug
 #  return 1
   main
@@ -157,7 +154,7 @@ if [[ -z $rangearg ]];then
   read -p "> " rangearg
   IFS=" " rangearg=($rangearg)
   if [[ -n $sedoutputREF ]];then
-    format|wc && break
+    format|clipcopy && break
   fi
 else
   #if ((${#rangearg[@]}==0));then
@@ -174,11 +171,9 @@ else
   fi
 
   unset string CHblock
-
   IFS=$'\n' sedOUTstage=(
     $(sed -n "$B,${A}p" "${selectionCOPY[0]}")
   )
-
   sedindex=(
     $(for((i=B;i<=A;i++));do
       printf "%s\n" "${bibleindex[$i]}"
@@ -199,8 +194,6 @@ else
   format
   unset rangearg C A B
 fi
-
-
 done
 }
 
@@ -208,16 +201,19 @@ format()
 {
 #local inputREF=("$@")
 
+printf "%s\n" "$"
 for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
   book=${indexmap[${line[0]}]}
   chapter=${line[1]}
   verse=${line[2]}
-  versification="[${formats[1]:+${line[2]}}] "
+  if ((versification==1));then
+  verseNO="[${line[2]}] "
+  fi
   text="${line[3]}"
 
   if ((i==0));then
-    CHblock=("$book" "$chapter" "$verse" "$versification$text$formatnewline$whitespace")
+    CHblock=("$book" "$chapter" "$verse" "$verseNO$text$sentencesep")
     chaptercheck=$chapter
     bookcheck=$book
     versecheck=$verse
@@ -227,15 +223,15 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
     string+="${CHblock[@]}$CHchangenewline"
     CHblock[1]=$chapter
     CHblock[2]="$verse" #lower range
-    CHblock[3]="$versification$text$formatnewline$whitespace"
+    CHblock[3]="$verseNO$text$sentencesep"
     if [[ $book != $bookcheck ]];then
       bookcheck=$book
-      CHblock[0]="$book$formatnewline"
+      CHblock[0]="$book$sentencesep"
     fi
   else
     versecheck=$verse
 #   chaptercheck="$chapter"
-    CHblock[3]+="$versification$text$formatnewline$whitespace"
+    CHblock[3]+="$verseNO$text$sentencesep"
     #CHblock[1]="$chapter"
   fi
 
@@ -281,6 +277,8 @@ exit
 fi
 }
 
+opts()
+{
 while getopts 'f:cnvd' flag; do
   case "${flag}" in
     f)
@@ -293,7 +291,7 @@ while getopts 'f:cnvd' flag; do
       homefiles=../corpus/*
     ;;
     n)
-      formatnewline=1
+      sentenceformat=1
     ;;
     v)
       versification=1
@@ -303,20 +301,21 @@ while getopts 'f:cnvd' flag; do
     ;;
   esac
 done
+}
 
 mutation()
 {
 #@%@%@%
-homefiles="../corpus/eng-engkjvcpb.txt ../corpus/eng-engwebu.txt"
-sentenceformat=0
-versification=0
+homefiles="../corpus/eng-engwyc2018.txt ../corpus/eng-engwebpb.txt ../corpus/eng-engwebp.txt ../corpus/eng-engasvbt.txt ../corpus/eng-engkjvcpb.txt"
+sentenceformat=1
+versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
 #%@%@%@
 }
 
 zeromutator()
 {
-corpusarray=($(ls ../corpus))
+
 #while [[ -n $file ]]; do
 #select file in $(ls ../corpus/b*|sed -E "s/^\.\.\/corpus\/([a-z]{3,3}).*$/\1/g"|fold -w 3 -); do
 #  echo $file && break
@@ -324,129 +323,66 @@ corpusarray=($(ls ../corpus))
 
 #echo $fingerprint
 #echo $(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
+local file letter
+az=(a b c d e f g h i j k l m n o p q r s t u v w x y z)
 
-if (( "$fingerprint" != $(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}') )) || [[ -n $configtrigger ]];then
+while true;do
+  select letter in "${az[@]}" "EXIT"; do
+    if [[ $REPLY == EXIT || $letter == EXIT ]];then
+      break 2
+    elif [[ $REPLY == [a-z] ]];then
+      letter=$REPLY
+      break
+    else
+      break
+    fi
+    done
+corpusarray=($(ls ../corpus/$letter*))
 
-until [[ ${fileselect[@]: -1} =~ [a] ]];do
-  local o=0
-  for corpusread in ${corpusarray[@]};do
-    printer+=("$o)${corpusread::3}")
-    ((o++))
-  done
-  printf "%s\n" "${printer[@]}"
-  read -r -p"> " fileselect
-  y=("../corpus/${corpusarray[$fileselect]}" "${y[@]}")
-done
-y=("${y[@]:1}")
+  select file in $(ls ../corpus/$letter*) "EXIT";do
+    if [[ $REPLY == EXIT || $file == EXIT ]];then
+      break 2
+    else
+      y=("${file}" "${y[@]}")
+      break
+    fi
+  done #select file
 
-read -p "opt" -a opt
-echo ${opt[0]}
+if [[ -z $file ]];then
+  break
+fi
+done #until
+
+#until [[ ${fileselect[@]: -1} =~ [a] ]];do
+#  local o=0
+#  for corpusread in ${corpusarray[@]};do
+#    printer+=("$o)${corpusread::3}")
+#    ((o++))
+#  done
+#  printf "%s\n" "${printer[@]}"
+#  read -r -p"> " fileselect
+#  y=("../corpus/${corpusarray[$fileselect]}" "${y[@]}")
+#done
+#y=("${y[@]:1}")
+
+read -p "new lines per verse? " opt[1]
+read -p "verse numbers? " opt[0]
+
   sed -iE "
   /@%\@%@%/,/%@\%@%@/s|homefiles=.*$|homefiles=\"${y[*]}\"|1;
   /@%\@%@%/,/%@\%@%@/s|sentenceformat=.*$|sentenceformat=${opt[0]}|1;
   /@%\@%@%/,/%@\%@%@/s|fingerprint=.*$|fingerprint=$(printf %s $(whoami)|openssl dgst -sha256|awk '{print $2}')|1;
   /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1" $(pwd)/${0:2}
-fi
 mutation
 }
 
 ##########################MAIN
 mutation
-if [[ -z $homefiles || -n $configtrigger ]];then
+opts
+globals
+if [[ $fingerprint != $fingerprintcheck || -z $homefiles || -n $configtrigger ]];then
   zeromutator
 fi
 BOOKDIRECTORY="${filearg:=$homefiles}"
 main
 #####################################
-
-
-#  printf "\n%s\n" "Selection #, DEFINE CONTEXT HERE, -OR- #Before and #After"
-#  read -p ">" -a argvcab
-#else
-#  argvcab=("${@[@]}")
-#fi
-
-#while true;do
-#  sedA=${}
-#  sedB=${}
-#  sedC=${}
-#  sed -n "${sedC}${sedB}${sedA}p"
-#  printf "\n%s\n" "Selection #, DEFINE CONTEXT HERE, -OR- #Before and #After"
-#  read -r -p ">" -a looprange
-#if [[ ${looprange[@]} =~ [0-9]+ ]]; then
-#  case ${#looprange[@]} in
-#    0) break 1
-#      ;;
-#    1) C=${looprange[0]}
-#      ;;
-#    2) B=${looprange[0]}; A=${looprange[1]}
-#      ;;
-#    *) printf "invalid input, 1 bipolar range or 2 range values, or empty to copy to clipboard"
-#      ;;
-#  esac
-#else
-#  printf "invalid input, 1 bipolar range or 2 range values, or empty to copy to clipboard"
-#fi
-#done
-
-
-#context()
-#{
-#read -p ">" -a menuselection
-# ${menuselection1[0]} in;do
-#if [[ ${menuselection[@]} =~ [0-9]+ ]];
-#  vcab ${menuselection[@]}
-#elif [[ -n ${menuselection} ]];
-#  RE
-#else
-#  exit
-#fi
-#
-#
-#select selection1 in context interlinear research exit;do
-#case ${#argvcab[@]} in
-#  0) printf "\n%s\n" "$menutextcontext" "invalid input"
-#    ;;
-#  1) C=0;CLIPBOARDCOMMAND;RE
-#    ;;
-#  2) C=${argvcab[1]}
-#    ;;
-#  3) B=${argvcab[1]};A=${argvcab[2]}
-#    ;;
-#  *) printf "%s" "invalid input, give selection#, and possibly the range of context (+-# or +# -#)"
-#    ;;
-#esac
-
-#vcab()
-#{
-#if [[ -z $@ ]]; then
-#  read -p "" contextinputread
-#  contextinput=($contextinputread)
-#else
-#  contextinput=(${@[@]:1})
-#fi
-#
-#linenum=${contextinput[0]}
-#
-#
-#if ((#contextinput))<3));then
-#  C =${contextinput[1]}
-#else
-#  B=${contextinput[1]}
-#  A=,${contextinput[2]}
-#fi
-#
-#sedA=${}
-#sedB=${}
-#sedC=${}
-#sed -n "${sedC}${sedB}${sedA}p"
-#}
-#printf '\n%s' 
-
-#grepOR+=
-#grepANDs=+("{ $grepORs ; }")
-#grepcommand="\{ $grepAND \; \}"
-
-#select file in $(ls ../corpus/b*|sed -E "s/^\.\.\/corpus\/([a-z]{3,3}).*$/\1/g"|fold -w 3 -); do echo $file && break; done
-#until [[ $input =~ [a] ]];do o=0; for u in ${b[@]}; do printer+=("$o)${u:10:3}"); ((o++)); done; printf "%s\n" "${printer[@]}" -; read -r -p"> " input; y+=("$input"); done
-
