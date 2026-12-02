@@ -45,7 +45,7 @@ is (spiritual OR reasonable) AND (worship OR service)"
 
 while true; do # evals user input, not safe on server
   IFS=$'\n' read -p ">  " input
-  [[ -z $input && $i -lt 2 ]] && indexsearch
+  [[ -z $input && $i -lt 2 ]] && indexsearch && main
   [[ -z $input ]] && break
   eval "input$i=($input)"
   inputREF[$i]='${input'$i'[@]}'
@@ -100,7 +100,7 @@ for n in "${outputREF[@]}";do
   fi
 
   { ((aax==0)) && aax=1 ; } || { aax=0 ; }
-  printf "${ansiarray[$aax]}" "$p" "${indexmap[$((10#${h[2]}))]} ${h[3]}:${h[4]} > ${h[5]}"
+  printf "${ansiarray[$aax]}" "$p" "${indexmap[$((10#${h[2]}))]} $((10#${h[3]})):$((10#${h[4]})) > ${h[5]}"
   ((p++))
 done
 else
@@ -113,10 +113,11 @@ fi
 
 indexsearch()
 {
-read -r -p "Book Chapter Verse-(s): " bookinput chapterinput verseinput
+IFS=" " read -r -p "Book Chapter Verse-(s): " bookinput chapterinput verseinput
 b="${bookinput:+\$1==\"${indexmap[$bookinput]}}\""
 c="${chapterinput:+\$2==${chapterinput}}"
 c=${c:=1}
+local -i f=0
 
 if [[ -z $verseinput ]];then
   v=1
@@ -129,39 +130,54 @@ fi
 if [[ -n $bookinput ]];then
   awklineoutput=($(awk "$b && $c && $v {print NR}" $awkindex))
 else
-  printf "%s\n" else?
+  printf "%s\n" 'else?'
 fi
 echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v #debug
 
-sedindex=(
-  $(for((i=${awklineoutput[0]};i<=${awklineoutput[@]::$((${#awklineoutput[@]}-1))};i++));do
-    printf "%s\n" "${bibleindex[$i]}"
-  done)
-)
+#sedindex=(
+#  $(for((i=${awklineoutput[0]};i<=${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1};i++));do
+#    printf "%s\n" "${bibleindex[$i]}"
+#  done)
+#)
 
-for sedfile in ${BOOKDIRECTORY[@]};do
-unset sedoutputREF
+for sedfile in "${BOOKDIRECTORY[@]}";do
+  local -i o=0
+  unset sedoutputREF
+#  echo $sedfile #debug
+
   IFS=$'\n' sedOUTstage=(
-    $(sed -n "${awklineoutput[0]},${awklineoutput[@]::$((${#awklineoutput[@]}-1))}p" $sedfile)
+    $(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" $sedfile)
       )
-
   for line in "${sedOUTstage[@]}";do
     eval 'sedoutput'"$o"'=(
-     "${sedindex[$o]::3}"
-     "$((10#${sedindex[$o]:3:3}))"
-     "$((10#${sedindex[$o]:6:3}))"
+    "${indexmap[$bookinput]}"
+    "$chapterinput"
+    "$((10#${bibleindex[${awklineoutput[$o]}]:6:3}))"
     "$line"
     )'
     sedoutputREF[${o}]='${sedoutput'$o'[@]}'
     ((o++))
   done
-
-eval 'sedoutputREF'"$dr"'+=('"${sedoutputREF[@]}"')'
-eval 'sedoutputREFREF+=(${sedoutputREF'"$dr"'[@]})'
-((dr++))
+  #printf "${ansiarray[$aax]}" "$f" "$(awk -k -v Tid='$2 == Tid {print $30}' $translationsfile)" && 
+  { ((aax==0)) && aax=1 ; } || { aax=0 ; }
+  format "$sedfile" "\"${ansiarray[$aax]}\" \"$f\" "
+  ((f++))
 done
 
+printf "%s\n" "# selection to copy to clipboard, a to start over"
+read -r -p "> " indexselect
 
+if [[ $indexselect =~ [0-9]+ ]];then
+  sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${BOOKDIRECTORY[${BASH_REMATCH[1]}]}|clipcopy
+elif [[ $indexselect == [a] ]];then
+  main
+#else
+
+fi
+
+#eval 'sedoutputREF'"$dr"'+=('"${sedoutputREF[@]}"')'
+#eval 'sedoutputREFREF+=(${sedoutputREF'"$dr"'[@]})'
+#((dr++))
 }
 
 vcab()
@@ -177,14 +193,14 @@ while true; do
 o=0
 
 if [[ -z $rangearg ]];then
-  printf "\n%s\n\n" "empty to copy selection,\
+  printf "\n%s\n\n" "== empty to copy selection,\
   #-+ OR #- #+ for range,\
-  q to exit"
+  q to exit =="
 
   read -p "> " rangearg
   IFS=" " rangearg=($rangearg)
-  if [[ -n $sedoutputREF ]];then
-    format|clipcopy && break
+  if [[ -z $rangearg ]];then
+    format "${selectionCOPY[0]}" "\"%s\n\"" |clipcopy && break
   fi
 else
   #if ((${#rangearg[@]}==0));then
@@ -192,7 +208,6 @@ else
   if ((${#rangearg[@]}==1));then
     B="$((${selectionCOPY[1]}-${rangearg[0]}))"
     A="$((${selectionCOPY[1]}+${rangearg[0]}))"
-   # C="$((${selectionCOPY[1]}-${rangearg[0]})),$((${selectionCOPY[1]}+${rangearg[0]}))"
   elif ((${#rangearg[@]}==2));then
     B="$((${selectionCOPY[1]}-${rangearg[0]}))"
     A="$((${selectionCOPY[1]}+${rangearg[1]}))"
@@ -212,7 +227,7 @@ else
 
   for line in "${sedOUTstage[@]}";do
   eval 'sedoutput'"$o"'=(
-   "$((10#${sedindex[$o]::3}))"
+   "${indexmap[$((10#${sedindex[$o]::3}))]}"
    "$((10#${sedindex[$o]:3:3}))"
    "$((10#${sedindex[$o]:6:3}))"
   "$line"
@@ -221,20 +236,24 @@ else
   ((o++))
   done
 
-  sedoutputREF=("${sedoutputREF[@]::$((o+1))}")
-  format
-  unset rangearg C A B
+#  sedoutputREF=("${sedoutputREF[@]::$((o+1))}")
+  format "${selectionCOPY[0]}" "\"%s\n\""
+  
+  unset rangearg #C A B
 fi
 done
 }
 
 format()
 {
-  printf "%s\n" "$(awk -k -v Tid=${selectionCOPY[0]:14:-4} '$2 == Tid {print $30}' $translationsfile)"
+  local file="$1"
+  local formatarg="$2"
+
+  printf $formatarg "$(awk -k -v Tid=${file:14:-4} '$2 == Tid {print $30}' $translationsfile)"
 for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
-  book=${indexmap[${line[0]}]}
-  chapter=${line[1]}
+  book=${line[0]}
+  chapter="${line[1]}:"
   verse=${line[2]}
   if ((versification==1));then
   verseNO="[${line[2]}] "
@@ -268,7 +287,7 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
 done
 CHblock[2]+="-$verse$newline" #final max range
 string+="${CHblock[@]}"
-printf "%s" "$string"
+printf "%s\n" "$string"
 unset string CHblock
 }
 
@@ -296,9 +315,13 @@ clipcopy()
 
 main()
 {
+local selection
+
 biblesearch
-IFS=' ' read -p "# to select verse, empty to ??? , 'a' to restart" -a selection
+echo "== # to select verse, empty to ??? , 'a' to restart =="
+IFS=' ' read -p "> " -a selection
 if [[ ${selection[@]} =~ [0-9]+ ]];then
+  
 vcab "${selection[@]}"
 elif [[ $selection =~ [a] ]];then
 main
