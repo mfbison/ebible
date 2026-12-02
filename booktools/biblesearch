@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+# sed -s?
 # paragraph text indent spanning chapters? chapter header..
 ## versification
 # chapter map for sed
@@ -14,6 +15,7 @@ globals()
 g=0
 newline=$'\n'
 ansiarray=('\033[48;5;236m[%d] %s\033[0m\n' '\033[48;5;239m[%d] %s\033[0m\n')
+translationsfile=../metadata/translations.csv
 #filearg=$1
 #CLIPBOARDCOMMAND='pbcopy||copy.exe||termux-clipboard-set||wl-copy||xclip selection clipboard'
 mapfile -t bibleindex < /data/data/com.termux/files/home/ebible/booktools/index.txt
@@ -61,7 +63,7 @@ echo ${refCOPY[@]} #debug
   done
   grepOR="${grepOR::$((${#grepOR}-1))}"
     if ((g==0));then
-      grepAND+="grep -HinE "\"$grepOR\"" $BOOKDIRECTORY |" && g=1 
+      grepAND+="grep -HinE "\"$grepOR\"" ${BOOKDIRECTORY[@]} |" && g=1 
     else
       grepAND+="grep -iE "\"$grepOR\"" |"
     fi
@@ -129,9 +131,37 @@ if [[ -n $bookinput ]];then
 else
   printf "%s\n" else?
 fi
-echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v
+echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v #debug
 
-sed -n "${awklineoutput[0]},${awklineoutput[-1]}p" "$BOOKDIRECTORY"
+sedindex=(
+  $(for((i=${awklineoutput[0]};i<=${awklineoutput[@]::$((${#awklineoutput[@]}-1))};i++));do
+    printf "%s\n" "${bibleindex[$i]}"
+  done)
+)
+
+for sedfile in ${BOOKDIRECTORY[@]};do
+unset sedoutputREF
+  IFS=$'\n' sedOUTstage=(
+    $(sed -n "${awklineoutput[0]},${awklineoutput[@]::$((${#awklineoutput[@]}-1))}p" $sedfile)
+      )
+
+  for line in "${sedOUTstage[@]}";do
+    eval 'sedoutput'"$o"'=(
+     "${sedindex[$o]::3}"
+     "$((10#${sedindex[$o]:3:3}))"
+     "$((10#${sedindex[$o]:6:3}))"
+    "$line"
+    )'
+    sedoutputREF[${o}]='${sedoutput'$o'[@]}'
+    ((o++))
+  done
+
+eval 'sedoutputREF'"$dr"'+=('"${sedoutputREF[@]}"')'
+eval 'sedoutputREFREF+=(${sedoutputREF'"$dr"'[@]})'
+((dr++))
+done
+
+
 }
 
 vcab()
@@ -170,7 +200,7 @@ else
     printf "%s" "too many arguments for selection/range"
   fi
 
-  unset string CHblock
+# unset string CHblock
   IFS=$'\n' sedOUTstage=(
     $(sed -n "$B,${A}p" "${selectionCOPY[0]}")
   )
@@ -182,14 +212,15 @@ else
 
   for line in "${sedOUTstage[@]}";do
   eval 'sedoutput'"$o"'=(
-   "${sedindex[$o]::3}"
+   "$((10#${sedindex[$o]::3}))"
    "$((10#${sedindex[$o]:3:3}))"
    "$((10#${sedindex[$o]:6:3}))"
-   "$line"
+  "$line"
   )'
   sedoutputREF[$o]='${sedoutput'"$o"'[@]}'
   ((o++))
   done
+
   sedoutputREF=("${sedoutputREF[@]::$((o+1))}")
   format
   unset rangearg C A B
@@ -199,9 +230,7 @@ done
 
 format()
 {
-#local inputREF=("$@")
-
-printf "%s\n" "$"
+  printf "%s\n" "$(awk -k -v Tid=${selectionCOPY[0]:14:-4} '$2 == Tid {print $30}' $translationsfile)"
 for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
   book=${indexmap[${line[0]}]}
@@ -220,7 +249,7 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
   elif ((verse==1)); then
     CHblock[2]+="-$versecheck$newline" #verse max
     versecheck=$verse
-    string+="${CHblock[@]}$CHchangenewline"
+    string+="${CHblock[@]}" #$CHchangenewline"
     CHblock[1]=$chapter
     CHblock[2]="$verse" #lower range
     CHblock[3]="$verseNO$text$sentencesep"
@@ -240,6 +269,7 @@ done
 CHblock[2]+="-$verse$newline" #final max range
 string+="${CHblock[@]}"
 printf "%s" "$string"
+unset string CHblock
 }
 
 clipcopy()
@@ -306,7 +336,7 @@ done
 mutation()
 {
 #@%@%@%
-homefiles="../corpus/eng-engwyc2018.txt ../corpus/eng-engwebpb.txt ../corpus/eng-engwebp.txt ../corpus/eng-engasvbt.txt ../corpus/eng-engkjvcpb.txt"
+homefiles=(../corpus/eng-engwyc2018.txt ../corpus/eng-engwebpb.txt ../corpus/eng-engwebp.txt ../corpus/eng-engasvbt.txt ../corpus/eng-engkjvcpb.txt)
 sentenceformat=1
 versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
@@ -369,10 +399,11 @@ read -p "new lines per verse? " opt[1]
 read -p "verse numbers? " opt[0]
 
   sed -iE "
-  /@%\@%@%/,/%@\%@%@/s|homefiles=.*$|homefiles=\"${y[*]}\"|1;
+  /@%\@%@%/,/%@\%@%@/s|homefiles=.*$|homefiles=\(${y[*]}\)|1;
   /@%\@%@%/,/%@\%@%@/s|sentenceformat=.*$|sentenceformat=${opt[0]}|1;
   /@%\@%@%/,/%@\%@%@/s|fingerprint=.*$|fingerprint=$(printf %s $(whoami)|openssl dgst -sha256|awk '{print $2}')|1;
-  /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1" $(pwd)/${0:2}
+  /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1
+  " $(pwd)/${0:2}
 mutation
 }
 
@@ -380,9 +411,18 @@ mutation
 mutation
 opts
 globals
-if [[ $fingerprint != $fingerprintcheck || -z $homefiles || -n $configtrigger ]];then
+if [[ $fingerprint != $fingerprintcheck || -z ${homefiles[@]} || $configtrigger -eq 1 ]];then
   zeromutator
 fi
-BOOKDIRECTORY="${filearg:=$homefiles}"
+BOOKDIRECTORY=(${filearg:=${homefiles[@]}})
 main
 #####################################
+
+#grepOR+=
+#grepANDs=+("{ $grepORs ; }")
+#grepcommand="\{ $grepAND \; \}"
+
+#select file in $(ls ../corpus/b*|sed -E "s/^\.\.\/corpus\/([a-z]{3,3}).*$/\1/g"|fold -w 3 -); do echo $file && break; done
+#until [[ $input =~ [a] ]];do o=0; for u in ${b[@]}; do printer+=("$o)${u:10:3}"); ((o++)); done; printf "%s\n" "${printer[@]}" -; read -r -p"> " input; y+=("$input"); done
+# awk -k -v y=330 NR==1 {for(i=1;i<=NF;i++){u[i]=$i}} NR==y {for(i=1;i<=NF;i++){printf "%s:\t%s\n",u[i],$i}} ../metadata/translations.csv 
+
