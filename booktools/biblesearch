@@ -160,15 +160,34 @@ for sedfile in "${BOOKDIRECTORY[@]}";do
   done
   #printf "${ansiarray[$aax]}" "$f" "$(awk -k -v Tid='$2 == Tid {print $30}' $translationsfile)" && 
   { ((aax==0)) && aax=1 ; } || { aax=0 ; }
-  format "$sedfile" "\"${ansiarray[$aax]}\" \"$f\" "
+  format "$sedfile" "${ansiarray[$aax]}" "$f"
   ((f++))
 done
 
 printf "%s\n" "# selection to copy to clipboard, a to start over"
 read -r -p "> " indexselect
 
-if [[ $indexselect =~ [0-9]+ ]];then
-  sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${BOOKDIRECTORY[${BASH_REMATCH[1]}]}|clipcopy
+if [[ $indexselect =~ ([0-9]+) ]];then
+#  sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${BOOKDIRECTORY[${BASH_REMATCH[1]}]}|clipcopy
+  local -i o=0
+  unset sedoutputREF
+#  echo $sedfile #debug
+
+  IFS=$'\n' sedOUTstage=(
+    $(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${BOOKDIRECTORY[${BASH_REMATCH[1]}]})
+      )
+  for line in "${sedOUTstage[@]}";do
+    eval 'sedoutput'"$o"'=(
+    "${indexmap[$bookinput]}"
+    "$chapterinput"
+    "$((10#${bibleindex[${awklineoutput[$o]}]:6:3}))"
+    "$line"
+    )'
+    sedoutputREF[${o}]='${sedoutput'$o'[@]}'
+    ((o++))
+  done
+  format "${BOOKDIRECTORY[${BASH_REMATCH[1]}]}" "%s\n"|clipcopy
+echo ${BOOKDIRECTORY[${BASH_REMATCH[1]}]}${BOOKDIRECTORY[${BASH_REMATCH[1]}]}${BOOKDIRECTORY[${BASH_REMATCH[1]}]}
 elif [[ $indexselect == [a] ]];then
   main
 #else
@@ -248,8 +267,8 @@ format()
 {
   local file="$1"
   local formatarg="$2"
-
-  printf $formatarg "$(awk -k -v Tid=${file:14:-4} '$2 == Tid {print $30}' $translationsfile)"
+  local ansicount="$3"
+  printf "$formatarg" "$ansicount" "$(awk -k -v Tid=${file:14:-4} '$2 == Tid {print $30}' $translationsfile)"
 for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
   book=${line[0]}
@@ -427,7 +446,9 @@ read -p "verse numbers? " opt[0]
   /@%\@%@%/,/%@\%@%@/s|fingerprint=.*$|fingerprint=$(printf %s $(whoami)|openssl dgst -sha256|awk '{print $2}')|1;
   /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1
   " $(pwd)/${0:2}
-mutation
+#mutation
+
+eval "$(sed -n '/@%@%@%/,/%@%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
 }
 
 ##########################MAIN
