@@ -37,7 +37,7 @@ local inputREF
 unset outputREF grepcommand grepAND grepOR
 
 printf "\n%s\n\n" "- empty input to enter index search mode
-- 'config' to reconfigure default files and formatting
+- 'config' to reconfigure default files and formatting (???)
 - space separated words are 'word OR word', separate inputs are AND. e.g.:
 > spiritual reasonable
 > worship service
@@ -132,7 +132,8 @@ if [[ -n $bookinput ]];then
 else
   printf "%s\n" 'else?'
 fi
-echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v #debug
+
+#echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v #debug
 
 #sedindex=(
 #  $(for((i=${awklineoutput[0]};i<=${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1};i++));do
@@ -161,6 +162,7 @@ for sedfile in "${BOOKDIRECTORY[@]}";do
   #printf "${ansiarray[$aax]}" "$f" "$(awk -k -v Tid='$2 == Tid {print $30}' $translationsfile)" && 
   { ((aax==0)) && aax=1 ; } || { aax=0 ; }
   format "$sedfile" "${ansiarray[$aax]}" "$f"
+  echo
   ((f++))
 done
 
@@ -187,7 +189,6 @@ if [[ $indexselect =~ ([0-9]+) ]];then
     ((o++))
   done
   format "${BOOKDIRECTORY[${BASH_REMATCH[1]}]}" "%s\n"|clipcopy
-echo ${BOOKDIRECTORY[${BASH_REMATCH[1]}]}${BOOKDIRECTORY[${BASH_REMATCH[1]}]}${BOOKDIRECTORY[${BASH_REMATCH[1]}]}
 elif [[ $indexselect == [a] ]];then
   main
 #else
@@ -219,7 +220,7 @@ if [[ -z $rangearg ]];then
   read -p "> " rangearg
   IFS=" " rangearg=($rangearg)
   if [[ -z $rangearg ]];then
-    format "${selectionCOPY[0]}" "\"%s\n\"" |clipcopy && break
+    format "${selectionCOPY[0]}" "%s" |clipcopy && break
   fi
 else
   #if ((${#rangearg[@]}==0));then
@@ -256,8 +257,8 @@ else
   done
 
 #  sedoutputREF=("${sedoutputREF[@]::$((o+1))}")
-  format "${selectionCOPY[0]}" "\"%s\n\""
-  
+  format "${selectionCOPY[0]}" "%s"
+
   unset rangearg #C A B
 fi
 done
@@ -271,7 +272,7 @@ format()
   printf "$formatarg" "$ansicount" "$(awk -k -v Tid=${file:14:-4} '$2 == Tid {print $30}' $translationsfile)"
 for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
-  book=${line[0]}
+  book="$newline${line[0]} "
   chapter="${line[1]}:"
   verse=${line[2]}
   if ((versification==1));then
@@ -287,13 +288,13 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
   elif ((verse==1)); then
     CHblock[2]+="-$versecheck$newline" #verse max
     versecheck=$verse
-    string+="${CHblock[@]}" #$CHchangenewline"
+    string+="$(printf "%s" "${CHblock[@]}")" #$CHchangenewline"
     CHblock[1]=$chapter
     CHblock[2]="$verse" #lower range
     CHblock[3]="$verseNO$text$sentencesep"
     if [[ $book != $bookcheck ]];then
       bookcheck=$book
-      CHblock[0]="$book$sentencesep"
+      CHblock[0]="$book"
     fi
   else
     versecheck=$verse
@@ -305,7 +306,7 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
 #CHblock[3]+="$versification$text$formatnewline$whitespace"
 done
 CHblock[2]+="-$verse$newline" #final max range
-string+="${CHblock[@]}"
+string+="$(printf "%s" "${CHblock[@]}"))"
 printf "%s\n" "$string"
 unset string CHblock
 }
@@ -349,12 +350,12 @@ exit
 fi
 }
 
-opts()
+flags()
 {
-while getopts 'f:cnvd' flag; do
+while getopts 'f:cnvdt' flag; do
   case "${flag}" in
     f)
-      filearg="$GETOPT"
+      filearg="$GETARG"
     ;;
     c)
       configtrigger=1
@@ -368,6 +369,9 @@ while getopts 'f:cnvd' flag; do
     v)
       versification=1
     ;;
+  t)
+    echo OPTTEST
+    ;;
     *)
       printf "arg explanation"
     ;;
@@ -378,7 +382,7 @@ done
 mutation()
 {
 #@%@%@%
-homefiles=(../corpus/eng-engwyc2018.txt ../corpus/eng-engwebpb.txt ../corpus/eng-engwebp.txt ../corpus/eng-engasvbt.txt ../corpus/eng-engkjvcpb.txt)
+homefiles=(../corpus/eng-engkjvcpb.txt ../corpus/eng-eng_web.txt ../corpus/eng-engwmbb.txt ../corpus/eng-engasvbt.txt)
 sentenceformat=1
 versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
@@ -414,6 +418,8 @@ corpusarray=($(ls ../corpus/$letter*))
   select file in $(ls ../corpus/$letter*) "EXIT";do
     if [[ $REPLY == EXIT || $file == EXIT ]];then
       break 2
+#    elif [[ $REPLY =~ ([0-9]+) "info" ]];then
+# awk -k -v y=${BASH_REMATCH[1]} 'NR==1 {for(i=1;i<=NF;i++){u[i]=$i}} NR==y {for(i=1;i<=NF;i++){printf "%s:\t%s\n",u[i],$i}}' ../metadata/translations.csv
     else
       y=("${file}" "${y[@]}")
       break
@@ -453,7 +459,7 @@ eval "$(sed -n '/@%@%@%/,/%@%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
 
 ##########################MAIN
 mutation
-opts
+flags "$@"
 globals
 if [[ $fingerprint != $fingerprintcheck || -z ${homefiles[@]} || $configtrigger -eq 1 ]];then
   zeromutator
@@ -468,5 +474,5 @@ main
 
 #select file in $(ls ../corpus/b*|sed -E "s/^\.\.\/corpus\/([a-z]{3,3}).*$/\1/g"|fold -w 3 -); do echo $file && break; done
 #until [[ $input =~ [a] ]];do o=0; for u in ${b[@]}; do printer+=("$o)${u:10:3}"); ((o++)); done; printf "%s\n" "${printer[@]}" -; read -r -p"> " input; y+=("$input"); done
-# awk -k -v y=330 NR==1 {for(i=1;i<=NF;i++){u[i]=$i}} NR==y {for(i=1;i<=NF;i++){printf "%s:\t%s\n",u[i],$i}} ../metadata/translations.csv 
+
 
