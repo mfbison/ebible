@@ -142,15 +142,17 @@ fi
 #)
 
 for sedfile in "${BOOKDIRECTORY[@]}";do
+  echo $sedfile
   local -i o=0
   unset sedoutputREF
 #  echo $sedfile #debug
 
   IFS=$'\n' sedOUTstage=(
-    $(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" $sedfile)
+    "$(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" $sedfile)"
       )
+#      echo ${sedOUTstage[@]}
   for line in "${sedOUTstage[@]}";do
-    eval 'sedoutput'"$o"'=(
+    eval 'IFS=$'\n' sedoutput'"$o"'=(
     "${indexmap[$bookinput]}"
     "$chapterinput"
     "$((10#${bibleindex[${awklineoutput[$o]}]:6:3}))"
@@ -188,11 +190,11 @@ if [[ $indexselect =~ ([0-9]+) ]];then
     sedoutputREF[${o}]='${sedoutput'$o'[@]}'
     ((o++))
   done
+echo -----${sedOUTstage[@]} ${BASH_REMATCH[1]}-${BOOKDIRECTORY[${BASH_REMATCH[1]}]} ${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}
   format "${BOOKDIRECTORY[${BASH_REMATCH[1]}]}" "%s\n"|clipcopy
 elif [[ $indexselect == [a] ]];then
   main
 #else
-
 fi
 
 #eval 'sedoutputREF'"$dr"'+=('"${sedoutputREF[@]}"')'
@@ -274,7 +276,7 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
   eval 'line=("'${sedoutputREF[$i]}'")'
   book="$newline${line[0]} "
   chapter="${line[1]}:"
-  verse=${line[2]}
+  verse="${line[2]}"
   if ((versification==1));then
   verseNO="[${line[2]}] "
   fi
@@ -306,7 +308,7 @@ for ((i=0;i<${#sedoutputREF[@]};i++));do
 #CHblock[3]+="$versification$text$formatnewline$whitespace"
 done
 CHblock[2]+="-$verse$newline" #final max range
-string+="$(printf "%s" "${CHblock[@]}"))"
+string+="$(printf "%s" "${CHblock[@]}")"
 printf "%s\n" "$string"
 unset string CHblock
 }
@@ -382,7 +384,7 @@ done
 mutation()
 {
 #@%@%@%
-homefiles=(../corpus/eng-engkjvcpb.txt ../corpus/eng-eng_web.txt ../corpus/eng-engwmbb.txt ../corpus/eng-engasvbt.txt)
+homefiles=(../corpus/eng-engasvbt.txt ../corpus/eng-engDBY.txt ../corpus/eng-engBBE.txt ../corpus/eng-engwebster.txt)
 sentenceformat=1
 versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
