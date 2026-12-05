@@ -13,14 +13,18 @@
 globals()
 {
 g=0
+
+PROJECTDIRECTORY=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+BOOKDIRECTORY=$PROJECTDIRECTORY/../corpus
 newline=$'\n'
 ansiarray=('\033[48;5;236m[%d] %s\033[0m\n' '\033[48;5;239m[%d] %s\033[0m\n')
-translationsfile=../metadata/translations.csv
+translationsfile=$PROJECTDIRECTORY/../metadata/translations.csv
 #filearg=$1
 #CLIPBOARDCOMMAND='pbcopy||copy.exe||termux-clipboard-set||wl-copy||xclip selection clipboard'
-mapfile -t bibleindex < /data/data/com.termux/files/home/ebible/booktools/index.txt
-indexmap=("" $(awk '{print $1}' /data/data/com.termux/files/home/ebible/booktools/fixedindex.txt|uniq))
-awkindex=/data/data/com.termux/files/home/ebible/booktools/fixedindex.txt
+mapfile -t bibleindex < $PROJECTDIRECTORY/index.txt
+awkindex=$PROJECTDIRECTORY/fixedindex.txt
+indexmap=("" $(awk '{print $1}' $awkindex|uniq))
+
 bibleindex=("" "${bibleindex[@]}")
 fingerprintcheck=$(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
 #formats=(1 1)
@@ -63,7 +67,7 @@ echo ${refCOPY[@]} #debug
   done
   grepOR="${grepOR::$((${#grepOR}-1))}"
     if ((g==0));then
-      grepAND+="grep -HinE "\"$grepOR\"" ${BOOKDIRECTORY[@]} |" && g=1 
+      grepAND+="grep -HinE "\"$grepOR\"" ${bookfiles[@]} |" && g=1 
     else
       grepAND+="grep -iE "\"$grepOR\"" |"
     fi
@@ -141,7 +145,7 @@ fi
 #  done)
 #)
 
-for sedfile in "${BOOKDIRECTORY[@]}";do
+for sedfile in "${bookfiles[@]}";do
   echo $sedfile
   local -i o=0
   unset sedoutputREF
@@ -178,7 +182,7 @@ if [[ $indexselect =~ ([0-9]+) ]];then
 #  echo $sedfile #debug
 
   IFS=$'\n' sedOUTstage=(
-    $(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${BOOKDIRECTORY[${BASH_REMATCH[1]}]})
+    $(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" ${bookfiles[${BASH_REMATCH[1]}]})
       )
   for line in "${sedOUTstage[@]}";do
     eval 'sedoutput'"$o"'=(
@@ -190,8 +194,8 @@ if [[ $indexselect =~ ([0-9]+) ]];then
     sedoutputREF[${o}]='${sedoutput'$o'[@]}'
     ((o++))
   done
-echo -----${sedOUTstage[@]} ${BASH_REMATCH[1]}-${BOOKDIRECTORY[${BASH_REMATCH[1]}]} ${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}
-  format "${BOOKDIRECTORY[${BASH_REMATCH[1]}]}" "%s\n"|clipcopy
+echo -----${sedOUTstage[@]} ${BASH_REMATCH[1]}-${bookfiles[${BASH_REMATCH[1]}]} ${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}
+  format "${bookfiles[${BASH_REMATCH[1]}]}" "%s\n"|clipcopy
 elif [[ $indexselect == [a] ]];then
   main
 #else
@@ -363,7 +367,7 @@ while getopts 'f:cnvdt' flag; do
       configtrigger=1
     ;;
     d)
-      homefiles=../corpus/*
+      homefiles=$PROJECTDIRECTORY/../corpus/*
     ;;
     n)
       sentenceformat=1
@@ -384,7 +388,7 @@ done
 mutation()
 {
 #@%@%@%
-homefiles=(../corpus/eng-engasvbt.txt ../corpus/eng-engDBY.txt ../corpus/eng-engBBE.txt ../corpus/eng-engwebster.txt)
+homefiles=(/data/data/com.termux/files/home/ebible/booktools/../corpus/eng-engkjvcpb.txt /data/data/com.termux/files/home/ebible/booktools/../corpus/eng-engwebster.txt /data/data/com.termux/files/home/ebible/booktools/../corpus/eng-engasvbt.txt /data/data/com.termux/files/home/ebible/booktools/../corpus/eng-engDBY.txt /data/data/com.termux/files/home/ebible/booktools/../corpus/eng-engBBE.txt)
 sentenceformat=1
 versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
@@ -415,15 +419,16 @@ while true;do
       break
     fi
     done
-corpusarray=($(ls ../corpus/$letter*))
 
-  select file in $(ls ../corpus/$letter*) "EXIT";do
+  corpusarray=($(ls $BOOKDIRECTORY/$letter*))
+
+  select file in "${corpusarray[@]##*/}" "EXIT";do
     if [[ $REPLY == EXIT || $file == EXIT ]];then
       break 2
 #    elif [[ $REPLY =~ ([0-9]+) "info" ]];then
 # awk -k -v y=${BASH_REMATCH[1]} 'NR==1 {for(i=1;i<=NF;i++){u[i]=$i}} NR==y {for(i=1;i<=NF;i++){printf "%s:\t%s\n",u[i],$i}}' ../metadata/translations.csv
     else
-      y=("${file}" "${y[@]}")
+      y=("$BOOKDIRECTORY/${file}" "${y[@]}")
       break
     fi
   done #select file
@@ -453,10 +458,11 @@ read -p "verse numbers? " opt[0]
   /@%\@%@%/,/%@\%@%@/s|sentenceformat=.*$|sentenceformat=${opt[0]}|1;
   /@%\@%@%/,/%@\%@%@/s|fingerprint=.*$|fingerprint=$(printf %s $(whoami)|openssl dgst -sha256|awk '{print $2}')|1;
   /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1
-  " $(pwd)/${0:2}
+  " $PROJECTDIRECTORY/${BASH_SOURCE[0]##*/}
 #mutation
 
 eval "$(sed -n '/@%@%@%/,/%@%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
+
 }
 
 ##########################MAIN
@@ -466,7 +472,7 @@ globals
 if [[ $fingerprint != $fingerprintcheck || -z ${homefiles[@]} || $configtrigger -eq 1 ]];then
   zeromutator
 fi
-BOOKDIRECTORY=(${filearg:=${homefiles[@]}})
+bookfiles=(${filearg:=${homefiles[@]}})
 main
 #####################################
 
