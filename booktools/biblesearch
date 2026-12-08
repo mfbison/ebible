@@ -456,11 +456,11 @@ done #until
 read -p "new lines per verse? " opt[1]
 read -p "verse numbers? " opt[0]
 
-  sed -iE "
+  sed -Ei "
   /@%\@%@%/,/%@\%@%@/s|homefiles=.*$|homefiles=\(${y[*]}\)|1;
-  /@%\@%@%/,/%@\%@%@/s|sentenceformat=.*$|sentenceformat=${opt[0]}|1;
+  /@%\@%@%/,/%@\%@%@/s|sentenceformat=.*$|sentenceformat=${opt[1]}|1;
   /@%\@%@%/,/%@\%@%@/s|fingerprint=.*$|fingerprint=$(printf %s $(whoami)|openssl dgst -sha256|awk '{print $2}')|1;
-  /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[1]}|1
+  /@%\@%@%/,/%@\%@%@/s|versification=.*$|versification=${opt[0]}|1
   " $PROJECTDIRECTORY/${BASH_SOURCE[0]##*/}
 #mutation
 
@@ -469,9 +469,9 @@ eval "$(sed -n '/@%@%@%/,/%@%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
 }
 
 ##########################MAIN
+globals
 mutation
 flags "$@"
-globals
 if [[ $fingerprint != $fingerprintcheck || -z ${homefiles[@]} || $configtrigger -eq 1 ]];then
   zeromutator
 fi
