@@ -9,6 +9,9 @@
 # corpus processor,
 # home transation(s)
 # file delineation
+# select book ch verse menu
+# $0 in zeromutator eval supposedly not best practice
+# accept book nome in select
 
 globals()
 {
@@ -27,8 +30,6 @@ indexmap=("" $(awk '{print $1}' $awkindex|uniq))
 bibleindex=("" "${bibleindex[@]}")
 fingerprintcheck=$(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
 #formats=(1 1)
-((sentenceformat==1)) && sentencesep="$newline"
-((sentenceformat==0)) && sentencesep=" "
 }
 
 biblesearch()
@@ -36,6 +37,7 @@ biblesearch()
 local -i g=0
 local -i i=0
 local -i p=0
+local -i o=0
 local inputREF
 unset outputREF grepcommand grepAND grepOR
 
@@ -117,25 +119,68 @@ fi
 
 indexsearch()
 {
-read -r -p "Book Chapter Verse-(s): " bookinput chapterinput verseinput
-b="${bookinput:+\$1==\"${indexmap[$bookinput]}}\""
-c="${chapterinput:+\$2==${chapterinput}}"
-c=${c:=1}
-local -i f=0
+unset bookinput chapterinput verseinput
 
-if [[ -z $verseinput ]];then
-  v=1
-elif [[ $verseinput =~ .*-.* ]];then
-  v="\$3>=${verseinput%%-*} && \$3<=${verseinput##*-}"
-elif [[ $verseinput =~ [0-9]+ ]]; then
-  v="\$3==$verseinput"
-fi
+while true;do
+local -i f=0 isx=0
 
-if [[ -n $bookinput ]];then
-  awklineoutput=($(awk "$b && $c && $v {print NR}" $awkindex))
-else
-  printf "%s\n" 'else?'
-fi
+
+  if [[ -z $bookinput ]];then
+  read -r -p "Book Chapter Verse-(s): " bookinput chapterinput verseinput
+  fi
+
+  b="${bookinput:+\$1==\"${indexmap[$bookinput]}}\""
+  c="${chapterinput:+\$2==${chapterinput}}"
+  c=${c:=1}
+
+  if [[ -z $verseinput ]];then
+    v=1
+  elif [[ $verseinput =~ .*-.* ]];then
+    v="\$3>=${verseinput%%-*} && \$3<=${verseinput##*-}"
+  elif [[ $verseinput =~ [0-9]+ ]]; then
+    v="\$3==$verseinput"
+  fi
+echo v=$v
+
+  if [[ -n $bookinput ]];then
+    awklineoutput=($(awk "$b && $c && $v {print NR}" $awkindex))
+echo $b "&&" $c "&&" $v
+    break
+  else
+    select bookselect in "${indexmap[@]:1}" "SEARCH" "EXIT";do
+      [[ $bookselect == EXIT ]] && break
+      #[[ $bookselect == SEARCH ]] && isx=1
+      if [[ $REPLY =~ [0-9]+ ]];then
+        bookinput=$REPLY
+        awkchpass=${indexmap[$REPLY]}
+        break
+      fi
+    done
+    ((isx==0)) && select chapterselect in $(awk -v b=$awkchpass '$1==b {print $2+0}' $awkindex|sort -uh|tr "\n" " ") "SEARCH" "EXIT";do
+      [[ $chapterselect == EXIT ]] && break 2
+      [[ $chapterselect == SEARCH ]] && isx=1 && break
+  echo $chapterselect
+      if [[ $REPLY =~ [0-9]+ ]];then
+        chapterinput=$REPLY
+        awkvpass=$REPLY
+        break
+      fi
+    done
+    ((isx==0)) && select verseselect in $(awk -v b=$awkchpass -v c=$awkvpass '$1==b && $2==c {print $3+0}' $awkindex|sort -uh|tr "\n" " ") "SEARCH" "EXIT";do
+      verseinput=$verseselect
+      [[ $verseselect == EXIT ]] && break 2
+      [[ $verseselect == SEARCH ]] && break
+      if [[ $REPLY =~ [0-9]+ ]];then
+        verseinput=$REPLY
+        break
+      fi
+      break
+    done
+  fi
+
+done #while true
+
+
 
 #echo ${#awklineoutput[@]} ${awklineoutput[0]},${awklineoutput[-1]} ${indexmap[$bookinput]} $b $c $v #debug
 
@@ -150,7 +195,6 @@ for sedfile in "${bookfiles[@]}";do
   local -i o=0
   unset sedoutputREF
 #  echo $sedfile #debug
-
 
   mapfile -t sedOUTstage < <(sed -n "${awklineoutput[0]},${awklineoutput[@]:$((${#awklineoutput[@]}-1)):1}p" $sedfile)
 
@@ -396,6 +440,8 @@ sentenceformat=1
 versification=1
 fingerprint=f08ec2dacbd15d30a263b823d10cc24abe8590cc11e993d80c5925859315cff3
 #%@%@%@
+((sentenceformat==1)) && sentencesep="$newline"
+((sentenceformat==0)) && sentencesep=" "
 }
 
 zeromutator()
@@ -464,7 +510,7 @@ read -p "verse numbers? " opt[0]
   " $PROJECTDIRECTORY/${BASH_SOURCE[0]##*/}
 #mutation
 
-eval "$(sed -n '/@%@%@%/,/%@%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
+eval "$(sed -n '/@%\@%@%/,/%@\%@%@/{/@%@%@%/! {/%@%@%@/!p}}' $0)"
 
 }
 
