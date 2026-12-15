@@ -926,6 +926,7 @@ Mobä käroŋi yäputat ŋo ba mobä änok bämopnekken peyat ŋo ka! Ŋowä ka�
 <range>
 Täŋpäŋ gäk ba näk bänep kubägän täkamäk ŋopäŋ irepmitdawä Anutu, Abraham kenta Naho täŋo Anutu unitä kowata kaŋ nimän yäk. Ude yäwänkaŋ Jekoptä Anutu, nani Aisaktä gämoriken kuŋarani unitäŋo wäpi terak yäŋkehärom taŋkuk.
 Täŋpäŋ Anutu iniŋ oretta pom terak äroŋpäŋ gupe ijiŋ ima yäŋpäŋ tom kubä utpäŋ ijiŋ imiŋkuk. Ude täŋpäŋ äboriyekät ketem bok näna yäŋkaŋ yämagutkuk. Yämaguränpäŋ ketem naŋkaŋ pom terak ini ugän patkuŋ.
+
 Eruk Jekop kome u peŋpeŋ kuŋirän Anutu täŋo aŋero ätutä kädet miŋin ahäŋ imiŋkuŋ.
 Ahäŋ imiŋirä yabäŋpäŋä nadäŋkuk; Wa! Ŋowä Anutu täŋo äbot yäk. Ude yäŋpäŋ unita kome u wäpi Mahanaim yäŋ iwetkuk.
 Kadäni uken Jekop täŋo tuäni Iso Sei kome, wäpi kubä Idom uken itkuk. Irirän Jekoptä tuäna uken itak yäŋ nadäŋpäŋ watä äma yäwet-pewän intäjukun kuŋkuŋ.
@@ -1815,6 +1816,10 @@ Mosestä Yawe ude iweränkaŋ upäŋkaŋ Yawetä Moses kenta Aron ŋode peŋ yä
 
 
 
+
+
+
+
 Isip kome irirän Yawetä Moses kenta Aron ŋode yäwetkuk;
 Komepak itkaŋ ŋowä obaŋ kodaki kodaki täŋo yäput-pekpek komepak ude api irek.
 Unita Isrel ämawebe kuduptagän jukuman ŋode yäwerun; Komepak ŋonitäŋo kepma 10 uken äma kubäkubä ini nädamiŋi-nani inita iwoyäŋpäŋ sipsip nanaki kubäkubä kaŋ yäput.
@@ -2076,6 +2081,7 @@ Unita nadäwut. Inä gol ba siliwapäŋ anutu jopi täŋpäŋ nämo yäniŋ oret
 Unita näk naniŋ oretta bukä kubä komepäŋ täneŋ. Täŋkaŋ uterak ärawa täŋ namikta sipsip bulimakau däpmäŋpäŋ ijiŋpewä jibutpeŋ kuneŋ. Ba näkkät ämawebe inkät bänep kubägän itta ude täneŋ. Täŋkaŋ näk naniŋ oretta bägup kubäkubä iwoyäwayäŋ täyatken näk naniŋ orerirä äbä iron api täŋ tamet.
 Täŋ näk naniŋ oretta bukä mobäpäŋ täŋpäŋä mobä ämatä madäwanipäŋ nämo yäpmäŋpäŋ täneŋ. Nämo, mobä ain kujat piä täŋpanipäŋ madänayäŋ täŋo uwä näk iŋamnaken mobä u näkŋo piä täkta kudupi nämo irek, jiraŋ ude täŋpek.
 Täŋpäkaŋ ŋode imaka nämo täneŋ; Bukä käroŋi boham, punininik nämo täneŋ. Ude täŋpäŋ u äroŋpäŋ iron namikta terak imaka täŋkaŋ u terak äroŋirä äwäŋjin käneŋta.
+
 
 
 
@@ -2504,6 +2510,13 @@ Ude täŋpäŋ Moses iŋami käda kuŋpäŋ ŋode yäŋahäŋpäŋ iwetkuk; Näk
 Näk ämawebenaye äbot bumta itkuŋotä ahäŋ yäpmäŋ kunayäŋ täkaŋ unita iron pähap täŋ yämiŋkurotä pen api täŋ yämet. Unitäŋo momi wakiwaki ba peŋawäki peŋ yämik täyat. Täŋ ämawebe näk mäde ut namiŋpäŋ iniken nadäk iwatpäŋ kuŋat täkaŋ u nämo yabäŋ koreŋpäŋ kowata yämik täyat. Täŋkaŋ äbekiye oraniye mäden ahänayäŋ täkaŋ unita imaka, naniye täŋo wakinita yäŋpäŋ kowata api yämet.
 Yawetä ude yäwänä Moses uterakgän Anutu iŋamiken yäpän äpmoŋpäpäŋ iniŋ oretkuk.
 Täŋpäŋ yäŋkuk; Yawe, gäk näka nadäwi täga täŋpäwä eruk gäk ninkät bok kaŋ it yäpmäŋ kuna! Ämawebe ŋowä gwäki kehäromi, peŋawäk mebäri mebäri täŋ gamik täkaŋ upäŋkaŋ waki, momi peŋawäknin peŋ nimiŋpäŋ gäkŋata biŋam kaŋ nimagut.
+
+
+
+
+
+
+
 
 
 
@@ -4342,12 +4355,28 @@ Mosestä ude yäŋ paoränkaŋ Isrel täŋo äma ekäni 70 äbuŋo ukät Moses i
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Mosestä Isrel äbot yäŋ-yäkŋat yäpmäŋ Ho pom teŋpeŋ Idom kome uruŋi kädagän kuna yäŋpäŋ Gwägu Gämäni kädet iwat yäpmäŋ Akaba kome käda kuŋkuŋ. Kädet käroŋi pähap kuŋatkä Isrel ämawebetä gaŋani nadäŋpäŋ Anutukät Mosesta kokwawak täŋpäŋ yäŋkuŋ; Imata Isip komeken täga itkumäŋopäŋ yäŋnikŋat yäpmäŋ kome jopiken äbäŋirän kumnayäŋ täkamäŋ ŋo? Ŋoken ketem bureni ba ume nämo! Täŋkaŋ ketem jopi mana ŋogänpäŋ naŋkä wakiinik nadäkamäŋ! yäk.
 <range>
 Ude yäŋirä Yawetä gämok waki Isrel ämawebe bämopiken yäniŋ kireŋirän ämawebe yeŋpewä mäyap kumbuŋ.
 Ude täŋirä ämawebetä Mosesken äbä iwetkuŋ; Ninä Yawe ba gäka yäŋwawak man yäŋkumäŋo u momi täŋkumäŋ yäk. Unita Yaweken yäŋapik man yäŋiri gämok waki nin bämopninken itkaŋ u pewän paorut yäk. Ude yäŋirä Mosestä ämawebe u täŋkentäkta yäŋapik man yäŋkuk.
 Yäŋapik man ude yäŋirän Yawetä nadäŋpäŋ Moses ŋode iwetkuk; Gämok mäjoni kubä täŋkaŋ päya kujat käroŋi kubä terak kaŋ wabi. Ude täŋiri äma gämoktä yewani kubätä gämok mäjoni u kaŋpäŋä kumneŋtawä, kodak kaŋ irut!
 Ude iweränä Mosestä gämok mäjoni ainpäŋ täŋpäŋ päya kujat terak wabiŋkuk. Ude täŋirän äma ätu gämoktä yek täŋkuŋo uwä ainpäŋ gämok mäjoni täŋpani u kaŋkaŋ tägaŋkuŋ.
+
 
 
 
@@ -5392,6 +5421,7 @@ Täŋ, in täŋpäwakta yäyak uwä Yawe Anutujin täŋo jukuman u mäde utpäŋ
 
 
 
+
 Täŋpäkaŋ Mosestä ŋode yäwetgän täŋkuk; In Anututä kome tamayäŋ täyakken u kuŋpäŋ ämawebe u nanik täŋo täktäk taräki u nämo yäwatneŋ.
 Täŋpäŋ inkät nanik kubätä anutu jopita yäŋpäŋ äperi ba nanaki kubä utpäŋ ärawata kädäp nämo pewä ijineŋ. Ba inken nanik kubätä wäbät man yäkyäk, kären yäwat-yäwat, käbopi kädet iwat-iwat, ba kon täktäk kädet nämoinik iwarek. Ba kubätä äma kumbani mäjokät man yäŋpäŋ-nadäk nämo täŋpek.
 <range>
@@ -5570,6 +5600,7 @@ Eruk ŋode nadäwut; Profet kubätä näk wäpna terak man yäŋirän bureni nä
 
 
 
+
 Mosestä Isrel ämawebe ŋode yäwetkuk; Iron Yawe täŋo bukä dubiniken peŋkaŋ Yawe Anutujin iŋamiken ŋode yäŋahäneŋ; Nanin, Aram komeni kujat peŋpeŋ komeni komeni kuŋat täpätek täŋtäŋ kuŋatkä äboriye mäyap nämo ukät Isip komeken äpmoŋkuŋ. Äpmo ittäŋgän mäyap weŋ bäyaŋpäŋ äma äbot taŋi kehäromi nikek ude ahäŋpäŋ itkumäŋ.
 Iritna Isip ämatä waki täŋ nimiŋpäŋ komi epänken nipmaŋkuŋ.
 Ude täŋ nimiŋirä Yawe, naniye täŋo Anutu uken butewaki terak gera yäŋitna Yawe uwä nadäŋpäŋ komi butewaki ba komi epän terak itkumäŋo u nibäŋpäŋ nadäŋkuk.
@@ -5577,6 +5608,7 @@ Nibäŋpäŋ nadäŋkaŋ keri kehäromitä Isip nanik nimagutta kudän kudupi me
 Nimagut yäpmäŋ äbä kome tägagämän, gakŋi gäripi nikekken ŋo nipmaŋkuk.
 Yawe, ude täŋkuno unita kome nimiŋkuno ŋoken ketem intäjukun ahäwani iŋamkaken yäpmäŋ äbätat ŋo yäŋ kaŋ iwerut. Ude yäŋkaŋ eruk ketem ironta pewani u Yawe Anutujin iŋamiken peŋpäŋ gwäjiŋ äpmoŋ imut.
 Ude täŋpäŋ in ba Livaitä äbotken nanik ukät äma ban nanik inkät bok it täkaŋ, imaka tägatäga Yawe Anutujintä tamik täyak unita yäŋpäŋ oretoret täŋpäŋ itneŋ.
+
 
 
 
@@ -8285,6 +8317,7 @@ Päŋku parirän Yawetä äbä dubiniken itkaŋ gera pengän kadäni yaräkubä 
 
 
 
+
 Uria webenitä äpi u kumäŋtak yäŋ biŋam nadäŋkaŋ konäm butewaki täŋkuk.
 Täŋpäŋ kupämta it yäpmäŋ kuŋtäyon täreŋirän Devittä epän ämaniye yäwet-pewän yäŋikŋat yäpmäŋ eŋini gänaŋ pewä Devittä webenita yäpuk. Yäpänkaŋ nanak ämani kubä bäyaŋ imiŋkuk. Devittä kudän ude täŋirän Yawetä kawän nämo tägaŋkuk.
 Täŋpäkaŋ Yawetä Natan Devitken iwerän kuŋkuk. Päŋku ŋode iwetkuk; Yotpärare kubäken äma yarä itkumän. Kubäwä tuŋum äma, kubäwä äma jäwäri.
@@ -8817,6 +8850,7 @@ Täŋpäkaŋ Natantä man ude iwet moreŋpeŋ eŋiniken kuŋirän eruk Yawetä n
 
 
 
+
 Eruk Solomon uwä Isip nanik täŋo intäjukun äma ukät bänep kubägän itta nadäŋpäŋ unitäŋo äperi webenita yäpuk. Yäpmäŋpäŋ imagut yäpmäŋ Devit Täŋo Yotpärareken kuŋkuk. Webeni u irirän Solomontä iniken yori, kudupi yot ba Jerusalem täŋo yewa pähap täŋkuk.
 Bian Isrel äbottä Yawe iniŋ oretta yot siwoŋi kubä nämo täŋkuŋ. Nämo, u Anutu iniŋ oretta mobä bukä uken-uken täŋtäŋ kwaniken uken ärawa täŋtäŋ kuk täŋkuŋonik.
 Täŋpäkaŋ Solomon uwä Yaweta gäripiinik nadäŋ imiŋpäŋ unitäŋo kädet tägatäga nani Devittä iwatpäŋ täŋkaŋ iwet täŋkuko udegän täŋkuk. Ude täŋkukopäŋkaŋ Yaweta ärawa täŋ imayäŋ nadäŋpäŋä tom däpmäŋpäŋ mobä bukä uken-uken täŋtäŋ kwani uken ijiŋ imiŋpäŋ iniŋ orettäŋ kuk täŋkukonik.
@@ -8832,6 +8866,20 @@ Unita imaka täga unita näwet yabäno u bureni-inik api gamet. Nadäk täga, ä
 Täŋ, imaka ätuta nämo näwet yabäno u imaka, bok api gamet. Kome terak irayäŋ täyan ude wäp biŋam ärowani ba moneŋ tuŋum pähap, intäjukun äma ätutä yäpmäk täkaŋ u irepmitpäŋ api yäpen.
 Täŋkaŋ gäk näkŋo gärip iwatpäŋ näkŋo jukuman ba baga man kudup buramiŋpäŋ, nanka Devittä täŋkuko ude täŋpayäŋ täno uwä nadäŋ gamiŋira kome terak kadäni käroŋi api iren.
 Täŋpäkaŋ Solomon man u nadäŋpäŋ däpmon pat itkuko u akuŋpäŋ-nadäŋkuk; U däpmonken täyat yäk. Eruk ude yäŋpäŋ, kumaŋ päŋku Jerusalem ahäŋpäŋ Yawe täŋo Topmäk-Topmäk Gäpe dubiniken itpäŋ Yaweta bänep kubägän irit täŋo iron peŋpäŋ tom däpmäŋpäŋ ärawa täŋ imiŋkuk. Ude täŋkaŋ iniken epän ämaniyeta äŋnak-äŋnak pähap täŋ yämiŋkuk.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9565,6 +9613,22 @@ Kumaŋ ume kukŋi udude kuŋpäŋä Elaijatä Elisa iwetkuk; Yawetä näk nämo 
 Ude yäwänä Elaijatä iwetkuk; Gäkä man yäyan unita nadäŋira bäräpi täyak yäk. Upäŋkaŋ Yawetä nämagurirän nabäŋpäŋä imaka yäyan u api yäpen yäk. Täŋ nämo nabäŋiri nämaguränä, nämo api yäpen.
 Yäŋpäŋ-nadäk ude täŋtäŋ kuŋtäŋgän pit kubägän karis kubä ba hos kädäp mebet ikektä ahäŋpäŋ äma yarä u bämopiken kuŋkaŋ Elaija mänit pähap äyäŋuttäŋ äbuko u terak imagut yäpmäŋ kunum gänaŋ äroŋkuŋ.
 Elisatä imaka u kaŋpäŋ gera yäŋkuk; Nana, nana! Isrel täŋo hos ba karis terak kwani äma! yäk. Ude yäŋpäŋ Elisatä Elaija wari nämo kaŋkuk. Täŋpäŋ butewaki nadäŋpäŋ iniken tek weŋ-gajähutkuk.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13795,6 +13859,16 @@ Unita Yawe, oraniye Abraham, Aisak, Jekop täŋo Anutu, ämawebekaye iron kädet
 
 
 
+
+
+
+
+
+
+
+
+
+
 Täŋpäkaŋ Yawetä mänit ibäm gänaŋ Jop kowata ŋode iwet yabäŋkuk;
 Wa! Gäk äma jidewanitä näkŋo nadäk tawaŋta nadäwätäk täyan? Nadäŋ guŋguŋ täk täyan unita unitäŋo mebäri yäŋahätan?
 Unita, gäk äma bureni itan u täŋpäwä akwikaŋ gäwet yabäk täŋira kowata kaŋ näwet.
@@ -13806,6 +13880,14 @@ Ba gwägu pähaptä kome täŋo koki gänaŋ nanik dätpeŋ äbäŋirän netät�
 Nadätan? Kadäni uken gwägu pähap uwä gubam kubiri kubiripäŋ tektä-yäŋ uwäk täŋkut.
 Täŋkaŋ gwägu täŋo bagani peŋ yämiŋpäŋ yäma ukät iwatpäŋ täŋ-täpäneŋpäŋ peŋkut.
 Täŋpäŋä ŋode iwetkut; Ärowani täŋkaŋ tokätpäŋ baga irepmitpeŋ ŋo käda nämo äben yäŋ iwetkut.
+
+
+
+
+
+
+
+
 
 
 
@@ -17753,6 +17835,8 @@ Ude nämo parän yäwänäku jide täŋpäŋ ume ba ketem naŋpäŋ imaka ätuta
 
 
 
+
+
 Aisaia, Emos täŋo nanakitä Juda kome ba Jerusalem yotpärareken api ahäwek yäŋ ŋode kaŋpäŋ nadäŋkuk;
 Kämi-kämi imaka ŋode api ahäwek; Yawe täŋo pomtä pom ätu bämopiken intäjukuninik api irek. Täŋkaŋ pom uterak kudupi yottä api irek. Ude irirän äma äbori äbori mäyaptä uken api äbäŋ itneŋ.
 Äbäŋpäŋ ŋode api yäneŋ; Äbäkaŋ Yawe täŋo pom ŋo terak äroŋpäŋ Jekop täŋo Anutu unitäŋo kudupi yotken ärona. Äroŋitna kudän ini gäripi nadäk täyak u niwetpäŋ niwoŋäreŋirän kädet nintä täkta iwoyäŋkuko u kaŋ iwatna. U imata, Yawe täŋo mantä Jerusalem u ahäŋkaŋ api weŋ yäpmäŋ kweko unita.
@@ -17905,6 +17989,7 @@ Täŋpäŋ ŋode täŋ yämiŋkuno unita oretoret täŋkuŋ; Gäk iwaniye täŋo
 <range>
 U imata, nanak paki kubä, nininken nanak ude ninta nimani. Nanak u ninta intäjukun itkaŋ api nibäŋ niwarek. Ude täŋirän wäpi mebäri mebäri ŋode api iwetneŋ; Nadäk-nadäk Tägagämän Nimani, ba Anutu Pähap, ba Nanin Tärektäreki Nämo, ba Kwini Terak Irit täŋo Intäjukun Äma yäŋ api iwetneŋ.
 Täŋpäkaŋ intäjukun ämanin u Devit täŋo komeni yäpmäŋpäŋ itkaŋ ämawebeniye api yabäŋ yäwarek. Täŋkaŋ intäjukun itpäŋ kehäromini taŋi ahäŋirän yabäŋ yäwat yewani gänaŋ ämawebeniye oretoret täŋpäŋ bätaki terakgän api itneŋ. Täŋkaŋ nadäwä äpani täktäk ba täŋyäkŋarani kädet terak nämo, kudän siwoŋi terakgän yeŋgämän pewäpäŋ kaŋiwat piäni paot-paori nämo, pen api täŋ yäpmäŋ ärowek. Bureni-inik, Yawe Kehäromi mähemitä ämawebeniyeta nadäŋ yämikinik täk täyak unita nadäk kehäromi peyak uwä burenigän api ahäwek.
+
 
 
 
@@ -18998,6 +19083,7 @@ Ude täŋkuko upäŋkaŋ peŋawäk kädet terak Kudupi Munapikita bäräpi imiŋ
 
 
 
+
 Ämawebe Jerusalemta gäripi nadäk täkaŋ in Jerusalem kome mähemkät oretoret täŋput. Ba Jerusalemta butewaki nadäŋ imik täkaŋ in bänep täga penta nadäwut.
 U imata, Jerusalem unitä nonoŋi säkgämän tepmäŋ towiŋirän naŋ tokŋek api täneŋ. Täŋirän täŋ-bumbumita gäripi pähap api nadäneŋ.
 U imata, Yawetä ŋode yäyak; Nadäkaŋ? Näkä yäwakaŋ ahäŋ bumbumtä ume pähaptä-yäŋ Jerusalem kome uken tärek-täreki nämo api abäŋ irek. Ba äma äbori äbori täŋo tuŋum täŋ-bumbumtä ume tokät täkaŋ ude api täŋ imek. Täŋpäkaŋ äperiye nanakiye ude itkaŋ Jerusalem täŋo nonoŋi naŋirä miŋiye naniyetä äperiye nanak bäyaŋ yepmäŋitpäŋ maŋpä ärowäkaŋ yeŋdatnäŋ-datnäŋ täk täkaŋ Jerusalemtä inta ude api täŋ tamek.
@@ -19201,6 +19287,7 @@ Eruk, Silo komeken imaka täŋkuro u kuŋkaŋ kaŋ kawut. Yotpärare unitä juku
 Inä wakiwaki u pen täŋ irirä Yawe näkä jukuman wari wari täwet yäpmäŋ äburo upäŋkaŋ nämo nadäŋ namiŋkuŋ. Näk inken gera yäŋkuro upäŋkaŋ naniŋ yäkta bitnäŋkuŋ.
 Unita Silo yotpärareken täŋpäwak täŋkuro, yot näkŋo wäpna nikek ŋo udegän api täŋpet. Bureni, kudupi yot näkä äbekjiye orajiye ba inta tamani unita nadäŋirä ärowani täk täkaŋ u, Silo yotpärareken täŋkuro udegän api täŋpet.
 Näkä iŋamnaken nanik api däpmäŋpäŋ täwat kirewet, Efraim äbot notjiye kudup täŋ yämiŋkuro udegän.
+
 
 
 
@@ -21353,6 +21440,11 @@ Ekäni Yawe ärowani näkä ŋode täwetat; In kubätä kumäkta nämo nekaŋ un
 
 
 
+
+
+
+
+
 Yawetä Esekiel ŋode iwetkuk; Komen äma, Isrel ämawebe watäni itta iwoyäŋpäŋ gepmaŋtat. Unita ämawebe unita umun man yäwerayäŋ yäŋpäŋ gäk gäwerakaŋ gäkä yäŋahäŋpäŋ kaŋ yäwet.
 Unita äma waki täŋpani kubä bureni api kumben yäŋ iwerakaŋ gäkä äma u waki kädet u pekta jukuman nämo iweriri momini nikek kumbayäŋ täko uwä näk gäkä goret täŋpewi kumäŋtak yäŋ gäwetpäŋ manken api gepmaŋpet.
 Täŋ äma udewani wakini mäde utta jukuman iwerikaŋ nadäŋ parit momi kädet gwäk pimiŋpäŋ täŋtäŋ kuŋtäŋgän momini nikek api kumbek. Täŋpäkaŋ gäk täga api iren.
@@ -21478,6 +21570,12 @@ Täŋpäkaŋ Yawetä man ŋode näwetkuk; Äma täŋo nanak, äma kujari yabäno
 Ude yäk täkaŋ unita mena yäpmäŋpäŋ ŋode yäŋahäŋpäŋ kaŋ yäwet; Ekäni Yawe ärowanitä ŋode yäyak; Ämawebenaye, nadäkaŋ? Näk in yäwa kikŋutpäŋ awaŋ gänaŋ nanik akuŋirä komejinken Isrel äneŋi yäŋ-täkŋat päŋku api tepmaŋpet.
 Ude täŋ tamiŋira ämawebenaye intä näkawä Yawe yäŋ api nadäwä täreneŋ.
 Täŋpäkaŋ Munapikna in gänaŋ pewa äpmoŋpäkaŋ irit tamiŋirän komejin kujatken api tepmaŋpet. Ude ahäŋirän Yawe näkä manna biŋam yäŋkuroniktä bureni pewä ahätak yäŋ api nadäneŋ. Yawe näkä man ude yäyat.
+
+
+
+
+
+
 
 
 
@@ -22389,6 +22487,8 @@ Näk inta kokwawak taŋi nadäk täyat upäŋkaŋ uterak kowata nämo api tamet.
 
 
 
+
+
 Yawetä ŋode yäyak; Yäke, in ŋodetä nak jop itkaŋ konäm butewaki täŋpäŋ bänepjin yäpmäŋ äyäŋutinik täŋpeŋ näkken äneŋi äbut.
 Momijinta nadäwä wakiinik bureni täŋpäwä tekjin jop nämo weŋgaräneŋ. Nämo, bänepjinpäŋ weŋ äreyäwut! Ude täŋpäŋ Yawe Anutujinken äneŋi kut. Nadäkaŋ? Yawe uwä orakorak, butewaki mähemi. Kokwawak bäräŋeŋ nämo nadäk täyak. U iniken ämawebeniyeta nadäŋ yämikinik täk täyak. Täŋkaŋ bäräpi yämikta bitnäk täyak.
 Unita uken äneŋi kut. Uken kuŋirä kokwawak nadäŋ tamik täyak u peŋpäŋ butewaki nadäŋ tamiŋpäŋ iron taŋi käwep api tamek. Ude täŋ tamayäŋ täyak uwä ketem ba wain ume kaŋ-ahäŋpäŋ Yawe Anutujinta iron ude täga api peŋ imineŋ.
@@ -22397,6 +22497,27 @@ Täŋpäŋ ämawebe yäŋpäbä kubäkengän yepmaŋpäŋ Anutu gwäjiŋ äpmoŋ
 Äbä irirä bämop äma, Yawe iŋamiken watä epän täk täkaŋ u kudupi yot täŋo yäma ba bukä u bämopiken konäm butewaki täŋpäŋ yäŋapik man ŋode yäneŋ; O Yawe, gäk äma äbotkaye ninta butewaki nadäŋ nimi. Nibä kätäŋiri äma komeni komenitä nibäwä jiraŋ ude täŋpäpäŋ yäŋärok niwetpäŋ nibäŋ mägayäŋpäŋ ŋode nämo niwetneŋ; Anutujin de?
 Ude tänayäŋ täŋo uwä Yawetä komenita nadäwätäk täŋpäŋ ämawebeniyeta butewaki api nadäŋ yämek.
 Butewaki nadäŋ yämiŋpäŋ ŋode api yäwerek; Eruk, ketem, wain ume ba olip gakŋi bumta tama naŋ tokŋek api täneŋ yäk. Näk tabä kätäŋira äma komeni komeni u bämopiken kuŋarirä äneŋi nämoinik api taniŋ wärätneŋ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Ude yäweränkaŋ Jona täŋo man nämo buramiŋpäŋ gäpe gwägu gägäni käd
 Täŋpä waŋtäko Yaweken butewaki gera ŋode yäŋkuŋ; O Yawe, äma ŋo gwägu gänaŋ mäna äpmoŋirän, gäk mebäri injinken itak yäŋ niwetkaŋ nibäŋ äwaräkuk täŋiri nämo paotne! Yawe, gäkŋa nadäŋpäŋ täŋkaŋ nintä terak nämo yäwen yäk.
 Täŋpäŋ äma unitä Jona yäpmäŋpäŋ gwägu gänaŋ maŋpä äpmoŋirän gwägu wareŋi nämo patkuk.
 Täŋirän äma itkuŋo unitä Yaweta bumta umuntaŋpäŋ bänep täŋkwitakta gupe käbäŋi nikek ijiŋ imiŋpäŋ Yaweta watä piä täŋ imineŋta yäŋkehärom taŋkuŋ.
+
 Jona tom koki gänaŋ patkaŋ Yawe Anutuni yäŋapik man terak ŋode iwetkuk;
 Näk komi piäken patpäŋ Yawe gäkken gera yäŋira naniŋ yäŋkun. Paotpaot komeken patkaŋ täŋkentäŋ nam yäŋpäŋ gera yäŋira nadäŋ namiŋkun yäk.
 Imata, gäk gwägu pähap gänaŋ pudät mabi baninik, gwägu mebäriken umu äpmoŋkuro unita. Täŋpäŋ gäkŋo gwägu pähaptä näk uwäktäŋ namiŋpäŋ gwägutä taŋi tokätpäŋ nut mabän äpmoŋkut yäk.
@@ -22715,6 +22837,7 @@ Ude täŋkaŋ bänep kwini täŋo mähemi ude api it yämek.
 
 
 
+
 Yawetä man yäyak ŋo juku peŋpäŋ nadäwut! Näkä in manken tepmaŋtat ŋowä mebärijin yäŋahäŋpäŋ näwerirä pom imaka, nadäwut!
 Oi pom, in ba kome täŋo meham kehäromi tärek-täreki nämo it täkaŋ in juku peŋpäŋ Yawetä Isrel ämawebe manken yepmaŋpäŋ man piä täŋpayäŋ täyak ŋo nadäwut.
 Yawe näkä ŋode täwet yabätat; Ämawebenaye, näkä goret jide täŋ tamiŋkut? Ba bäräpi jide u pewa ahäŋ tamiŋkuk? Unita kowata näwerut!
@@ -22723,6 +22846,7 @@ O ämawebenaye, Moap nanik täŋo intäjukun äma wäpi Balak unitä waki täŋ 
 Yawe Anutu kunum gänaŋ nanik u iniŋ oretta äbäŋpäŋä imatäken upäŋ täga yäpmäŋkaŋ äbet? Bulimakau nanaki säkgämäninik upäŋ yäpmäŋ päbä ironta ude täga ijiŋ imet?
 Ba sipsip ämani tausen mäyapinik iŋamiken yäpmäŋ äbäŋira gäripi nadäwek ba nämo? Ba olip gakŋi käbot tausen mäyapinik udepäŋ yäpmäŋ äbäŋira Yawetä unita gäripi nadäwek ba nämo? Ba nanakna intäjukun nanik mominata kowata utpäŋ iniŋ kirewero uwä iŋamiken tägawek?
 Ude nämo! Yawetä kädet täga nintä täkta uku bian niwetpäŋ niwoŋäreŋkuk. Unita kädet ugänpäŋ täkta nadäk täyak. Kädet u ŋode; Ämata kudän siwoŋi täŋ yämiŋkaŋ orakorak kädet iwatpäŋ nininta nadäna äpani täŋpäpäŋ Anutunin gämoriken kuŋatpäŋ ukät bänep kubägän itne.
+
 
 
 
@@ -23074,6 +23198,10 @@ Täŋpäkaŋ Yawetä ŋode täwetak; Näkä taniŋ kawa taŋpäŋ komejinken än
 
 
 
+
+
+
+
 Yawetä ŋode yäyak; Eruk Jerusalem nanik ämawebe, in bumta oretpäŋ oretoret gera yäwut! Intäjukun ämajin inken äbäŋirän kawut! U kudän siwoŋi ba ämawebe yäpätägakta kehäromi nikek äbäŋ tamitak. U bänep kwini täŋpanitä doŋki nanak terak maŋitkaŋ äbätak.
 Unita nadäkot! Iwantä Jerusalem yotpärareken ämik tuŋum inkät ämik pewä ahäkta yäpmäŋ äbuŋo u näkä api pewa paotneŋ. Bureni, ämik täŋo hos, karis ba äpa kuwek u kudup api paotneŋ. Ude täŋira intäjukun ämajin uwä äma äbori äboriken bänep kwini terak irit täŋo manbiŋam yäŋahäŋpäŋ api yäwerek. Täŋpäkaŋ kome yabäŋ yäwat täyak u gwägu pähap ŋo kädatä päŋku ban udude pätak ude. Komeni täŋo baga uwä ume wäpi Yufretis u yäput-peŋkaŋä komeni komeni api kuŋ morewek.
 Täŋpäkaŋ Yawetä äneŋi ŋode yäkgän täyak; Juda äma intäŋo orajiyekät topmäk-topmäk kubä täŋkuro u tom däpmäŋkaŋ unitäŋo nägäri terak täŋkehärom täwani. Topmäk-topmäk unita yäŋpäŋ komi piä, kome kawuki umeni nämo ŋoken nanik pit tamiŋpäŋ taniŋ kireŋpewa api peŋpeŋ kuneŋ.
@@ -23192,6 +23320,12 @@ Upäŋkaŋ äbayäŋ täyak kadäni uken netätä kehärom taŋpäŋ unitäŋo m
 Uwä Anutu täŋo bämop äma yäpmäŋ danikta kädäp komi nikektä siliwa gol ijiŋpewä jiraŋ inigän kuk täkaŋ udegän api yäpmäŋ daniwek. Yäpmäŋ daniŋpäŋ äma siwoŋigän itpäŋ bänep siwoŋi terak Yawe näka ärawa api täŋ namineŋ.
 Ude täŋirä Juda ba Jerusalem naniktä ärawa täŋ namiŋirä käwa api tägawek, bian täk täŋpani ude.
 Täŋpäŋ Yawe Kehäromi mähemitä ŋode yäkgän täyat; In yäpmäŋ danikta api ärewet yäk. Äreŋpäŋ äma näka nämo umuntaŋpäŋ äma yärat-yärat täk täkaŋ, ba kubokäret täk täkaŋ, ba man käbeyäken jopman yäk täkaŋ, ba epän ämaniye gwäki säkgämän nämo yämik täkaŋ, ba webe kajat ba iroŋi kodäŋani täŋyäkŋarani täk täkaŋ, ba äma äbanita waki täŋ yämik täkaŋ u kudup bäräŋeŋ api yäpmäŋ daniwet yäk.
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Täŋpäkaŋ äma yarä ŋowä kudupi yot täŋo imaka ätu nämo kubo täŋkum�
 Täŋ, Demitrius-kät epän ämaniyetä äma kubäken man kubä iränä, man yäpätägak-tägak kadäniwä itak yäk. Ba man yäpmäŋ daniwani äma itkaŋ yäk. Unitägän man yäpätägak epän api täneŋ.
 Ba äma kubätä man kubä nadäŋpäŋä, uwä käbeyä kadäni-ken ugän yäŋpäŋ täga ket utneŋ yäk.
 Täŋ, apiŋo ämik pena ahätak u mebärini nämo unita nin bäräpi yäpnaŋi bumik yäk. Täŋpäkaŋ käbeyä waki ŋonitäŋo mebärita niwet yabäwäwä kowata täga nämo api yäwetne.
+
 Eruk kadäni Efesus ämawebetä kähän gera mämä päke yäŋkuŋo u bitnäŋirä Pol äbot täŋpanita yäŋpewän äbuŋ. Yäŋpewän äbäkaŋä bänep nadäk-nadäki täŋ-kehäromtaŋ yämikta jukuman ätu yäwetkaŋ yepmaŋpeŋ Masedonia komeken kuŋkuk.
 Masedonia komeken kuŋkaŋ ämawebe u nanik täŋo bänepi täŋ-kehäromtaŋ yämikta jukuman mäyap yäwettäŋ kuŋkuk. Ude täŋtäŋ kumaŋ eruk, Grik komeken ahäŋkuk.
 Ahäŋpäŋ komepak yaräkubä ude Grik komeken irän täreŋirän gäpe terak äroŋpeŋ kome kubä wäpi Siria komeken kwayäŋ nadäŋkuk. Täŋpäŋ Juda naniktä utta man topuŋo u nadäŋpäŋä äneŋi äyäŋutpeŋ Masedonia komeken kuŋkuk.
@@ -29122,6 +29257,7 @@ Täŋpäkaŋ ban itkaŋ man kehäromi nikek ŋo intäjukun kudän täŋ tamitat.
 Eruk notnaye, man tärek-tärek ŋode täwerayäŋ; Oretoret täŋput! Täŋpäŋ nadäkinik täŋpani kehäromigän itta piäni ehutpäŋ täk täkot. Täŋkaŋ näkŋo man nadäŋ namikinik täŋpäŋ nadäk bänep kubägän iŋitpäŋ bänep kwini terak it täkot. Ude täŋirä Anutu nadäŋ nimikinik täŋpäŋ bänep pidäm pewän ahäŋ nimani unitä inkät itinik api täŋpek.
 Täŋirän äbot täŋpani burenitä täk täkaŋ ude not täŋpäŋ kowat iniŋ orerän täk täkot.
 Täŋpäkaŋ Anutu täŋo kudupi ämawebe kome ŋoken irani kuduptagäntä bänep oretoret man täwetkaŋ ŋo.
+Eruk, Ekäni Jesu Kristo täŋo orakoraki, ba Anutu täŋo bänep iron, ba bänep kubägän irit Kudupi Munapiktä pewän ahäk täkaŋ unitä intä terak äroton. Ugän.   
 Näk aposoro Pol, äma kubätä aposoro piä ŋo täkta iwoyäŋpäŋ nämo nepmaŋpän yäpmäŋ äbut. Nämo, näk piä man ŋo Jesu Kristo-kät Anutu Nan, Kristo kumbani-ken nanik wädäŋ tädotkuko u keri-ken nanikpäŋ yäput.
 Eruk näk ba notnaye näkkät itkamäŋ ŋonitä bänep oretoret man kudän täŋpäŋ pena yäpmäŋ äbot täŋpani ämawebe äbori äbori Galesia komeken nanik inta äretak.
 Anutu Nankät Ekäninin Jesu Kristo täŋo orakoraki ba bänep pidämtä intä terak tokŋek päton.

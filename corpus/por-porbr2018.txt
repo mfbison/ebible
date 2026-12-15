@@ -926,6 +926,7 @@ Disse mais Labão a Jacó: Eis que este amontoado, e eis que esta coluna, que er
 Testemunha seja este amontoado, e testemunha seja esta coluna, que nem eu passarei contra ti este amontoado, nem tu passarás contra mim este amontoado nem esta coluna, para o mal.
 O Deus de Abraão, e o Deus de Naor julgue entre nós, o Deus de seus pais. E Jacó jurou pelo temor de Isaque seu pai.
 Então Jacó ofereceu sacrifícios no monte, e chamou seus parentes para comer pão; e comeram pão, e dormiram aquela noite no monte.
+
 E Jacó se foi seu caminho, e saíram-lhe ao encontro anjos de Deus.
 E disse Jacó quando os viu: Este é o acampamento de Deus; e chamou o nome daquele lugar Maanaim.
 E enviou Jacó mensageiros diante de si a Esaú seu irmão, à terra de Seir, campo de Edom.
@@ -1741,6 +1742,10 @@ Então Faraó chamou a Moisés e a Arão, e disse-lhes: Andai, sacrificai a voss
 E Moisés respondeu: Não convém que façamos assim, porque sacrificaríamos ao SENHOR nosso Deus a abominação dos egípcios. Eis que, se sacrificássemos a abominação dos egípcios diante deles, não nos apedrejariam?
 Caminho de três dias iremos pelo deserto, e sacrificaremos ao SENHOR nosso Deus, como ele nos dirá.
 E disse Faraó: Eu vos deixarei ir para que sacrifiqueis ao SENHOR vosso Deus no deserto, contanto que não vades mais longe; orai por mim.
+
+
+
+
 Então o SENHOR disse a Moisés: Entra a Faraó, e dize-lhe: o SENHOR, o Deus dos hebreus, diz assim: Deixa ir a meu povo, para que me sirvam;
 Porque se não o queres deixar ir, e os detiverdes ainda,
 Eis que a mão do SENHOR será sobre teus gados que estão no campo, cavalos, asnos, camelos, vacas e ovelhas, com pestilência gravíssima:
@@ -2143,6 +2148,7 @@ Porque somente aquilo é sua coberta, é aquela a roupa para cobrir suas carnes,
 Não insultarás aos juízes, nem amaldiçoarás ao príncipe de teu povo.
 Não adiarás as primícias de tua colheita, nem de teu licor, me darás o primogênito de teus filhos.
 Assim farás com o de teu boi e de tua ovelha: sete dias estará com sua mãe, e ao oitavo dia me o darás.
+
 Não admitirás falso rumor. Não serás cúmplice com o ímpio para ser falsa testemunha.
 Não seguirás aos muitos para mal fazer; nem responderás em litigio inclinando-te à maioria para fazer injustiças;
 nem ao pobre privilegiarás em sua causa.
@@ -2878,6 +2884,13 @@ Esta é a oferta de Arão e de seus filhos, que oferecerão ao SENHOR no dia em 
 Em panela se preparará com azeite; bem misturada a trarás, e os pedaços cozidos da oferta oferecerás ao SENHOR em cheiro suave.
 E o sacerdote que em lugar de Arão for ungido dentre seus filhos, fará a oferta; estatuto perpétuo do SENHOR: toda ela será queimada.
 E toda a oferta de cereais de sacerdote será inteiramente queimado; não se comerá.
+
+
+
+
+
+
+
 Assim esta é a lei da expiação da culpa: é coisa muito santa.
 No lugar onde degolarem o holocausto, degolarão o sacrifício pela culpa; e espargirá seu sangue em derredor sobre o altar:
 E dela oferecerá toda a sua gordura, a cauda, e a gordura que cobre os intestinos.
@@ -4228,6 +4241,21 @@ E abriu a terra sua boca, e tragou-os a eles, e a suas casas, e a todos os homen
 E eles, com tudo o que tinham, desceram vivos ao Xeol, a a terra os cobriu, e pereceram do meio da congregação.
 E todo Israel, os que estavam em derredor deles, fugiram ao grito deles; porque diziam: Não nos trague também a terra.
 E saiu fogo do SENHOR, e consumiu os duzentos e cinquenta homens que ofereciam o incenso.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 E falou o SENHOR a Moisés, dizendo:
 Fala aos filhos de Israel, e toma deles uma vara por cada casa dos pais, de todos os príncipes deles, doze varas conforme as casas de seus pais; e escreverás o nome de cada um sobre sua vara.
 E escreverás o nome de Arão sobre a vara de Levi; porque cada cabeça de família de seus pais terá uma vara.
@@ -4647,6 +4675,7 @@ E oferecereis em holocausto, em oferta de queima de cheiro suave ao SENHOR, um n
 Suas ofertas de cereais e suas libações com o novilho, com o carneiro, e com os cordeiros, segundo o número deles, conforme a lei;
 E um bode macho por expiação: além do holocausto contínuo, com sua oferta de cereais e sua libação.
 Estas coisas oferecereis ao SENHOR em vossas solenidades, além de vossos votos, e de vossas ofertas livres, para vossos holocaustos, e para vossas ofertas de cereais, e para vossas libações e para vossas ofertas pacíficas.
+
 E falou Moisés aos príncipes das tribos dos filhos de Israel, dizendo: Isto é o que o SENHOR mandou.
 Quando alguém fizer voto ao SENHOR, ou fizer juramento ligando sua alma com obrigação, não violará sua palavra: fará conforme tudo o que saiu de sua boca.
 Mas a mulher, quando fizer voto ao SENHOR, e se ligar com obrigação em casa de seu pai, em sua juventude;
@@ -5271,6 +5300,7 @@ Guarda e escuta todas estas palavras que eu te mando, porque vá bem a ti e a te
 Quando houver devastado diante de ti o SENHOR teu Deus as nações aonde tu vais para possuí-las, e as herdares, e habitares em sua terra,
 Guarda-te que não tropeces seguindo-as, depois que forem destruídas diante de ti: não perguntes acerca de seus deuses, dizendo: Da maneira que serviam aquelas nações a seus deuses, assim farei eu também.
 Não farás assim ao SENHOR teu Deus; porque tudo o que o SENHOR aborrece, fizeram eles a seus deuses; pois ainda a seus filhos e filhas queimavam no fogo a seus deuses.
+
 Quando se levantar em meio de ti profeta, ou sonhador de sonhos, e te der sinal ou prodígio,
 E acontecer o sinal ou prodígio que ele te disse, dizendo: Vamos seguir deuses alheios, que não conheceste, e os sirvamos;
 Não darás ouvido às palavras de tal profeta, nem ao tal sonhador de sonhos: porque o SENHOR vosso Deus vos prova, para saber se amais ao SENHOR vosso Deus com todo o vosso coração, e com toda vossa alma.
@@ -5499,6 +5529,7 @@ E à moça não farás nada; não tem a moça culpa de morte: porque como quando
 Porque ele a achou no campo: gritou a moça desposada, e não houve quem a protegesse.
 Quando alguém achar moça virgem, que não for desposada, e a tomar, e se deitar com ela, e forem achados;
 Então o homem que se deitou com ela dará ao pai da moça cinquenta peças de prata, e ela será sua mulher, porquanto a humilhou: não a poderá despedir em todos os seus dias.
+
 Não entrará na congregação do SENHOR o que tiver os testículos esmagados, nem o castrado.
 Não entrará bastardo na congregação do SENHOR: nem ainda na décima geração entrará na congregação do SENHOR.
 Não entrará amonita nem moabita na congregação do SENHOR; nem ainda na décima geração entrará na congregação do SENHOR para sempre:
@@ -5708,6 +5739,7 @@ E responderão. Porquanto deixaram o pacto do SENHOR o Deus de seus pais, que el
 E foram e serviram a deuses alheios, e inclinaram-se a eles, deuses que não conheciam, e que nenhuma coisa lhes haviam dado:
 Acendeu-se portanto, o furor do SENHOR contra esta terra, para trazer sobre ela todas as maldições escritas nesta livro;
 E o SENHOR os desarraigou de sua terra com ira, e com indignação, e com furor grande, e os expulsou a outra terra, como hoje.
+
 E será que, quando te sobrevierem todas estas coisas, a bênção e a maldição que pus diante de ti, e te conscientizares em teu coração em meio de todas as nações às quais o SENHOR teu Deus te houver expulsado,
 E te converteres ao SENHOR teu Deus, e obedeceres à sua voz conforme tudo o que eu te mando hoje, tu e teus filhos, com todo teu coração e com toda tua alma,
 O SENHOR te restaurará de teu infortúnio, terá misericórdia de ti, e voltará a recolher-te de todos os povos aos quais o SENHOR, teu Deus, te houver disperso.
@@ -7839,6 +7871,7 @@ E partiu-se Saul com sua gente a buscá-lo; mas foi dado aviso a Davi, e desceu 
 E Saul ia pelo um lado do monte, e Davi com os seus pelo outro lado do monte: e apressava-se Davi para ir adiante de Saul; mas Saul e os seus haviam cercado a Davi e à sua gente para tomá-los.
 Então veio um mensageiro a Saul, dizendo: Vem logo, porque os filisteus fizeram uma invasão na terra.
 Voltou-se, portanto, Saul de perseguir a Davi, e partiu contra os filisteus. Por esta causa puseram a aquele lugar por nome Selá-Hamalecote.
+
 E quando Saul voltou dos filisteus, deram-lhe aviso dizendo: Eis que Davi está no deserto de En-Gedi.
 E tomando Saul três mil homens escolhidos de todo Israel, foi em busca de Davi e dos seus, pelos cumes dos penhascos das cabras montesas.
 E quando chegou a uma malhada de ovelhas no caminho, de onde havia uma cova, entrou Saul nela para fazer necessidade; e Davi e os seus estavam aos lados da cova.
@@ -8511,6 +8544,7 @@ E o rei disse: O jovem Absalão tem paz? E Aimaás respondeu: Vi eu um grande al
 E o rei disse: Passa, e põe-te ali. E ele passou, e parou-se.
 E logo veio o cuxita, e disse: Receba notícia, meu senhor o rei, que hoje o SENHOR defendeu tua causa da mão de todos os que se haviam levantado contra ti.
 O rei então disse ao cuxita: O jovem Absalão tem paz? E o cuxita respondeu: Sejam como aquele jovem os inimigos de meu senhor o rei, e todos os que se levantam contra ti para mal.
+
 E deram aviso a Joabe: Eis que o rei chora, e faz luto por Absalão.
 E voltou-se aquele dia a vitória em luto para todo aquele povo; porque ouviu dizer o povo aquele dia que o rei tinha dor por seu filho.
 Entrou-se o povo aquele dia na cidade escondidamente, como costuma entrar às escondidas o povo envergonhado que fugiu da batalha.
@@ -8865,6 +8899,20 @@ Josafá filho de Parua, em Issacar;
 Simei filho de Elá, em Benjamim;
 Geber filho de Uri, na terra de Gileade, a terra de Seom rei dos amorreus, e de Ogue rei de Basã; este era o único governador naquela terra.
 Judá e Israel eram muitos, como a areia que está junto ao mar em multidão, comendo e bebendo e alegrando-se.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Hirão, rei de Tiro, enviou seus servos a Salomão, quando ouviu que tinham ungido por rei em lugar de seu pai; porque Hirão sempre havia amado a Davi.
 Então Salomão enviou a dizer a Hirão:
 Tu sabes como meu pai Davi não pôde edificar uma casa ao nome do SENHOR, seu Deus, por causa das guerras que o cercaram, até que o SENHOR pôs os seus inimigos debaixo das plantas de seus pés.
@@ -9851,6 +9899,7 @@ Então Joiada fez aliança entre o SENHOR e o rei e o povo, que seriam povo do S
 E todo o povo da terra entrou no templo de Baal, e derrubaram-no: também despedaçaram inteiramente seus altares e suas imagens, e mataram a Matã sacerdote de Baal diante dos altares. E o sacerdote pôs guarnição sobre a casa do SENHOR.
 Depois tomou os centuriões, e capitães, e os da guarda, e a todo o povo da terra, e levaram ao rei desde a casa do SENHOR, e vieram pelo caminho da porta dos da guarda à casa do rei; e sentou-se o rei sobre o trono dos reis.
 E todo o povo da terra fez alegrias, e a cidade esteve em repouso, havendo sido Atalia morta à espada junto à casa do rei.
+
 No sétimo ano de Jeú começou a reinar Joás, e reinou quarenta anos em Jerusalém. O nome de sua mãe foi Zíbia, de Berseba.
 E Joás fez o que era coreto aos olhos do SENHOR todo o tempo que o sacerdote Joiada o conduziu.
 Contudo isso os altos não se tiraram; que ainda sacrificava e queimava o povo incenso nos altos.
@@ -10537,6 +10586,21 @@ E aos filhos de Merari, segundo suas famílias, deram por sorteio doze cidades d
 Assim os filhos de Israel deram aos Levitas estas cidades com seus campos.
 E deram-lhes por sorteio, da tribo dos filhos de Judá, da tribo dos filhos de Simeão, e da tribo dos filhos de Benjamim, estas cidades, as quais mencionaram por seus nomes.
 E quanto ao resto das famílias dos filhos de Coate deram-lhes cidades com seus termos da tribo de Efraim.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Os filhos de Issacar foram quatro: Tolá, Pua, Jasube, e Sinrom.
 Os filhos de Tolá foram: Uzi, Refaías, Jeriel, Jamai, Ibsão e Samuel, cabeças das famílias de seus pais. De Tolá foram contados por suas genealogias no tempo de Davi vinte e dois mil seiscentos homens guerreiros.
 O filho de Uzi foi Izraías; e os filhos de Izraías foram: Micael, Obadias, Joel, e Issias; todos estes cinco foram líderes.
@@ -11232,6 +11296,7 @@ Filho de uma mulher das filhas de Dã, mas seu pai foi de Tiro; o qual sabe trab
 Agora, pois, enviará meu senhor a seus servos o trigo e cevada, e azeite e vinho, que disse;
 E nós cortaremos no Líbano a madeira que houveres necessidade, e te a traremos em balsas pelo mar até Jope, e tu a farás levar até Jerusalém.
 E contou Salomão todos os homens estrangeiros que estavam na terra de Israel, depois de havê-los já contado Davi seu pai, e foram achados cento cinquenta e três mil seiscentos.
+
 E começou Salomão a edificar a casa em Jerusalém, no monte Moriá que havia sido mostrado a Davi seu pai, no lugar que Davi havia preparado na eira de Ornã jebuseu.
 E começou a edificar no mês segundo, a dois do mês, no quarto ano de seu reinado.
 Estas são as medidas de que Salomão fundou o edifício da casa de Deus. A primeira medida foi do comprimento de sessenta côvados; e a largura de vinte côvados.
@@ -11493,6 +11558,7 @@ E clamou Asa ao SENHOR seu Deus, e disse: SENHOR, ninguém há mais que a ti par
 E o SENHOR derrotou os etíopes diante de Asa e diante de Judá; e fugiram os etíopes.
 E Asa, e o povo que com ele estava, o seguiu até Gerar: e caíram os etíopes até não haver neles resistência alguma; porque foram derrotados diante do SENHOR e de seu exército. E lhes tomaram muito grande despojo.
 Bateram também todas as cidades ao redor de Gerar, porque o terror do SENHOR foi sobre eles: e saquearam todas as cidades, porque havia nelas grande despojo.
+
 E foi o espírito de Deus sobre Azarias filho de Obede;
 E saiu ao encontro a Asa, e disse-lhe: Ouvi-me, Asa, e todo Judá e Benjamim: o SENHOR é convosco, se vós fordes com ele: e se lhe buscardes, será achado de vós; mas se lhe deixardes, ele também vos deixará.
 Muitos dias esteve Israel sem verdadeiro Deus e sem sacerdote, e sem ensinador e sem lei:
@@ -12385,6 +12451,12 @@ Depois olhei, me levantei, e disse aos nobres, aos oficiais, e aos demais do pov
 E foi que, quando nossos inimigos ouviram falar que já sabíamos de tudo ,e que Deus havia frustrado o plano deles, todos voltamos ao muro, cada um à sua obra.
 Sucedeu, porém, que desde aquele dia a metade dos meus servos trabalhava na obra, e outra metade deles tinha lanças, escudos, arcos, e couraças; e os líderes estavam por detrás de toda a casa de Judá.
 Os que edificavam o muro, e os que traziam as cargas e os que carregavam, com uma mão faziam a obra, e na outra tinham armas.
+
+
+
+
+
+
 Então houve um grande clamor do povo e de suas mulheres contra seus irmãos, os judeus.
 Pois havia quem dizia: Nós, nossos filhos e nossas filhas, somos muitos; por isso tomamos trigo, para que comamos e vivamos.
 Também havia quem dizia: Colocamos em penhor nossas terras, nossas vinhas, e nossas casas, para comprarmos trigo durante a fome.
@@ -12495,6 +12567,7 @@ Os camelos, quatrocentos e trinta e cinco; asnos, seis mil setecentos e vinte.
 E alguns dos chefes das famílias fizeram doações para a obra. O governador deu para o tesouro mil dracmas de ouro, cinquenta bacias, e quinhentas trinta vestes sacerdotais.
 E alguns dos chefes das famílias deram para o tesouro da obra, vinte mil dracmas de ouro, e duas mil e duzentas libras de prata.
 E o que o resto do povo deu foi vinte mil dracmas de ouro, duas mil libras de prata, e sessenta e sete vestes sacerdotais.
+
 E todo o povo se juntou como um só homem na praça diante da porta das Águas, e disseram ao escriba Esdras que trouxesse o livro da lei de Moisés, que o SENHOR havia mandado a Israel.
 E Esdras, o sacerdote, trouxe a lei diante da congregação, tanto de homens como de mulheres, e de todos os que tivessem entendimento para ouvir, no primeiro dia do sétimo mês.
 E leu no livro diante da praça que está diante da porta das Águas, desde o amanhecer até o meio-dia, na presença de homens, mulheres e entendidos; e os ouvidos de todo o povo estavam atentos ao livro da lei.
@@ -12550,6 +12623,7 @@ E nossos reis, nossos príncipes, nossos sacerdotes, e nossos pais, não pratica
 Porque eles, mesmo em seu reino, nos muitos bens que lhes deste, e na terra espaçosa e fértil que entregaste a deles, não te serviram, nem se converteram de suas más obras.
 Eis que hoje somos servos, na terra que havias dado a nossos pais para que comessem seus fruto e o seu bem, eis que nela somos servos.
 E sua grande renda é para os reis que puseste sobre nós por nossos pecados; e eles à sua vontade dominam sobre nossos corpos e sobre nossos animais, e estamos em grande angústia.
+
 E os que selaram foram: Neemias o governador, filho de Hacalias, e Zedequias,
 Seraías, Azarias, Jeremias,
 Pasur, Amarias, Malquias,
@@ -13924,6 +13998,14 @@ As dobras de sua carne estão apegadas entre si ; cada uma está firme nele, e n
 Seu coração é rígido como uma pedra, rígido como a pedra de baixo de um moinho.
 Quando ele se levanta, os fortes tremem; por seus abalos se recuam.
 Se alguém lhe tocar com a espada, não poderá prevalecer; nem arremessar dardo, ou lança.
+
+
+
+
+
+
+
+
 E Jó respondeu ao SENHOR, dizendo:
 Eu sei que tudo podes, e nenhum de teus pensamentos pode ser impedido.
 Tu dizes : Quem é esse que obscurece o conselho sem conhecimento? Por isso eu falei do que não entendia; coisas que eram maravilhosas demais para mim, e eu não as conhecia.
@@ -17485,6 +17567,7 @@ De maneira que isto também é um mal causador de sofrimentos, que exatamente co
 Além disso, ele comeu em trevas todos os seus dias; sofreu muito, e teve enfermidades e irritações.
 Eis o que eu vi, algo bom e belo: comer, beber, e experimentar o que é bom de todo o seu trabalho em que trabalhou abaixo do sol, durante os dias de sua vida, que Deus lhe deu; porque isto é a parte que lhe pertence.
 E todo homem a quem Deus deu riquezas e bens, e lhe deu poder para comer delas, e tomar sua parte, e se alegrar de seu trabalho; isto é presente de Deus.
+
 Há um mal que vi abaixo do sol, e é muito frequente entre os homens:
 Um homem a quem Deus deu riquezas, bens, e honra; e nada lhe falta de tudo quanto a sua alma deseja; porém Deus não lhe dá poder para dessas coisas comer; em vez disso, um estranho as come; isso é futilidade e um mal causador de sofrimento.
 Se o homem gerar cem filhos , e viver muitos anos, e os dias de seus anos forem muitos, porém se sua alma não se saciar daquilo que é bom, nem tiver sepultamento, digo que ter sido abortado teria sido melhor para ele.
@@ -17694,6 +17777,7 @@ Porém uma é a minha pomba, minha perfeita, a única de sua mãe, a mais querid
 Quem é esta, que aparece como o nascer do dia, bela como a lua, brilhante como o sol, formidável como bandeiras de exércitos ?
 Desci ao jardim das nogueiras, para ver os frutos do vale; para ver se as videiras estavam floridas, e se as romãzeiras brotavam.
 Sem eu perceber, minha alma me pôs nas carruagens de meu nobre povo.
+
 Ele : Como são belos os teus pés nas sandálias, ó filha de príncipe! Os contornos de tuas coxas são como joias, como obra das mãos de um artesão.
 Teu umbigo é como uma taça redonda, que não falta bebida; teu abdome é como um amontoado de trigo, rodeado de lírios.
 Teus dois seios são como dois filhos gêmeos da corça.
@@ -17918,6 +18002,7 @@ Por causa disso o Senhor não terá alegria em seus rapazes, e não terá piedad
 Pois a perversidade queima como fogo, que consumirá cardos e espinhos, e incendiará aos emaranhados das árvores da floresta; e subirão como nuvens de fumaça.
 Pelo furor do SENHOR dos exércitos a terra se inflamará, e o povo será como o combustível do fogo; cada um não terá piedade do outro.
 Se cortar à direita, ainda terá fome; e se comer da esquerda, ainda não se saciará; cada um comerá a carne de seu próprio braço.
+
 Ai dos que decretam ordenanças injustas, e dos que escribas que escrevem coisas opressivas,
 Para afastarem aos pobres de seu direito, e para tomarem o direito dos pobres de meu povo; para despojarem as viúvas, e para roubarem aos órfãos.
 Mas que fareis no dia da visitação e da assolação, que virá de longe? A quem recorrereis por socorro? E onde deixareis vossa glória?
@@ -18964,6 +19049,7 @@ Porém agora, SENHOR, tu és nosso Pai; nós somos barro, e tu és nosso oleiro;
 Não te enfureças tanto, SENHOR, nem te lembres da nossa perversidade para sempre; vê, olha agora, que todos nós somos teu povo.
 Tuas santas cidades se tornaram um deserto; Sião se tornou um deserto; Jerusalém está assolada.
 Nossa santa e nossa gloriosa casa, em que nossos pais te louvavam, foi queimada a fogo; e todas as coisas com que nos agradávamos se tornaram ruínas.
+
 Fui buscado por aqueles que não perguntavam por mim ; fui achado por aqueles que não me buscavam; a uma nação que não se chamava pelo meu nome eu disse: Eis-me aqui! Eis-me aqui!
 Estendi minhas mãos o dia todo a um povo rebelde, que anda por um caminho que não é bom, seguindo seus próprios pensamentos.
 Povo que me irrita perante mim continuamente, sacrificando em jardins, e queimando incenso sobre tijolos,
@@ -19268,6 +19354,7 @@ Fala: Assim disse o SENHOR: Os cadáveres dos homens cairão como esterco sobre 
 Assim diz o SENHOR: Não se orgulhe o sábio em sua sabedoria, nem o valente se orgulhe em sua valentia, nem o rico se orgulhe em suas riquezas.
 Mas aquele que se orgulhar, orgulhe-se nisto: em me entender e me conhecer, que eu sou o SENHOR, que faço bondade, juízo, e justiça na terra; porque destas coisas eu me agrado,diz o SENHOR.
 Eis que vêm dias, diz o SENHOR, em que castigarei todo circunciso e todo incircunciso:
+
 Ouvi a palavra que o SENHOR fala sobre vós, ó casa de Israel.
 Assim diz o SENHOR: Não aprendais o caminho das nações, nem vos espanteis dos sinais do céu; ainda que as nações as temam.
 Porque as ordenanças dos povos são inúteis; pois cortam madeira do bosque, obra de mãos de artífice, com machado.
@@ -21006,6 +21093,11 @@ Com cheiro suave vos aceitarei, quando eu vos tirar dentre os povos, e vos ajunt
 E sabereis que eu sou o SENHOR, quando eu vos trouxer de volta à terra de Israel, à terra da qual jurei que daria a vossos pais.
 E ali vos lembrareis de vossos caminhos e de todos os vossos atos em que vos contaminastes; e tereis nojo de vós mesmos, por causa de todos os vossos pecados que tendes cometido.
 E sabereis que eu sou o SENHOR, quando fizer convosco por favor a meu nome, não conforme vossos maus caminhos, nem conforme vossos atos corruptos, ó casa de Israel, diz o Senhor DEUS.
+
+
+
+
+
 E veio a mim a palavra do SENHOR, dizendo:
 Filho do homem, dirige teu rosto contra Jerusalém, pronuncia contra os santuários, e profetiza contra a terra de Israel;
 E dize à terra de Israel: Assim diz o SENHOR: Eis que eu sou contra ti, e tirarei minha espada de sua bainha, e exterminarei de ti o justo e o perverso.
@@ -21941,6 +22033,9 @@ Enquanto a palavra ainda estava na boca do rei, uma voz caiu do céu: A ti se di
 E te expulsarão dentre os homens. Tua morada será com os animais do campo, e com erva serás alimentado, como os bois; e sete tempos passarão sobre ti, até que entendas que o Altíssimo tem o domínio dos reinos dos homens, e ele os dá a quem ele quer.
 Na mesma hora a palavra se cumpriu sobre Nabucodonosor, e foi lançado dentre os homens. Ele passou a comer erva como os bois, e seu corpo foi molhado com o orvalho do céu, até que seu pelo cresceu como as penas da águia, e suas unhas como as garras das aves.
 Mas ao fim daqueles dias, eu, Nabucodonosor levantei meus olhos ao céu, e meu entendimento voltou a mim; então eu bendisse ao Altíssimo, e louvei e glorifiquei ao que vive para sempre, cujo domínio é eterno, e seu reino de geração em geração.
+
+
+
 O rei Belsazar fez um grande banquete a mil de seus maiorais, e bebeu vinho diante destes mil.
 Tendo Belsazar experimentado o vinho, mandou trazer os vasos de ouro e de prata que seu pai Nabucodonosor tirara do templo de Jerusalém, para que bebessem com eles o rei e seus maiorais, suas mulheres e suas concubinas.
 Então trouxeram os vasos de ouro que foram tirados do templo da casa de Deus, que estava em Jerusalém; e beberam com eles o rei e seus maiorais, suas mulheres e suas concubinas.
@@ -21971,6 +22066,7 @@ TEQUEL: Pesado foste na balança, e foste achado em falta.
 PERES: Dividido foi teu reino, e entregue aos a medos e aos persas.
 Então Belsazar deu ordens, e vestiram a Daniel de púrpura, puseram uma corrente de ouro em seu pescoço, e anunciaram que ele seria o terceiro líder no reino.
 Naquela mesma noite Belsazar, rei dos caldeus, foi morto.
+
 Pareceu bem a Dario constituir sobre o reino cento vinte governadores que estivessem em todo o reino.
 E sobre eles três supervisores, dos quais Daniel era um, a quem estes governadores deviam prestar contas, para que o rei não sofresse dano.
 Então o mesmo Daniel era superior a estes governadores e supervisores, porque nele havia um espírito extraordinário; por isso o rei pensava em constituí-lo sobre todo o reino.
@@ -22170,6 +22266,8 @@ E ela voltou a conceber, e deu à luz uma filha. Então o SENHOR lhe disse: Cham
 Mas a casa de Judá amarei, e os salvarei pelo SENHOR seu Deus; e não os salvarei por arco, nem por espada, nem por batalha, nem por cavalos, nem por cavaleiros.
 E depois de haver desmamado a Não-Amada, ela concebeu e deu à luz um filho.
 E o SENHOR disse: Chama o nome dele de Não-Meu-Povo; porque vós não sois meu povo, por isso eu não serei vosso Deus .
+
+
 Dizei a vossos irmãos: Meu Povo, e vossas irmãs: Amada.
 Repreendei vossa mãe, repreendei; porque ela não é minha mulher, nem eu seu marido; que tire suas prostituições diante de si, e seus adultérios dentre seus peitos;
 Para não acontecer que eu a deixe nua, e a ponha como no dia em que nasceu, e a faça como um deserto, e a deixe como terra seca, e a mate de sede.
@@ -22318,6 +22416,7 @@ Como posso te abandonar, ó Efraim? Como posso te entregar, ó Israel? Como poss
 Não executarei o furor de minha ira, não voltarei a destruir Efraim; porque eu sou Deus, e não homem, o Santo no meio de ti; e não entrarei na cidade.
 Ao SENHOR seguirão; ele rugirá como leão; quando ele rugir os filhos virão tremendo desde o ocidente.
 Tremendo virão do Egito como um pássaro, e da terra da Assíria como uma pomba; e eu os farei habitar em suas casas, diz o SENHOR.
+
 Efraim se alimenta de vento, e persegue o vento oriental o dia todo; multiplica a mentira e a destruição; e fazem aliança com a Assíria, e azeite se leva ao Egito.
 O SENHOR também tem uma briga judicial com Judá, e punirá Jacó conforme seus caminhos; ele lhe retribuirá conforme seus atos.
 No ventre da mãe pegou pelo calcanhar de seu irmão, e em sua força lutou com Deus.
@@ -22348,6 +22447,7 @@ A maldade de Efraim está registrada; seu pecado está guardado.
 Dores de parto lhe virão; ele é um filho insensato, pois não deveria permanecer dentro na hora do parto.
 Eu os resgatarei do poder do Xeol e os livrarei da morte. Onde estão, Ó morte, tuas pestilências? Onde está, ó Xeol, tua perdição? A compaixão será escondida de meus olhos.
 Ainda que ele frutifique entre os irmãos, virá o vento oriental, vento do SENHOR, subindo do deserto, e sua fonte se secará, sua nascente se secará; ele saqueará o tesouro de tudo o que for precioso.
+
 Converte-te, ó Israel, ao SENHOR teu Deus; pois caíste por tua maldade.
 Tomai convosco palavras, e convertei-vos ao SENHOR; dizei-lhe: Tira toda a maldade, e aceita o que é bom; então ofereceremos nossos lábios como bezerros.
 Os assírios não nos salvarão; não cavalgaremos sobre cavalos, e nunca mais chamaremos à obra de nossas mãos de nossos deuses; porque em ti o órfão alcançará misericórdia.
@@ -22405,11 +22505,32 @@ E as eiras se encherão de trigo, e as prensas transbordarão de suco de uva e a
 Assim vos restituirei dos anos em que comeram o cortador, o comedor, o devorador e o destruidor, o meu grande exército que enviei contra vós.
 E comereis abundantemente até vos saciar; e louvareis o nome do SENHOR vosso Deus, que fez maravilhas convosco; e nunca mais meu povo será envergonhado.
 E sabereis que eu estou no meio de Israel, e que eu sou o SENHOR vosso Deus, e não há outro; e meu povo nunca mais será envergonhado.
+
+
+
+
+
 Porque eis que naqueles dias e naquele tempo eu restaurarei Judá e Jerusalém de seu infortúnio.
 Então ajuntarei todas as nações, e as farei descer ao vale de Josafá; e ali entrarei em juízo com elas por causa do meu povo, e de minha herança Israel, aos quais dispersaram entre as nações, e repartiram minha terra;
 E lançaram sortes sobre meu povo, e deram os rapazes em troca de prostitutas, e venderam as moças em troca de vinho para beberem.
 Além disso, o que tendes a ver comigo vós, Tiro e Sidom, e todas as regiões da Filístia? Quereis vos vingar de mim? E se quereis vos vingar de mim, apressadamente eu vos retribuirei o pagamento sobre vossa cabeça.
 Pois levastes minha prata e meu ouro, e minhas coisas valiosas e boas pusestes em vossos templos,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Mas os homens se esforçavam para remar, tentando voltar à terra firme; porém 
 Então clamaram ao SENHOR, e disseram: Ó SENHOR, nós te pedimos para não perecermos por causa da alma deste homem, nem ponhas sangue inocente sobre nós; porque, tu, SENHOR, fizeste como te agradou.
 Então tomaram a Jonas, e o lançaram ao mar; e o mar se aquietou de seu furor.
 Por isso aqueles homens temeram ao SENHOR com grande temor; e ofereceram sacrifício ao SENHOR, e prometeram votos.
+
 E Jonas orou ao SENHOR seu Deus, desde as entranhas do peixe,
 E disse: Clamei da minha angústia ao SENHOR, e ele me respondeu; do ventre do Xeol gritei, e tu ouviste minha voz.
 Pois tu me lançaste no profundo, no meio dos mares, e a correnteza me cercou; todas as tuas ondas e tuas vagas passaram sobre mim.
@@ -22715,6 +22837,7 @@ Também destruirei as cidades da tua terra, e derrubarei todas as tuas fortaleza
 Também destruirei as feitiçarias de tua mão, e não terás mais adivinhadores.
 Também destruirei as tuas imagens de escultura e tuas colunas de idolatria do meio de ti, e nunca mais te encurvarás diante da obra de tuas mãos;
 Também arrancarei teus bosques do meio de ti, e arruinarei tuas cidades.
+
 Ouvi agora o que o SENHOR diz: Levanta-te, briga com os montes, e ouçam os morros a tua voz.
 Ouvi vós, montes, e vós, fortes fundamentos da terra, a briga do SENHOR; porque o SENHOR tem uma briga judicial com seu povo, e disputará judicialmente com Israel.
 Ó povo meu, o que eu tenho feito a ti? Em que eu te incomodei? Responde-me.
@@ -22765,6 +22888,7 @@ De ti saiu um que trama o mal contra o SENHOR, um conselheiro maligno.
 Assim diz o SENHOR: Ainda que sejam prósperos, e muitos em número, mesmo assim eles serão exterminados, e passarão. Eu te afligi, Judá , porém não te afligirei mais.
 Mas agora quebrarei seu jugo de sobre ti, e romperei tuas amarras.
 Porém contra ti, assírio , o SENHOR mandou que nunca mais seja gerado alguém de teu nome; da casa de teu deus arrancarei as imagens de escultura e de fundição. Farei para ti um sepulcro, porque tu és desprezível.
+
 O despedaçador está subindo contra ti; guarda a fortaleza, olha para o caminho, prepara os lombos, junta o poder de tuas forças.
 Porque o SENHOR restituirá a glória de Jacó, como a glória de Israel, ainda que saqueadores tenham os saqueado, e destruído os seus ramos de videira.
 Os escudos de seus guerreiros são vermelhos, os homens valentes andam vestidos de escarlate; as carruagens brilham no dia em que são preparadas, as lanças se sacodem.
@@ -22962,6 +23086,10 @@ E o anjo que falava comigo me disse: Fala em voz alta, dizendo: Assim diz o SENH
 E tenho muito grande ira contra as nações tranquilas; porque eu estava pouco irado, porém elas pioraram o mal.
 Portanto assim diz o SENHOR: Eu me voltarei a Jerusalém com misericórdia; minha casa será reconstruída nela, diz o SENHOR dos exércitos, e a corda de medir será estendida sobre Jerusalém.
 Fala em voz alta mais, dizendo: Assim diz o SENHOR dos exércitos: Minhas cidades novamente transbordarão de prosperidade; porque o SENHOR novamente consolará a Sião, e novamente escolherá a Jerusalém.
+
+
+
+
 Voltei a levantar meus olhos, e olhei, e eis um homem que tinha em sua mão uma corda de medir.
 E eu perguntei: Para onde vais? E ele me respondeu: Vou medir a Jerusalém, para ver quanta é sua largura e quanto é o seu comprimento.
 E eis que o anjo que falava comigo saiu, e outro anjo veio ao seu encontro,
@@ -23205,6 +23333,12 @@ Chamemos de sortudos os soberbos, pois os que praticam perversidade prosperam; m
 Então aqueles que temeram ao SENHOR falaram cada um a seu próximo, e o SENHOR prestou atenção e ouviu; e foi escrito um livro de memória diante dele para os que temem ao SENHOR, e para os que se honraram o seu nome.
 E eles serão minha propriedade especial no dia que eu preparo,diz o SENHOR dos exércitos; e os pouparei como o homem que poupa a seu filho que lhe serve.
 Então voltareis a ver a diferença entre o justo e o perverso, entre o que serve a Deus e o que não lhe serve.
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Porque vós trouxestes aqui estes homens, que nem são sacrílegos, nem blasfema
 Então se Demétrio e os artesãos que estão com ele tem algum assunto contra ele, os tribunais estão abertos, e há procônsules; que se acusem uns aos outros.
 E se procurais alguma outra coisa, será decidido em uma reunião legalizada.
 Porque corremos perigo de que hoje sejamos acusados de rebelião, tendo causa nenhuma para dar como explicação para este tumulto.
+
 E tendo acabado o tumulto, Paulo chamou a si os discípulos e, abraçando-os, saiu para ir à Macedônia.
 E tendo passado por aquelas regiões, e exortando-os com muitas palavras, ele veio à Grécia.
 E ficando ali por três meses, e havendo contra ele uma cilada posta pelos judeus quando ele estava a ponto de navegar para a Síria, ele decidiu voltar pela Macedônia.
@@ -29122,6 +29257,7 @@ Por isso eu escrevo estas coisas ausente; para que, quando estiver presente não
 Quanto às demais coisas, irmãos, alegrai-vos, sede íntegros, consolai-vos, tenhais um mesmo entendimento, vivei em paz; e o Deus de amor e paz será convosco.
 Saudai-vos uns aos outros com beijo santo.
 Todos os santos vos saúdam.
+ A graça do Senhor Jesus Cristo, e o amor de Deus, e a comunhão do Espírito Santo seja com todos vós. Amém. <span class='add'>A Segunda Carta aos Coríntios foi escrita de Filipos, na Macedônia, e enviada por Tito e Lucas. </span> <a href="#FN1" class="notemark">*<span class="popup">RP, N4 não contêm a descrição de como a carta foi produzida e enviada </span></a>   
 Paulo, apóstolo (não da parte dos seres humanos, nem por meio de homem algum, mas sim por Jesus Cristo, e por Deus Pai, que o ressuscitou dos mortos),
 e todos os irmãos que estão comigo, para as igrejas da Galácia.
 Graça seja convosco, e também a paz de Deus Pai, e do nosso Senhor Jesus Cristo,

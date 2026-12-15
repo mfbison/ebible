@@ -926,6 +926,7 @@ Laban also said to Jacob, “Here is the mound, and here is the pillar I have se
 This mound is a witness, and this pillar is a witness, that I will not go past this mound to harm you, and you will not go past this mound and pillar to harm me.
 May the God of Abraham and the God of Nahor, the God of their father, judge between us.” So Jacob swore by the Fear of his father Isaac.
 Then Jacob offered a sacrifice on the mountain and invited his relatives to eat a meal. And after they had eaten, they spent the night on the mountain.
+
 Jacob also went on his way, and the angels of God met him.
 When Jacob saw them, he said, “This is the camp of God.” So he named that place Mahanaim.
 Jacob sent messengers ahead of him to his brother Esau in the land of Seir, the country of Edom.
@@ -1741,6 +1742,10 @@ Then Pharaoh summoned Moses and Aaron and said, “Go, sacrifice to your God wit
 But Moses replied, “It would not be right to do that, because the sacrifices we offer to the LORD our God would be detestable to the Egyptians. If we offer sacrifices that are detestable before the Egyptians, will they not stone us?
 We must make a three-day journey into the wilderness and sacrifice to the LORD our God as He commands us.”
 Pharaoh answered, “I will let you go and sacrifice to the LORD your God in the wilderness, but you must not go very far. Now pray for me.”
+
+
+
+
 Then the LORD said to Moses, “Go to Pharaoh and tell him that this is what the LORD, the God of the Hebrews, says: ‘Let My people go, so that they may worship Me.
 But if you continue to restrain them and refuse to let them go,
 then the hand of the LORD will bring a severe plague on your livestock in the field—on your horses, donkeys, camels, herds, and flocks.
@@ -2143,6 +2148,7 @@ because his cloak is the only covering he has for his body. What else will he sl
 You must not blaspheme God or curse the ruler of your people.
 You must not hold back offerings from your granaries or vats. You are to give Me the firstborn of your sons.
 You shall do likewise with your cattle and your sheep. Let them stay with their mothers for seven days, but on the eighth day you are to give them to Me.
+
 “You shall not spread a false report. Do not join the wicked by being a malicious witness.
 You shall not follow the crowd in wrongdoing. When you testify in a lawsuit, do not pervert justice by siding with the crowd.
 And do not show favoritism to a poor man in his lawsuit.
@@ -2878,6 +2884,13 @@ Then the LORD said to Moses,
 It shall be prepared with oil on a griddle; you are to bring it well-kneaded and present it as a grain offering broken in pieces, a pleasing aroma to the LORD.
 The priest, who is one of Aaron’s sons and will be anointed to take his place, is to prepare it. As a permanent portion for the LORD, it must be burned completely.
 Every grain offering for a priest shall be burned completely; it is not to be eaten.”
+
+
+
+
+
+
+
 “Now this is the law of the guilt offering, which is most holy:
 The guilt offering must be slaughtered in the place where the burnt offering is slaughtered, and the priest shall sprinkle its blood on all sides of the altar.
 And all the fat from it shall be offered: the fat tail, the fat that covers the entrails,
@@ -4228,6 +4241,21 @@ and the earth opened its mouth and swallowed them and their households—all Kor
 They went down alive into Sheol with all they owned. The earth closed over them, and they vanished from the assembly.
 At their cries, all the people of Israel who were around them fled, saying, “The earth may swallow us too!”
 And fire came forth from the LORD and consumed the 250 men who were offering the incense.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And the LORD said to Moses,
 “Speak to the Israelites and take from them twelve staffs, one from the leader of each tribe. Write each man’s name on his staff,
 and write Aaron’s name on the staff of Levi, because there must be one staff for the head of each tribe.
@@ -4647,6 +4675,7 @@ As a pleasing aroma to the LORD, you are to present an offering made by fire, a 
 along with the grain and drink offerings for the bulls, rams, and lambs, according to the number prescribed.
 Include one male goat as a sin offering, in addition to the regular burnt offering with its grain offering and drink offering.
 You are to present these offerings to the LORD at your appointed times, in addition to your vow and freewill offerings, whether burnt offerings, grain offerings, drink offerings, or peace offerings.”
+
 Then Moses said to the heads of the tribes of Israel, “This is what the LORD has commanded:
 If a man makes a vow to the LORD or swears an oath to obligate himself by a pledge, he must not break his word; he must do everything he has promised.
 And if a woman in her father’s house during her youth makes a vow to the LORD or obligates herself by a pledge,
@@ -5271,6 +5300,7 @@ Be careful to obey all these things I command you, so that it may always go well
 When the LORD your God cuts off before you the nations you are entering to dispossess, and you drive them out and live in their land,
 be careful not to be ensnared by their ways after they have been destroyed before you. Do not inquire about their gods, asking, “How do these nations serve their gods? I will do likewise.”
 You must not worship the LORD your God in this way, because they practice for their gods every abomination which the LORD hates. They even burn their sons and daughters in the fire as sacrifices to their gods.
+
 If a prophet or dreamer of dreams arises among you and proclaims a sign or wonder to you,
 and if the sign or wonder he has spoken to you comes about, but he says, “Let us follow other gods (which you have not known) and let us worship them,”
 you must not listen to the words of that prophet or dreamer. For the LORD your God is testing you to find out whether you love Him with all your heart and with all your soul.
@@ -5499,6 +5529,7 @@ Do nothing to the young woman, because she has committed no sin worthy of death.
 When he found her in the field, the betrothed woman cried out, but there was no one to save her.
 If a man encounters a virgin who is not pledged in marriage, and he seizes her and lies with her, and they are discovered,
 then the man who lay with her must pay the young woman’s father fifty shekels of silver, and she must become his wife because he has violated her. He must not divorce her as long as he lives.
+
 No man with crushed or severed genitals may enter the assembly of the LORD.
 No one of illegitimate birth may enter the assembly of the LORD, nor may any of his descendants, even to the tenth generation.
 No Ammonite or Moabite or any of their descendants may enter the assembly of the LORD, even to the tenth generation.
@@ -5708,6 +5739,7 @@ And the people will answer, ‘It is because they abandoned the covenant of the 
 They went and served other gods, and they worshiped gods they had not known—gods that the LORD had not given to them.
 Therefore the anger of the LORD burned against this land, and He brought upon it every curse written in this book.
 The LORD uprooted them from their land in His anger, rage, and great wrath, and He cast them into another land, where they are today.’
+
 “When all these things come upon you—the blessings and curses I have set before you—and you call them to mind in all the nations to which the LORD your God has banished you,
 and when you and your children return to the LORD your God and obey His voice with all your heart and all your soul according to everything I am giving you today,
 then He will restore you from captivity and have compassion on you and gather you from all the nations to which the LORD your God has scattered you.
@@ -7839,6 +7871,7 @@ and Saul and his men went to seek him. When David was told about it, he went dow
 Saul was proceeding along one side of the mountain, and David and his men along the other side. Even though David was hurrying to get away, Saul and his men were closing in on David and his men to capture them.
 Then a messenger came to Saul, saying, “Come quickly, for the Philistines have raided the land!”
 So Saul broke off his pursuit of David and went to meet the Philistines. That is why that place is called Sela-hammahlekoth.
+
 After Saul had returned from pursuing the Philistines, he was told, “David is in the wilderness of En-gedi.”
 So Saul took three thousand chosen men from all Israel and went to look for David and his men in the region of the Rocks of the Wild Goats.
 Soon Saul came to the sheepfolds along the road, where there was a cave, and he went in to relieve himself. And David and his men were hiding in the recesses of the cave.
@@ -8511,6 +8544,7 @@ The king asked, “Is the young man Absalom all right?” And Ahimaaz replied, �
 “Move aside,” said the king, “and stand here.” So he stepped aside.
 Just then the Cushite came and said, “May my lord the king hear the good news: Today the LORD has avenged you of all who rose up against you!”
 The king asked the Cushite, “Is the young man Absalom all right?” And the Cushite replied, “May what has become of the young man happen to the enemies of my lord the king and to all who rise up against you to harm you.”
+
 Then it was reported to Joab, “The king is weeping and mourning over Absalom.”
 And that day’s victory was turned into mourning for all the people, because on that day they were told, “The king is grieving over his son.”
 So they returned to the city quietly that day, as people steal away in humiliation after fleeing a battle.
@@ -8865,6 +8899,20 @@ Jehoshaphat son of Paruah in Issachar;
 Shimei son of Ela in Benjamin;
 Geber son of Uri in the land of Gilead, including the territories of Sihon king of the Amorites and of Og king of Bashan. There was also one governor in the land of Judah.
 The people of Judah and Israel were as numerous as the sand on the seashore, and they were eating and drinking and rejoicing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Now when Hiram king of Tyre heard that Solomon had been anointed king in his father’s place, he sent envoys to Solomon; for Hiram had always been a friend of David.
 And Solomon relayed this message to Hiram:
 “As you are well aware, due to the wars waged on all sides against my father David, he could not build a house for the Name of the LORD his God until the LORD had put his enemies under his feet.
@@ -9851,6 +9899,7 @@ Then Jehoiada made a covenant between the LORD and the king and the people that 
 So all the people of the land went to the temple of Baal and tore it down. They smashed the altars and idols to pieces, and they killed Mattan the priest of Baal in front of the altars. And Jehoiada the priest posted guards for the house of the LORD.
 He took with him the commanders of hundreds, the Carites, the guards, and all the people of the land, and they brought the king down from the house of the LORD and entered the royal palace by way of the Gate of the Guards. Then Joash took his seat on the royal throne,
 and all the people of the land rejoiced. And the city was quiet, because Athaliah had been put to the sword at the royal palace.
+
 In the seventh year of Jehu, Joash became king, and he reigned in Jerusalem forty years. His mother’s name was Zibiah; she was from Beersheba.
 And Joash did what was right in the eyes of the LORD all the days he was instructed by Jehoiada the priest.
 Nevertheless, the high places were not removed; the people continued sacrificing and burning incense there.
@@ -10537,6 +10586,21 @@ The Merarites, according to their families, were allotted twelve cities from the
 So the Israelites gave to the Levites these cities and their pasturelands.
 They assigned by lot the cities named above from the tribes of Judah, Simeon, and Benjamin.
 And some of the clans of the Kohathites were given cities from the tribe of Ephraim for their territory:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The sons of Issachar: Tola, Puah, Jashub, and Shimron—four in all.
 The sons of Tola: Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Shemuel, the heads of their families. In the days of David, 22,600 descendants of Tola were numbered in their genealogies as mighty men of valor.
 The son of Uzzi: Izrahiah. The sons of Izrahiah: Michael, Obadiah, Joel, and Isshiah. All five of them were chiefs.
@@ -11232,6 +11296,7 @@ He is the son of a woman from the daughters of Dan, and his father is a man of T
 Now let my lord send to his servants the wheat, barley, olive oil, and wine he promised.
 We will cut logs from Lebanon, as many as you need, and we will float them to you as rafts by sea down to Joppa. Then you can take them up to Jerusalem.”
 Solomon numbered all the foreign men in the land of Israel following the census his father David had conducted, and there were found to be 153,600 in all.
+
 Then Solomon began to build the house of the LORD in Jerusalem on Mount Moriah, where the LORD had appeared to his father David. This was the place that David had prepared on the threshing floor of Ornan the Jebusite.
 Solomon began construction on the second day of the second month in the fourth year of his reign.
 The foundation that Solomon laid for the house of God was sixty cubits long and twenty cubits wide, according to the old standard.
@@ -11493,6 +11558,7 @@ Then Asa cried out to the LORD his God: “O LORD, there is no one besides You t
 So the LORD struck down the Cushites before Asa and Judah, and the Cushites fled.
 Then Asa and his army pursued them as far as Gerar. The Cushites fell and could not recover, for they were crushed before the LORD and His army. So the people of Judah carried off a great amount of plunder
 and attacked all the cities around Gerar, because the terror of the LORD had fallen upon them. They plundered all the cities, since there was much plunder there.
+
 Now the Spirit of God came upon Azariah son of Oded.
 So he went out to meet Asa and said to him, “Listen to me, Asa and all Judah and Benjamin. The LORD is with you when you are with Him. If you seek Him, He will be found by you, but if you forsake Him, He will forsake you.
 For many years Israel has been without the true God, without a priest to instruct them, and without the law.
@@ -12385,6 +12451,12 @@ After I had made an inspection, I stood up and said to the nobles, the officials
 When our enemies heard that we were aware of their scheme and that God had frustrated it, each of us returned to his own work on the wall.
 And from that day on, half of my servants did the work while the other half held spears, shields, bows, and armor. The officers stationed themselves behind all the people of Judah
 who were rebuilding the wall. The laborers who carried materials worked with one hand and held a weapon with the other.
+
+
+
+
+
+
 About that time there was a great outcry from the people and their wives against their fellow Jews.
 Some were saying, “We and our sons and daughters are numerous. We must get grain in order to eat and stay alive.”
 Others were saying, “We are mortgaging our fields, our vineyards, and our homes to get grain during the famine.”
@@ -12495,6 +12567,7 @@ They had 736 horses, 245 mules,
 Some of the heads of the families contributed to the project. The governor gave to the treasury 1,000 darics of gold, 50 bowls, and 530 priestly garments.
 And some of the heads of the families gave to the treasury for the project 20,000 darics of gold and 2,200 minas of silver.
 The rest of the people gave a total of 20,000 darics of gold, 2,000 minas of silver, and 67 priestly garments.
+
 At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel.
 On the first day of the seventh month, Ezra the priest brought the Law before the assembly of men and women and all who could listen and understand.
 So Ezra read it aloud from daybreak until noon as he faced the square before the Water Gate, in front of the men and women and those who could understand. And all the people listened attentively to the Book of the Law.
@@ -12550,6 +12623,7 @@ Our kings and leaders and priests and fathers did not obey Your law or listen to
 For even while they were in their kingdom, with the abundant goodness that You had given them, and in the spacious and fertile land that You had set before them, they would not serve You or turn from their wicked ways.
 So here we are today as slaves in the land You gave our fathers to enjoy its fruit and goodness— here we are as slaves!
 Its abundant harvest goes to the kings You have set over us because of our sins. And they rule over our bodies and our livestock as they please. We are in great distress.
+
 Now these were the ones who sealed the document: Nehemiah the governor, son of Hacaliah, and also Zedekiah,
 Seraiah, Azariah, Jeremiah,
 Pashhur, Amariah, Malchijah,
@@ -13924,6 +13998,14 @@ The folds of his flesh are tightly joined; they are firm and immovable.
 His chest is as hard as a rock, as hard as a lower millstone!
 When Leviathan rises up, the mighty are terrified; they withdraw before his thrashing.
 The sword that reaches him has no effect, nor does the spear or dart or arrow.
+
+
+
+
+
+
+
+
 Then Job replied to the LORD:
 “I know that You can do all things and that no plan of Yours can be thwarted.
 You asked, ‘Who is this who conceals My counsel without knowledge?’ Surely I spoke of things I did not understand, things too wonderful for me to know.
@@ -17485,6 +17567,7 @@ This too is a grievous evil: Exactly as a man is born, so he will depart. What d
 Moreover, all his days he eats in darkness, with much sorrow, sickness, and anger.
 Here is what I have seen to be good and fitting: to eat and drink, and to find satisfaction in all the labor one does under the sun during the few days of life that God has given him—for this is his lot.
 Furthermore, God has given riches and wealth to every man, and He has enabled him to enjoy them, to accept his lot, and to rejoice in his labor. This is a gift from God.
+
 There is another evil I have seen under the sun, and it weighs heavily upon mankind:
 God gives a man riches, wealth, and honor, so that he lacks nothing his heart desires; but God does not allow him to enjoy them. Instead, a stranger will enjoy them. This is futile and a grievous affliction.
 A man may father a hundred children and live for many years; yet no matter how long he lives, if he is unsatisfied with his prosperity and does not even receive a proper burial, I say that a stillborn child is better off than he.
@@ -17694,6 +17777,7 @@ but my dove, my perfect one, is unique, the favorite of the mother who bore her.
 Who is this who shines like the dawn, as fair as the moon, as bright as the sun, as majestic as the stars in procession?
 I went down to the walnut grove to see the blossoms of the valley, to see if the vines were budding or the pomegranates were in bloom.
 Before I realized it, my desire had set me among the royal chariots of my people.
+
 How beautiful are your sandaled feet, O daughter of the prince! The curves of your thighs are like jewels, the handiwork of a master.
 Your navel is a rounded goblet; it never lacks blended wine. Your waist is a mound of wheat encircled by the lilies.
 Your breasts are like two fawns, twins of a gazelle.
@@ -17918,6 +18002,7 @@ Therefore the Lord takes no pleasure in their young men; He has no compassion on
 For wickedness burns like a fire that consumes the thorns and briers and kindles the forest thickets which roll upward in billows of smoke.
 By the wrath of the LORD of Hosts the land is scorched, and the people are fuel for the fire. No man even spares his brother.
 They carve out what is on the right, but they are still hungry; they eat what is on the left, but they are still not satisfied. Each one devours the flesh of his own offspring.
+
 Woe to those who enact unjust statutes and issue oppressive decrees,
 to deprive the poor of fair treatment and withhold justice from the oppressed of My people, to make widows their prey and orphans their plunder.
 What will you do on the day of reckoning when devastation comes from afar? To whom will you flee for help? Where will you leave your wealth?
@@ -18964,6 +19049,7 @@ But now, O LORD, You are our Father; we are the clay, and You are the potter; we
 Do not be angry, O LORD, beyond measure; do not remember our iniquity forever. Oh, look upon us, we pray; we are all Your people!
 Your holy cities have become a wilderness. Zion has become a wasteland and Jerusalem a desolation.
 Our holy and beautiful temple, where our fathers praised You, has been burned with fire, and all that was dear to us lies in ruins.
+
 “I revealed Myself to those who did not ask for Me; I was found by those who did not seek Me. To a nation that did not call My name, I said, ‘Here I am! Here I am!’
 All day long I have held out My hands to an obstinate people who walk in the wrong path, who follow their own imaginations,
 to a people who continually provoke Me to My face, sacrificing in the gardens and burning incense on altars of brick,
@@ -19268,6 +19354,7 @@ Declare that this is what the LORD says: “The corpses of men will fall like du
 This is what the LORD says: “Let not the wise man boast in his wisdom, nor the strong man in his strength, nor the wealthy man in his riches.
 But let him who boasts boast in this, that he understands and knows Me, that I am the LORD, who exercises loving devotion, justice and righteousness on the earth— for I delight in these things,” declares the LORD.
 “Behold, the days are coming,” declares the LORD, “when I will punish all who are circumcised yet uncircumcised:
+
 Hear the word that the LORD speaks to you, O house of Israel.
 This is what the LORD says: “Do not learn the ways of the nations or be terrified by the signs in the heavens, though the nations themselves are terrified by them.
 For the customs of the peoples are worthless; they cut down a tree from the forest; it is shaped with a chisel by the hands of a craftsman.
@@ -21006,6 +21093,11 @@ When I bring you from the peoples and gather you from the lands to which you hav
 Then you will know that I am the LORD, when I bring you into the land of Israel, the land that I swore to give your fathers.
 There you will remember your ways and all the deeds with which you have defiled yourselves, and you will loathe yourselves for all the evils you have done.
 Then you will know, O house of Israel, that I am the LORD, when I have dealt with you for the sake of My name and not according to your wicked ways and corrupt acts, declares the Lord GOD.”
+
+
+
+
+
 And the word of the LORD came to me, saying,
 “Son of man, set your face against Jerusalem and preach against the sanctuaries. Prophesy against the land of Israel
 and tell her that this is what the LORD says: ‘I am against you, and I will draw My sword from its sheath and cut off from you both the righteous and the wicked.
@@ -21941,6 +22033,9 @@ While the words were still in the king’s mouth, a voice came from heaven: “I
 You will be driven away from mankind to live with the beasts of the field, and you will feed on grass like an ox. And seven times will pass you by, until you acknowledge that the Most High rules over the kingdom of mankind and gives it to whom He wishes.”
 At that moment the sentence against Nebuchadnezzar was fulfilled. He was driven away from mankind. He ate grass like an ox, and his body was drenched with the dew of heaven, until his hair grew like the feathers of an eagle and his nails like the claws of a bird.
 But at the end of those days I, Nebuchadnezzar, looked up to heaven, and my sanity was restored to me. Then I praised the Most High, and I honored and glorified Him who lives forever: “For His dominion is an everlasting dominion, and His kingdom endures from generation to generation.
+
+
+
 Later, King Belshazzar held a great feast for a thousand of his nobles, and he drank wine with them.
 Under the influence of the wine, Belshazzar gave orders to bring in the gold and silver vessels that Nebuchadnezzar his father had taken from the temple in Jerusalem, so that the king could drink from them, along with his nobles, his wives, and his concubines.
 Thus they brought in the gold vessels that had been taken from the temple, the house of God in Jerusalem, and the king drank from them, along with his nobles, his wives, and his concubines.
@@ -21971,6 +22066,7 @@ TEKEL means that you have been weighed on the scales and found deficient.
 PERES means that your kingdom has been divided and given over to the Medes and Persians.”
 Then Belshazzar gave the command, and they clothed Daniel in purple, placed a gold chain around his neck, and proclaimed him the third highest ruler in the kingdom.
 That very night Belshazzar king of the Chaldeans was slain,
+
 Now it pleased Darius to appoint 120 satraps to rule throughout the kingdom,
 and over them three administrators, including Daniel, to whom these satraps were accountable so that the king would not suffer loss.
 Soon, by his extraordinary spirit, Daniel distinguished himself among the administrators and satraps. So the king planned to set him over the whole kingdom.
@@ -22170,6 +22266,8 @@ Gomer again conceived and gave birth to a daughter, and the LORD said to Hosea, 
 Yet I will have compassion on the house of Judah, and I will save them—not by bow or sword or war, not by horses and cavalry, but by the LORD their God.”
 After she had weaned Lo-ruhamah, Gomer conceived and gave birth to a son.
 And the LORD said, “Name him Lo-ammi, for you are not My people, and I am not your God.
+
+
 “Say of your brothers, ‘My people,’ and of your sisters, ‘My loved one.’
 Rebuke your mother, rebuke her, for she is not My wife, and I am not her husband. Let her remove the adultery from her face and the unfaithfulness from between her breasts.
 Otherwise, I will strip her naked and expose her like the day of her birth. I will make her like a desert and turn her into a parched land, and I will let her die of thirst.
@@ -22318,6 +22416,7 @@ How could I give you up, O Ephraim? How could I surrender you, O Israel? How cou
 I will not execute the full fury of My anger; I will not turn back to destroy Ephraim. For I am God and not man— the Holy One among you— and I will not come in wrath.
 They will walk after the LORD; He will roar like a lion. When He roars, His children will come trembling from the west.
 They will come trembling like birds from Egypt and like doves from the land of Assyria. Then I will settle them in their homes, declares the LORD.
+
 Ephraim chases the wind and pursues the east wind all day long; he multiplies lies and violence; he makes a covenant with Assyria and sends olive oil to Egypt.
 The LORD also brings a charge against Judah. He will punish Jacob according to his ways and repay him according to his deeds.
 In the womb he grasped his brother’s heel, and in his vigor he wrestled with God.
@@ -22348,6 +22447,7 @@ The iniquity of Ephraim is bound up; his sin is stored up.
 Labor pains come upon him, but he is an unwise son. When the time arrives, he fails to present himself at the opening of the womb.
 I will ransom them from the power of Sheol; I will redeem them from Death. Where, O Death, are your plagues? Where, O Sheol, is your sting? Compassion is hidden from My eyes.
 Although he flourishes among his brothers, an east wind will come— a wind from the LORD rising up from the desert. His fountain will fail, and his spring will run dry. The wind will plunder his treasury of every precious article.
+
 Return, O Israel, to the LORD your God, for you have stumbled by your iniquity.
 Bring your confessions and return to the LORD. Say to Him: “Take away all our iniquity and receive us graciously, that we may present the fruit of our lips.
 Assyria will not save us, nor will we ride on horses. We will never again say, ‘Our gods!’ to the work of our own hands. For in You the fatherless find compassion.”
@@ -22405,11 +22505,32 @@ The threshing floors will be full of grain, and the vats will overflow with new 
 I will repay you for the years eaten by locusts— the swarming locust, the young locust, the destroying locust, and the devouring locust — My great army that I sent against you.
 You will have plenty to eat, until you are satisfied. You will praise the name of the LORD your God, who has worked wonders for you. My people will never again be put to shame.
 Then you will know that I am present in Israel and that I am the LORD your God, and there is no other. My people will never again be put to shame.
+
+
+
+
+
 “Yes, in those days and at that time, when I restore Judah and Jerusalem from captivity,
 I will gather all the nations and bring them down to the Valley of Jehoshaphat. There I will enter into judgment against them concerning My people, My inheritance, Israel, whom they have scattered among the nations as they divided up My land.
 They cast lots for My people; they bartered a boy for a prostitute and sold a girl for wine to drink.
 Now what do you have against Me, O Tyre, Sidon, and all the regions of Philistia? Are you rendering against Me a recompense? If you retaliate against Me, I will swiftly and speedily return your recompense upon your heads.
 For you took My silver and gold and carried off My finest treasures to your temples.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Nevertheless, the men rowed hard to get back to dry land, but they could not, fo
 So they cried out to the LORD: “Please, O LORD, do not let us perish on account of this man’s life! Do not charge us with innocent blood! For You, O LORD, have done as You pleased.”
 At this, they picked up Jonah and cast him into the sea, and the raging sea grew calm.
 Then the men feared the LORD greatly, and they offered a sacrifice to the LORD and made vows to Him.
+
 From inside the fish, Jonah prayed to the LORD his God,
 saying: “In my distress I called to the LORD, and He answered me. From the belly of Sheol I called for help, and You heard my voice.
 For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me.
@@ -22715,6 +22837,7 @@ I will remove the cities of your land and tear down all your strongholds.
 I will cut the sorceries from your hand, and you will have no fortune-tellers.
 I will also cut off the carved images and sacred pillars from among you, so that you will no longer bow down to the work of your own hands.
 I will root out the Asherah poles from your midst and demolish your cities.
+
 Hear now what the LORD says: “Arise, plead your case before the mountains, and let the hills hear your voice.
 Hear, O mountains, the LORD’s indictment, you enduring foundations of the earth. For the LORD has a case against His people, and He will argue it against Israel:
 ‘My people, what have I done to you? Testify against Me how I have wearied you!
@@ -22765,6 +22888,7 @@ From you, O Nineveh, comes forth a plotter of evil against the LORD, a counselor
 This is what the LORD says: “Though they are allied and numerous, yet they will be cut down and pass away. Though I have afflicted you, O Judah, I will afflict you no longer.
 For I will now break their yoke from your neck and tear away your shackles.”
 The LORD has issued a command concerning you, O Nineveh: “There will be no descendants to carry on your name. I will cut off the carved image and cast idol from the house of your gods; I will prepare your grave, for you are contemptible.”
+
 One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength!
 For the LORD will restore the splendor of Jacob like the splendor of Israel, though destroyers have laid them waste and ruined the branches of their vine.
 The shields of his mighty men are red; the valiant warriors are dressed in scarlet. The fittings of the chariots flash like fire on the day they are prepared, and the spears of cypress have been brandished.
@@ -22962,6 +23086,10 @@ Then the angel who was speaking with me said, “Proclaim this word: This is wha
 but I am fiercely angry with the nations that are at ease. For I was a little angry, but they have added to the calamity.’
 Therefore this is what the LORD says: ‘I will return to Jerusalem with mercy, and there My house will be rebuilt, declares the LORD of Hosts, and a measuring line will be stretched out over Jerusalem.’
 Proclaim further that this is what the LORD of Hosts says: ‘My cities will again overflow with prosperity; the LORD will again comfort Zion and choose Jerusalem.’”
+
+
+
+
 Then I lifted up my eyes and saw a man with a measuring line in his hand.
 “Where are you going?” I asked. “To measure Jerusalem,” he replied, “and to determine its width and length.”
 Then the angel who was speaking with me went out, and another angel came out to meet him
@@ -23205,6 +23333,12 @@ So now we call the arrogant blessed. Not only do evildoers prosper, they even te
 At that time those who feared the LORD spoke with one another, and the LORD listened and heard them. So a scroll of remembrance was written before Him regarding those who feared the LORD and honored His name.
 “They will be Mine,” says the LORD of Hosts, “on the day when I prepare My treasured possession. And I will spare them as a man spares his own son who serves him.
 So you will again distinguish between the righteous and the wicked, between those who serve God and those who do not.”
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ For you have brought these men here, though they have neither robbed our temple 
 So if Demetrius and his fellow craftsmen have a complaint against anyone, the courts are open and proconsuls are available. Let them bring charges against one another there.
 But if you are seeking anything beyond this, it must be settled in a legal assembly.
 For we are in jeopardy of being charged with rioting for today’s events, and we have no justification to account for this commotion.”
+
 When the uproar had ended, Paul sent for the disciples. And after encouraging them, he said goodbye to them and left for Macedonia.
 After traveling through that area and speaking many words of encouragement, he arrived in Greece,
 where he stayed three months. And when the Jews formed a plot against him as he was about to sail for Syria, he decided to go back through Macedonia.
@@ -29122,6 +29257,7 @@ This is why I write these things while absent, so that when I am present I will 
 Finally, brothers, rejoice! Aim for perfect harmony, encourage one another, be of one mind, live in peace. And the God of love and peace will be with you.
 Greet one another with a holy kiss.
 All the saints send you greetings.
+The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.<a href="#FN3" class="notemark">‡<span class="popup">Texts vary in verse numbering for the last three verses of this chapter. BYZ and TR end with Amen.</span></a>   
 Paul, an apostle—sent not from men nor by man, but by Jesus Christ and God the Father, who raised Him from the dead—
 and all the brothers with me, To the churches of Galatia:
 Grace and peace to you from God our Father and the Lord Jesus Christ,

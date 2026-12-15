@@ -23211,6 +23211,140 @@ Wení anaékaq (2) anaqa Reúmae, wegárá inamaí yíkáraiye. Yetí yíwíqa. 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 maannáma Ítuma yauwéqmataa tiwiraí-nákóní anáábútááe. Îtuma minnâ Tébitin-annabikene ánibo Tébitima minnâ Âabaraan-annabikene.
 Áabaraama minnâ Ááítekimma aboáé. ánibo Ááítekima Yáakobomma aboáé. ánibo Yáakoboma Yútaamma wení ábâqawaayugaraqa yeqtí yiboáé.
 Yútaama Pérêtiyaa Téraati yiboámíye. ánibo yinóama Táámaae. ánibo Pérêtima Étaronimma aboáé. ánibo Étaronima Aráámma aboáé.
@@ -27692,6 +27826,7 @@ keráwáqá maa-kááyáq-nákámá yiwíqme má yíkaraamanibo yenákámá íma
 ánibo Timítarigaraq yaímma wení mayaí-wáyúkámá yemá móra-nakomma aamá timákaneta kéiyanama anó-kamaani-wayukama yemá maamin-áímmá ítama yainánóe.
 ánibo keráwápímmá móra-wataama wárainaqa keráwáqá máqte-kayukama áíkuteraq waabá-káyúkábí min-áímmá tero.
 íbêqa máqte-kayukama ketáá ááiqa owáníq kéunataamanibo maami-wágóní áaimma móra íma wáiniq kéunaboatataa keqtáá ítama káonaiyaqtaama ketáámá kanaaráq aamá íma tenúnatae.” téna tiráiye.
+
 anaaékaqa maamin-áíkómá ánatagitana Póroma máqtemma Káríqton-anna-wayukama yááyama yiwíqmena iréna yeqtí íyaqa mamá akoqnáá umáyikena wemá Maaterónia-marabaq kóuraiye.
 ánibo wemá min-áúkápáq uréire kéena Îtun-anna-wayukabimma wemá watáama kétima-yimena yeráwáqtí yirummá mamá akoqnáá umáyikaraiye. miráitana mikákémmá maréna Karíki-marukaq uréna
 mi-márúkáqá wemá kaumo-wíyómmá máqe-uraiye. anaaékaqa Tíria-marabaq wínéna kéitata Ítíráaeo-wayukama yemá Póroma ikamí-áímmá tewana ítátuwena únópí-káárébí mikáké wemá yauwéqma Maaterónia-marabaq wínéna uráiye.
@@ -29122,6 +29257,7 @@ minnáyaba kemá nékake maamin-áúbámá keráwáqtôpaq kágayaune. miráinaq
 ketíbâqawaayuo, íbêqa ketí watáama timá ánatanune. keráwáqá mútûq íráqôniq umá auraíyátábá maqmá aónaaro. ketáama kéiteraq mimórá-túyánákáq máero. kaayoné-yátáákógáráq máero. ánibo Áánûqtuma arummá amí-yátáákáráq kaayoné-yátáákóní áaimma máena keráwáqtê yagaroqtamá mániye.
 ye-wátánónááráá umá káqowa-kaqowamma tiyáámma wenamí-kanami kéeq tótó kéumayikeraq miráo-maarao-aimma timáyíkáaro. Áánûqtuni waayúkama máqtemma maakákémmá yemá keráwáqtábá “miráo-maarao” téta kétimatikaae.
 uyátárai-nakoma Îtu Káríqtoni íráqô-qtataakogaraq Áánûqtuni akaí-yátáákógáráq Aokaq-Áágóní aanábóráá-qtátáákómá keráwáqtê yagaroqtamá waíno.
+missing?  
 kemá Póroma Îtuma timáyíkarai-naqa waayúkama kemmá íma tááyaraabo aboámá Áánûqtuma wemá Îtumma pukáipike itó-umakarai-nakoma wemá maami-máyáíráqá tááyaraiye.
 ketíbâqawaayuma ketê máe-yute ketáámá maamin-áúbábí keráwáqá Karétiani-marabaq áíkuyo-kayukayopaq miráoro-maaraoro-aimma kéyuwaunatae.
 ketibotáámá Áánûqtugaraq uyátárai-naqa Îtu Káríqtogaraq yenákátí íráqô-qtataakaraq kaayoné-yátáákáráq keráwáqá tímêtaao.

@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 I⁴la³ ti²ton³ la⁴jang³⁴ sa¹jeun³ quian¹ Jesucristo a³lang⁴³ jon⁴³tyie¹ A³brang²³ jian³ Da³vei²³.
 A³brang²³ lang⁴³ jmai³ I³sa²³. Jian³ i²con²³ I³sa²³ a⁴hyon²³ Ja³co²³. I² i²con²³ Ja³co²³ ra⁵sian³ Judá jian³ si³reunh¹i³.
 I² i²con²³ Judá jian²³ A¹ta³mar²³ ra⁵sian³ Fares jian³ Zara. Jian³ i²con²³ Fares ra⁵sian³ Esrom. Jian³ i²con²³ Esrom ja³⁴ Aram.
@@ -27692,6 +27826,7 @@ Quie¹ jianh⁴³ˉ³ a³ñih³ ne³ tionh² ua²liah⁴a² sa⁴ma³ni²tian⁴
 I² juah⁴ne³ A²me² jian²³i³ a²teg²³ ñi³reunh¹ sia³ con³ nei² quieh¹i³ jian²³i³ ca³chion²³ chie³, jon³ hniah³ li⁴júan³⁴ si³ta¹ re³ jian³ o⁴ li⁴ma⁵jnia³²i³ ta⁵nei² si²mah⁴ tyein², i² jon³ lei⁴ li⁴hnang⁵i³ a³jan³ jan³.
 I² juah⁴ne³ sia³ i²con³ nei² i⁴hniah³ lei⁴ re³, jon³ li⁴júanh²ˉ³ re³ tei⁴³i² ŋangh⁴³ a³jeu³, heih⁴³ quieh¹ si³ta¹.
 Quie¹ co³ jia²³ lei⁴ li⁴hnang⁵ jnia¹ si³ta¹ conh⁴ tei⁴³ i⁴ra⁴hang³² a³jeu³ ne³⁴, quie¹ sa⁴sia³ nei² liah⁴ li⁴si⁵jainh² jau²³ i⁴a⁴ŋangh³ˉ¹ la³.
+
 Con³ma²a⁴chian³⁴ ti³jan²³ i⁴a⁴júan⁴ a³jeu³, jon³ a⁴teh³ Pa³² chie³ quian¹ Jon⁴dai¹ tionh², a⁴hlenh⁴³i³ jian³ a⁴rang⁴i³, a⁴hag²³i³ jau²³ i²con²³i³ tionh²; ma²jon³ ua⁵hag⁴³i³, ŋo³⁴i³ ta⁵ Macedonia.
 I² con³ma²a⁴ŋeng⁴i³ la⁴tan² húa³⁴ jon³ i⁴a⁴hlenh⁴³i³ chie³ quian¹ Jon⁴dai¹ hlion⁴ jau²³, jon³ a⁴tyie³⁴i³ húa³⁴ Grecia,
 i²a⁴jian⁴i³ on³ segh³. I² jon³ a⁴júan⁴ judío re³ i⁴júanh¹i³ Pa³² tei⁴³i² ma³a⁴teg⁴ o²ra³ i⁴can³⁴i³ a²úan⁴³ i⁴chie³⁴i³ ta⁵húa³⁴ Siria. I⁴jon³ a⁴júan⁴ Pa³² co³hei²tsei³ i⁴chie³⁴i³ liah⁴ i⁴seg³⁴ ta⁵ Macedonia pi²³ júah³.
@@ -29122,6 +29257,7 @@ I⁴jon³ ua²sag³⁴ˉ⁴ jau²³ la³ i²conh²ˉ³ i⁴hein³²ˉ⁴ ta⁵se
 I² ta⁵i²a⁴toh⁴ ne⁵, goh³ quian³⁴ˉ⁴, júan² hnei³ si³hyonh³ tionh²ˉ³, hnieh³ hnei³ i⁴tseinh³ˉ³ ni²hyan³², jian³ ua²tionh²ˉ³ lag¹ hoh⁴³ˉ³, jian³ i⁴con³ co³hei²tsei³ jian³ i⁴tionh²ˉ³ tai³². I² Jon⁴dai¹ a³júan³ i⁴tionh² chie³ tai³², jian³ a³hnio³⁴ chie³ hain⁴, jianh²ˉ³ la⁴jangh³ˉ³ tionh²ˉ³.
 Ma⁴con³² hnei³ a³jan³ jan³ si³reunh⁴ˉ¹ i⁴hnioh⁴ˉ³ jang³⁴ hoh⁴³ˉ³.
 Jian³ la⁴jang³⁴ chie³ quian¹ Jon⁴dai¹ sain³ jau²³ i⁴tyon²³ tsei⁴³i³ hnei³ tionh²ˉ³.
+Ua²ma⁴ho³² hnei³ Re¹ Jesucristo quian⁴ˉ¹ la⁴jangh³ˉ³ tionh²ˉ³, jian³ ua²júan⁴ Jon⁴dai¹ i⁴tionh²ˉ³ hnioh⁴ˉ³ jian³ i⁴quein⁴³ hoh⁴³ˉ³ con⁴juah⁴ M⁴tyi⁴ quieh¹i³. La⁴ne³pa².   
 Jnia⁴, Pa³², lang⁴³ˉ⁴ jan³ a³hei¹ joh⁴³ cúa³ ta¹ quieh¹ Cristo, a⁵jon⁴³ con⁴juah⁴ heih⁴³ quieh¹ chie³ jian³ o⁴ a³a⁴hen⁴³ tionh², quie¹ con⁴juah⁴ heih⁴³ quieh¹ Jesucristo pa² jian³ Jon⁴dai¹ Jmai³, a³hain⁴ a³a⁴júan⁴ i⁴a⁴hyon²³i³ jen² a³jaun².
 Sag³⁴ˉ⁴ ma²jyi³ la³ jian²³ˉ⁵ la⁴jang³⁴ si³reunh⁴ˉ¹ a³tionh² jian²³ˉ⁵ i²con²³ la⁴jang³⁴ cuah³ a³tionh² húa³⁴ Galacia.
 Jon⁴dai¹ Jmai³ ma⁵ho³² hnei³ tionh²ˉ³ jian³ Re¹ Jesucristo quian⁴ˉ¹, jian³ ua²júan⁴i³ i⁴tionh²ˉ³ hyon³ hoh⁴³ˉ³ tionh²ˉ³ liah⁴,

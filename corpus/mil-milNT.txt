@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Te ñaní tnáhá Xǐtohó Jesucrìstú ní cuu ndíi Dàvií ndɨhɨ ndíi Àbrahám, cue tée ní xíndecu ndéé sanaha vìhi‑gá ñuyíú‑a. Te duha ndùu cuendá dava‑gá cue tée ní cuu ñaní tnáhá‑gǎ ní xíndecu ndéé sanaha.
 Ndíi Àbrahám ní xóo ɨɨⁿ déhe ndíi, te ndíi‑áⁿ nǐ xínani ndǐi Isàác. Te déhe ndíi Isàác‑áⁿ nǐ cuu ndíi Jàcób, te déhe ndíi Jàcób‑áⁿ nǐ cuu ndíi Jùdá, te dɨu‑ni ndíi Jàcób‑áⁿ nǐ cuu tǎtá dava‑gá cue ñaní ndíi Jùdá‑áⁿ.
 Te déhe ndíi Jùdá‑áⁿ ndɨhɨ ñadɨ̀hɨ́ ndíi, ndíi Tàmár ní cuu ndíi Fàrés ndɨhɨ ndíi Zàrá. Te déhe ndíi Fàrés‑áⁿ nǐ cuu ndíi Èsróm, te déhe ndíi Èsróm‑áⁿ nǐ cuu ndíi Àrám.
@@ -27692,6 +27826,7 @@ Te ná cuèndá ndécá‑ndó cuè tée‑áⁿ věxi, te ñá túú nǎ ní qu
 Te núu ìó yoo nàá ndɨhɨ ñaha xìi té Demètriú ndɨhɨ cue tée quìde chiuⁿ ndɨhɨ‑dé, te quɨ́hɨ́ⁿ‑güedé cacáⁿ cuéchi‑güedé núú cuè tée cùchiuⁿ. Te cue tée cùchiuⁿ na cundoho‑güedé nǔu quehndé‑güedé cuéchi‑yu àdi ñáhá.
 Àdi ío‑gá ná cuèndú ñúhú ìní‑ndó, te cáháⁿ‑ndó òré ná cóó jùndá.
 Te ío úhú nǔu na nìhí tée tàxi tnuní ñáhá xìi‑o tnúhu sá dúhá ǐo quìde dusaⁿ‑o, te cachí‑dé sá ndècuéchi‑o chi ñá túú sàndáá iní‑ó‑dě quesaha‑dě. Te ñá túú tnàhí ndùu váha‑xi sá dúhá càda‑o ni cuu, te vitna duha ní quide‑o, te ñá cútnùní iní‑ó nǎsa cúñaha‑o xìi tée tàxi tnuní ñáhá xìi‑o núu na càna ñaha‑dé —càchí tée cùu secretariú xǎhaⁿ‑dě xií‑yu.
+
 Te òré ñá túú‑gǎ ní quìde dusáⁿ‑yu, te ní cana ñaha tě Pǎblú xii nchaa ñáyiu sàndáá iní tnúhu Jèsús ní cáháⁿ‑dé dóho‑yu nàcuáa cadá‑yu. Te ní quide ndee ìní ñáhá‑dě xií‑yu, te ní tnɨɨ‑dé ichi cuáháⁿ‑dé distrìtú Macèdoniá.
 Te tayǎha‑dé cuáháⁿ ɨɨⁿ ɨɨⁿ ñuú yɨ́ndèhu Macedoniá. Te càháⁿ‑dé dóho nchaa ñáyiu sàndáá iní tnúhu Jèsús nàcuáa cadá‑yu, te ní cudɨ́ɨ́ ìní‑yu cadá‑yu nàcuáa càháⁿ Yǎ Ndiǒxí cadá‑yu sá dúcáⁿ nǐ cáháⁿ‑dé dóho‑yu. Té ní quexìo‑dé distrìtú Grèciá.
 Te xíáⁿ nǐ xíndecu‑dé úní yóó. Te xíáⁿ quěe‑dé bàrcú quɨ́hɨ́ⁿ‑dé distrìtú Sìriá ní cùu, te ní níhí‑dě tnúhu sá ndétú ñàha ɨɨⁿ úú cue tée isràél cahni ñaha‑güedě xii‑dé ní cùu, núu xíǎⁿ ní tnɨɨ‑dé ichi cuáháⁿ‑dé ní yáha‑dé ichi distrìtú Macèdoniá.
@@ -29122,6 +29257,7 @@ Te xíǎⁿ nǔu duha ndùu nchaa tnúhu tèe‑í núú tùtú‑a daquìxi‑�
 Te vitna nchaa nchòhó ñáyiu ndècu ndɨhɨ‑ndɨ́ ichi Xítohó Jesucrìstú ío quìde ndee iní ñáhá‑ndɨ̌ xii‑ndo, te ío chí ndúcú nàcuáa cada‑ndo cùndáá‑ndó nǔú Yǎ Ndiǒxí cuèndá sá ñà túú tnàhí‑gá ná cùmání‑ndó nǔú‑gǎ, te ndee ndèe cada iní‑ndó cùndecu‑ndo, te chí cúú ɨ̀ɨⁿnuu cundecu ndɨhɨ tnaha, te ducaⁿ te Yá Ndiǒxí cundecu ndɨhɨ ñaha‑gǎ xii‑ndo chi ío cùu iní ñáhá‑gǎ xii‑o, te dɨu‑gá quídé‑gǎ ío váha cùu iní‑ó ndècu‑o.
 Te ndɨhɨ tnúhu yɨñùhu chí cádá ndèe iní tnáhá.
 Te nchaa ñáyiu cùu cuendá Yǎ Ndiǒxí ndécú ìha quide ndee iní ñáhǎ‑yu xii‑ndo.
+Te xìcáⁿ táhú‑ndɨ̌ núú Xǐtohó Jesucrìstú sá ǐo na chìndee chitúu ñaha‑gǎ xii‑ndo. Te mee Yǎ Ndiǒxí ná cádá‑gǎ nàcuáa cutnùní iní‑ndó sǎ ǐo cùu iní ñáhá‑gǎ xii‑ndo, te Espíritú‑gá cundee cùu cahnu iní‑ndó cùndecu‑ndo. Te ducaⁿ na cùnduu. Te ío chí cádá ndèe iní‑nǎ vitna.   
 Te yúhú té Pǎblú ní tendaha ñàha Xítohó Jesucrìstú, ndɨhɨ Dútú Ndiǒxí véxi‑í càháⁿ‑í tnúhu‑gá. Te dɨu Yá Ndiǒxí ní dándótó‑gǎ Xítohó Jesucrìstú Yaá ní xíhí ní cùu. Te càchí tnúhu‑í xii‑ndo sǎ ñà dɨ́ú ñǎyiu ñuyíú‑a ni tèndaha ñaha xii‑í véxi‑í, te ni Yǎ Ndiǒxí te ni Xǐtohó Jesucrìstú ñá túú ní xǎhaⁿ‑gǎ xii ɨɨⁿ ñáyiu quixí‑yu cachí tnúhu‑yu nàcuáa cada‑í.
 Te yúhú té Pǎblú cádǔha‑í tutú‑a ndɨhɨ nchaa dava‑gá ñáyiu ndècu ichi Yá Ndiǒxí ndécú ndɨ̀hɨ‑í iha cuèndá daquìxi‑í ndaha nchòhó ñáyiu sàndáá iní ñáhá xìi Xítohó Jesucrìstú ndécú dìstritú Gàlaciá.
 Te xìcáⁿ táhù‑í núú Dǔtú Ndiǒxí, ndɨhɨ núú Xǐtohó Jesucrìstú sá ǐo na chìndee chitúu ñaha‑gá xii‑ndo, te ducaⁿ ndɨ̀ nduú‑gá ná cádá te ío váha cuu iní‑ndó cùndecu‑ndo.

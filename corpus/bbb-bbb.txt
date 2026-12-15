@@ -926,6 +926,7 @@ Ro ni mune ige na kari naeva igiakiro mune gare a abe saema ije giane.
 Mune ije bu nuga nuvuone no ijia giakinu oenoedufuo. Naeje nabe oenoene nuga ige no naeva ijene asina ura a kana ro vajae fiane vajake. Ro a dua abe nuga ije asina na kanie ro vajae fiane vajieke.
 Ro no oenoene izege rekuva na vierafe Eburamekiro Neo ijiebuo Godi ro kuke asoe buone ijadufuo Godi ijare no kena mazie guokono kuae. Areme Jekafu fune uri asoe fuone Aesekido Godi ijadufuo ive ijia kurana kuae vua ije fube totekiro fuka uria vierafekinu oenoekono kuae.
 Bune ijiege kuaena Jekafu fune uri fanu be kana dabe uruo makave ijia Godi oemarejana zinone ifaejei. Areme fune uri ire kirama areme erafa fuone ije kiamo bu ro besu afuina i. Bu ire ije uruo makave ijia ina naoeva suoke Rebani fune uri kabaerafa ijiakiro asaerafa ijene ui midiana anadiama areme fune una are fuone ijia vae.
+
 Ijiege rena Jekafu fune urina vakiro vakoga Godido anera bino bu arina vame ijia bie.
 Fu ijiege biedia areme uri kuae, Are ige Godi fu ijia fino ijeno kuae. Ijadufuo fu uri are ije ive ina kuae, Maranaemino kuae.
 Ijiege rena Jekafu fune bo fuone e Iso aesakae Idome ijia fino ije vua ijiege nijamoga e vua abe oenoevo ije bu vua ijene abena vae. Ro vua fu ijiege nijana kiae, Ni va e ireobo none Iso kua, Na uvia one Jekafu e ije oefuo imeno ije nare vua ige a kuarave. Na kaju none e Rebaniki finoevo ijadufuo na naebe migegire urina vuae. Ro na fina areme ivia ijare nane una ruove.
@@ -1741,6 +1742,10 @@ Ijadufuo Kini Fero fu urina Mosisikiro Eroni ijiebuo kiamo bu kaemia rovoga fu k
 Ro Mosisi fu una Fero kuae, No ijiege redufuo ije na vierafe fuka naebe mare. Ijadufuo maeje fanuve nuvuone no kaniana E Ireobo nuvuone ije zinone ifaejakuva e Ijifitiko ije buka naebe oemareke. Ro kuke no fanuve ije kaniana zinone ifaejega e Ijifitiko bu guokuva buka isediaga buka mune tuana kanuo no oedufuo.
 Ijadufuo no vierafe noka mu inokubeke va ae sao ijia izege E Ireobo nuvuone fu kuaruema ijiege rena fuone zinone ifaejekono kuae.
 Mosisi fu ijiege kuarae rove Fero fu una kuae, Na vierafe na kiaga ja va ae sao ijia E Ireobo ro Godi jone ije zinone ifaejake. Ro ja vakuva jade mumabo ijia vako ro nime ivuake ijia va zinone ifaejekinuro noefuo baname isoeno kiae.
+
+
+
+
 Areme E Ireobo fu una Mosisi kuae, Va Kini Fero kua e Iburukobuo E Ireobo ije fu kume, E none kiaga bu usiae vaekina bu na baname isoena kafiafirieno kumei.
 Ro a vua none ige ijuonena naebe kiaga bu usiae vakuva na adame ka ma omise be kuaga fu e Ijifitiko fanu jone ijiebuo ruake. Fu fanuve ose ro doniki ro kamero ijiakina kau ro mave sifi ro goti jone boeje ijiebuo roga bu oeke.
 <range>
@@ -2143,6 +2148,7 @@ Ro e be fu ugone fuone fu ado abiemo ije abe e befuo ire be fuaevema ije nika ku
 Ro kuke jade Godisina vua ise bino kuaekinu ro e ireobo jone fu ja samuagiamo ijadufuo vua ise bino kuaena irufui miavo.
 Ro kuke igia fie ja ire kumunekiro vuiti ro ine orivi safine bune duikuva nika ude gue kena una na vajiefo. Ro kuke ni ame fari jone amure ijiakina mave-kau ro mave-sife ijiebuo ame amure ije nika kena una E Ireobo na vajiefo. Ro fanuve ijiebuo ame amure ijiaru ni areke bu mu seveni ijiege ove buone ijena oenoefo. Ro mu eiti abeno ije nika kena una na vajiefo.
 <range>
+
 Ro igia fie jade ebuo vua kufui kuaenoevo. Ro kuke jade uri e be fu vame ise be rena koto remo ije ifejana vua kufui kuaena irufui fuone ije dasumavo.
 Ro ja e boeje bu urina vame ise renoekuva jade urina bu ifejiavo. Ro bu koto revo ijia bu vua kufui ijia kuaena buone ifejanamikuva jade urina ijia nuvediavo.
 Ro ja e moni ro sinuome baki be fu oenoeno koto remo ije jade vierafero fu e sinuome bakiro uri vua kufui ijia kuaena fu ifejiavo.
@@ -2744,6 +2750,13 @@ Areme amite ireobo ijare arina Are Muvuaka Akae ijene okurakoga E Ireobo ijadufu
 Ro E Isureroko bu karinoena amite fu una ajia vako bu ijare uri Are Muvuaka Akae ije faraena una are be vako. Ro bu gaga amite fu uria arina okuramo ije bu Are Muvuaka ije faraena vako baki. Ro bu gaga amite fune una ajia vako bu ijare uri una are be vako.
 <range>
 Bu maza boeje are binobino bu oenoevo ije E Ireobo fuka amite rena ari Are Muvuaka Akae ijia okurako bu gavo. Ro maza ije bu oenoevo ije fu amite ijare arina are ado ijia okuramo ro muge ije fu miane ijare are ado ijia vuijena sanamo.
+
+
+
+
+
+
+
 
 
 
@@ -4228,6 +4241,21 @@ Ijiege rena bune ajia vakoga e Amarakaetiko ijiakina e Keinanaetiko ije uruo iji
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 (-)
 <range>
 <range>
@@ -4647,6 +4675,7 @@ Fu ijia manikoga Mosisi fune izege E Ireobo fu kuaraema ijiege rena uri umui nig
 <range>
 <range>
 <range>
+
 (-)
 <range>
 <range>
@@ -4892,6 +4921,9 @@ Fu ijia manikoga Mosisi fune izege E Ireobo fu kuaraema ijiege rena uri umui nig
 <range>
 <range>
 <range>
+
+
+
 
 
 
@@ -12299,6 +12331,40 @@ Ro e Ferezido uifari ijia ruoma e Devidi ijia kekema ije ijiege. E Ferezi fu uri
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Suvuare ige Neamaea e Akaraejado fari fu isoema ijene. E Kini Atekesi fu e aesakae Fesiako ijene samuagiaema ije fu juaevasia tuaedi (20) ijiege furi. Ro juaevasia rane ije furima ijadufuo ubine ijia e Neamaea naeje na sidove ireobo Susano kuavo ijia fi.
 Na ijia fivoga uvia none e Anani fu e bino kaenamiana aesakae Juda ijia urina ruoma na fivo ijia kekei. Areme na urina sidove Jerusareme fu izege namo ijiakiro e Jiusi gue ije bu are Bebironia ijia dibure karina una urina Jerusareme vaeva ije bu izege kariva ijene fiekiro kuariae.
 Na ijiege kuariavoga bu kie, E Jiusi bu dibure karina una sakae buone ijia vaeva ije buneka ma isema isejavaekinu karivano kie. Ro Jerusareme isuo bu kiraeva ije buneka mutusevo fune farae ari ro kuke viene fuone boeje bune kara ifaejei. Ro e ae binoko ije bu ivuake irifo ijia karinoeva ije buka no nese guovono kie.
@@ -12385,6 +12451,12 @@ Na giake e buka jumekinu revoga na uri e mamekanu ro e aeko ijene vua kuariae. N
 Areme e ani ije bu fieke none vua izege bu mauike nuvuesina kuaena amaerivo ije none giana vierafevaga bu ije fie. Ijadufuo bu ijia sone una vierafero Godi fune vua buone sauiki ije bu kuaena amaerivo ije fune dabe iserejiaemaro bu ijiege vierafei. Bu ijiege vierafekoga e boeje no una isuo nuvuone iziebure no kiravo ijene kirae.
 Bu ijiege rena ve ijia e none gue bu juvuamagu ro gunuore ije kena una e gue juo karijiako e gue no isuo kirae. Ijiege rena e nuvuone mamekanu ije buka e ije imevo ijene samuagiae.
 Ro e mujue ije isuo kiravo ije umui gue bu juvuamagu faradiakiro umui gue bu mune kari vajiako bu isuo kirae.
+
+
+
+
+
+
 Areme maza sibaneke furikoga e uruvana bara ro baru buka naebe oemareva ijadufuo bu ziena uri kairafa buone gue ijena madinami.
 E gue bu kuae, No agane gue noka e uruvana ijadufuo no kari vakuae vierafekuva noka ire bino kedufuo.
 Ro e gue bu kuae, Nono ire funeka furima ijadufuo no sakae nuvuone ijiakina ire vaeni juare no oeva ijiakina are nuvuone ije none kame una kaerafa nuvuone buone fuaeve. No vierafe ro no ijiege rekina bu mani vajuoga no kena una ire nuvuone fuaevekiro no ijadufuo ijiege revano kuae.
@@ -12495,6 +12567,7 @@ Ro e ive igia isoeva ijeja e Jiusi ije bu maza ije kini Nebukaneja fu toenamiana
 <range>
 <range>
 <range>
+
 Ijiege rena e Isureroko boeje bu asame be romoga bune una sidove buone ijia karijana vae. Areme e boeje bune una Jerusareme ijia besu afui. Bu are viene bu kua Do Vieneno kuavo bu aruvo ijia afui. Areme bune uri Esura e akae isoekinu nijasiamo ije kuavo fu urina buki ije e Isureroko bu iriniadufuo ije E Ireobo fu Mosisi kuamo fu isoema ijene abei. Areme fune uri e boeje barubara ro eranebe bu mukoe fiena vierafevo bu afuiva ije nidua buone ijia mani.
 <range>
 Fu ijia mani areme uri Buki Akae ijene dabe suoke ve iko irasemo ijia dako vakuma maza uvuoka mani. Ro e boeje ijia kariva ije bu vua asune fuone ijene mukore fiekuae buka mauikeigia karina fiejae.
@@ -12550,6 +12623,7 @@ Asaerafa nuvuone ijiakina kini ro e mamekanu ro e zinone ifaejevo ije bu akae on
 Ro kuke aka bu daro miana ifejiana sakae maeje saruegi ije abe miamoga bu ijia karina vame one maeje anuigi a buone remo bu ijene oemarekinu karina renoe. Rove buka una oefuo imevo baki ro kuke bu vame buone omise bu kenoevo ije bu naebe arei.
 No iviama none sakae saruegi mukore ige a abena asaerafa nuvuone ije miaga bu ire maeje ijia tavuavo ije kekinuro ifo turana idufuo a kiaema no ijia kari. None ijia kari rove no uria una kuke e ijiebuo mani baki imekinu vajae fiane abena isejavaeve.
 Noka ise reva ijadufuo ire maeje nuvuone boeje binobino no sakae ige a muema igia kevo boeje bune kini ije a kiaga bu no samuaguovo ijiebe buone karive. Bu fanuve nuvuone binobino no samuagiavo ije bune karina kame buone bu vierafevo ijia renoeve. Ro kuke noeje bune bure samuaguovo ijadufuo no konuvuo nuvuone oemarevo ijia ire binobino renoevo baki. Ire boeje none buone izege bu vierafevo ijiaru renoevo ijadufuo iviama noneka irufui ma uruvana abeve.
+
 (-)
 <range>
 <range>
@@ -12704,6 +12778,66 @@ Ro Joeada e Iraeasibi e ireobo zinone ifaejemo ijadufuo fari ije fu Sanebarate e
 O Godi none, e ije bune ise rena e zinone ifaejevo ijiebuo ive kame arafiriae. Ro kuke bu e zinone ifaejevo ijiakiro e Rivaeti ijiebuo vua bu ire bino redufuo kuaena avenamiva ijene kame iserei. Ijadufuo ni vame ije bu kevo ijene giano kuae.
 Areme na ire boeje e ae binoko ijiebuo bu kena ruaeva ijene kari korei. Na ijiege re areme uri e zinone ifaejevo ijiakiro e Rivaeti ije besubesu i fuone irere fu medufuo ijene nijasiae. Areme nane kiavo bu una i buone bu mevo ijene mei.
 Ro na vakuma mazani zinone ifaejedufuo ruomo ije na e gue kiaga buka miane atana kari ruovo. Ro kuke na kiaga bu ire uije binobino bu zinuevena duivo ije karina ro e zinone ifaejevo ije vajiavo. Ijadufuo Godi none ni vame maeje na revo ije giena marejiene.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Ro e ige ja kaenamia ruaeva ije bu ire bino godi Atemisido are ijia keva baki. R
 Ro gaga e Dimiturasikiro e fuone imejo bu vierafega e bino bu isemarekuva ni kiaga bu kaenamia maza ije e mamekanu bu koto fievo ijia va koto redufuo.
 Ro ja giaga ire bino buka mamekanukuva ije ni arekina ja sone va are ije e Efesasiko bu afuina vua kuaevo ijia kuaefo.
 Ro ire ige ivia no reva ije e mamekanu Romu kariva ije bu fiekuva bu vierafero no nuvue bijaevaro bu ijiege vierafeke. Ijadufuo na vierafe e mamekanu bu ro kuokuva noka izege kuariakuva bakino kiae.
+
 Ijiege rena e boeje bune vakoga rade Foru fune una e Godi ma vierafevo ije kumeno bu besu afui. Areme fune uri ejafiana kuariakinu anadiama areme fune uri aesakae Mesedonia ijia vae.
 Fu va aesakae ijia oenoekinu e boeje ejafiana kuariakinu ruoma aesakae Gurisi ijia kekei.
 Areme asame inokubeke fu ijia fina areme fune una urina are Siria vakiro sinuome kanaufui. Fu ijiege remo ijia fu fieke e Jiusi ije bu fu kanakuae kuaevoga fune ijia arena una Mesedonia vakiro vierafe.
@@ -29122,6 +29257,7 @@ Na jaena na naebe fivo ijia na fasi ige isoe nijiaekina na vuakuva nabe darokuma
 Ro kairafano iviama na ja anadiave. Ni na kuariaeva ijiege rena vame maturaema ijiaru renoekinu ro oe besu vierafena kafae karinoefo. Ro na Godido baname isoega oetuamo ijiakiro kafaemo fuone ije fu maza boeje jaena navake.
 Ro maza boeje nika jone iviene uvia igege mukoreigia ananamifo. Ro e Godi ma vierafevo igia kariva ije bu ja anadiave.
 <range>
+Na vierafe E Ireobo Jesu Kuraesi fu maza boeje ja marejiake. Ro kuke Godido oetuamo ije fu jaena navake. Ro Kavene Akae fu daro miaga ja maza boeje besu afuina karivake.   
 Na Afasero Foru e ije Jesu Kuraesido daro abena vua fuone kuaenoejo ije nare fasi ige isoena ja nijiave. Na emabe kieva baki ro bu Godi Asoe ijiakiro Jesu Kuraesi e ije fu baronemoga Godire kenujamo fu una urima ijiebe kiega na vua maeje kuariave.
 Na uviarafa none Jesu ma vierafevo igia kariva ijena besu e ije ja Godi ma vierafevo sosi boeje aesakae Garesia guove ijia kariva ije anadiave.
 Na vierafe Godi Asoe nuvuone ijiakiro E Ireobo Jesu Kuraesi bu maza boeje ja marejiakinu ro mukoreigia samuagiaga ja kafaena karinoedufuo.

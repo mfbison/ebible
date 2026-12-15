@@ -926,6 +926,7 @@ Labaaniva minti tivakero viva vo uvavata tiharo, Tetanta maa orira arate maa ori
 Tetanta uva tiva taatau taunara tauru kaarorave ti, maa orira arataunaravata vo orinavuvata ruvaaqumake vatauro. Te maihai kia maa orira aatarake ai oru qoraiqama amitarerave. Arevata vihaira kia maa orira ai aatara kera ani ti qoraiqama timitenarave.
 Kairaro Eparahaamika Nehoka Variqavano titantaqaa raqiki vairaqe tetanta kia nai qoraiqama amite nai qoraiqama amite irerave, tiro. Labaaniva minti tuvaro Iekopiva nai kauqu aiqiqaa aqukero tiharo, Ti qova Aisaakiva qete vai Variqara autuqaa te are uva tiva taanara iriqi virerave turo, tiro.
 Minti tivakero viva aiqina vataini vaiharo nai ˻sipisipi˼ vo arukero Kotira ofaa iha quara amitero, nai navunaaka naarama kero vika hampata kara nama kero mini vaitora.
+
 Labaaniva nai maaqaini anirantero vuvaro Iekopiva aaraini viharo tavomanta Kotiva nitito enselika vira vita kareka ani vauvaro
 Iekopiva vika tavero tiharo, Ike, maini Kotira seri naavu maaqa kaqate varianainive, tivakero vi vatara autu nteharo, Mahanaiminive, tura.
 Iekopiva nai kaiqa vaiinti vonavu naane nititomanta vinavuka vira vakaava Isova Seiru vataini vaunaini vura. Vi vatava Idomu vata avutaini vaura.
@@ -1741,6 +1742,10 @@ Mintuvaro Pero vaiintivano Mosika Eronika naarama kero vitantara tiharo, Netanta
 Minti tuvaro Mosiva aqao tiro, Kia tenavu maini vaiha Nora Kotira ofaa iha quara amitararave. Hauri tenavu mintiari vira kaara Isipi vika tinavuara qorahaama autuavo tivake ori utuvare, tinavu ruqutuqi viha tinavu haru kevorave.
 Tenavu Kotiva tintemake, Isipi maini ke taaramo entara aahara vatavau vivi, mini orunte tentanavu Variqa Nora Kotira ofaa iha quara amitarerave, tiro.
 Minti tuvaro Pero vaiintivano tiharo, Hove, te ni qaqi kaari ne nenta Variqa Nora Kotirara iriha oru aahara vataini vaiha, nenta Variqa ofaa iha quara amitaate. Ne kia niaraini viraiti, aumanto oru vaihama ofaa iha quaraate. Ho tiriaravata irihama nenta Variqa Nora Kotira aarama timitaivaro ˻vauvaari taiqa vuarire˼, tiro.
+
+
+
+
 Ho qaiqaa Noravano Kotiva Mosirara tiharo, Are Pero vaiintivano vainaini oruntera mintima tiane: Noravano Kotiva Hiparu vatanaaka Variqavano ariara mintima tivo: Are ti vaiinti nahenti qaqi kairamanta vika oru vaiha ti hutu tuahera kaate.
 Are kia vika kaira vivera,
 te nora aiha viraara vara kaari ai ohive, donkive, kamerive, purumakauve, sipisipive, memeraave, ekaa qutu vivarave.
@@ -2071,6 +2076,7 @@ Isareri vika mini vauvaro naaruvavano karara karara ti vauvaro, aaquakaavano uti
 Mosirara tiha, Oho, are nena vi uvara tinavu tiva timiraqe iriare. Kotiva naivano tinavu uva tiva timirera, tenavu qutu vuarorave, ti.
 Vika minti tuvaro Mosiva vaiinti nahentiara tiharo, Kia qetaate. Kotiva ni avatamake tavareva tuvivo. Ne Kotira aatu qetaivera, ne kiama qora kaiqa varaqi vivarave, tiro.
 Mosiva minti tumanta vaiinti nahenti qaqiqai niara kanta vauvaro Mosiva Kotiva vaunaini vankora ari vau tonavuva vauraqi vura...
+
 
 
 
@@ -3987,6 +3993,13 @@ Ho aatitoraqaa vo enta vo enta vika tavovaro Noravano Kotiva tonavu viraqi vauva
 
 
 
+
+
+
+
+
+
+
 Noravano Kotiva Mosira tiva ami haro mintima tiro:
 Vate are tiramanta silvaa ori vokinara varakema hamaqohai vira ruqutuke kakanairima kema, viraqohai aanumaara/noma taaraqantama autu kaate. Are vaiinti nahenti ruvaaquma kareva ina entara, are tiramanta aanumaara vuaqa kaimanta are inanaini ani ruvaaquma vuate. Qaiqaa ne katu vare vonaini vireka i entara, are tiramanta aanumaara vuaqa kaimanta are inanaini ani ruvaaquma vuate.
 Vo vaka are tiramanta aanumaara taara vitanta vukaiqamake vuaqa kaimanta, ekaa vaiinti nahenti ani ti Seri Naavu qentiana ruvaaquma vuate.
@@ -4228,6 +4241,21 @@ Vatavano mintima kero qantuara vuvaro Dataanika Abiraamuka náitanta vainti nahe
 Vika qaqi vauka vaiha mintimake nái u haikara hampata qutu vuaka varianaini vuvaro vatavano vika aqu ravaaqavu komanta vaiinti nahenti kia qaiqaavata vika tavora.
 Vika vataqi otiqeteha voqamake keke ti vaumanta ekaa Isareri vika aaqanto vauka tiha, Oho, kantama vuate. Hauri vatavano tinavuvata ravaaqavu kaantorave, tivake kantama vura.
 Vika kantama vuvaro Noravano Kotiva naaruvaihairo iha vara kovaro tuvuntero 250 vaiintinavu koqe munta ura iha quare vauka tatoqa taiqa kora.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Noravano Kotiva Mosirara tiharo,
 Are Isareri tiva nimiramanta vika kauru 12navu ai amiate. Vohaa anku vohaa anku qiata vaiintiqihaira kauru vohaiqa vohaiqa varera, vika nutu kauru viraqaa qara ntuva tera, Rivaira ankuqiraa kauruqaa Eronira autu qara ntuva taane.
 <range>
@@ -4664,6 +4692,7 @@ Iosuaava vika nivuqaa himpitero vauvaro Mosiva nai kauqu Iosuaara qiataqaa vater
 
 
 
+
 Noravano Kotiva Mosira tiva amiro tiharo,
 Are Midiani vatanaaka ni Isareri qoraiqama nimitorara irihara vika nái qoraiqama nimitaane. Are vika qoraiqama nimitera viraqaahaira ho are qutu vinarave.
 Kotiva minti tuvaro Mosiva Isareri tiva nimiro tiharo, Ne timanta niqihai iqoka vaiinti hini kiaka auvihehavaa vare oru Midiani hampata raqiha vika Nora Kotira qoraiqama amitorara irihama vika náivata qoraiqama nimitaate.
@@ -4828,6 +4857,9 @@ Isareri vika Mosirara iqi rataqi vi, vuru taiqa kovaro Iosuaava Mosira vatuka va
 Taara vaiintitanta vohaa vaiha uva tuntema kero, Noravano Kotiva Mosikantiro uva ti vaura. Minturara tiro, vi entaraqaahairo kia paropeti vovano Mosira voqaara qovarama viva vaira.
 Kia vokia paropetika Mosiva nora kaiqa varaintemake kaiqa varaara. Noravano Kotiva Mosira atitovaro viva aahuva vo qara vo qara u kaiqara Isipini vareharo Isipi avuhainaa vaiintivata, vira nora vaiintinavuvata, ekaa Isipi vatanaakavata qoraiqama nimitora.
 Mosiva ekaa Isareri nivuqaa vaiharo nai nora kaiqa, aatu ite vai kaiqara autu nimitora. Vokia paropetika kia ho Mosiva kaiqa varaintemake varaara.
+
+
+
 
 
 
@@ -7839,6 +7871,7 @@ Devitiva mini vau uvara Soruva iriro, nai iqoka vaiinti ntita varero vira rantar
 Mini vauvaro Soruva nai iqoka vaiinti hampata vi aiqinara hini mantaraini Devitirara rante vauvaro Devitiva Sorura aatu qetakero aiqina hini mantaraini nai iqoka vaiinti hampata kantama vura. Ho Soruva nai iqoka vaiinti hampata oru aumakaa Devitira nai iqoka vaiinti hampata ravaaqavu karare tuvaro
 vo vaiintivano anintero Sorura tiva amiro tiharo, Oho, Pirisia vika ai navunaaka hampata raqirekama aniavo. Are kantera anirantera vuane, tiro.
 Viva minti tuvaro Soruva vi uvara iriro kia qaiqaa Devitira avataqiro viraitiro, anirantero Pirisia hampata raqireva vura. Soruva qaqirakero vi aiqinaraqaahairo vurara ti, maa entara vi aiqinara autu nteha, Sela-Ha-Maklekotive – Qaqirakero-Vu-Orirave, ti variara.
+
 Soruva Pirisia ntata vuru kero orurantero ani vaumanta vokuka Sorura tiva ami tiha, Devitiva Eni-Gedi Aahara Vatave tianainima vaivo, tura.
 Vika minti tuvaro Soruva Isareri iqoka vaiintiqihairo kempuka vaiinti 3,000navu kaama tero ntita varero Devitira nai vaiintivara hampata rantareva Qaakau-Memera-Onkaiqive tura aumanto vura.
 Soruva oruntovaro ori onavu vovano aiqina vira vevaqi aara aumanto vauvaro sipisipi ohaavata mini vaura. Ho Soruva raha tareva onavuqi oriqetero, viva Devitiva nai vaiinti hampata onavu tauvaqaini kukeqavi vaura kia tavora.
@@ -8511,6 +8544,7 @@ Ahimaasiva minti tuvaro avuhainaava vira irero tiharo, Mpo, qaraaka vaiinti Apas
 Viva minti tuvaro avuhainaava tiharo, Ho are vitiraqaa oru himpite vairaqeve, tuvaro Ahimaasiva oru mini himpite vaura.
 Mintuvaro Sudani vataihainaa vaiinti vivavata uruntero tiharo, Avuhainaao, te koqe vakaaka ai tiva amirera ururo. Vika ai hampata raqiha ai qaqini vara kareka auti variaka kauquqihairo, Noravano Kotiva ai ruaruama amitaivo, tiro.
 Viva minti tuvaro avuhainaava vira irero tiharo, Qaraaka vaiinti Apasalomuva, viva hoe vaivo? tuvaro vi vaiintiva nai tiva amiro tiharo, Oho, avuhainaao, qaraaka vaiinti viva qoraiqama vintemake, ekaa ai navutaakave, ai qaqini vara kareka auti variakave, ekaa vika qoraiqama vivera, te hove tiataarave, tiro.
+
 Vokuka vuru Ioaapira tiva ami tiha, Devitiva Apasalomurara mpo ike tiharo virara iqi rate vaivo, tura.
 Vi entara ekaa Devitira iqoka vaiinti vika iqoka aatarakora virara quahaataara vaumanta vika iruvaro Devitiva nai maaquara iqi rate vaura kaara vika muntukavano qoraiqumanta vaura.
 Iqokaqihai qetake vua vaiintika voqaantemake, vika kia voravata ntiraiti, evaara vatukaini vura.
@@ -8865,6 +8899,20 @@ Jehosafaativa – viva Paruaara maaquvano Isakaara anku vika vau vataraqaa raqik
 Simeiva – viva Elaara maaquvano Benaminira anku vika vau vataraqaa raqiki vaura.
 Gebeva – viva Urira maaquvano Gileaati vata hini mantaraini raqiki vaura. Haaru King Sihoniva Amo vatanaakaqaa raqikuvavata, King Okuva Basaani vatukaqaa raqikuvavata, vi vataraqaa raqiki vaura. Gebeva vivaqai ekaa vi vataraqaa raqiki vaura.
 Iutaa vaiinti nahentivata Isareri vaiinti nahentivata vika airitahaa nuqavano nampisini vaintemake vaura. ˻King Soromonuva vau entara˼ vika koqemake vaiha karavata namarivata neha quaheha vaura.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Haaru Devitiva qaqi vau entara King Hiraamuva Taiaa vatukaqaa raqikuva Devitira tonti koqeva vaurara tiro, Soromonuva nai qora Devitira vatuka varo uvara Hiraamuva iriro, vaiinti vokuka nititomanta vika Soromonura quahama amitareka ˻Ieruharemini˼ vura.
 Vika oruntovaro Soromonuva Hiraamuraini uva varakero mintima tiro:
 Are irianarave. Ti qova Devitiva avuhainaa vaiintivano vaiharo viva kaiqe te Nora Kotira naavu kaqa amitaariraro vira autuvano noraiqama vuarire tumantavata, navutaaka qaiqaa qaiqaa ani vira hampata raqi vaura kaara viva kia naavu kaqa amitorave. Viva tiharo, Kairaro Noravano Kotiva navutaaka naatara timitairaqe vira naantiara te vira naavu kaqa amitaare, turave.
@@ -9851,6 +9899,7 @@ King Joaasiravata, vaiinti nahentivata, vika Nora Kotira vaiinti nahenti variate
 Mintumanta ekaa vaiinti nahenti mini ruvaaqumavuka una variqa Baalira naavu vaunaini orunte vi naavura ravantiaqa aqukora. Baalira ofaa taintanavu ravantiaqa aquke, una variqa maraqura/varaha vi haikara vi haikaravata rakavu raakavumake, Baalira kaiqa vara amite vau vaiintira Mataanira ofaa tainta tataaqa vira aru kora. Vika mintuvaro Jehoiadaava iqoka vaiinti vokuka Nora Kotira Naavuqaa maimaraara raqikiate tiro, vika kaama tora.
 Ho Jehoiadaava iqoka vaiintiqaa raqikukavata, avuhainaa vaiintiqaa raqikukavata, avuhainaara naavuqaa raqikukavata, ntita varero vika hampata Nora Kotira Naavuqihairo avuhainaara vita varero nai avuhainaara naavuqi vuru kora. Vika vira vite vumanta vaiinti nahenti vira avataqi vuvaro Joaasiva Maimaraara Qentive tu qentiraqaa oriqetero viva oru avuhainaaka taintaqaa oquviro vaura.
 Avuhainaara naavu vaunaini Ataliaara arukorara ti, ekaa vaiinti nahenti ˻Iutaini vauka˼ quahe vaumanta Ieruharemiqi vaukavata koqemake qaqi manamana vaura.
+
 Jehuva 7 ihiara Isareriqaa raqiki vau entara, Joaasiva Iutaa avuhainaa vaiintiqama viro 40 ihiara Ieruharemiqi vaiharo ˻Iutaaqaa˼ raqiki vaura. Vira nova Sibiaava Beseba vatukaihainaava vaura.
 Kotira kaiqa vara amite vauva Jehoiadaava uva maara vira tiva ami vauvaro Joaasiva Nora Kotira avuqaa koqe okara auti vaura.
 Mintiharovata, viva kiama vo aiqina vo aiqinaqaa ofaa tainta ravantiaqa komanta vaiinti nahenti qaqiqai mini mini vaiha ofaa iha quarake, koqe unta iaina haikara iha quare vaura.
@@ -12299,6 +12348,23 @@ Jehoiakiniva koqema kero variarire tiro, Babironi avuhainaava tumanta ekaa Jehoi
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Maa uvava vaireva, Hakariaara maaqu Nehemiava varo kaiqara uvama vairo. Nehemiava mintima tiro: King Atasekesisiva 20 ihiara raqiki vau entara Kisilevi toraqaa te nora vatuka Susaaqi variavaunara.
 Te Nehemiaka vi entaraqaa Susaaqi vauraro ti qatavakaa vo Hanaaniva vaiinti vonavu hampata Iutaa vataihairo anura. Vika anumanta te vika ireha tiha, Tinavu navunaaka haaru rumpa vare Babironini viri kokaqihai vaiinti nahenti vonavu Babironi ke, anirante qaiqaa nái maaqaini vuaka, vika hoe variavo? Ieruharemivata vo? Vi vatukava hoe vaivo? ti.
 Minti turamanta vika ti tiva timi tiha, Oho, tinavu navunaa vaiinti nahenti anirante Ieruharemini vuaka, vika kia koqemake variavaro nora maaravano vikaqaa vaimanta variavo. Vo vatanaaka Ieruharemi tataaqa variaka, vika tinavu navunaakara vehi vatanaakave ti variarave. Ieruharemi vaantaavura haaru ravantiaqa kova qaqi mintiro vaimanta kia vira qaiqaa maa entara autuke vaaviarama kaavo. Vaantaavura qentinavu haaru iha tatoqa kora, vinavuravata kiama qaiqaa autu kaavo, ti.
@@ -12385,6 +12451,12 @@ Te tavauramanta vaiinti nahenti airi avu aato iri vaumanta te himpi, nora vaiint
 Ho tinavu navutaaka iruvaro vika tinavu arireka evaara tivato uvava qovarama vuvaro Kotiva vi aarara kuvaikomanta vika qaqirake vaumanta, tenavu ekaa anirante qaiqaa vaantaavura autuqi vi vaunara.
 Ho vi entaraqaahai navutaa vika naatu tenavu maantimake kaiqa vare vaunara: Tinavuqihai vokuka kaiqa vare vaumanta vokuka qaqi vaiha aini sioti nonkuteha huruve vevave, vaantaarave, kainkeve, vi haikara vi haikara tote, nái kenaukaqaa maimaraara raqikiha vaura. Minti vaumanta Iutaa vika qiata vaiintinavu ani vika tauvaqaini vaiha vika kahaqama nimite vaura. Vaiinti vokuka vaantaavura vira auti vai haikara aqu vare vauka, vika hini kauquqohai vi haikara aqu vareha, hini kauquqohai auvihehavaa totaqi vi vaura.
 <range>
+
+
+
+
+
+
 Ho vo entanavu aitaromanta Iutaa vaiinti nahenti vonavu nai kena Iutaa vaiinti nahenti hampata nuntu nauntu ti vaura.
 Vika hinikuka tiha, Tinavu vainti airitahaa variavaro tinavu karavano kiama airi vaivo. Tinavu kara kia vairera, tenavu qutuma virarave, ti.
 Vinavuka minti tumanta vokuka tiha, Tenavu tentanavu navunaakaqihai monu vahuqa vare, kara koqaa unarave. Tenavu vi monura kia ho vika nái nimiarera, vika tinavu naahove vatave naavuve varevarave, ti.
@@ -12495,6 +12567,7 @@ Vika ohi 736 vauvaro kameri 435 vauvaro vika donki 6,720 vauvaro vika mulivata 2
 Kotira Naavu qaiqaa kaqerara iriha airi vaiinti nahenti maantimake monuve, vo haika vo haikave, ruvaaquma kora: Kamaanira vaiinti avuhainaava: kori ori vira maaravano 8 kilo kori oriqohai aututo tanura 50navu Kotira kaiqa vara amite vau vaiintika utavaaqa 530navu. Vo anku vo anku vika nora vaiintinavu: kori ori vira maaravano 168 kilo silvaa ori vira maaravano 1,250 kilo. Qaqi vaiinti nahenti: kori ori vira maaravano 168 kilo silvaa ori vira maaravano 140 kilo Kotira kaiqa vara amite vau vaiintika utavaaqa 67navu. Mintimake Kotira Naavuara iriha vi haikara vi haikara ruvaaqumake vatora.
 <range>
 <range>
+
 Ho ekaa Isareri nai vatuka nai vatukaini ani vauvaro 7 tora anintomanta 1 entaqaa ekaa vaiinti nahenti Ieruharemini oru Namari-Qenti tataaqa nora vatuka vaunaini ruvaaqumavi vaura. Vika mini vaiha Kotira kaiqa vara amite vau vaiintira vo Esraarara tiha, Kotiva Mosira tiva amu uvara are vi vukura varera vi uvara kaara ntuva timitaane, tura.
 Vika minti tuvaro Kotira kaiqa vara amito vaiintiva Esraava Kotiva uva tivatova viraqi vau vukura varakero vaiinti nahentivata, vika vaintivara uva ho irukavata, vaunaini vura.
 Viva Namari-Qenti tataaqa nora vatuka vaunaini vaiharo, vaaka toqaqi hoqaramatero vi vuk uraqihairo kaara ntuvaqiro vuvaro kuarivano qiataqaa uruntora. Esraava Kotiva Mosiraqaa tivato uvara kaara ntuvaqiro vi vaumanta vaiinti nahentivata, vika vaintivara uva ho irukavata, ekaa vika nái aato Esraara amiha vi uvara iri vaura.
@@ -12550,6 +12623,7 @@ Tinavu kaivaqaukavarave, tinavu avuhainaa vaiintinavuve, tinavu nora vaiintinavu
 Haaru are tinavu Isareri avuhainaa vaiinti, vika koqema nimitaaramanta vika ai vaiinti nahentiqaa raqiki variavara are nena vaiinti nahenti koqe vata nimiaramanta vika vi vatara nahainaini variqi vuarave. Vika mini vaihavata, vika ai qoririmake kia ai kaiqa vara amitaraiti, vika kia qora okara qaqira kaarave.
 Are tinavu kaivaqaukavara koqe kara utuke qantuke naate tira, maa vatara vika nimianarave. Ho tavaane. Vate tenavu vi vataraqaa vaiha vo vatanaaka paanaa kaiqaqai vara nimite vaunarave.
 Tenavu ai uva raqake qora kaiqa varaunara kaara are vo vatanaaka qaqi kaaramanta vika avuhainaa vaiintinavu tinavuqaa raqiki vaiha, tinavu vataqaa vai karara vare variarave. Vika tinavuqaa raqikiha tinavu sipisipive, purumakauve, vo quara vo quaraqaave, raqikiha vika nái antuqaqaa varaataa imanta vare variarave. Oho, tenavu anomake qoraiqamavi nora maaraqi vauro, tura.
+
 Minti tivake maa vaiintinavuka nái nutu vi uvaraqaa qara ntuvatora: Hakariaara maaqu Kamaanira avuhainaa vaiinti Nehemiava. Kotira kaiqa vara amite vau vaiintinavuka: Sedekaiava.
 Seraiaava, Asariaava, Jeremaiaava,
 Pasuriva, Amariaava, Malakiaava,
@@ -12871,6 +12945,14 @@ Estaava Purimi okarara iriva kempukaiqama vuarire tiro, vi uvara vukuqi qara ntu
 King Sekesisiva vo provinsi vo provinsiqaa raqikiharoma vikara takisi vo aquate tumanta niaraini nora namari auvahini vaukavata, nora vata avutaini vaukavata, takisi vira aqukora.
 Avuhainaa vaiintivano nora kaiqa, vo kaiqa vo kaiqa varo uvaravata, viva Motekaira noraiqamako uvaravata, ekaa vi uvara kamaanira vuku voqi qara ntuvake vatora. Pesiave Midiave vika avuhainaa vaiintinavu kaiqa varo vukuraqi ekaa vi uvara qara ntuvake vatora.
 King Sekesisiva avuni vauvaro Motekaiva Iutaa vaiintivano vira naantiara nora vaiintivano vaura. Motekaiva nai kenauka Iutaa vatanaakara noraiqaakero iriharo, vika kahaqiari koqemake variate tiro, kaiqa vara nimite vaura. Minturara ti, vira kenauka Iutaa vatanaaka Motekairara koqe vaiintive tivakeha nora autu vira amura.
+
+
+
+
+
+
+
+
 
 
 
@@ -17722,6 +17804,8 @@ Vi nahentiva koqe okara auti vairave, koqe kaiqa vare vairave, ne virara iriha v
 
 
 
+
+
 Emosira maaqu Aisaiaava qaqi vaiharo taira voqaara tavo uvava maa vukuraqi vairo. ˻Noravano Kotiva nai uva okara Iutaa vaiinti nahentivata, Ieruharemi vaiinti nahentivata, tiva nimireva, tairakaa mintima keharo Aisaiaara tiva ami vaura.˼ Avuhainaa vaiintinavu Usiavave, Jotamuvave, Ahaasivave, Hesekiaavave, vinavuka Iutaaqaa raqiki vau entara Kotiva Aisaiaara tairakaa uva tiva ami vaura.
 Noravano Kotiva mintima tiro: Naaruvavauvo, are aato vateharama ti uva iriane. Vatavauvo, arevata iriane. Te raqikuna vaintika, vika vate noruqamavi, kia ti uva iriraiti, nái antuqaqaa ni variavo.
 Purumakau vika nái qora viraaqamake tave variamanta, donkivata nái qova kara nimi vai tanura kankomake tavaarave. Vika minti variamantavata, ti vaiinti nahenti Isareri vika kia ti kankomake iri tavaraiti, kia ti viraaqaamake tavaavo, tiro. Noravano Kotiva minti tura.
@@ -17850,6 +17934,7 @@ Noravano minti tivakero viva tiriara tiharo, Are vaiinti nahenti avu aato hampiq
 Ho viva minti tumanta te vira ireha tiha, Noravauvo, te vi kaiqara varaqi vi vuru, tairentae taiqa kararave? turaro viva ti tiva timiro tiharo, Are ti uva vika tiva nimiqira viraro ekaa vika vatuka vo vatuka vo vatukavano qoraiqama viraro, vika naaho maatavata qoraiqama viraro, vika naavu vo naavu vo naavu kakupuqama viramanta kia vaiintivanovata viraqi vaivarave. Vi haikava vi haikava qovaraiqina entarama ai kaiqavano taiqaanarove.
 Te Noravano Kotika ekaa vi vaiinti nahentika nái vatukaqihai nititama kaari vika nái vatuka ke niarainima vivarave. Vika vimanta kiama vaiinti nahenti naka voqavanovata vi vataraqaa vaivarave.
 Vaiinti nahenti taaraiqa qaqi vaivera, te naantiara vikavata taiqa karerave. Ho te mintiarirarovata, katari tuqaqihairo aimakau qaiqaa arakero qampiqaintemake, naantiara ti vaiinti nahenti vika qaiqaa qovaramavi airiqamavi vaivarave, tiro. Noravano Kotiva Aisaiaarara minti tura.
+
 
 
 
@@ -19013,6 +19098,7 @@ Vate auqu vai haikava qampiqe vairaqaa naantiara toqukeravano koqema kero qampiq
 
 
 
+
 Maa vukuraqi Kotiva uva qoqaiqama kero Ieremaiaara tiva amu uvara, vo uva vo uva qara ntuvatova vairo. Ieremaiaava Hilkiara maaquvano vauvaro Hilkiava Benaminira vata Anatoti vatukaini Kotira kaiqa vara amite vaukaqihairo vovano vaura.
 Hoqarero Emonira maaqu King Josaiava 13 ihinavuara Iutaaqaa raqiki vau entara Noravano Kotiva nai uva qoqaiqama kero Ieremaiaara tiva amura.
 Vira naantiara Josaiara maaqu King Jehoiakimiva raqiki vau entara Noravano qaiqaa voki uvaravata Ieremaiaara tiva amiqiro vuvaro Josaiara maaqu vo, King Sedekaiava 11 ihiara raqiki vau entava anintomanta, vi ihira 5 toraqaa navutaaka ani Ieruharemiqi vau vaiinti nahentika naatarake rumpa vare, vo vataini vuru komanta mini vaura.
@@ -19268,6 +19354,7 @@ Vairi raha vona vona vaintema kerove, uiti naahoqi teqake rumpake vataava vona v
 Noravano Kotiva tiharo, Hauri koqe avu aato vataava nai mahuta tiharo, Te koqe avu aato vataukave tiantorave. Hauri kempuka vaiintivano nai mahuta tiharo, Te kempuka vaiintima vauro tiantorave. Hauri airi monu vataava nai mahuta tiharo, Te airi monu vatauka vauro tiantorave.
 Vovano maa okarara avateharo nai mahuta tiarirava homa varianaro: Viva kankoma kero ti Nora Kotika iri tavero, ti vevaaraini variariravave. Viva kankoma kero irimanta te vaiinti nahenti koqema nimite vaunarave, te vika aaqurihama nimite vaunarave, te tenta avuqavu okara avataqi viha, vaiinti nahenti avuqavuqama nimite vauraukama vauro. Vovano ti aanantero mintiaqiro virera, te vi vaiintirara quaheha vairarave, tiro.
 Noravano Kotiva tiharo, Vo enta anintairaqe te vi entaraqaa vo vatanaa vo vatanaaka qorainti nái vaata toqakekave, kia vaata toqakekave, ntaihama karerave. Ekaa vika vika te tivatauna uvara kia iri variarave.
+
 Ne Isareri vaiinti nahentio, aato ti timiqe te Noravano Kotiva tivatai uvara ni tiva nimiare.
 Viva tiharo, Hauri vo vatanaa vo vatanaaka qora okara avataqi vi variara nevata avataqi vivorave. Vika naaruvaini aahuva haika qovaraiqira taveha, voqamake qeteha variarave. Hauri nevata vi haikara taveha qetevorave.
 Vika una variqa avate varia okarava kia vika kahaqiraitiro, qumina okaraqai vairave. Vika nantaqihai katari teqake vare aniavaro vovano siseri varakero viraqohairo katari viraqaa una variqa viri vaata nkauru kero autukero vatairave.
@@ -21804,6 +21891,11 @@ Jehoiakiniva koqema kero variarire tiro, Babironi avuhainaava tumanta ekaa Jehoi
 
 
 
+
+
+
+
+
 King Jehoiakimuva Iutaini vaukaqaa taaramo ihiara raqikiqiro vuvaro, viraqaahairo King Nebukanesaava Babironi vatukaqaa raqiki vauva nai iqoka vaiinti hampata Iutaa vatanaaka ntaihareva anintora. Vika Ieruharemi vatuka ututumate ekaa vatuka viraqi vu aararavata kuvaite vaura.
 Nebukanesaava vika ntaihareva anuvaro Noravano Kotiva vira qaqi kovaro viva iqoka raquqiro viharo Iutaaqaa raqiki vaura King Jehoiakimura aatara kero, oru Kotira Naavuqi vato haikara, hini ku haikara varero vuru nai maaqaini nai una variqanavu naavuqi vatora.
 Mintimakero viva nai avuhainaara naavuqi kaiqa vaiintiqaa raqiki vaura Asapenaasirara tiharo, Iutaa vaiinti autu vataukave, avuhainaa vaiinti vira ankuqiraukave, are vikaqihaira qaraaka vaiinti vonavu ntita varera aniane.
@@ -21941,6 +22033,9 @@ Viva vi uvara kia taiqa karaitiro, qaqi ti vauvaro naaruvaihairo uva vovano mint
 Vaiinti nahenti vikaqihai ai qaqini ruhaaqi kaivara are qaakau aantauvahi hampata vaihara purumakauvano ukau naintema kera arevata ukau namaqira viraro 7 ihinavu aitaraarire. Mintiraro ai avu aatovano kenko tirara are mintima tinarave: Quqaama nai virini kantaaqaini vai Variqava, vivama ekaa vaiintivano raqiki variaraqaa raqiki vaivama vaivo. Viva nai nimiataa i vaiintika vi kaiqara nimi vairave, tiro.
 Uvavano naaruvaihairo minti tuntemakero, vaaka mintura. Vi entaraqaa Nebukanesaava ˻vueraiqaa vumanta˼ vika vaiinti nahentiqihai vira ruhaaqi qaqini kovaro viva purumakauvano ukau naintema kero, ukau namaqiro vi vaura. Viva ukauqi vauvaro toqa varavuvano vira vaata putaiqama ke vauvaro vira kauhivano memora kauhi voqaara qampiqovaro vira kakahivano uviri kakahi voqaara vukai vaura.
 ˻Nebukanesaava nai uva tivaqiro viharo tiharo˼, Te vueraiqamavi variqi vuraro 7 ihinavu aitaraimanta viraqaahai te naaruva virini tave vauraro ti avu aatovano qaiqaa koqema vimanta vaunarave. Te nai virini kantaaqaini vai Variqara autuqai tuahera keha tiha, Vivaqaima ekaa enta qaqi variqiro vi vaivave. Vivaqaima ekaa enta raqikiqiro vuanarove. Vaiinti nahenti qovaramavi variqi vi vuru taiqa vivaro viva raqikiarira okarava kia taiqa viraitiro, qaqi variqiro vuanarove.
+
+
+
 ˻Nebukanesaava qutu vuvaro vira maaqu Belisasaava vira vatuka varora.˼ Vo enta entaqi King Belisasaava nai nora vaiinti 1,000navu naarama kero vika hampata nora kara namakero uainivata ne vaura.
 Vika uaini ne vauvaro Belisasaava nai kaiqa vaiinti vonavu nititero tiharo, Haaru ti qova, Nebukanesaava, Ieruharemini Kotira Naavuqihairo vare anu kaapura, silvaaqohai aututaarave, koriqohai aututaarave, ekaa vi kaapura oru vara viri timiqe tevata tenta nora vaiintinavuvata tenta naatanavu vatamake viraqi uaini qihiakeha naare, tiro.
 Belisasaava minti tumanta vika oru vi kaa p ura koriqohaive, silvaaqohaive, aututo kaa p ura vare viri nimumanta avuhainaava vivavata, ekaa vo kukavata vi kaapura varake viraqi uaini qihiakeha ne vaura.
@@ -21971,6 +22066,7 @@ Hirike: Kotiva sikeriqaa ai hirikero tavaivaro ai maaravano kia ho vairave.
 Rairake: Kotiva are raqiki variana vatara hini rairakero Midia vatanaaka nimiro, hini Pesia vatanaaka nimirave, tiro.
 Qara ntuvato uvara vira okara Danieriva vutukero King Belisasaara tiva amuvaro viva vaaka nai kaiqa vaiinti tumanta vika naare tavuna vo varake Danierira nonku amite, vira auntaqi kori senivata ruvu amitovaro Belisasaava vira noraiqama kovaro viva nampa 3 avuhainaa vaiintivano vaura.
 Vi entara entaqi vokuka King Belisasaara arukovaro
+
 Dariusiva tiharo, Kaiqe te 120 vaiinti vonavu noraiqama kaari vika ti kahaqiha te raqikiaina vatara, vo vata vo vataqaa raqikiate, tiro.
 Minti tivakero viraqaahairo viva qaiqaa tiharo, Kaiqe te vaiinti taaramonavu kaama taari vinavuka 120 vikaqaa raqiki vaimanta vika kia muara vararaiti, avuqavuqama keha ti kaiqa vara timitaate, tivakero viva Danieriravata vaiinti votantavata kaama tora.
 Ho Dariusiva tavovaro taaramo vinavukaqihairo Danierira kaiqavano uri aatarakero vauvaro, 120 vika kaiqavata uri aatarakero vaura. Minti varora tiro, avuhainaa vaiinti viva tiharo, Kaiqe Danierira qaiqaavata noraiqama kaariraro viva nora vaiinti vikaqaata raqikiarire, tiro.
@@ -22598,6 +22694,31 @@ Ho vi entaraqaahairo Danieriva Dariusiva raqiki vau entaravata, Pesia vatanaa va
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Amitaira maaqu Ionaava vauvaro vo enta Noravano Kotiva vira tiva amiro
 tiharo, Are himpira nora vatuka Niniveni oruntera vi vatanaaka qora kaiqa vare varia uvara vika qoqaa tiva nimiane. Te tavauraro vika qora kaiqa vare varia okarava uritarakero vaivo, tiro.
 Noravano Kotiva minti tuvaro Ionaava, Te kia mini virerave. Te qaqirake vonaini virerave tivakero, vo vatuka Tasisini vireva auti vaura. Viva Jopaini otuntero Tasisini vuaina sipira rantakero, sipi vira koqaa aqukero viraqi vaarintero tiharo, Te Nora Kotira qaqirake Tasisini oru vairerave, tura.
@@ -22614,6 +22735,7 @@ Ionaava minti tumanta vika kia vira namariqi aqu kaataa umanta vika tiha, Kaiqe 
 viraqaahai vika Nora Kotira aareha tiha, Oho, Noravauvo, tenavu aima aare vauro. Tenavu maa vaiintira nora namariqi aqu kaarirara are kiama tinavuqaa uva vatehara tinavu haru kaane. Are tianantema keroma, aaronaa maava qovaraiqivo, ti.
 Vika minti tivake Ionaara utu vare vara vaavi nora namariqi kovaro vaakama nora namarivano qaki qaki i vauva taiqa viro tirema kero vaura.
 Mintumanta sipiqi kaiqa varoka voqamake qete vaiha vika vo ofaa Nora Kotira amiteha, nái kauqu aiqiqaa aqukeha tiha, Mpo, tenavu ai kaiqaqai varaqi virerave, tura.
+
 Ionaava havuka auhaqi vaiharo nai Variqa Nora Kotira aarero
 tiharo, Noravauvo, te anomake qoraiqamavi vaurauka ai aaraurara are ti uva irira iaro. Qutu vuaka varianaini te vaiha ai aareha ariara mpo ti kahaqiane turara are ti uva irira ti kahaqira iaro.
 Are nora namariqi ti aqu kaaramanta te varuvaqi kupeqavi vauraro nora namarivano ti naavuma kero tiqaa kumpetaqi uriro takui vaiharo vi ani vairave.
@@ -22646,6 +22768,18 @@ Vaahivano tamunta vuvaro kuarivano uruvaro Kotiva kuahaara varakovaro uti vauvar
 Minti tuvaro Kotiva tiharo, Vaahivano tamuntavira kaarae ai arara itaivo? Ai arara itaarira haikava kiama vaivo, tiro. Tuvaro Ionaava tiharo, Ti tirara itaarira haikava vairove. Ti tirara itairara tira, are ti qaqi kairaqe te qutu vuare, tiro.
 Ionaava minti tuvaro Noravano Kotiva aqao tiro, Are kia vaahi vira ututera viraqaata raqikiraitira, are qaqi variararo vaahi viva naivano entaqi qampiqeharo noruqama viro vira qararaa entaqi tamunta vira, vira kaara are mpo ike ti variaro.
 Are vi haikara, qaqi qumina haikara mpo ike ti variaramantavata, te Ninivera mpo ike ti vauro. Ninive nora vatukavano vaimanta viraqi 120,000 vaiinti nahenti kia koqe okarave qora okarave ho rairake tavaaka variamanta sipisipivata purumakauvata airitahaa variamantara ti, te homa vikara ike mpo tiva nimitararave, tiro. Noravano Kotiva minti turama.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Vi vaiintitanta kiama tinavu variqa naavuqihai vo haika muara varakaavo. Vitanta
 Demitariusivavata, vira kaiqa vaiintinavuvata, vo vaiintiqaa uva vatareka auti vaivera, ko ti vai entaraqaa homa vika vi vaiintiraqaa uva vatevarave. Ko ti varia kaiqaraqaa raqiki variaka variavo.
 Niqi vo uvavano vairera, homa ne ekaa nora vaiinti ruvaaqumavi vairaqaa vi uvara avuqavuqamake tiate.
 Ne qumina uva kaara raqireka auti variavo. Naantiara vi uvara okarara kamaaniva tinavu irairaqe tenavu kia ho vo uva tirarave. Hauri naantiara kamaaniva tinavuara tiharo, Ne qumina vi entara raquarave, tivakero tinavuqaa uva vataantorave, tiro.
+
 Ho nora antua uva tuva taiqa vuvaro Poruva Ihura vaintinavu naaromanta viva unaini anuvaro viva uva tiva nimiharo vika muntuka paruma nimitero, ho kauqu nimiro vika mini kero Masedonia vataini vura.
 Viva Masedoniaini vatuka vatuka niharo Ihura vaintinavu mini vauka vo uva vo uva tiva nimiro vika muntuka kempukaiqama nimitero viraqaahairo viva vevara Kariki vataini otu viro.
 Viva taaramo torara Karikini varikero, viraqaahairo viva Siriaini sipiqi virare tiro irumanta Iutaa vaintinavu vira arireka auti vauvarora tiro, Poruva qaqira mini kero qaiqaa tuvurantero verara Masedoniaini vura.
@@ -29122,6 +29257,7 @@ Te oru ni hampata vaiha ni noraiqaake nitiarorave tivake, te niaraiqamake vaiham
 Ti qata vakaao, ti uva ho taiqero. Ne naantiara anomake koqe vaiinti nahentiqama virara irihama vate maa entaraqaahai koqe kaiqaqai varaqi vuate. Te tuna uvara iriqi vuata. Vohaa uvaqai avataqi vuata. Ni araraqihairo paru i vaira variqi vuata. Ne mintiaqi vivaro niara muntuka vate vai Variqava, ni araraqi paruma nimite vai Variqava, vivama ni hampata variqiro vuanaro.
 Ne Kotira vaiinti nahenti vaihara ti, ne koqemake nai uva mante nai uva mante iha variata.
 Kotira vaiinti nahenti maini variaka ni uva mantama nimite vai.
+Ho Noravano Ihu Karaitiva ni koqema nimitaqi viraro Kotiva niara muntuka vateharo variqiro viraro vira Maraquravano ni hampata vohaa variqiro vuarira.   
 Te Poruka maa qarara nini vara kauro. Kia qaqi qumina vaiintivano ti noraiqama kero ti tititaimanta te vaiha Karaitira uva ni tiva nimiqi vi vauraukavauve. Aqao, Ihu Karaitivavata, tinavu Qova Kotiva Karaitiva qutu vuraqihairo qaiqaa qaqi vara himpima kaivavata, vitanta ti noraiqamake tititaamanta te Karaitira uva vaiinti nahenti tiva nimiqi vi vauraukama vai.
 Tevata, Kotira vainti vonavu ti vataake maini variakavata, tenavu niara Kotira vaiinti nahenti Karesiaini variaka ni uva manteha mintima ti:
 Kotiva tinavu Qovavata, Noravano Ihu Karaitivavata, ni koqema nimiteha aaqurihama nimitaivaro ni muntukaqihairo paru i vaira variata.

@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.
 Abraham was the father of Isaac, Isaac was the father of Jacob, Jacob was the father of Judah and his brothers,
 Judah was the father of Perez and Zerah by Tamar, Perez was the father of Hezron, Hezron was the father of Ram,
@@ -27692,6 +27826,7 @@ For you have brought these men here who are neither temple robbers nor blaspheme
 So if Demetrius and his fellow craftsmen have a complaint against anyone, the courts are open, and there are proconsuls; let them bring charges against one another.
 But if you seek anything concerning other matters, it must be settled in the lawful assembly.
 For we are in danger of being charged with rioting in connection with today's events, since there is no reason we can give to account for this disorderly gathering.”
+
 After the uproar ceased, Paul summoned the disciples, said goodbye, and departed to go to Macedonia.
 After going through those regions and encouraging the believers with many words, he came to Greece,
 where he stayed for three months. As he was about to set sail for Syria, a plot was made against him by the Jews, so the decision was made to return by way of Macedonia.
@@ -29122,6 +29257,7 @@ The reason I am writing these things to you while I am absent is so that, when I
 Finally, brothers, rejoice. Be restored, be comforted, be of the same mind, and live in peace, and the God of love and peace will be with you.
 Greet one another with a holy kiss.
 All the saints greet you.
+The grace of <a href="#FN5" class="notemark">*<span class="popup">the ¦ our PCK</span></a>the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit be with you all.  
 Paul, an apostle—appointed not by men nor through man, but by Jesus Christ and God the Father, who raised him from the dead—
 and all the brothers with me, to the churches of Galatia:
 Grace to you and peace from God the Father and our Lord Jesus Christ,

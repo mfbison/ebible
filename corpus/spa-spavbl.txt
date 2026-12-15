@@ -926,6 +926,7 @@ Entonces Labán le dijo a Jacob: “Mira este altar de piedras que he construido
 También son testimonio de nuestras solemnes promesas mutuas: No las pasaré por alto para atacarte, nitú las pasarás por alto para atacarme.
 Que el Dios de Abraham y el Dios de Nacor, el Dios de nuestros antepasados, sea el que juzgue entre nosotros cualquier disputa”. Jacob, a su vez, hizo la solemne promesa en nombre de maravilloso Dios de su padre Isaac.
 Luego ofreció un sacrificio en la montaña e invitó a todos sus parientes a comer allí. Pasaron la noche en la montaña.
+
 Jacob siguió su camino y unos ángeles de Dios vinieron a su encuentro.
 Cuando los vio dijo: “¡Este debe ser el campamento de Dios!” Y llamó al lugar “Dos campamentos”.
 Entonces envió mensajeros a su hermano Esaú, que vivía en la región de Seír, en el país de Edom.
@@ -1741,6 +1742,10 @@ El Faraón llamó a Moisés y a Aarón y les dijo: “Vayan y ofrezcan sacrifici
 “No, eso no sería lo correcto”, respondió Moisés. “Los sacrificios que ofrecemos al Señor nuestro Dios serían ofensivos para los egipcios. ¡Si nos adelantáramos y ofreciéramos sacrificios ofensivos a los egipcios, nos apedrearían!
 Debemos hacer un viaje de tres días al desierto y ofrecer allí los sacrificios al Señor nuestro Dios como nos ha dicho”.
 “Los dejaré ir para que ofrezcan sacrificios al Señor su Dios en el desierto, pero no vayan muy lejos”, respondió el Faraón. “Ahora ora por mí para que esta plaga termine”.
+
+
+
+
 El Señor le dijo a Moisés: “Ve y habla con el Faraón. Dile: ‘Esto es lo que dice el Señor: Deja ir a mi pueblo, para que me adoren.
 Si te niegas a dejarlos ir y sigues deteniéndolos,
 te castigaré trayendo una plaga muy severa sobre tu ganado: en tus caballos, tus asnos, tus camellos, así como tus rebaños y manadas.
@@ -2143,6 +2148,7 @@ porque es la única ropa que tiene para su cuerpo. ¿De otro modo, con qué dorm
 “No desprecies a Dios ni maldigas al líder de tu pueblo.
 “No retengas las ofrendas requeridas de tus productos, aceite de oliva y vino. Debes darme el primogénito de tus hijos.
 También debes darme el primogénito de tus vacas, ovejas y cabras. Podrás dejarlos con sus madres durante los primeros siete días, pero debes darmelos al octavo día.
+
 “No ayudes a difundir historias que son mentiras. No ayudes a la gente mala dando mal testimonio.
 “No sigas a la multitud haciendo el mal. Cuando testifiques en un juicio, no corrompas la justicia poniéndote del lado de la mayoría.
 Tampoco muestres favoritismo hacia los pobres en sus casos legales.
@@ -2878,6 +2884,13 @@ El Señor le dijo a Moisés:
 Cocínalo con aceite de oliva en una plancha. Llevarlo bien amasado y presentarlo como una ofrenda de grano partido en pedazos, para ser aceptado por el Señor.
 Debe ser cocinado por el sacerdote que es uno de los descendientes de Aarón y que debe ser ungido para tomar su lugar. En este caso, como está asignado permanentemente al Señor, debe ser quemado completamente.
 Cada ofrenda de grano para un sacerdote debe ser quemada completamente. No debe ser comida”.
+
+
+
+
+
+
+
 “Estas son las regulaciones para la ofrenda de la culpa, es muy sagrada.
 La ofrenda de culpa debe ser matada donde se mata el holocausto, y el sacerdote rociará su sangre a todos los lados del altar.
 Toda la grasa de ella será ofrecida: la cola gorda, la grasa que cubre las entrañas,
@@ -4228,6 +4241,21 @@ y la tierra se los tragó así como a sus hogares, y a todos los que estaban all
 Bajaron vivos al Seol con todo lo que tenían. La tierra se cerró sobre ellos, y ya no estaban.
 Cuando oyeron sus gritos, todos los israelitas cercanos salieron corriendo, gritando: “¡Cuidado! La tierra podría tragarnos a nosotros también”.
 Entonces fuego salió del Señor y quemó a los 250 hombres que ofrecían incienso.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 El Señor le dijo a Moisés:
 “Diles a los israelitas que traigan doce bastones, uno del líder de cada tribu. Escriban el nombre de cada hombre en el bastón,
 y escriban el nombre de Aarón en el bastón de la tribu de Leví, porque tiene que haber un bastón para el jefe de cada tribu.
@@ -4647,6 +4675,7 @@ Presenta como holocausto aceptable al Señor: un toro, dos carneros y siete cord
 Deben ir acompañados de sus ofrendas de grano y de las libaciones para los toros, carneros y corderos, todo según el número requerido.
 También se presentará un macho cabrío como ofrenda por el pecado, además del continuo holocausto con su ofrenda de grano y su libación.
 “Presenta estas ofrendas al Señor en los momentos en que se te requiera, además de tus ofrendas para cumplir una promesa y las ofrendas de libre albedrío, ya sean holocaustos, ofrendas de grano, libaciones o sacrificios de paz”.
+
 Moisés dijo a los jefes de las tribus de Israel: “Esto es lo que nos ordena el Señor:
 Si un hombre hace una promesa solemne al Señor, o promete hacer algo jurando, no debe romper su promesa. Debe hacer todo lo que dijo que haría.
 “Si una mujer joven que aún vive en la casa de su padre hace una promesa solemne al Señor o se compromete a hacer algo mediante un juramento
@@ -5271,6 +5300,7 @@ Cumplan todo lo que yo les mando, para que les vaya bien a ustedes y a sus hijos
 Cuando el Señor tu Dios destruya las naciones que están delante de ti cuando entres en el país para poseerlas, y las expulses y te establezcas en su tierra,
 asegúrate de no caer en la trampa de seguir sus caminos después de haber sido destruidos delante de ti. No intentes averiguar sobre sus dioses, preguntando, “¿Cómo adora este pueblo a sus dioses? Haré lo mismo que ellos”.
 No debes adorar al Señor tu Dios así, porque cuando adoran a sus dioses hacen todo tipo de cosas abominables que el Señor odia. ¡Incluso queman a sus hijos e hijas como sacrificios a sus dioses!
+
 Tal vez un profeta o alguien que tiene sueños sobre el futuro llega y te da una predicción sobre alguna señal o milagro,
 y la señal o el milagro ocurre. Si después de eso te dicen: “Sigamos a otros dioses que no conoces, y adorémoslos”,
 entonces no debes escuchar lo que ese profeta o soñador dice porque el Señor tu Dios está tratando de probar si realmente lo amas con toda tu mente y con todo tu ser.
@@ -5499,6 +5529,7 @@ No le haga nada a la mujer, porque no ha cometido un pecado que se pueda castiga
 Cuando el hombre violó a la mujer que estaba comprometida en el campo, ella gritó, pero no había nadie para rescatarla.
 Si un hombre encuentra por casualidad a una virgen no comprometida, y la agarra y la viola, y alguien los ve,
 el hombre debe pagar al padre de la mujer cincuenta siclos de plata, y debe casarse con ella porque la ha avergonzado. No se le permite divorciarse de ella mientras viva.
+
 Ningún hombre cuyos genitales hayan sido dañados o cortados puede entrar en el santuario del Señor.
 A nadie de raza mixta se le permite entrar en el santuario del Señor, y ninguno de sus descendientes puede hacerlo tampoco, hasta la décima generación.
 Ningún amonita o moabita o cualquiera de sus descendientes puede entrar en el santuario del Señor, hasta la décima generación.
@@ -5708,6 +5739,7 @@ El pueblo responderá: “Es porque abandonaron el pacto del Señor, el Dios de 
 Se fueron y adoraron a otros dioses, inclinándose ante dioses que nunca habían escuchado, dioses que el Señor no les había dado.
 Por eso el Señor estaba tan enojado con esta tierra, y llovió sobre ella cada maldición escrita en este libro.
 El Señor los arrancó de su país con su ira, su furia y su enojo, y los echó, dejándolos en otra tierra, donde están hasta hoy”.
+
 Un día después de que experimenten todo esto, las bendiciones y maldiciones de las que te he hablado, pensarás en ellas, viviendo en todas las diferentes naciones donde el Señor tu Dios te ha exiliado.
 Cuando eso suceda, y cuando tú y tus hijos regresen al Señor tu Dios, y cuando hagas lo que él dice con toda tu mente y todo tu ser de acuerdo con todo lo que te estoy diciendo hoy, entonces el Señor tu Dios será misericordioso contigo.
 Él te traerá de vuelta a casa, reuniéndote de todas las naciones donde te dispersó.
@@ -7839,6 +7871,7 @@ Saúl y sus hombres comenzaron a buscarlo. Cuando David se enteró, bajó a la r
 Saúl iba por un lado de la montaña, mientras que David y sus hombres iban por el otro lado, apurando la marcha. Pero justo cuando Saúl y sus hombres se acercaban a David y a los suyos, a punto de capturarlos,
 llegó un mensajero para decirle a Saúl: “¡Ven de inmediato! Los filisteos han invadido el país”.
 Así que Saúl tuvo que dejar de perseguir a David y fue a enfrentarse a los filisteos. Por eso el lugar se llama “Roca de la Fuga”.
+
 Cuando Saúl volvió de perseguir a los filisteos, le informaron: “David está en el desierto de En-gadi”.
 Así que Saúl tomó tres mil hombres especialmente escogidos de todo Israel y fue a buscar a David y a sus hombres en los alrededores de las Rocas de las Cabras Salvajes.
 Cuando Saúl pasó por los corrales de las ovejas en el camino, había una cueva, y entró a hacer sus necesidades. David y sus hombres estaban escondidos en lo profundo de la cueva.
@@ -8511,6 +8544,7 @@ Ahimaas saludó a gritos al rey. Luego se acercó y se inclinó boca abajo ante 
 “Ponte a un lado y espera”, le dijo el rey. Así que Ahimaas se puso a un lado y esperó.
 En ese momento llegó el etíope y dijo: “¡Su Majestad, escuche la buena noticia! Hoy el Señor ha derrotado a todos los que se rebelaron contra ti”.
 “¿Cómo está el joven Absalón? ¿Está bien?” , preguntó el rey. El etíope respondió: “¡Que lo que le ha sucedido al joven les suceda a los enemigos de Su Majestad y a todos los que se rebelan contra usted!”
+
 Pronto le dijeron a Joab: “El rey está llorando y haciendo duelo por Absalón”.
 La victoria de ese día se convirtió en luto para todo el ejército, porque les dijeron: “El rey está de luto por su hijo”.
 Aquel día volvieron a la ciudad como lo hacen los derrotados, avergonzados por haber huido de la batalla.
@@ -8865,6 +8899,20 @@ Josafat, hijo de Parúa, en Isacar;
 Simí, hijo de Elá, en Benjamín;
 Geber hijo de Uri, en la tierra de Galaad, (la antigua tierra de Sehón, rey de los amorreos, y de Og, rey de Basán. También había un gobernador que estaba sobre la tierra de Judá).
 Judá e Israel habían llegado a ser tan numerosos como la arena en la orilla de la fuente de metal. Comían, bebían y eran felices.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Cuando Hiram, rey de Tiro, se enteró de que Salomón había sido ungido rey para suceder a su padre, envió embajadores a Salomón porque Hiram siempre había sido amigo de David.
 Salomón envió este mensaje a Hiram:
 “Como sabes, mi padre David no pudo construir un Templo para honrar al Señor su Dios debido a las guerras que se libraron contra él desde todas las direcciones, hasta que el Señor conquistó a sus enemigos.
@@ -9851,6 +9899,7 @@ Entonces Joyadá hizo un acuerdo solemne entre el Señor, el rey y el pueblo de 
 Todos fueron al Templo de Baal y derribaron sus altares y destrozaron los ídolos. Mataron a Matán, el sacerdote de Baal, frente al altar. Entonces el sacerdote Joyadá mandó poner guardias en el Templo del Señor.
 Junto con los comandantes, los nobles, los gobernantes del pueblo y todo el pueblo, condujo al rey en una procesión desde el Templo del Señor, entrando por la puerta superior al palacio real. Allí sentaron al rey en el trono real.
 En todo el país la gente celebró, y Jerusalén estaba en paz, porque Atalía había sido muerta a espada en el palacio.
+
 Joás llegó a ser rey en el séptimo año del reinado de Jehú, y reinó en Jerusalén durante cuarenta años. Su madre se llamaba Sibia de Beerseba.
 Joás hizo lo que era correcto a los ojos del Señor durante los años en que el sacerdote Joyadá le aconsejó.
 Aun así, los altares paganos no se quitaron: el pueblo siguió sacrificando y presentando holocaustos en esos lugares.
@@ -10537,6 +10586,21 @@ Los descendientes de Merari, por familia, recibieron doce ciudades de las tribus
 El pueblo de Israel dio a los levitas estas ciudades y sus pastizales.
 A las ciudades ya mencionadas les asignaron por nombre las de las tribus de Judá, Simeón y Benjamín.
 Algunas de las familias coatitas recibieron como territorio ciudades de la tribu de Efraín.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Los hijos de Isacar: Tola, Púa, Jasub y Simrón, un total de cuatro.
 Los hijos de Tola: Uzi, Refaías, Jeriel, Jahmai, Ibsam y Samuel, quienes eran jefes de sus familias. En la época de David, los descendientes de Tola enumeraban en su genealogía un total de 22.600 guerreros.
 El hijo de Uzi: Israhías. Los hijos de Israhías: Miguel, Obadías, Joel e Isías. Los cinco eran jefes de familia.
@@ -11232,6 +11296,7 @@ Su madre es de la tribu de Dan y su padre es de Tiro. Es un experto en trabajar 
 “Ahora, mi señor, por favor, envíanos a sus siervos el trigo, la cebada, el aceite de oliva y el vino de que habló.
 Nosotros cortaremos del Líbano toda la madera que necesites y te la llevaremos por mar en balsas hasta Jope. Desde allí podrás transportarla a Jerusalén”.
 Salomón mandó hacer un censo de todos los extranjeros en la tierra de Israel, como el censo que había hecho su padre David, y encontró que había 153.600.
+
 Entonces Salomón comenzó a construir el Templo del Señor en Jerusalén, en el monte Moriah, donde el Señor se apareció a su padre David. Este era el lugar que David había dispuesto: la antigua era de Ornán el jebuseo.
 Salomón comenzó la construcción el segundo día del segundo mes de su cuarto año como rey.
 El tamaño de los cimientos que Salomón puso para el Templo de Dios era de sesenta codos de largo y veinte de ancho, (según la antigua medida de codos).
@@ -11493,6 +11558,7 @@ Asa pidió ayuda al Señor, su Dios: “Señor, no hay nadie fuera de ti que pue
 El Señor hirió a los etíopes frente a Asa y Judá, y los etíopes huyeron.
 Asa y su ejército los persiguieron hasta Gerar. Los etíopes murieron; no hubo ninguno que sobreviviera, pues quedaron atrapados entre el Señor y su ejército. Los hombres de Judá se llevaron una gran cantidad de botín.
 También atacaron todas las ciudades alrededor de Gerar, porque sus habitantes estaban aterrorizados por el Señor. Los hombres de Judá tomaron una gran cantidad de botín de todas las ciudades.
+
 El Espíritu de Dios vino sobre Azarías, hijo de Oded.
 Salió al encuentro de Asa y le dijo: “Escúchame, Asa y todo Judá y Benjamín. El Señor está con ustedes mientras estén con él. Si lo buscan, lo encontrarán; pero si lo abandonan, él los abandonará a ustedes.
 “Durante muchos años Israel estuvo sin el verdadero Dios, sin un sacerdote que les enseñara y sin la ley.
@@ -12385,6 +12451,12 @@ Después de inspeccionar nuestras defensas, me puse de pie y me dirigí a los no
 Cuando nuestros enemigos descubrieron que conocíamos su plan y que Dios lo había frustrado, todos volvimos a nuestro trabajo en el muro.
 A partir de ese momento, la mitad de mis hombres se dedicó a trabajar, mientras que la otra mitad estaba preparada para luchar, con sus lanzas, escudos, arcos y armaduras. Los líderes se colocaron detrás de todo el pueblo de Judá
 que estaba construyendo el muro. Los que llevaban los materiales trabajaban con una mano, y en la otra sostenían un arma.
+
+
+
+
+
+
 Por aquel entonces, algunos hombres y sus esposas iniciaron una tremenda discusión con los demás judíos.
 Se quejaban: “Nuestras familias son tan numerosas que necesitamos más comida para comer y vivir”.
 Otros añadieron: “Hemos tenido que hipotecar nuestros campos, nuestros viñedos y nuestras casas para comprar comida durante el tiempo de hambre”.
@@ -12495,6 +12567,7 @@ Tenían 736 caballos, 245 mulas,
 Algunos de los jefes de familia hicieron contribuciones voluntarias para el trabajo. El gobernador entregó a la tesorería 1.000 dáricos de oro, 50 cuencos y 530 conjuntos de ropa para los sacerdotes.
 Algunos de los jefes de familia donaron al tesoro para la obra 20.000 dáricos de oro y 2.200 minas de plata.
 El resto del pueblo donó 20.000 dáricos de oro, 2.000 minas de plata y 67 conjuntos de ropa para los sacerdotes.
+
 y el pueblo se reunió como uno solo en la plaza junto a la Puerta del Agua. Le dijeron a Esdras el escriba que sacara el Libro de la Ley de Moisés, que el Señor había ordenado seguir a Israel.
 El primer día del séptimo mes, el sacerdote Esdras llevó la Ley ante la asamblea, hombres y mujeres, y todos los niños que podían escuchar y entender.
 Leyó la Ley delante de la plaza de la Puerta del Agua, desde la mañana hasta el mediodía, a todos los que estaban allí, a los hombres y a las mujeres y a los que podían entender. Todo el pueblo escuchaba atentamente el Libro de la Ley.
@@ -12550,6 +12623,7 @@ Nuestros reyes, nuestros dirigentes, nuestros sacerdotes y nuestros antepasados 
 “Pero ellos, incluso durante el tiempo en que tuvieron su propio reino, con tantas bendiciones que les habías dado en la tierra amplia y fértil que les habías proporcionado, incluso entonces se negaron a servirte y no se apartaron de sus malos caminos.
 “Míranos ahora, esclavos en la tierra que diste a nuestros antepasados para disfrutar de sus frutos y de todas sus cosas buenas. Míranos a nosotros, esclavos aquí.
 Las ricas cosechas de esta tierra son para los reyes que has puesto sobre nosotros a causa de nuestros pecados. Ellos gobiernan nuestros cuerpos y nuestro ganado, haciendo lo que quieren. Estamos sufriendo mucho”.
+
 El documento fue sellado por: Nehemías el gobernador, hijo de Hacalías.
 Seraías, Azarías, Jeremías,
 Pasur, Amarías, Malquías,
@@ -13924,6 +13998,14 @@ Su cuerpo es denso y sólido, como si estuviera hecho de metal fundido.
 Su corazón es duro como una piedra de molino.
 Cuando se levanta, incluso los poderosos se aterrorizan; retroceden cuando se agita.
 Las espadas rebotan en él, al igual que las lanzas, los dardos y las jabalinas.
+
+
+
+
+
+
+
+
 Entonces Job respondió al Señor.
 “Sé que puedes hacer cualquier cosa. Nadie puede impedirte hacer lo que quieras.
 Tú preguntaste: ‘¿Quién es el que cuestiona mi sabiduría hablando con tanta ignorancia?’ Hablaba de cosas que no entendía, cosas demasiado maravillosas para que yo las supiera.
@@ -17485,6 +17567,7 @@ Cuando morimos, nos vamos tan desnudos como cuando nacimos, sin llevarnos nada d
 Viven su vida en la oscuridad, muy frustrados, enfermos y resentidos.
 Pero yo observé que lo bueno y lo correcto es comer, beber y hallar placer en el trabajo que Dios nos da aquí en esta vida. Este es el regalo de Dios para nosotros.
 Además, a todos los que Dios les da riquezas y posesiones, les da también la capacidad de disfrutar de estos dones, de estar agradecidos por lo que se les da y de disfrutar del trabajo que hacen. Esto también es un regalo de Dios para nosotros.
+
 He observado otro mal aquí en la tierra, y tiene un gran impacto en la humanidad.
 Dios le da riqueza, posesiones y honor a alguien. Ellos tienen todo lo que quieren. Pero Dios no les permite disfrutar de lo que tienen. En su lugar, ¡otro lo hace! Esto es difícil de entender, y es verdaderamente cruel.
 Un hombre podría tener cien hijos, y envejecer, pero no importaría lo larga que fuera su vida si no pudiera disfrutarla y al final recibir un entierro decente. Yo diría que un niño nacido muerto estaría mejor que él.
@@ -17694,6 +17777,7 @@ pero mi amor, mi perfecto amor, ¡es la única! Es la favorita de su madre, espe
 ¿Quién es esta que es como el amanecer que brilla desde arriba, hermosa como la luna, brillante como el sol resplandeciente? ¡Te ves deslumbrante!
 Bajé al huerto de nogales para ver si los árboles estaban en hoja en el valle, para saber si las vides habían brotado o los granados estaban en flor.
 Estaba tan excitado que parecía que iba en un carro real.
+
 Qué bonitos son tus pies con sandalias, princesa! Tus muslos curvados son como adornos hechos por un maestro artesano.
 Tu ombligo es como un cuenco redondo; que nunca le falta vino aromático! Tu abdomen es como un montón de trigo rodeado de lirios.
 Tus pechos son como dos cervatillos, gemelos de una gacela.
@@ -17918,6 +18002,7 @@ Por eso el Señor no está contento con sus jóvenes, no tiene compasión de sus
 Porque la maldad arde como un fuego, quemando zarzas y espinas, incendiando el bosque y enviando una columna de humo que se eleva.
 La ira del Señor Todopoderoso quema la tierra. El pueblo es como combustible para el fuego, y nadie trata de ayudar a nadie.
 La gente destruye a los que están a su diestra, pero siguen teniendo hambre de más; luego destruyen a los que están a su siniestra, pero siguen sin estar satisfechos. Al final incluso se destruyen a sí mismos!
+
 La tragedia se cierne sobre los que aprueban malos decretos y redactan leyes para perjudicar a la gente.
 Pervierten los derechos legales de los necesitados y roban la justicia a los pobres de mi pueblo. Roban a las viudas y engañan a los huérfanos.
 ¿Qué van a hacer el día en que sean castigados, cuando el desastre caiga sobre ustedes desde lejos? ¿A quién vas a correr para que te ayude? ¿Dónde vas a dejar toda tu riqueza?
@@ -18964,6 +19049,7 @@ Pero tú, Señor, eres nuestro Padre. Nosotros somos el barro, tú eres el alfar
 Por favor, limita tu ira, Señor, y no recuerdes nuestros pecados para siempre. Míranos, y mira que todos somos tu pueblo.
 Tus ciudades santas se han convertido en un desierto; Sión se ha convertido en un desierto; sí, incluso Jerusalén es una ruina abandonada.
 Nuestro hermoso y santo Templo, donde nuestros antepasados te alababan, ha sido incendiado, y todo lo que atesorábamos ha sido destruido.
+
 Me dejé consultar por gente que ni siquiera me hacía preguntas; me dejé encontrar por gente que ni siquiera me buscaba. A una nación que ni siquiera me reclamaba, le dije: ¡Aquí estoy, aquí estoy!.
 Extendí mis manos todo el día, suplicando a un pueblo obstinado que sigue malos caminos, haciendo lo que quiere.
 Este pueblo siempre me hace enojar, porque presenta sacrificios a los ídolos en sus jardines sagrados y ofrece incienso en altares paganos hechos de ladrillo.
@@ -19268,6 +19354,7 @@ Díganle a todos que esto es lo que dice el Señor: Los cadáveres quedarán don
 Esto es lo que dice el Señor: El sabio no debe jactarse de su sabiduría. El fuerte no debe presumir de su fuerza. El rico no debe presumir de sus riquezas.
 El que quiera vanagloriarse, que se jacte de que me conoce y me entiende de verdad, reconociendo que soy el Señor que actúa con amor fiel, que muestra equidad y que hace lo correcto en toda la tierra, porque esto es lo más importante para mí, declara el Señor.
 Cuidado, porque se acerca el momento, declara el Señor, en que castigaré a todos los que sólo se circuncidan físicamente.
+
 Escuchen el mensaje que el Señor les envía, pueblo de Israel.
 Esto es lo que dice el Señor: No adopten las prácticas de otras naciones. No se asusten como ellos por las señales en los cielos que interpretan como una predicción de desastre.
 Las creencias religiosas de los pueblos no tienen sentido. Cortan un árbol en el bosque y un artesano talla la madera con una herramienta para hacer un ídolo.
@@ -21006,6 +21093,11 @@ Me ocuparé de los que se rebelan contra mí, de los que pecan contra mí. Los s
 Entonces reconocerán que yo soy el Señor cuando los haga regresar al país de Israel, la tierra que prometí dar a sus antepasados.
 “Allí se acordarán de sus malos caminos y de todo lo que hicieron para contaminarse, y se odiarán a sí mismos por las conductas malas que tuvieron.
 Entonces ustedes, pueblo de Israel, reconocerán que yo soy el Señor, porque los he tratado bien por lo que soy, y no por sus malos caminos y las cosas terribles que han hecho, declara el Señor Dios”.
+
+
+
+
+
 Me llegó un mensaje del Señor que decía:
 “Hijo de hombre, mira hacia Jerusalén y condena sus lugares de culto. Profetiza contra el pueblo que vive en Israel
 y diles que esto es lo que dice el Señor: ¡Cuidado, porque te voy a atacar! Voy a sacar mi espada y los voy a destruir, tanto a los buenos como a los malos.
@@ -21941,6 +22033,9 @@ Las palabras aún estaban en los labios del rey cuando llegó una voz del cielo:
 Serás expulsado de la sociedad humana y vivirás con los animales salvajes. Comerás hierba como el ganado, y te empaparás del rocío del cielo. Estarás así durante siete veces hasta que reconozcas que el Altísimo gobierna los reinos humanos y que los entrega a quien él quiere”.
 Inmediatamente se cumplió el decreto, y Nabucodonosor fue expulsado de la sociedad humana. Comió hierba como el ganado, y su cuerpo se empapó del rocío del cielo. Sus cabellos crecieron enmarañados como los de un buitre, y sus uñas como las de un pájaro).
 Pasado el tiempo, yo, Nabucodonosor, miré al cielo y mi cordura volvió a mí. Bendije y alabé al Altísimo y adoré al que vive para siempre. Su gobierno es un gobierno eterno, y su reino dura por todas las generaciones.
+
+
+
 El rey Belsasar celebró un gran banquete para mil de sus nobles, y estuvo bebiendo vino con ellos.
 Bajo la influencia del vino, Belsasar ordenó a sus siervos que trajeran las copas y los cuencos de oro y plata que su padre Nabucodonosor había tomado del Templo de Jerusalén para que él y sus nobles, sus esposas y concubinas, bebieran de ellos.
 Así pues, trajeron las copas y los vasos de oro que habían sido tomados del Templo de Dios en Jerusalén. El rey y sus nobles, sus esposas y concubinas, bebieron de ellos.
@@ -21971,6 +22066,7 @@ Pesado: has sido pesado en la balanza y has sido hallado falto de peso.
 Dividido: tu reino ha sido dividido y entregado a los medos y a los persas”.
 Entonces Belsasar dio la orden y Daniel fue vestido de púrpura y se le puso una cadena de oro al cuello. Fue proclamado tercer gobernante del reino.
 Esa misma noche Beltsasar, rey de los babilonios, fue asesinado
+
 Darío decidió que sería bueno poner el reino bajo el control de ciento veinte gobernadores provinciales.
 Tres ministros principales fueron puestos al frente de ellos para velar por los intereses del rey. Daniel era uno de los tres.
 Pronto Daniel demostró ser un administrador mucho mejor que los otros ministros principales y gobernadores provinciales. Debido a su excepcional habilidad, el rey planeó ponerlo a cargo de todo el reino.
@@ -22170,6 +22266,8 @@ Gómer volvió a quedar embarazada y esta vez tuvo una hija. El Señor le dijo e
 Pero tendré piedad de los de la casa de Judá y los salvaré. Pero no será con arco ni espada, ni tampoco con guerreros de a caballo”.
 Después que ya Gómer dejó de amamantar a Lo-ruhamah, volvió a quedar embarazada y tuvo un hijo.
 Entonces el Señor le dijo a Oseas: “Ponle por nombre Lo-ammi, porque ustedes ya no son mi pueblo y yo ya no soy su Dios.
+
+
 “Ese día llamarás a tus hermanos Ammi, y a tus hermanas Ruhama.
 Condenen a su madre, condénenla porque no es mi esposa y yo no soy su esposo. Pídanle que deje de lucir como una prostituta, y que se quite el maquillaje y las vestiduras provocativas.
 “De lo contrario la dejaré desnuda, tal como el día en que nació, y la convertiré en un desierto, en un terreno árido, y la dejaré morir de sed.
@@ -22318,6 +22416,7 @@ Mi pueblo insiste en su apostasía. Lo llaman “dios en lo alto” pero él no 
 No cederé al ardor de mi ira, no destruiré a Efraín de nuevo. Porque yo soy Dios, y no un ser humano. Yo soy el Santo que vive entre ustedes. No entraré en sus ciudades.
 El pueblo me segirá a mi, al Señor. El Señor rugirá como león y entonces sus hijos vendrán temblando desde el oeste.
 Como una bandada de aves, vendrán desde Egipto. Como palomas vendrán de Asiria, y yo los traeré de nuevo a casa, dice el Señor.
+
 Efraín trata de guiar al viento, yendo tras el viento del este todo el día. Sus mentiras y su violencia siguen en aumento. Hicieron un tratado con Asiria, y envían el aceite de oliva a Egipto.
 El Señor tiene además una acusación en contra de Judá, y castigará a Jacob por las acciones del pueblo. Les pagará conforme a lo que han hecho.
 Incluso desde el vientre Jacob luchó con su hermano; y cuando se hizo hombre luchó con Dios.
@@ -22348,6 +22447,7 @@ La culpa de Efraín ha sido anotada, y su pecado será erradicado.
 Sufren dolor de parto, tratando de dar a luz un hijo que no es “sabio” porque no estará en la posición correcta cuando llegue su tiempo.
 Yo los redimiré del poder del Seol. Los libraré de la muerte. ¿Dónde, oh muerte, están tus plagas? ¿Dónde está, oh Seol, tu destrucción? La compasión se ha ocultado de mis ojos.
 Aunque prospere entre los juncos, un viento del este vendrá, un viento del Señor que se origina en el desierto secará sus fuentes y sus pozos se romperán. Yo robaré de su tesorería todo lo que tenga valor.
+
 Vuelve, Israel, al Señor tu Dios, porque tus pecados te han hecho caer.
 Toma estas palabras y vuélvete al Señor, y dile: “Por favor, toma toda nuestra culpa, acepta lo bueno que hay, y nosotros te pagaremos con alabanza en nuestros labios.
 Asiria no puede salvarnos, y no escaparemos con nuestros caballos de guerra, ni volveremos a decir: ‘ustedes son nuestros dioses’ a los ídolos que hemos hecho. Porque los huérfanos hallan misericordia en ti”.
@@ -22405,11 +22505,32 @@ La era estará llena de grano, los barriles rebosarán con nuevo vino y aceite d
 “Te devolveré lo que perdiste todos estos años a causa de las langostas acaparadoras, devastadoras, destructoras y saltamontes, ese gran ejército que envié contra ustedes.
 Tendrán todo lo necesario para comer, y quedarán saciados, y adorarán el nombre del Señor su Dios, quien ha hecho milagros por ustedes. Mi pueblo no será avergonzado nunca más.
 Ustedes sabrán que Yo estoy en medio de mi pueblo Israel, que Yo soy el Señor su Dios, y que no hay otro. Mi pueblo no será avergonzado nunca más.
+
+
+
+
+
 Cuando todo esto suceda, cuando y traiga a los exiliados a Jerusalén y Judá,
 reuniré a todas las naciones en el valle de Josafat y allí las juzgaré a favor de Israel, mi heredad, a quienes han esparcido por todas las naciones, dividiendo así a mi tierra.
 Lanzan suertes sobre mi pueblo. Han vendido jóvenes varones como pago por prostitutas y jóvenes mujeres como pago por vino para beber.
 ¿Qué quieren de mi ustedes, Tiro, Sidón y regiones de Filistea? ¿Quieren vengarse de mi? Si lo que desean es vengarse, yo me vengaré por lo que ustedes han hecho.
 Porque ustedes se han robado mi plata y mi oro, así como mis más preciados tesoros, para ponerlos en sus templos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Pero los marineros por el contrario trataron de remar y regresar a la orilla, pe
 Entonces clamaron al Señor: “¡Señor! Por favor, no nos mates por sacrificar la vida de este hombre o por derramar sangre inocente, porque tú, Señor, has permitido que así sea”.
 Así que alzaron a Jonás y lo lanzaron al mar, y entonces el mar se tranquilizó.
 Los marineros se dejaron dominar por el temor. Y le ofrecieron sacrificio, e hicieron muchas promesas al Señor.
+
 Entonces Jonás oró al Señor su Dios desde el vientre del pez.
 Comenzó así: “En mi agonía clamé al Señor y él me respondió. Desde las profundidades del Seol supliqué por ayuda, y tú me respondiste.
 Me lanzaste a lo profundo, al fondo del mar. El agua me cubrió por complete, y tus olas poderosas rodaban sobre me.
@@ -22715,6 +22837,7 @@ Yo derribaré tus muros y echaré por tierra tus castillos.
 Acabaré con la hechicería que practicas y no habrá más adivinos.
 Yo destruiré todos tus ídolos y pilares de piedra. Nunca más te inclinarás ni adorarás ídolos que hayas hecho con tus manos.
 Yo arrancaré los postes de Asera y destruiré tu sitios paganos.
+
 Escucha lo que dice el Señor. Levántate y defiende tu caso. Que las montañas y colinas escuchen tu voz.
 Ahora, montañas, escuchen el argumento del Señor. Escuchen, fundamentos eternos de la tierra, porque el Señor tiene un caso contra su pueblo. Presentará acusaciones contra Israel.
 Pueblo mío, ¿qué te he hecho? ¿Qué he hecho para que te canses de mi?
@@ -22765,6 +22888,7 @@ Uno de ustedes conspira el mal contra el Señor, uno que maquina maldad.
 Esto es lo que dice el Señor: Aunque sean fuertes y numerosos, ellos serán destruidos y morirán. Aunque yo les he causado angustia, ya no lo haré más.
 Ahora romperé el yugo que han puesto sobre sus cuellos y romperé las cadenas con que los han atado.
 Esto es lo que el Señor ha dicho respecto a ti: No tendrán descendientes que lleven tu nombre. Yo destruiré los dioses en tus templos, todos los ídolos de madera y de metal. Cavaré tu tumba, porque te has depravado.
+
 ¡El que dispersa ha venido a atacarte! ¡Cuiden las fortalezas! ¡Vigilen los caminos! ¡Prepárense! ¡Saquen a cada soldado!
 (Porque el Señor restaurará el esplendor del pueblo de Jacob, así como restaurará el esplendor de Israel, pues los invasores los han saqueado y han destruido su tierra.)
 Los escudos de sus soldados principales están teñidos de rojo; los guerreros visten de escarlata. Sus carruajes brillan como fuego bajo la luz del sol al prepararse para la batalla. Levantan y sacuden sus lanzas con ástiles de madera.
@@ -22962,6 +23086,10 @@ Entonces el ángel me dijo: “Esto es lo que debes anunciar. El Señor Todopode
 y estoy enojado en gran manera con las naciones arrogantes que creen que están seguras. Estaba un poco enojado con mi pueblo, pero ellos han hecho que el castigo sea más severo.
 “Por eso, esto es lo que dice el Señor: He vuelto a ser misericordioso con Jerusalén. Mi Templo volverá a construirse allí, así como la ciudad, declara el Señor Todopoderoso.
 “Anuncia también esto, dice el Señor Todopoderoso: La prosperidad inundará mis ciudades. Yo, el Señor, consolaré a Sión, y Jerusalén será mi ciudad escogida”.
+
+
+
+
 Entonces miré otra vez y vi a un hombre con una línea de medida en su mano.
 “¿A dónde vas?” le pregunté. “Voy a Jerusalén a medir su anchura y su longitud”, respondió.
 El ángel con el que yo hablaba vino Adelante y otro ángel vino a su encuentro
@@ -23205,6 +23333,12 @@ Desde ahora diremos que los orgullosos son benditos. Los malvados hacen el bien 
 Entonces los que de verdad respetaban al Señor hablaron entre ellos y el Señor escuchó lo que dijeron. Un rollo de memorias fue escrito en su presencia con los nombres de aquellos que respetaban al Señor y que le prestaron atención.
 Ellos serán míos, dice el Señor Todopoderoso, serán mi especial tesoro en el día en que actúe. Y los trataré con bondad, como un padre trata a un hijo obediente.
 Entonces ustedes podrán volver a distinguir a los que hacen el bien de los que hacen el mal, y también a los que le sirven de los que no le sirven.
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Han traído aquí a estos hombres, pero ellos no han robado ningún templo, ni h
 De modo que si Demetrio y los demás artesanos tienen alguna queja contra alguien, entonces vayan a las autoridades y a las cortes. Ellos podrán presentar los cargos correspondientes.
 Si hay alguna otra cosa, puede llevarse a asamblea legal.
 De hecho, nosotros mismos corremos el peligro de ser acusados como responsables de un motín hoy, pues no había razón para ello, y no podemos justificar por qué sucedió”.
+
 Una vez se disipó el alboroto, Pablo llamó a los creyentes a una reunión y los animó. Entonces se despidió de ellos y partió hacia Macedonia.
 Y anduvo por toda la región, compartiendo muchas palabras de ánimo con los creyentes que estaban allí, y entonces continuó su viaje hasta Grecia.
 Después de haber estado tres meses allí, y cuando estaba a punto de embarcarse rumbo a Siria, se supo que los judíos estaban organizando un complot contra él. Así que decidió regresar por Macedonia.
@@ -29122,6 +29257,7 @@ Por eso les escribo sobre esto ahora que no estoy con ustedes, para que cuando s
 Finalmente, hermanos y hermanas, me despido. Sigan mejorando espiritualmente. Anímense unos a otros. Estén en armonía. Vivan en paz, y que el Dios de amor y paz esté con ustedes.
 Salúdense unos a otros con amor cristiano.
 Todos los creyentes aquí les envían su saludo.
+Que la gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo esté con todos ustedes.   
 Esta carta viene de Pablo, un apóstol no designado por ninguna organización o autoridad humana. Muy por el contrario, fui designado por Jesucristo y Dios, el Padre, quien levantó a Jesús de entre los muertos.
 Todos los hermanos y hermanas que están aquí conmigo se han unido para enviar esta carta a las iglesias de Galacia.
 Que la gracia y la paz de Dios el Padre y de nuestro Señor Jesucristo esté con ustedes.

@@ -926,6 +926,7 @@ I još reèe Lavan Jakovu: gledaj ovu gomilu i gledaj ovaj spomenik, koji podigo
 Svjedok je ova gomila i svjedok je ovaj spomenik: da ni ja neæu prijeæi preko ove gomile k tebi ni ti k meni da neæeš prijeæi preko ove gomile i spomenika ovoga na zlo.
 Bog Avramov i bogovi Nahorovi, bogovi oca njihova, neka sude meðu nama. A Jakov se zakle strahom oca svojega Isaka.
 I Jakov prinese žrtvu na gori, i sazva braæu svoju na veèeru; i jedoše pa noæiše na gori.
+
 A Jakov otide svojim putem; i sretoše ga anðeli Božiji;
 A kad ih ugleda Jakov, reèe: ovo je oko Božji. I prozva ono mjesto Mahanaim.
 I Jakov posla pred sobom glasnike k Isavu bratu svojemu u zemlju Sir, krajinu Edomsku.
@@ -1741,6 +1742,10 @@ I Faraon dozva Mojsija i Arona, i reèe im: idite, prinesite žrtvu Bogu svojemu
 A Mojsije reèe: ne valja tako; jer bismo prinijeli na žrtvu Gospodu Bogu svojemu što je neèisto Misircima; a kad bismo prinijeli na žrtvu što je neèisto Misircima na oèi njihove, ne bi li nas pobili kamenjem?
 Tri dana hoda treba da idemo u pustinju da prinesemo žrtvu Gospodu Bogu svojemu, kao što nam je kazao.
 A Faraon reèe: pustiæu vas da prinesete žrtvu Gospodu Bogu svojemu u pustinji; ali da ne idete dalje; pa se molite za me.
+
+
+
+
 Tada reèe Gospod Mojsiju: idi k Faraonu, i reci mu: ovako veli Gospod Bog Jevrejski: pusti narod moj da mi posluži;
 Ako li ih ne pustiš nego ih još staneš zadržavati,
 Evo, ruka Gospodnja doæi æe na stoku tvoju u polju, na konje, na magarce, na kamile, na volove i na ovce, s pomorom vrlo velikim.
@@ -2143,6 +2148,7 @@ Jer mu je to sve odijelo èim zaklanja tijelo svoje; u èem æe spavati? pa kad 
 Nemoj psovati sudija, i starješini naroda svojega ne govori ružno.
 Od ljetine svoje i od žitkih stvari svojih nemoj se zatezati da prineseš prvine; prvenca izmeðu sinova svojih meni da daš.
 Tako èini s volom svojim i s ovcom i s kozom; sedam dana neka bude s majkom svojom, a osmoga dana da ga daš meni.
+
 Ne iznosi lažnijeh glasova; ne pristaj s bezbožnikom da svjedoèiš krivo.
 Ne idi za množinom na zlo, i ne govori na sudu povodeæi se za veæim brojem da se izvrne pravda.
 Siromahu u parnici njegovoj ne gledaj što je siromah.
@@ -2878,6 +2884,13 @@ Ovo je žrtva Aronova i sinova njegovijeh, koju æe prinositi Gospodu onaj dan k
 U tavi s uljem neka se gotovi; prženo neka donese; i pržene komade dara neka prinese na ugodni miris Gospodu.
 I sveštenik izmeðu sinova njegovijeh, koji bude pomazan nakon njega, neka èini tako isto zakonom vjeènim; neka se pali Gospodu sve to;
 I svaki dar sveštenikov neka se sav spali, a neka se ne jede.
+
+
+
+
+
+
+
 A ovo je zakon za žrtvu radi prijestupa; svetinja je nad svetinjama.
 Na kojem se mjestu kolje žrtva paljenica, na onom neka se kolje i žrtva za prijestup; i krvlju njezinom neka se pokropi oltar ozgo unaokolo.
 A sve salo njezino neka se prinese, i rep i salo što pokriva crijeva,
@@ -4228,6 +4241,21 @@ I otvorivši zemlja usta svoja proždrije ih, i domove njihove i sve ljude Korej
 I tako siðoše sa svijem što imahu živi u grob, i pokri ih zemlja i nesta ih iz zbora.
 A svi Izrailjci koji bijahu oko njih pobjegoše od vike njihove, jer govorahu: da nas ne proždre zemlja.
 I izaðe oganj od Gospoda, i sažeže onijeh dvjesta i pedeset ljudi koji prinesoše kad.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Potom reèe Gospod Mojsiju govoreæi:
 Reci sinovima Izrailjevijem, i uzmi od njih po jednu palicu od svakoga doma otaca njihovijeh, od svijeh knezova njihovijeh, po domovima otaca njihovijeh, dvanaest palica, i ime svakoga napiši na palici njegovoj.
 A na palici Levijevoj napiši ime Aronovo, jer je svaka palica za jednog poglavara od doma otaca njihovijeh.
@@ -4647,6 +4675,7 @@ Nego prinesite žrtvu paljenicu, žrtvu ognjenu za ugodni miris Gospodu, jedno t
 I dar njihov i naljeve njihove, uz tele, uz ovna i uz jaganjce, po broju njihovu, kako je ureðeno;
 I jednoga jarca za grijeh, osim svagdašnje žrtve paljenice i dara njezina i naljeva njezina.
 To prinosite Gospodu na praznike svoje, osim onoga što biste po zavjetu ili od svoje volje prinijeli za žrtve paljenice ili darove ili naljeve ili žrtve zahvalne.
+
 I kaza Mojsije sinovima Izrailjevijem sve što zapovjedi Gospod.
 I reèe Mojsije knezovima od plemena sinova Izrailjevijeh govoreæi: ovo je zapovjedio Gospod.
 Kad koji èovjek uèini zavjet Gospodu, ili se zakune vezavši se dušom svojom, neka ne pogazi rijeèi svoje, nego neka uèini sve što izaðe iz usta njegovijeh.
@@ -5271,6 +5300,7 @@ I prinesi žrtve svoje paljenice, meso i krv, na oltaru Gospoda Boga svojega; kr
 Kad istrijebi Gospod Bog tvoj ispred tebe narode ka kojima ideš da naslijediš zemlju njihovu, i naslijedivši je kad se nastaniš u zemlji njihovoj,
 Èuvaj se da se ne uhvatiš u zamku pošavši za njima pošto se potru ispred tebe, i da ne potražiš bogova njihovijeh, i reèeš: kako su ovi narodi služili svojim bogovima, tako æu i ja èiniti.
 Ne èini tako Gospodu Bogu svojemu; jer oni èiniše svojim bogovima sve što je gadno pred Gospodom i na što on mrzi; jer su i sinove svoje i kæeri svoje sažizali bogovima svojim.
+
 Ako ustane meðu vama prorok ili koji sne sanja, i kaže ti znak ili èudo,
 Pa se zbude taj znak ili èudo koje ti kaže, i on ti reèe: hajde da idemo za drugim bogovima, kojih ne znaš, i njima da služimo,
 Nemoj poslušati što ti kaže taj prorok ili sanjaè, jer vas kuša Gospod Bog vaš da bi se znalo ljubite li Gospoda Boga svojega iz svega srca svojega i sve duše svoje.
@@ -5499,6 +5529,7 @@ A djevojci ne èini ništa, nije uèinila grijeha koji zaslužuje smrt, jer kao 
 Jer naðe je u polju, i djevojka isprošena vika, ali ne bi nikoga da je odbrani.
 Ako ko naðe djevojku koja nije isprošena i uhvati je i legne s njom, i zateku se,
 Tada èovjek onaj koji je legao s njom da da ocu djevojèinu pedeset sikala srebra, i neka mu ona bude žena zato što je osramoti; da je ne može pustiti dok je živ.
+
 U sabor Gospodnji da ne ulazi ni utuèen ni uškopljen.
 U sabor Gospodnji da ne ulazi kopile, ni deseto koljeno njegovo da ne ulazi u sabor Gospodnji.
 Ni Amonac ni Moavac da ne ulazi u sabor Gospodnji, ni deseto koljeno njihovo, da ne ulazi u sabor Gospodnji dovijeka.
@@ -5708,6 +5739,7 @@ I odgovaraæe se: jer odustaviše zavjet Gospoda Boga otaca svojih, koji uèini 
 Jer idoše i služiše drugim bogovima i poklanjaše im se, bogovima kojih ne znaše i koji im ništa ne dadoše.
 Zato se Gospod razgnjevi na tu zemlju, i pusti na nju sva prokletstva zapisana u ovoj knjizi.
 I istrijebi ih Gospod Bog iz zemlje njihove u gnjevu i u jarosti i u ljutini velikoj, i izbaci ih u drugu zemlju, kao što se vidi danas.
+
 A kad doðe na tebe sve ovo, blagoslov i kletva koju iznesoh preda te, ako ih se opomeneš u srcu svom, gdje bi god bio meðu narodima, u koje te zagna Gospod Bog tvoj,
 I obratiš se ka Gospodu Bogu svojemu i poslušaš glas njegov u svemu što ti ja zapovijedam danas, ti i sinovi tvoji, iz svega srca svojega i iz sve duše svoje,
 Tada æe Gospod Bog tvoj povratiti roblje tvoje i smilovaæe se na tebe, i opet æe te sabrati izmeðu svijeh naroda, po kojima te bude rasijao Gospod Bog tvoj.
@@ -7839,6 +7871,7 @@ I Saul izide sa svojim ljudima da ga traži; a Davidu javiše, te on siðe sa st
 I Saul iðaše jednom stranom planine, a David sa svojim ljudima drugom stranom planine; i David hiæaše da uteèe Saulu, jer Saul sa svojim ljudima opkoljavaše Davida i njegove ljude da ih pohvata.
 U tom doðe glasnik Saulu govoreæi: brže hodi; jer Filisteji udariše na zemlju.
 Tada se vrati Saul ne tjerajuæi dalje Davida, i otide pred Filisteje. Otuda se prozva ono mjesto Sela-Amalekot.
+
 A David otišavši odande stade na tvrdijem mjestima Engadskim.
 I kad se Saul vrati odagnavši Filisteje, rekoše mu govoreæi: eno Davida u pustinji Engadskoj.
 Tada uze Saul tri tisuæe ljudi izabranijeh iz svega Izrailja, i otide da traži Davida i ljude njegove po vrletima gdje su divokoze.
@@ -8511,6 +8544,7 @@ A car mu reèe: je li zdravo dijete Avesalom? Odgovori Ahimas: vidio sam veliku 
 A car mu reèe: ukloni se, i stani tamo. I on se ukloni, i stade.
 Tada, gle, doðe Husije i reèe: glas caru i gospodaru mojemu da te je Gospod izbavio danas iz ruku svijeh koji ustaše na te.
 A car reèe Husiju: je li zdravo dijete Avesalom? A Husije reèe: neka neprijatelji gospodara mojega cara i koji god ustaju na te zla radi, neka proðu kao to dijete.
+
 I javiše Joavu: evo car plaèe i tuži za Avesalomom.
 I pobjeda onoga dana pretvori se u žalost svemu narodu, jer narod èu u onaj dan gdje govore: žali car sina svojega.
 I narod se u onaj dan krijaše ulazeæi u grad kao što se krije narod koji se stidi kad pobjegne iz boja.
@@ -8865,6 +8899,20 @@ Josafat sin Farujin u Isaharu;
 Simej sin Ilin u Venijaminu;
 Gever sin Urijev u zemlji Galadskoj, u zemlji Siona cara Amorejskoga i Oga cara Vasanskoga; jedan bješe pristav u toj zemlji.
 Jude i Izrailja bijaše mnogo kao pijeska pokraj mora; i jeðahu i pijahu i veseljahu se.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 I Hiram car Tirski posla sluge svoje k Solomunu èuvši da su ga pomazali za cara na mjesto oca njegova, jer Hiram ljubljaše Davida svagda.
 A Solomun posla ka Hiramu i poruèi mu:
 Ti znaš da David otac moj nije mogao sagraditi doma imenu Gospoda Boga svojega od ratova kojima ga opkoliše, dokle ih Gospod ne položi pod noge njegove.
@@ -9851,6 +9899,7 @@ Tada Jodaj uèini zavjet izmeðu Gospoda i cara i naroda da æe biti narod Gospo
 Potom sav narod zemaljski otide u dom Valov, i raskopaše dom i oltar, i izlomiše likove njegove sasvijem; a Matana sveštenika Valova ubiše pred oltarima. A sveštenik opet uredi službu u domu Gospodnjem.
 I uze stotinike i vojvode i vojnike i sav narod zemaljski, i izvedoše cara iz doma Gospodnjega, i uðoše u dom carski putem na vrata vojnièka. I sjede na carski prijesto.
 I radovaše se sav narod zemaljski, i grad se umiri pošto Gotoliju ubiše maèem kod carskoga doma.
+
 Sedme godine Jujeve poèe carovati Joas, i carova èetrdeset godina u Jerusalimu. Materi mu bješe ime Sivija iz Virsaveje.
 I èinjaše Joas što je pravo pred Gospodom dokle ga god uèaše sveštenik Jodaj.
 Ali visine ne biše oborene; narod još prinošaše žrtve i kaðaše na visinama.
@@ -10537,6 +10586,21 @@ Sinovima Merarijevim po porodicama njihovijem daše ždrijebom od plemena Ruvimo
 Tako daše sinovi Izrailjevi Levitima te gradove i podgraða njihova.
 I daše ždrijebom od plemena sinova Judinijeh i od plemena sinova Simeunovijeh i od plemena sinova Venijaminovijeh te gradove, koje imenovaše poimence.
 I onima koji bijahu od roda sinova Katovijeh a gradovi njihovi i meðe njihove bijahu u plemenu Jefremovu,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 A sinovi Isaharovi bijahu: Tola i Fuja i Jasuv i Simron, èetvorica.
 A sinovi Tolini: Ozije i Refaja i Jerilo i Jamaj i Jefsam i Samuilo, poglavari otaèkih domova svojih od Tole, hrabri ljudi u porodicama svojim; bješe ih za vremena Davidova na broj dvadeset i dvije tisuæe i šest stotina.
 A sinovi Ozijevi: Izraja, i sinovi Izrajini: Mihailo i Ovadija i Joilo i Jesija, skupa pet poglavara.
@@ -11232,6 +11296,7 @@ Sina jedne žene izmeðu kæeri Danovijeh, kojemu je otac bio Tirac; on umije ra
 Neka dakle pšenicu i jeèam, ulje i vino, što je rekao gospodar moj, pošlje slugama svojim.
 A mi æemo nasjeæi drva na Livanu koliko ti god treba, i spustiæemo ih u splavovima morem u Jopu, a ti ih odande vozi u Jerusalim.
 Tada Solomun izbroji sve inostrance koji bijahu u zemlji Izrailjevoj poslije brojenja kad ih izbroji David otac njegov, i naðe ih se sto i pedeset i tri tisuæe i šest stotina;
+
 I poèe Solomun zidati dom Gospodnji u Jerusalimu na brdu Moriji, koje bi pokazano Davidu ocu njegovu na mjestu koje bješe pripravio David, na gumnu Ornana Jevusejina.
 A poèe zidati drugoga dana drugoga mjeseca èetvrte godine carovanja svojega.
 A ovako zasnova Solomun da zida dom Božji: u dužinu šezdeset lakata po staroj mjeri, a u širinu dvadeset lakata.
@@ -11493,6 +11558,7 @@ I zavapi Asa ka Gospodu Bogu svojemu govoreæi: Gospode, tebi je ništa pomoæi 
 I razbi Gospod Etiopljane pred Asom i pred Judom, i pobjegoše Etiopljani.
 I tjera ih Asa i narod koji bijaše s njim dori do Gerara. I popadaše Etiopljani da ih nijedan ne osta živ, jer se satrše pred Gospodom i pred vojskom njegovom; i oni odnesoše plijen velik veoma.
 I pobiše sve gradove oko Gerara, jer doðe na njih strah Gospodnji, i oplijeniše sve one gradove, jer bijaše u njima mnogo plijena.
+
 Tada duh Božji doðe na Azariju sina Odidova;
 Te otide pred Asu i reèe mu: èujte me, Aso i sve pleme Judino i Venijaminovo; Gospod je s vama, jer ste vi s njim; i ako ga ustražite, naæi æete ga; ako li ga ostavite, i on æe vas ostaviti.
 Dugo je Izrailj bez pravoga Boga i bez sveštenika uèitelja, i bez zakona.
@@ -12385,6 +12451,12 @@ I razgledavši ustah i rekoh starješinama i glavarima i ostalom narodu: ne bojt
 A kad èuše neprijatelji naši da smo doznali, razbi Gospod njihovu namjeru, i mi se vratismo svi k zidu, svaki na svoj posao.
 I od tada polovina mojih momaka poslovaše, a druga polovina držaše koplja i štitove i lukove i oklope, i knezovi stajahu iza svega doma Judina.
 I koji zidahu i koji nošahu teret i koji tovarahu, svaki jednom rukom raðaše a u drugoj držaše koplje.
+
+
+
+
+
+
 I stade velika vika ljudi i žena na braæu njihovu Judejce.
 Jer neki govorahu: nas i sinova naših i kæeri naših ima mnogo; da dobavimo žita da jedemo i ostanemo živi.
 Drugi opet govorahu: da založimo polja svoja i vinograde i kuæe da dobijemo žita u ovoj gladi.
@@ -12495,6 +12567,7 @@ Imahu sedam stotina i trideset i šest konja, dvije stotine i èetrdeset i pet m
 Tada neki izmeðu glavara domova otaèkih priložiše na posao. Tirsata dade u riznicu tisuæu drama zlata, pedeset èaša, pet stotina i trideset haljina sveštenièkih.
 A glavari domova otaèkih dadoše u riznicu za posao dvadeset tisuæa drama zlata, i srebra dvije tisuæe i dvjesta mina.
 A što dade ostali narod bješe dvadeset tisuæa drama zlata, i dvije tisuæe mina srebra, i šezdeset i sedam haljina sveštenièkih.
+
 Tada se skupi sav narod jednodušno na ulicu koja je pred vratima vodenijem, i rekoše Jezdri književniku da donese knjigu zakona Mojsijeva koji dade Gospod Izrailju.
 I donese Jezdra sveštenik zakon pred zbor, u kom bjehu ljudi i žene i svi koji mogahu razumjeti, prvoga dana sedmoga mjeseca.
 I èita je na ulici koja je pred vratima vodenijem od jutra do podne pred ljudima i ženama i onijem koji mogahu razumjeti, i uši svemu narodu bijahu obraæene ka knjizi zakonskoj.
@@ -12550,6 +12623,7 @@ I carevi naši, knezovi naši i oci naši ne izvršivaše zakona tvojega niti ma
 Jer u carstvu svom i u velikom dobru tvom koje si im èinio, i u zemlji prostranoj i rodnoj koju si im dao, ne služiše tebi niti se povratiše od zlijeh djela svojih.
 Evo, mi smo danas robovi; i još u zemlji, koju si dao ocima našim da jedu rod njezin i dobra njezina, evo mi smo robovi u njoj.
 I ona rod svoj obilati raða carevima koje si postavio nad nama za grijehe naše, i koji gospodare nad našim tjelesima i nad stokom našom po svojoj volji, te smo u velikoj tjeskobi.
+
 A koji zapeèatiše bjehu ovi: Nemija Tirsata, sin Ahalijin, i Sedekija,
 Seraja, Azarija, Jeremija,
 Pashor, Amarija, Malhija,
@@ -13923,6 +13997,14 @@ Pod njim su oštri crepovi, stere sebi oštre stvari u glibu.
 Za sobom ostavlja svijetlu stazu, rekao bi da je bezdana osijedjela.
 Ništa nema na zemlji da bi se isporedilo s njim, da bi stvoreno bilo da se nièega ne boji.
 Što je god visoko prezire, car je nad svijem zvijerjem.
+
+
+
+
+
+
+
+
 
 Tada Jov odgovori Gospodu i reèe:
 Znam da sve možeš, i da se ne može smesti što naumiš.
@@ -17485,6 +17567,7 @@ I to je ljuto zlo što odlazi kako je došao; i kaka mu je korist što se trudio
 I svega vijeka svojega jeo u mraku, i mnogo se brinuo i žalostio i ljutio?
 Eto, to vidjeh da je dobro i lijepo èovjeku da jede i pije i uživa dobro od svega truda svojega kojim se trudi pod nebom za života svojega, koji mu Bog da, jer mu je to dio.
 I kad kome Bog da bogatstvo i blago, i da mu da uživa i uzima svoj dio i da se veseli s truda svojega, to je dar Božji.
+
 Ima zlo koje vidjeh pod suncem i èesto je meðu ljudima:
 Nekome Bog da bogatstvo i blago i slavu, te duša njegova ima sve što god želi, ali mu ne da Bog da to uživa, nego uživa drugi. To je taština i ljuto zlo.
 Da bi ko rodio sto sinova i živio mnogo godina i dani bi se vijeka njegova veoma namnožili, a duša se njegova ne bi nasitila dobra, te ni pogreba ne bi imao, kažem da je bolje nedonošèe od njega.
@@ -17694,6 +17777,7 @@ Ko je ona što se vidi kao zora, lijepa kao mjesec, èista kao sunce, strašna k
 Siðoh u orašje da vidim voæe u dolu, da vidim cvate li vinova loza, pupe li šipci.
 Ne doznah ništa, a duša me moja posadi na kola Aminadavova.
 Vrati se, vrati se Sulamko, vrati se, vrati se, da te gledamo. Šta æete gledati na Sulamci? kao èete vojnièke.
+
 Kako su lijepe noge tvoje u obuæi, kæeri kneževska; sastavci su bedara tvojih kao grivne, djelo ruku umjetnièkih.
 Pupak ti je kao èaša okrugla, koja nije nikad bez piæa; trbuh ti je kao stog pšenice ograðen ljiljanima;
 Dvije dojke tvoje kao dva blizanca srnèeta;
@@ -17918,6 +18002,7 @@ Zato se Gospod neæe radovati mladiæima njegovijem, i na sirote njegove i na ud
 Jer æe se razgorjeti bezbožnost kao oganj, koji sažeže èkalj i trnje, pa upali gustu šumu, te otide u dim visoko.
 Od gnjeva Gospoda nad vojskama zamraèiæe se zemlja i narod æe biti kao hrana ognju, niko neæe požaliti brata svojega.
 I zgrabiæe s desne strane, pa æe opet biti gladan, i ješæe s lijeve strane, pa se opet neæe nasititi; svaki æe jesti meso od mišice svoje,
+
 Teško onima koji postavljaju zakone nepravedne i koji pišu nepravdu,
 Da odbiju od suda uboge, i da otimaju pravicu siromasima naroda mojega, da bi im plijen bile udovice i sirote grabež.
 A što æete èiniti u dan pohoðenja i pogibli koja æe doæi izdaleka? kome æete pribjeæi za pomoæ? gdje li æete ostaviti slavu svoju?
@@ -18964,6 +19049,7 @@ Ali sada, Gospode, ti si naš otac; mi smo kao, a ti si naš lonèar, i svi smo 
 Gospode, ne gnjevi se veoma, i ne pominji dovijeka bezakonja; evo, pogledaj; mi smo svi tvoj narod.
 Gradovi svetosti tvoje opustješe; Sion opustje, Jerusalim posta pustoš.
 Dom naše svetinje i naše krasote, u kom te slaviše oci naši, izgorje ognjem, i sve što nam bješe drago potrveno je.
+
 Potražiše me koji ne pitahu za me; naðoše me koji me ne tražahu; rekoh narodu koji se ne zove mojim imenom: evo me, evo me.
 Vas dan pružah ruke svoje narodu nepokornu, koji ide za svojim mislima putem koji nije dobar,
 Narodu, koji me jednako gnjevi u oèi, koji prinosi žrtve u vrtovima i kadi na opekama;
@@ -19268,6 +19354,7 @@ Reci: ovako govori Gospod: i mrtva æe tjelesa ljudska ležati kao gnoj po njivi
 Ovako veli Gospod: mudri da se ne hvali mudrošæu svojom, ni jaki da se ne hvali snagom svojom, ni bogati da se ne hvali bogatstvom svojim.
 Nego ko se hvali, neka se hvali tijem što razumije i poznaje mene da sam ja Gospod koji èinim milost i sud i pravdu na zemlji, jer mi je to milo, govori Gospod.
 Eto, idu dani, veli Gospod, kad æu pohoditi sve, obrezane i neobrezane,
+
 Slušajte rijeè koju vam govori Gospod, dome Izrailjev.
 Ovako veli Gospod: ne uèite se putu kojim idu narodi, i od znaka nebeskih ne plašite se, jer se od njih plaše narodi.
 Jer su uredbe u naroda taština, jer sijeku drvo u šumi, djelo ruku umjetnièkih sjekirom;
@@ -21006,6 +21093,11 @@ Mili æete mi biti s ugodnijem mirisom, kad vas izvedem iz naroda i saberem vas 
 I poznaæete da sam ja Gospod kad vas dovedem u zemlju Izrailjevu, u zemlju za koju podigoh ruku svoju da æu je dati ocima vašim.
 I ondje æete se opomenuti putova svojih i svijeh djela svojih, kojima se oskvrniste, i sami æete sebi biti mrski za sva zla svoja koja èiniste.
 I poznaæete da sam ja Gospod kad vam uèinim radi imena svojega; ne po vašim zlijem putovima niti po opakim djelima vašim, dome Izrailjev, govori Gospod Gospod.
+
+
+
+
+
 Opet mi doðe rijeè Gospodnja govoreæi:
 Sine èovjeèji, okreni lice svoje na jug i pokaplji prema jugu, i prorokuj na šumu u južnom polju.
 I reci šumi južnoj: èuj rijeè Gospodnju, ovako veli Gospod Gospod: evo ja æu raspaliti u tebi oganj koji æe proždrijeti u tebi svako drvo zeleno i svako drvo suho; plamen razgorjeli neæe se ugasiti, i izgorjeæe od njega sve od juga do sjevera.
@@ -21941,6 +22033,9 @@ Te rijeèi još bjehu u ustima caru, a glas doðe s neba: tebi se govori, care N
 I biæeš prognan izmeðu ljudi, i živjeæeš sa zvijerjem poljskim, hraniæe te travom kao goveda, i sedam æe vremena proæi preko tebe dokle poznaš da višnji vlada carstvom ljudskim i daje ga kome hoæe.
 U taj èas ispuni se ta rijeè na Navuhodonosoru; i bi prognan izmeðu ljudi i jede travu kao goveda, i rosa nebeska kvasi mu tijelo da mu narastoše dlake kao pera u orla i nokti kao u ptica.
 Ali poslije toga vremena ja Navuhodonosor podigoh oèi svoje k nebu, i um moj vrati mi se, i blagoslovih višnjega, i hvalih i slavih onoga koji živi dovijeka, èija je vlast vlast vjeèna i èije je carstvo od koljena do koljena;
+
+
+
 Car Valtasar uèini veliku gozbu tisuæi knezova svojih, i pijaše vino pred tisuæom njih.
 Napiv se vina Valtasar zapovjedi da se donesu sudovi zlatni i srebrni, koje bješe odnio Navuhodonosor otac mu iz crkve Jerusalimske, da iz njih piju car i knezovi mu, i žene njegove i inoèe njegove.
 I donesoše zlatne sudove koje bjehu odnijeli iz crkve doma Gospodnjega u Jerusalimu, i pijahu iz njih car i knezovi njegovi, žene njegove i inoèe njegove;
@@ -21971,6 +22066,7 @@ TEKEL, izmjeren si na mjerila, i našao si se lak.
 FERES, razdijeljeno je carstvo tvoje, i dano Midijanima i Persijanima.
 Tada zapovjedi Valtasar, te obukoše Danila u skerlet, i metnuše mu zlatnu verižicu oko vrata, i proglasiše za nj da je treæi gospodar u carstvu.
 Istu noæ bi ubijen Valtasar car Haldejski.
+
 Svidje se Dariju te postavi nad carstvom sto i pedeset upravitelja da budu nad svijem carstvom;
 A nad njima tri starješine, od kojih jedan bješe Danilo, kojima æe upravitelji davati raèune da ne bi caru bilo štete.
 A taj Danilo nadvišivaše starješine i upravitelje, jer u njemu bješe velik duh i car mišljaše da ga postavi nad svijem carstvom svojim.
@@ -22170,6 +22266,8 @@ I ona opet zatrudnje i rodi kæer; i Gospod mu reèe: nadjeni joj ime Loruhama; 
 A na dom Judin smilovaæu se, i izbaviæu ih Gospodom Bogom njihovijem, a neæu ih izbaviti lukom ni maèem ni ratom ni konjma ni konjicima.
 Potom odbivši od sise Loruhamu opet zatrudnje i rodi sina.
 I reèe Gospod: nadjeni mu ime Loamija; jer vi nijeste moj narod, niti æu ja biti vaš.
+
+
 Recite braæi svojoj: narode moj; i sestrama svojim: pomilovana.
 Prite se s materom svojom, prite se, jer mi nije žena, niti sam joj ja muž; neka odbaci kurvarstva svoja od lica svojega, i preljube svoje od dojaka svojih,
 Da je ne bih svukao golu i uèinio je kaka je bila onaj dan kad se rodila, i da je ne bih postavio da bude kao pustinja i obratio je da bude kao zemlja zasušena, i umorio je žeðu.
@@ -22318,6 +22416,7 @@ Kako da te dam, Jefreme? da te predam, Izrailju? kako da uèinim od tebe kao od 
 Neæu izvršiti ljutoga gnjeva svojega, neæu opet zatrti Jefrema; jer sam ja Bog a ne èovjek, svetac usred tebe; neæu doæi na grad.
 Iæi æe oni za Gospodom; on æe rikati kao lav; kad rikne, sa strahom æe dotrèati sinovi s mora;
 Sa strahom æe dotrèati iz Misira kao ptica, i kao golub iz zemlje Asirske; i naseliæu ih u kuæama njihovijem, govori Gospod.
+
 Opkolio me je Jefrem lažju i dom Izrailjev prijevarom; ali Juda još vlada s Bogom i vjeran je sa svetima.
 Jefrem se hrani vjetrom, i ide za ustokom; svaki dan množi laž i pogibao; i hvataju vjeru s Asircem i nose ulje u Misir.
 I s Judom ima Gospod parbu i pohodiæe Jakova prema putovima njegovijem, platiæe mu po djelima njegovijem.
@@ -22348,6 +22447,7 @@ Svezano je bezakonje Jefremovo, ostavljen je grijeh njegov.
 Bolovi kao u porodilje spopašæe ga, sin je nerazuman, jer ne bi toliko vremena ostao u utrobi.
 Od groba æu ih izbaviti, od smrti æu ih saèuvati; gdje je, smrti, pomor tvoj? gdje je, grobe, pogibao tvoja? kajanje æe biti sakriveno od oèiju mojih.
 Rodan æe biti meðu braæom svojom; ali æe doæi istoèni vjetar, vjetar Gospodnji, koji ide od pustinje, i usahnuæe mu izvor, i studenac æe mu zasušiti; on æe odnijeti blago od svijeh dragih zaklada.
+
 Obrati se, Izrailju, ka Gospodu Bogu svojemu, jer si pao svojega radi bezakonja.
 Uzmite sa sobom rijeèi, i obratite se ka Gospodu; recite mu: oprosti sve bezakonje, i primi dobro; i daæemo žrtve usana svojih.
 Asirac nas ne može izbaviti, neæemo jahati na konjma, niti æemo više govoriti djelu ruku svojih: Bože naš; jer u tebe nalazi milost sirota.
@@ -22405,11 +22505,32 @@ I gumna æe se napuniti žita, a kace æe se preljevati vinom i uljem.
 I naknadiæu vam godine koje izjede skakavac, hrušt i crv i gusjenica, velika vojska moja, koju slah na vas.
 I ješæete izobila, i biæete siti i hvaliæete ime Gospoda Boga svojega, koji uèini s vama èudesa, i narod moj neæe se posramiti dovijeka.
 I poznaæete da sam ja usred Izrailja, i da sam ja Gospod Bog vaš, i da nema drugoga, i narod moj neæe se posramiti dovijeka.
+
+
+
+
+
 Jer, gle, u one dane i u ono vrijeme, kad vratim roblje Judino i Jerusalimsko,
 Sabraæu sve narode, i svešæu ih u dolinu Josafatovu, i ondje æu se suditi s njima za svoj narod i za našljedstvo svoje Izrailja, kojega rasijaše meðu narode i razdijeliše zemlju moju;
 I za moj narod bacaše ždrijeb, i davaše dijete za kurvu, i prodavaše djevojku za vino, te piše.
 I šta hoæete vi sa mnom, Tire i Sidone, i svi krajevi Palestinski? hoæete li da mi platite? i hoæete li da mi vratite? Odmah æu vam bez oklijevanja platiti platu vašu na vašu glavu.
 Jer uzeste srebro moje i zlato moje, i najljepše zaklade moje unesoste u svoje crkve.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ A ljudi stadoše veslati da bi došli ka kraju; ali ne mogahu, jer im bura na mo
 Tada prizvaše Gospoda i rekoše: molimo ti se, Gospode, da ne poginemo radi duše ovoga èovjeka, i nemoj metnuti na nas krvi prave, jer ti, Gospode, èiniš kako hoæeš.
 Potom uzeše Jonu i baciše ga u more, i presta bura na moru.
 Tada se pobojaše oni ljudi Gospoda vrlo, i prinesoše žrtvu Gospodu i uèiniše zavjete.
+
 A Gospod zapovjedi, te velika riba proguta Jonu; i Jona bi u trbuhu ribljem tri dana i tri noæi.
 I zamoli se Jona Gospodu Bogu svojemu iz trbuha ribljega,
 I reèe: zavapih u nevolji svojoj ka Gospodu, i usliši me; iz utrobe grobne povikah, i ti èu glas moj.
@@ -22715,6 +22837,7 @@ I zatræu gradove u tvojoj zemlji, i razvaliæu sva tvrda mjesta tvoja;
 I istrijebiæu vraèanje iz ruku tvojih, i neæeš imati gatara;
 I istrijebiæu likove tvoje rezane i stupove tvoje isred tebe, i neæeš se više klanjati djelu ruku svojih;
 I iskorijeniæu gajeve tvoje isred tebe, i raskopaæu gradove tvoje,
+
 Slušajte šta govori Gospod: ustani, sudi se s gorama, i neka èuju humovi glas tvoj.
 Slušajte, gore i tvrdi temelji zemaljski, parbu Gospodnju, jer Gospod ima parbu s narodom svojim, i s Izrailjem se sudi.
 Narode moj, šta sam ti uèinio? i èim sam ti dosadio? Odgovori mi.
@@ -22765,6 +22888,7 @@ Iz tebe je izašao koji smišlja zlo Gospodu, savjetnik nevaljao.
 Ovako veli Gospod: ako i jesu u sili i mnogo ih ima, opet æe se isjeæi i proæi. Muèio sam te, neæu te više muèiti.
 Nego æu sada slomiti jaram njegov s tebe, i pokidaæu tvoje okove.
 Ali za tebe zapovjedi Gospod da se ne sije više ime tvoje; iz doma bogova tvojih istrijebiæu likove rezane i livene; naèiniæu ti od njega grob kad budeš prezren.
+
 Izaðe zatiraè na te, èuvaj grad, pazi na put, utvrdi bedra, ukrijepi se dobro.
 Jer Gospod povrati slavu Jakovljevu kao slavu Izrailjevu, jer ih pustošnici opustošiše i loze im potrše.
 Štit je junaka njegovijeh crven, vojnici su u skerletu; kola æe mu biti kao zapaljeni luèevi na dan kad se uvrsta, i jele æe se ljuljati strašno.
@@ -22962,6 +23086,10 @@ I reèe mi anðeo koji govoraše sa mnom: vièi i reci: ovako veli Gospod nad vo
 I gnjevim se silno na narode bezbrižne, jer se malo razgnjevih a oni pomogoše na zlo.
 Zato ovako veli Gospod: obratih se k Jerusalimu milošæu, dom æe se moj opet sazidati u njemu, govori Gospod nad vojskama, i uže æe se zategnuti preko Jerusalima.
 Još vièi i reci: ovako veli Gospod nad vojskama: opet æe gradovi moji obilovati dobrom, i Gospod æe opet utješiti Sion i opet æe izabrati Jerusalim.
+
+
+
+
 Opet podigoh oèi svoje i vidjeh, i gle, èovjek, i u ruci mu uže mjeraèko.
 I rekoh: kuda ideš? A on mi reèe: da izmjerim Jerusalim da vidim kolika mu je širina i kolika mu je dužina.
 I gle, anðeo koji govoraše sa mnom izide, i drugi anðeo izide mu na susret.
@@ -23205,6 +23333,12 @@ Zato hvalimo ponosite da su sreæni; napreduju koji èine bezakonje, i koji isku
 Tada koji se boje Gospoda govoriše jedan drugome, i pogleda Gospod, i èu, i napisa se knjiga za spomen pred njim za one koji se boje Gospoda i misle o imenu njegovu.
 Ti æe mi biti blago, veli Gospod nad vojskama, u onaj dan kad ja uèinim, i biæu im milostiv kao što je otac milostiv svome sinu koji mu služi.
 Tada æete se obratiti i vidjeæete razliku izmeðu pravednika i bezbožnika, izmeðu onoga koji služi Bogu i onoga koji mu ne služi.
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Jer dovedoste ove ljude koji niti su crkvu Dijaninu pokrali, niti hule na vašu 
 A Dimitrije i majstori koji su s njim ako imaju kakvu tužbu, imaju sudovi, i imaju namjesnici, neka tuže jedan drugoga.
 Ako li što drugo ištete, neka se izvidi na pravoj skupštini.
 Jer se bojimo da ne budemo tuženi za današnju bunu; a nijednoga uzroka nema kojijem bismo se mogli opravdati za ovu bunu. I ovo rekavši raspusti narod koji se bješe sabrao.
+
 A pošto se utiša buna, dozva Pavle uèenike, i utješivši ih oprosti se s njima, i iziðe da ide u Maæedoniju.
 I prošavši one zemlje, i svjetovavši ih mnogijem rijeèima, doðe u Grèku.
 Poživljevši pak onamo tri mjeseca stadoše mu Jevreji raditi o glavi kad šæaše da se odveze u Siriju, i namisli da se vrati preko Maæedonije.
@@ -29122,6 +29257,7 @@ Zato, ne buduæi kod vas, pišem ovo da kad doðem ne uèinim bez šteðenja po 
 A dalje, braæo, radujte se, savršujte se, utješavajte se, jednako mislite, mir imajte: i Bog ljubavi i mira biæe s vama.
 Pozdravite jedan drugoga cjelivom svetijem. Pozdravljaju vas svi sveti.
 Blagodat Gospoda našega Isusa Hrista i ljubav Boga i oca i zajednica svetoga Duha sa svima vama. Amin.
+Blagodat Gospoda našeg Isusa Hrista i ljubav Boga i Oca i zajednica Svetog Duha sa svima vama. Amin.   
 Pavle apostol, ni od ljudi, ni kroz èovjeka, nego kroz Isusa Hrista i Boga oca, koji ga vaskrse iz mrtvijeh,
 I sva braæa koja su sa mnom, crkvama Galatijskijem:
 Blagodat vam i mir od Boga oca i Gospoda našega Isusa Hrista,

@@ -926,6 +926,7 @@ Nyampu wiri pirli manu pirli panu-kari kujarna-jana yurturlurla yirrarnu, ngula-
 <range>
 Kaatu kujalpa-pala puraja Yipuruyamurlu manu Nayururlu, ngulangkuju kapu-ngali nyanyi kajirli nyiyarlangurla nyarrpa-jarrimi. Kajinpaju ngajulu pinyi, ngulaju kapujurla Kaaturlu kunka-mani. Kala kajilparnangku pungkarla, ngulaju Kaaturlu kajikangkurla kunka-mani-yijala.” Ngula-jangka, Jakupurla wangkaja Lapanaku, “Kaaturla yirdingka, ngulalpa Yijakirli ngajukupalangurlu puraja, wangkami karnangku kularna pirli-paturla yalumpu-paturla jingijingi yani nyuntu-nyangu-kurra ngurrara-kurra nyuntuku pinjaku.”
 Ngula-jangka, Jakupurlurla jiyipi pinjarla purraja warntarri-nyayirni-wangu Kaatuku. Ngula-jana wati-patuku wungu-warnuku wangkaja yungulu yaninjarla ngarni kuyu manu mangarri nyanungu-kurlurlu. Ngulalu ngarninjaku lawa-jarrija, ngurrangka-jarrijalu yalumpurla pirlingka.
+
 Kujalpa Jakupu wapanja-yanu warlalja-patu-kurlu manu nyanungu-nyangu-kurlu nyiyarningkijarra-kurlu, marramarra-patulurla nyanunguku rdipija.
 Kuja-jana nyanungu-patu nyangu Jakupurlu, wangkaja-nyanu kuja, “Ngurra nyampuju Kaatu-kurlangu!” Ngula-jangka, ngurra yalumpu yirdi-manu ‘Mayami’.
 Jakupukupurdangka papardi-nyanulpa nyinaja ngurrararla witangka yirdingka Jiirirla kujalpa karrija ngurrararla wiringka yirdingka Yitamarla. Ngula-jana Jakupurlu yilyaja wati-patu nyanungu-nyangu Yijuwu-kurra yimi-kirli.
@@ -1741,6 +1742,10 @@ Ngula-palangu kingirli yimi yilyaja Mujujuku manu Yarunuku yungu-pala nganta nya
 Mujujurlu yalu-manu nyanunguju, “Lawa! Kajirnalu-jana puluku-wati pinyi, manu kajirnalurla purranjarla yinyi YAAWIYI-ki Kaatuku, kapulu-nganpa Yijipi-wardingki-paturlu nyanyi, manu kapulu-nganpa kulu-jarrimi kajirnalu-jana puluku-wati jurnta pinyi. Kapulu-nganpa wangkami, ‘Yuwa! Nyiya-jangka kankulu-jana pulukuju pinyi? Mukunypa kalu-nganpa nyina. Purami karnalu-jana!’ Ngula-jangka kapulu pirli mani, kapulu-nganpa luwarni tarnnga-kurra pinjakungarntirli!
 Kujarlanya kularnalurla YAAWIYI-kiji warntarriji purrami nyampurlaju. Kujakuju kapurnalu jilja-wana wapami parra marnkurrpaku. Yinyarlanya kapurnalurla kuyuju purrami nyanungukuju. Kujakunya-nganpa YAAWIYI-ji wangkaja.”
 Ngula kingirli yalu-manu Mujujuju, “Yuwayi, nyuntu manu nyuntu-nyangu yapalu yanta jilja-kurra Yijipi yampinjarla. Kulalu wurnturu yanta. Ngarili kutu-mipa yanta yungunkulurla YAAWIYI-ki kuyu purranjarla yinyi Kaatuku. Yaninjakungarntijirla wangkaya yungu-nganpa yimangi jurnta yilyami.”
+
+
+
+
 YAAWIYI-rla wangkaja Mujujuku, “Yaninjarla wangkayarla Yijipi-wardingki kingiki, ‘Kujanya kangku wangka YAAWIYI-ji yangka Yipuru-patu-kurlangu Kaatuju nyuntukuju, “Ngaju-nyangu yapangku yungujulurla pulka-pinyi ngajuku jiljangka. Kula-jana warla-pajika!” ’”
 Ngula-jangka, Mujujurla yaninjarla wangkaja kingiki, “Marda kapunpa-jana warla-pajirni Yijirali-pinki yapaju. Marda kapunpa-jana nyampurla Yijipirla mardarni.
 Kajinpa-jana mardarni, YAAWIYI-rli kapungku murrumurru-mani nyanungu-nyangu yartarnarri-kirlirli. Kapu-jana murrumurru-mani nyuntu-nyangu puluku-wati, manu kapu-jana murrumurru-mani nantuwu-wati, tangkiyi-wati, kawartawarta-wati manu jiyipi-wati ngurujarraranypa Yijipirla. Kapulu nyurnu-jarrinjarla muku palimi.
@@ -2076,6 +2081,7 @@ Kujalu yapangku nyampu purda-nyangu, karrija-jukulpalu wurnturu-juku pirli warar
 <range>
 <range>
 <range>
+
 
 
 
@@ -3603,6 +3609,13 @@ Junga kujaju. Parrangkaju, kalarla mangkurdu wapirrija Kaluku Tarrukukuju. Munga
 
 
 
+
+
+
+
+
+
+
 ...
 <range>
 <range>
@@ -4228,6 +4241,21 @@ Ngula-jangkaju, Yamili-patu manu Kanana-wardingki-patulu kaaku-nyayirnili jitija
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 …YAAWIYI-rla wangkaja Mujujuku,
 “Wangkaya-jana Yijirali-pinkiki kuja kalu 12-pala warlalja-paturla turnu-warnu-paturla nyina. Wangkaya-jana 12-palaku wiriwiriki yungungkulu watiya jukati-patu nyanungurra-nyangu maninjarla yinyi nyuntuku. Yirraka-jana wiriwiri-kirlangu yirdi jukati-paturla 12-palarla.
 Liipi-kirlangu-jangka manta Yarunu-kurlangu jukati. Nyanunguju wiri yaliki turnu-warnuku. Yarunu-kurlangu yirdi yirraka yalirla jukatirla. Manta-jana yalirra 12-pala jukati yalirra-kurlu wiri 12-pala-kurlu yirdi-kirli.
@@ -4577,6 +4605,7 @@ Wangkaya-jana yungulpalu purda-nyangkarla wangkanja-kurra yangka kujangkulu nyun
 Jalangu-jangka kaji Jajuwa ngampurrpa nyina nyarrpa-jarrinjaku, yaninjarla yungulpa japikarla Yalijara maralypikingarduyu. Kaji nyiyarlanguku japirni, ngulaju Yalijararlu kapu-palangu miimii-nyanyi-wiyi pamarrpa wita-jarra kuja karlipa-jana yirdi-mani Yurimi manu Tumini. Yinya pamarrpa-jarra-ngurlu YAAWIYI-ji kapurla wangkami Yalijarakuju. Ngula-jangkaju, Yalijaraju kapu-jana wangkami Jajuwaku manu Yijirali-pinkiki nyarrpa-jarrinjaku.”
 Junga-juku, Mujujurluju purda-nyangu YAAWIYI-ji. Wangkajarla Jajuwaku yungu karrimi kamparru Yalijararla kujalpalu Yijirali-pinkirli nyangu.
 Ngula-jangka, Mujujurlu-nyanu rdaka yirrarnu Jajuwa-kurlangurla jurrungka, manu-jana yapaku wangkaja, “Kaaturlu milarnu wati nyampuju yungu-nyarra wiri nyina nyurrurlaku.” Kujanyarla wangkaja YAAWIYI-ji Mujujuku yungurla Jajuwarlu marlaja kanyi yaliji warrki.…
+
 
 
 
@@ -5365,6 +5394,7 @@ Ngula-jangkanya, tarnngangkujukulu manngu-nyangka jungarnirli YAAWIYI-kirli. Nya
 
 
 
+
 …Mujuju-jana wangkaja nyanungurraku, “YAAWIYI-rli ngalipa-nyangu Kaaturlu kapu-nyarra yinyi nyurrurlaku yapaku panu-nyayirni jinta-kari jinta-kari ngurra yungunkulu ngulangka nyina. Kajinkili yalirla nyina, kajinkili marda nyanyi wati, karnta marda kuja-ka majumaju ngurrju-mani, yalirli yapangku kula-ka yalirli YAAWIYI-kirlangu kuruwarri purami jungarnirli.
 Wati yinyarlu marda, karnta yinyarlu mardalpa-pala pulka-pinjakungarnti parntarrinjunu kamparru yinya-karirla kujalu juju ngurrju-manu pirli-jangka manu watiya-jangka. Mardalpa-palarla pulka-pungu yalirraku majumajuku. Mardalpa-palarla kamparru-wiyi parntarrinjunu wantaku, kirntangiki, yanjilypiriki marda. Ngarrurnurna-nyarra nyurrurlaju ‘Kuja-wangulu nyinaka!’.
 Kaji yapa yanirni, manu kaji-nyarra wangkami nyurrurlaku kuja yapa ngalya-kari nganta nyangu parntarrinja-kurra, ngulaju nyurrurlarlu yaninjarla nyangka junga-japa yimiji. Kajilpa yali yapa-kari parntarrinjintarla kamparru yalirrarla kuja-piyarla, kujaju maju-nyayirni nyampurlaju Yijiralirla.
@@ -5406,6 +5436,8 @@ Nyampuju jarukungarduyu kapuju marlaja wangkami. Kaji yapa ngana-puka purda-nyan
 Jinta-kari jarukungarduyurlu marda kajika-jana marda yimi-karilki yimi-ngarrirni yapakuju, yimi ngaju kularnarla wangkaja. Kula marda-ka junga wangkami. Nyanungu nganta kaju marlaja wangkami ngajuluku. Yalirli jarukungarduyurlu kajika-jana yapakuju jukurrpa-kari yimi-ngarrirni yali kuja-ka juju-kari-kirlangu nguna, kula ngaju-nyangu. Kaji kuja-jarrimi, nyurrurlarlulu tarnnga-kurra pungka!’
 Kuja marda kankulu manngu-nyanyi, ‘Kuja kangalpa jarukungarduyu nganta wangka ngalipaku, nyarrparlurnalu milya-pinyi nyampuju yimi marda YAAWIYI-kirlangu-japa-ka wangka, juju-kari-kirlangu marda-ka wangka?’
 Yapa jarukungarduyu kajika-nyarra yaninjarla wangka kuja, ‘YAAWIYI-ji wangkaja ngajuku kapu-nyarra nyiyarlangu ngurrju marda maju marda rdipimi nyurrurlakuju.’ Kujanya kajika-nyarra wangkami. Ngula-jangkaju, ngakalku kaji-nyarra yangka ngurrju manu marda maju nyiyarlangu rdipimi, ngulaju ngula-juku. Kari-ngantarla YAAWIYI junga wangkaja yaliki jarukungarduyuku. Lawangkaju, kularla YAAWIYI-ji wangkaja, lawa. Ngari-nyarra warlkangku yimirr-yungu. Ngulaju jamulu wangkamirra! Purda-nyanja-wangurlulu yampiya!”…
+
+
 
 
 
@@ -7212,6 +7244,56 @@ Yijirunujulpa nyinaja Raamakupalangu. Raamajulpa nyinaja Minatapakupalangu.
 Minatapajulpa nyinaja Naajanakupalangu. Naajanajulpa nyinaja Jalmanakupalangu.
 Jalmanajulpa nyinaja Puwajakupalangu. Puwajajulpa nyinaja Yuputukupalangu.
 Yuputujulpa nyinaja Jiijikipalangu, manu Jiijijilpa nyinaja Tapitikipalangu.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22598,6 +22680,45 @@ YAAWIYI, ngajuju karnangku wala-nyinami. Nyuntu kanpaju tarnnga-juku nyina yimir
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Parrangka jintangka, YAAWIYI Kaatu wangkajarla yirdikiji Juunaku Yamitayi-kirlanguku kaja-nyanuku.
 “Purda-nyangkaju yirriyirrirli! Yani kanpa jalangu yali-kirra kirri wiri-kirra yirdi Ninupu-kurra. Maju karna-jana nyanyi, kajikarna-jana ngaju-nyangu-kurlurlu yartarnarri-kirlirli riwarri-mani. Ngula-kujakuju, yaninjarla-jana punpun-ngarrika yapa parliyaku.”
 Juuna wangkaja-nyanu, “Nyarrpara-kurrarna wuruly-yani YAAWIYI-kijaku? Mardarna wuruly-yani wurnturu karlumpayi nguru-kari-kirra Payini-kirra.” Junga-juku, Juuna kula yanu Ninupu-kurra kakarrumpayi, kala lawa. Kala yanu kirri-kari-kirra yirdi-kirra Jaapa-kurra-wiyi. Kuja yukajarra, nyangu pawurtu kujalpa wurdujarra-jarrija yaninjakungarnti wurna Payini-kirra. Yanurra Juunaju, pawurtu-wardingkiki paajuku wangkajarla, “Nyampu karnangku tala yinyi yungurna yani Payini-kirra.” Ngula warrkarnu wati panungkajinta. Yarnkajarralkulu. Juunaju yungu nganta wuruly-parnkayarla YAAWIYI-kijaku.
@@ -22614,6 +22735,7 @@ Kala lawa, kulalu julyurl-kujurnu. Ngula-jangkaju, pawurtulpalu puta kurruly-yir
 Ngula-jangkaju, warlkirninjarlalkulurla purlaja YAAWIYI-ki, ngulaju kuja “Waraa! Juuna-wajangku jurnta parnkaja nyuntukuju nganimpa-wangu. Nyuntunyanpa-nganpa jangkardurnu yilyajarni warlpa wiri manu ngapa. Kajirnalu wati nyampu-wiyi julyurl-kijirni ngapa-kurra, yampiya-nganpa nganimpaju kumpuly-nyanja-wangurlu!”
 Ngula-warnuju, pawurtu-wardingki-paturluju, jarna-maninjarla julyurl-kujurnulu mangkuru-kurra. Ngula-warnuju, mangkuruju yatarnpirri-jarrija.
 Pawurtu-wardingki-patujulpalurla lani-jarrija-nyayirni YAAWIYI-kiji. Purranjarla yungulurla mangarri yawuru-maninjaku, kajika-jana marda pinyi-jiki. Ngula-jangka, wangkajalurla, “Kapurnangkulu tarnngangku-juku purami.”
+
 Ngulalpa Juuna nyinaja miyalurla yawu-kurlangurla, ngulajurla wangkaja YAAWIYI-ki nyanungu-nyanguku Kaatuku:
 “Waraa, YAAWIYI! Ngajulparna kanunju-jarrinja-yanu ngapangka. Ngajurnangku purlajarra yinpaju muurl-mardarni. Yuwayi, junga-jukunpaju muurl-mardarnu! Kapurna paliyarla-jala. Kujarnangku purlajarra, ngulanpaju purda-nyangu.
 Nyuntunpaju julyurl-kujurnu ngapa-kurra kaninjarra-nyayirni kujalpa kunyakunyaju kutulku ngunaja kanunjuju. Ngapajulpa warrukirdikirdi ngunaja ngaju-wana. Ngapangkujulpaju ngardapaly-kujurnu kuja-purda manu kujarni-purda.
@@ -22646,6 +22768,18 @@ Kuja wantalku kankarlu-jarrija, Kaaturlurla jangkardu yilyaja warlpa wiri ngawur
 Kaaturla wangkaja, “Nyiya-jangka kanparla kuurljirri-mardarni ngalyipikiji kapi yangka kujarnarla jangkardu yilyajarra wayipi? Kujaju kula ngurrju!” Juunarla wangkaja, “Yuwayi, kujaju ngurrju kuja karnarla kulu-jarri! Kapurnarla tarnnga-juku jankami-nyayirni!”
 YAAWIYI-rla wangkaja Juunaku, “Nyampu ngalyipi kuja pardija jintangka mungangka, manu munga-pardu-karirlaju palijalku. Kulanpa nyuntulurlu ngurrju-manu ngalyipi kuja pardija, manu kulanpa karrinja-yirrarnu. Kala kuja ngalyipi palija, nyuntunparla wajampa-jarrija yapa-piyaku.
 Kala nyiya-jangka kula kanpa-jana wajampa-jarri nyuntuju Ninupu-wardingki-patuku yapaku? Ngulaju kalu-ngarra yirdiyi-paturla-jala parliya nyinami manu matirni yapaju 120,000-pala marda, manu marda 130,000-pala, manu pulukurlangu panu-yijala. Nyuntu kanparla wajampa-jarri ngalyipiki yalumpuku. Ngajuju karna-jana miyalu kanunjumanyumpa-nyayirni wajampa-jarrimi yapaku parliyaku Ninupu-wardingki-patuku.” Kujanyarla wangkaja Juunaku YAAWIYI-ji.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Nyiyakunkulu-palangu kangurnu nyampu-jarraju wati-jarra Kayiju manu Yaratakiji? 
 Kajilpalu-palangu Mitiriyu manu nyanungu-nyangu warrkini-patu nginji-wangkayarla ngampurrpaju, ngulakungarntirlijilpalu-jana kangkarla kuwurtu-kurra ngulangka yungulu kuwurturla wangkami. Ngulangkanya kalu parra-kari parra-kari turnu-jarrinjarla wangkami wiri-patuju kuwurtukungarduyu-patuju.
 Ngaka kuwurtu-jangka, kajinkili jaru-kari mardarni nyampu-jarra-kurlu wati-jarra-kurlu, ngulajulu-nganpa ngakaju nganimpakulku yimi-ngarrirninjintarni, manulu-nganpa warnkiri-manta yangka kajirnalu-nyanu Yipija-wardingki-patu wiriwiri turnu-jarri. Kujanya-ka nguna kuruwarriji ngalipa-nyanguju.
 Kajirlipa-nyanu kujarlu ngaliparlu warrarda wiljiwilji-mani manu yuntarni, kajikalu-ngalpa nyanyirni Ruumu-wardingki-paturlu wiriwirirli yuntarninja-kurra. Ngulangkuju nyanjarla kajikalu-ngalpa kanyi kuwurtu-kurra. Kala kajilpalu-ngalpa kuwurtu-kurra kangkarla, kuja karlipa-nyanu warrarda wiljiwilji-mani, nyarrpalparlipa-nyanu jaarl-karriyarla?
+
 Yangka-jangka kulu wiri-jangka, kujalu-jana Kirijini-patu ngarrurnu kulungku Yipija-wardingki-paturlu, ngula-jangkaju ngaka-pardu-karilki, Puurlurluju-jana yajarninjarla turnu-manu Kirijini-patuju. Ngulaju-jana jarungku pirrjirdirli lani-wangu-manu manu pirrjirdi-manu, ngulangkuju yungulu marriwarlu purami Jijaji lani-wangurlu. Ngula-jangkaju, Puurluju kuja-jana wangkaja, “Ngaju kapurna pina-yanilki yangka-kurra Majatuniya-kurra.” Junga-juku, jakuru-pungu-jana yalumpurla-juku Puurlurluju, ngula-jangkaju yanulku pina Majatuniya-kurra.
 Kujalpa yaninja-yanu, ngulajulpa kulkurrukulkurru nyinanja-yanu kirri-kari kirri-kari-wana, ngulangkaju-jana yimi-ngarrirninja-yanu jaru-kari jaru-kari Jijaji-kirlangu. Ngulangkujulpa-jana yapa panu jarungkuju lani-wangu-manu manu pirrjirdi-manu marriwa-karda. Ngula-jangkaju, yukajarralku ngurrara-kari-kirralku yirdi-kirraju Kiiriji-kirra.
 Yalirla Kiirijirla nyinaja marnkurrpaku kirntangi-patuku. Ngula-jangkaju, jurnarrpalku-nyanu turnu-manu pina-yaninjakungarntirlilki yungu pina-yaninja-yani ngurrara-kurra yirdi-kirra Jiriya-kurra. Ngula-puruju, jarulkurla nganangku mayi yimi-ngarrurnu Puurlukuju, kujalpalurla nyanunguku jangkardu jaaly-manu Juwu-patu pakarninjaku. Ngula-kujakuju pina-manngu-nyangu yungu pina-yani yangka-wana-yijala Majatuniya-wana wirliya-wana.
@@ -29122,6 +29257,7 @@ Warlalja-Wiri Jijajirliji yirrarnu ngajuju nyanungu-nyangu Kurdungurlu Wiri yung
 Ngajukupurdangka-purnu Kirijini-patu, pipa nyampuju karna lawa-mani nyurrurlaku. Payirni karna-nyarrarla Kaatuju yungu-nyarra warrarda jirrnganja nyinami. Jungarnili nyinaka Jijaji-piya! Linpangkujulu purda-nyangka jaru kujarna nyampurla pipangka yirrarnu. Ngungkurr-nyinayalu-nyanu, wiljiwilji-maninja-wangu! Kulu-wangurlulu-nyanu warrawarra-kangka! Ngula-jangka, ngula kangalpa yulka jintangka-juku, manu ngula kangalpa pululu-juku mardarni kulu-wangu, ngulaju kapu-nyarra jirrnganja nyina tarnnga-juku.
 Nyuyu-jarrinjarla, pardupardu-mantalu-nyanu Kirijini-paturluju!
 Jintawarlayirli Kirijinirli nyampurlarlu yungulu-nyarra yimi-ngarrirnirra ngurrju nganta kalu nyina.
+Nyampu karna-nyarrarla payirni Kaatuku nyurrurlaku yungu-nyarra Jijaji Kiraji warrarda nyina yimiri tarnnga-juku. Yungunkulurla warrarda yulka Kaatuku. Jintangka-juku yungunkulurla jirrnganja nyina Pirlirrpa Kaatu-kurlanguku. Ngula-juku.   
 Ngajurna Puurlu Kurdungurlu Wiri. Wapirra Kaaturlu wankaru-maninjarla yakarra-manu Jijaji Kirajiji. Nyanungu-jarrarluju-pala milarninjarla yajarnu ngajuju. Kulaju nganangku yapangkuju yajarninjarla milarnu, lawa. Jijaji Kirajiki karnarla jalanguju marlaja warrki-jarri Kurdungurlu Wiri-juku Kirijini-patu-kurluju. Ngajuju karna-nyarra pantirninjarla yilyamirra nyampuju pipa nyampu-patu-kari-kirlirli Kirijini-wati-kirlirli-yijala nyurrurlakuju yangka kuja kankulu turnu-jarri kirri-kari kirri-karirla ngurungkaju Kalatiyarla.
 <range>
 Ngaju karna-nyarrarla wangkami Wapirra Kaatukuju manu Jijaji Kirajiki Warlalja-Wirikiji kujanya, “Payirni karnangkupala yungunpala-jana yimiri nyina Kalatiya-wardingki-patuku yapaku. Kujarlaju yungungkulu marlaja nyinami rarralypa ngurrju-nyayirni tarnnga-juku.”

@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Kɨmiya Jisasɨ Kɨraisihomɨ saisatoyaare. Iyataatɨ Jisaasiho so Daawitɨhomɨ jɨtɨpatɨ napipatetapɨ noaipahore. Aihɨ amɨ Daawitɨho soaisangi Abɨraahamɨhomɨ jɨtɨpatɨ napipatetapɨ noaipahore.
 Aihɨ Abɨraahamɨho so Aisaakɨhomɨ sapɨhore. Aihɨ Aisaakɨho so Jekopɨhomɨ sapɨhore. Aihɨ Jekopɨho so Judaahomunɨ komɨ saingo saahoyaamunɨ sapɨhore.
 Iyataatɨ Judaaho so Peresiyɨ Jeraayaamɨ sapɨhore. Aihɨ kuramɨ sanaatɨ Tamaarɨhaate. Aihɨ Peresiho so Esɨronɨhomɨ sapɨhore. Aihɨ Esɨronɨho so Ramɨhomɨ sapɨhore.
@@ -27692,6 +27826,7 @@ Aihɨ utaahurɨ kɨmurɨ aŋɨ awaiwaiwaatɨhɨ nandaapɨ kahapaamapɨpa pɨwɨh
 Iyataatɨ Dimitɨriyaasihounɨ isɨhiya usa Dimitɨriyaasihomataiwɨ otɨpɨpatɨ kiyohiyɨhiyaunɨ isɨhiya usaapɨ pɨwɨha ahotanaahɨ asisɨha pɨwaatɨtaatɨwɨhetɨ tɨtɨhɨ ketɨ pɨwɨha atiwɨ tipɨtapaahohiyɨhiyaisawɨ kiyai sawana pɨwaatɨwɨ tɨtɨhemaitaapo.
 Iyawaawɨ amɨ samɨ pɨwɨha wiwa naaŋɨhaiwa ahotanaahɨ asisɨha tɨtɨhɨ pɨwɨha pɨwaatɨtaatɨwɨhura noaipapɨ ahoyanɨwɨ kura pɨwaatɨwɨse.
 Aihɨ wanɨ asisɨma kɨmetɨ nyahɨ ahoyanaatɨ ŋuŋaata pɨwaatohɨtɨmandapɨ nyangi nyainjaawɨ bimohiyɨhiya Romɨhiya napaape tɨwɨ nyangi nanyisesaihɨ amɨ nyahɨ ahapaapɨ pɨwaatɨhaayo undaatɨ kaamɨ tanyaahaapɨ wɨndɨ biyaatɨ kamundɨto. Wɨndɨ biyaatɨ pɨwɨha akaaha kamundisaihɨ nyangi kiya itɨhɨnyatisaihɨ nyahɨ naaŋɨhandɨ naito,” undatɨ Epesaasihandaahapɨ awaisɨho kaundataase.
+
 Aihɨ kiyaamɨ itɨhɨtɨwɨ ŋuŋaatohɨwaiwa aimɨ owetihɨhura isɨhiya Jisaasihopɨ gɨwunyaahohiyɨhiyai Porɨho gaata numwaatɨ naasaimbɨpɨhɨmatosatɨ kiyaamɨ gɨwunyaahohɨtɨhandɨ andɨtɨwiwɨtandɨha kiyai pɨwɨha kaundataase. Kaunda kiyatosatɨ Porɨho kiyai ipɨhɨretisɨ bimaawɨse undamapɨ yapɨpatɨ Masetoniyaahandaahapɨ notaise.
 Porɨho notɨ Masetoniyaahanda noaipatɨ kapɨhɨ aunahɨpɨhaiwaara daayatɨ isɨhiya Jisaasihopɨ gɨwunyaahohiyɨhiyai kiyaamɨ gɨwunyaahohɨtɨhandɨ andɨtɨwiwɨtandɨha pɨwɨha kaundataase. Kaunda kiyamapɨ Porɨho yapɨpatɨ Akaiyaahandaahapɨ notaise.
 Notɨ bimihɨ waatɨhonya murɨ mingwaasɨ sanausotaise. Sanawihɨ yapɨpatɨ Siriyaahandaahapɨ naitotatɨ tɨmanɨnataise. Siyatɨ naitotatɨ tɨmanɨnatɨ bimihɨ Judaahiya Porɨhoai tiwɨtotɨwɨ bɨpi kanɨwɨ noaasauhɨ Porɨho atisataise. Siyatɨ Porɨho atisataatɨ sipɨhandotɨ Siriyaahandaahapɨ naisanɨhɨ isɨhiya nɨwɨtaawo tatɨ Porɨho gwɨnyapenataatɨ namatɨ japɨhɨ yapɨpatɨ Masetoniyaahandaahɨra naitandɨ gwɨnyaataise.
@@ -29122,6 +29257,7 @@ Amɨ sahɨ sandɨ saisaihɨ namatɨ Awaisɨho nɨnɨ wapa kaitandɨ nɨngisɨ na
 Kɨma nisɨ pɨwɨma ipotɨhaare. Isɨ nisɨ naisɨhiyaatɨ nisataiwɨ Kɨraisihopɨ gɨwunyaahohiyɨhiyaate. Nɨnɨ sangi sandɨ sahɨ maaritɨwɨse. Aiwɨ bimaawɨse. Aiwɨ tɨtɨhɨ gaahiyaatɨ noaipapɨ amɨ nɨnɨ andɨtisaitɨ kasatohɨrɨhɨretɨ kaiwɨ woŋɨ waaŋɨ amɨ wo waati nepɨ andɨtɨwipɨ andɨtitɨwɨ maarɨho naasohɨtanɨhɨ nɨnɨ kɨmaiwa kasatohɨwɨmaiwaapɨ gwɨnyaapɨ amɨ sahɨ woŋɨ waaŋɨ dopɨ wo waatisamɨ itɨhɨnnɨwɨ tunnɨwɨ mɨmunɨwɨ nehɨ napaisaatɨ bɨpi yatɨhɨ ipatisanɨwɨ maarɨho nehɨ naasohɨ gwɨnyaapɨ tɨmaamaitɨwɨ bimaawɨse satataato. Amɨ sahɨ saiwɨ nɨnɨ kasatohɨpɨpa kiyawaawaahɨ sahɨ nɨnaasoŋɨ nɨnaasaaŋɨhɨ amɨ wo waati maarɨho nunyawɨ namɨndaatɨwunɨ maarɨho yatɨhitonɨhɨ napaisaatɨ tɨmaamaitɨwɨ bimɨtaatɨwunɨ Autaahaatɨho netɨ andɨtisaisɨho sangi gaahandɨ kasitaise.
 Sahɨ Autaahaatɨhopɨ gɨwunyaapɨ amɨ koai mepɨ autaahepumaitaatɨwɨ Kɨraisihomɨ isɨhiyaatɨ ahoyanawaahura nɨnaasoŋɨ nɨnaasaaŋɨ Kɨraisihomɨ isɨhiya kiyohɨrɨhɨretɨ kaiwɨ samɨ maarɨho namɨnɨhohɨtɨhandɨ nepɨ ausaimanɨwɨ gerɨnɨwɨ ikwɨrɨ ahoainɨwɨse.
 Autaahaatɨhomɨ isɨhiya nahatiya kɨmbɨhiya sangi gaahuraare satawaatopo.
+Nɨnɨ sapɨ saindɨ gaapɨsundataayo: Awaisɨho Jisasɨ Kɨraisiho komɨ gaahandaahɨ sangi gaahandɨ kasisatɨ amɨ Autaahaatɨho sangi komɨ maarɨho nasanyatɨ amɨ sahɨ Autaahaatɨho nasamaasɨhɨ Kɨraisihomɨhiyaatimatohiyɨhiyaatangisɨ Kindarɨ nepɨ ahosisamɨ tisamaamaisaihɨ sahɨ wo waatapɨ woŋɨ waaŋɨ maaritɨwɨ pɨwanɨwɨ bimaawɨse.   
 Nɨnɨ aposerɨhonɨnɨ Porɨhonɨne. Kɨraisiho nɨngi komɨ otɨpɨpatɨ naninyatɨ natanoaasisɨhonɨne. Nɨnɨ noaipatɨ Kɨraisihomɨ aposerɨhonɨnɨ otɨpɨpatɨ kopɨ kawitandɨhonɨnimatotɨmandɨ nehɨ utaaho wo nɨngi nanɨmɨhanatɨ natanoaasihɨmaahe. Owetise. Kɨmatɨ otɨpɨmbatɨ Kɨraisɨ Jisaasihounɨ amɨ Autaahaatɨho Apɨho Kɨraisihoai ahowimatɨ japɨhɨ numwaasɨhounɨ nanɨmihɨ nɨnɨ kindaramɨ ikwɨraatɨhapɨ netɨhate. Aihɨ nɨnɨ sahɨ Kɨraisihomɨ naisɨhiyaatɨ yapɨpatɨ Pɨropinjɨhandɨ Garesiyaahandaahiyaatapɨ utɨpɨmandɨ kɨmandɨ jɨpatɨpiyataayo.
 Aindɨ nɨnɨtihɨ amɨ nisɨ naisɨhiya nisataiwɨ Kɨraisihopɨ gɨwunyaahohiyɨhiya kɨmbɨhɨ nɨngisawɨ bimohiyɨhiyaatihɨ, nyahɨ nahatiyaanɨnɨ sahɨ Kɨraisihopɨ gɨwunyaahohiyɨhiyaatɨ yapɨpatɨ pɨropinjɨhandɨ Garesiyaahanda bimohiyɨhiyaatangi gaahuraare satɨhaato.
 Nyamɨ Apɨho Autaahaatɨhounɨ amɨ nyamɨ Awaisɨho nyangi nyainjatisɨho Jisasɨ Kɨraisihounɨ sahɨ gaahapa wapa kamaiwɨ nehɨhandɨ sangi gaahatɨ kasimɨ jatatamasaihɨ, samɨ maarɨho ambɨpatɨ wisaitatɨ usaasinatɨ napaisaatɨtonɨhɨ bimɨtaatɨwɨ nɨnɨ Autaahaatɨhoai sapɨ nunjenɨtɨ gaapɨsundataayo.

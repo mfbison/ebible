@@ -926,6 +926,7 @@ And Laban says to Jacob, “Behold, this heap, and behold, the standing pillar w
 this heap [is] witness, and the standing pillar [is] witness, that I do not pass over this heap to you, and that you do not pass over this heap and this standing pillar to me—for evil;
 the God of Abraham and the God of Nahor, judges between us—the God of their father,” and Jacob swears by the Fear of his father Isaac.
 And Jacob sacrifices a sacrifice on the mountain, and calls to his brothers to eat bread, and they eat bread, and lodge on the mountain;
+
 And Jacob has gone on his way, and messengers of God come on him;
 and Jacob says, when he has seen them, “This [is] the camp of God”; and he calls the name of that place “Two Camps.”
 And Jacob sends messengers before him to his brother Esau, toward the land of Seir, the field of Edom,
@@ -1741,6 +1742,10 @@ And Pharaoh calls to Moses and to Aaron and says, “Go, sacrifice to your God i
 and Moses says, “[It is] not right to do so—for us to sacrifice the abomination of the Egyptians to our God YHWH; behold, we sacrifice the abomination of the Egyptians before their eyes—and they do not stone us!
 We go a journey of three days into the wilderness and have sacrificed to our God YHWH as He says to us.”
 And Pharaoh says, “I send you away, and you have sacrificed to your God YHWH in the wilderness, only do not go very far off; make supplication for me”;
+
+
+
+
 And YHWH says to Moses, “Go to Pharaoh, and you have spoken to him, Thus said YHWH, God of the Hebrews: Send My people away, and they serve Me,
 for if you are refusing to send [them] away, and are still keeping hold on them,
 behold, the hand of YHWH is on your livestock which [are] in the field, on horses, on donkeys, on camels, on herd, and on flock—a very grievous pestilence.
@@ -2143,6 +2148,7 @@ for it is his only covering, it [is] his garment for his skin; wherein does he l
 You do not revile God, and you do not curse a prince among your people.
 You do not delay your fullness and your liquids; you give the firstborn of your sons to Me;
 so you do to your ox [and] to your sheep; it is with its mother [for] seven days, on the eighth day you give it to Me.
+
 You do not lift up a vain report; you do not put your hand with a wicked man to be a violent witness.
 You are not after many to [do] evil, nor do you testify concerning a strife, to turn aside after many to cause [others] to turn aside;
 and you do not honor a poor man in his strife.
@@ -2878,6 +2884,13 @@ And YHWH speaks to Moses, saying,
 it is made on a griddle with oil—you bring it in stirred; you bring baked pieces of the present near [for] a refreshing fragrance to YHWH.
 And the priest who is anointed in his stead, from among his sons, makes it; [it is] a continuous statute of YHWH; it is completely burned as incense;
 and every present of a priest is a whole burnt-offering; it is not eaten.”
+
+
+
+
+
+
+
 “And this [is] a law of the guilt-offering: it [is] most holy;
 in the place where they slaughter the burnt-offering they slaughter the guilt-offering, and he sprinkles its blood on the altar all around,
 and he brings near all its fat from it, the fat tail, and the fat which is covering the innards,
@@ -4228,6 +4241,21 @@ and the earth opens her mouth and swallows them, and their houses, and all the m
 and they go down—they and all that they have—alive to Sheol, and the earth closes over them, and they perish from the midst of the assembly;
 and all Israel who [are] around them have fled at their voice, for they said, “Lest the earth swallow us”;
 and fire has come out from YHWH and consumes the two hundred and fifty men bringing the incense near.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And YHWH speaks to Moses, saying,
 “Speak to the sons of Israel, and take a rod from each of them, for a father’s house, from all their princes, for the house of their fathers—twelve rods; you write the name of each on his rod,
 and you write Aaron’s name on the tribe of Levi; for one rod [is] for the head of their fathers’ house.
@@ -4647,6 +4675,7 @@ and you have brought a burnt-offering near, a fire-offering of refreshing fragra
 their present and their drink-offerings for the bullock, for the ram, and for the lambs, in their number, according to the ordinance;
 and one goat [for] a sin-offering, apart from the continual burnt-offering, and its present, and its drink-offering.
 You prepare these to YHWH in your appointed times—apart from your vows and your free-will offerings—for your burnt-offerings, and for your presents, and for your drink-offerings, and for your peace-offerings.”
+
 And Moses speaks to the heads of the tribes of the sons of Israel, saying, “This [is] the thing which YHWH has commanded:
 When a man vows a vow to YHWH, or has sworn an oath to bind a bond on his soul, he does not defile his word; he does according to all that is going out from his mouth.
 And when a woman vows a vow to YHWH, and has bound a bond in the house of her father in her youth,
@@ -5271,6 +5300,7 @@ Observe, and you have obeyed all these words which I am commanding you, in order
 When your God YHWH cuts off the nations—to where you are going in to possess them—from your presence, and you have possessed them, and have dwelt in their land—
 take heed to yourself lest you are ensnared after them, after their being destroyed out of your presence, and lest you inquire about their gods, saying, How do these nations serve their gods, that I also do so?
 You do not do so to your God YHWH; for every abomination that YHWH has hated they have done for their gods, for they even burn their sons and their daughters with fire for their gods.
+
 “When a prophet or a dreamer of a dream arises in your midst, and he has given a sign or wonder to you,
 and the sign and the wonder has come to pass, which he has spoken of to you, saying, Let us go after other gods (which you have not known) and serve them,
 you do not listen to the words of that prophet or to that dreamer of the dream, for your God YHWH is trying you to know whether you are loving your God YHWH with all your heart and with all your soul;
@@ -5499,6 +5529,7 @@ and you do not do anything to the girl—the girl has no deadly sin; for as a ma
 for he found her in a field, [and when] she has cried—the girl who is betrothed—then she has no savior.
 When a man finds a girl, a virgin who is not betrothed, and has caught her, and lain with her, and they have been found,
 then the man who is lying with her has given fifty pieces of silver to the father of the girl, and she is to him for a wife; because that he has humbled her, he is not able to send her away [for] all his days.
+
 “No one wounded, bruised, or cut in the genitals enters into the assembly of YHWH;
 a bastard does not enter into the assembly of YHWH; even a tenth generation of him does not enter into the assembly of YHWH.
 An Ammonite and a Moabite do not enter into the assembly of YHWH; even a tenth generation of them do not enter into the assembly of YHWH—for all time,
@@ -5708,6 +5739,7 @@ And they have said, Because that they have forsaken the covenant of YHWH, God of
 and they go and serve other gods, and bow themselves to them—gods which they have not known, and which He has not apportioned to them;
 and the anger of YHWH burns against that land, to bring in on it all the reviling that is written in this scroll,
 and YHWH plucks them from off their ground in anger, and in fury, and in great wrath, and casts them into another land, as [at] this day.
+
 “And it has been, when all these things come on you, the blessing and the reviling, which I have set before you, and you have brought [them] back to your heart among all the nations to where your God YHWH has driven you away,
 and have turned back to your God YHWH and listened to His voice, according to all that I am commanding you today, you and your sons, with all your heart and with all your soul—
 then your God YHWH has turned back [to] your captivity and pitied you, indeed, He has turned back and gathered you out of all the peoples to where your God YHWH has scattered you.
@@ -7839,6 +7871,7 @@ And Saul and his men go to seek, and they declare [it] to David, and he goes dow
 And Saul goes on this side of the mountain, and David and his men on that side of the mountain, and David is hurried to go from the face of Saul, and Saul and his men are surrounding David and his men, to catch them.
 And a messenger has come to Saul, saying, “Hurry, and come, for the Philistines have pushed against the land.”
 And Saul turns back from pursuing after David, and goes to meet the Philistines, therefore they have called that place “The Rock of Divisions.”
+
 And it comes to pass, when Saul has turned back from after the Philistines, that they declare to him, saying, “Behold, David [is] in the wilderness of En-gedi.”
 And Saul takes three thousand chosen men out of all Israel, and goes to seek David and his men, on the front of the rocks of the wild goats,
 and he comes to folds of the flock, on the way, and there [is] a cave, and Saul goes in to cover his feet; and David and his men are abiding in the sides of the cave.
@@ -8511,6 +8544,7 @@ And the king says, “Peace to the youth—for Absalom?” And Ahimaaz says, “
 And the king says, “Turn around, station yourself here”; and he turns around and stands still.
 And behold, the Cushite has come, and the Cushite says, “Let tidings be proclaimed, my lord, O king; for today YHWH has delivered you out of the hand of all those rising up against you.”
 And the king says to the Cushite, “Peace to the youth—for Absalom?” And the Cushite says, “Let them be—as the youth—the enemies of my lord the king, and all who have risen up against you for evil.”
+
 And it is declared to Joab, “Behold, the king is weeping and mourning for Absalom”;
 and the salvation on that day becomes mourning to all the people, for the people have heard on that day, saying, “The king has been grieved for his son.”
 And the people steals away, on that day, to go into the city, as the people steal away, who are ashamed, in their fleeing in battle;
@@ -8865,6 +8899,20 @@ Jehoshaphat Ben-Paruah [is] in Issachar;
 Shimei Ben-Elah [is] in Benjamin;
 Geber Ben-Uri [is] in the land of Gilead, the land of Sihon king of the Amorite, and of Og king of Bashan: and [he is] the one officer who [is] in the land.
 Judah and Israel [are] many, as the sand that [is] by the sea for multitude, eating and drinking and rejoicing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And Hiram king of Tyre sends his servants to Solomon, for he heard that they had anointed him for king instead of his father, for Hiram was loving toward David all the days;
 and Solomon sends to Hiram, saying,
 “You have known my father David, that he has not been able to build a house for the Name of his God YHWH, because of the wars that have been all around him, until YHWH’s putting them under the soles of his feet.
@@ -9851,6 +9899,7 @@ And Jehoiada makes the covenant between YHWH and the king and the people, to be 
 And all the people of the land go to the house of Ba‘al, and break it down; they have thoroughly broken its altars and its images, and they have slain Mattan priest of Ba‘al before the altars; and the priest sets inspectors over the house of YHWH,
 and takes the heads of the hundreds, and the executioners, and the runners, and all the people of the land, and they bring down the king from the house of YHWH, and come by the way of the gate of the runners, to the house of the king, and he sits on the throne of the kings.
 And all the people of the land rejoice, and the city [is] quiet, and they have put Athaliah to death by the sword in the house of the king;
+
 In the seventh year of Jehu, Jehoash has reigned, and he has reigned forty years in Jerusalem, and the name of his mother [is] Zibiah of Beer-Sheba,
 and Jehoash does that which is right in the eyes of YHWH all his days in which Jehoiada the priest directed him,
 only, the high places have not been removed—the people are still sacrificing and making incense in high places.
@@ -10537,6 +10586,21 @@ To the sons of Merari, for their families, from the tribe of Reuben, and from th
 And the sons of Israel give the cities and their outskirts to the Levites.
 And they give by lot from the tribe of the sons of Judah, and from the tribe of the sons of Simeon, and from the tribe of the sons of Benjamin, these cities which they call by name;
 and some of the families of the sons of Kohath have cities of their border from the tribe of Ephraim;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And sons of Issachar: Tola, and Puah, Jashub, and Shimron—four.
 And sons of Tola: Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel, heads of the house of their fathers, [even] of Tola, mighty men of valor in their generations; their number in the days of David [is] twenty-two thousand and six hundred.
 And sons of Uzzi: Izrahiah; and sons of Izrahiah: Michael, and Obadiah, and Joel, Ishiah, Hamishah—all of them heads.
@@ -11232,6 +11296,7 @@ And now, I have sent a wise man having understanding, of [my] father Huram
 And now, the wheat, and the barley, the oil, and the wine, as my lord said, let him send to his servants,
 and we cut trees out of Lebanon, according to all your need, and bring them to you—floats by sea, to Joppa, and you take them up to Jerusalem.”
 And Solomon numbers all the men, the sojourners who [are] in the land of Israel, after the numbering with which his father David numbered them, and they are found [to be] one hundred and fifty thousand and three thousand and six hundred;
+
 And Solomon begins to build the house of YHWH in Jerusalem, on the mount of Moriah where He appeared to his father David, in the place that David had prepared, in the threshing-floor of Ornan the Jebusite,
 and he begins to build in the second [day], in the second month, in the fourth year of his reign.
 And [in] these Solomon has been instructed to build the house of God: the length [in] cubits by the former measure [is] sixty cubits, and the breadth twenty cubits.
@@ -11493,6 +11558,7 @@ And Asa calls to his God YHWH and says, “YHWH, it is nothing for You to help, 
 And YHWH strikes the Cushim before Asa and before Judah, and the Cushim flee,
 and Asa and the people who [are] with him pursue them even to Gerar, and there falls [many] from the Cushim, for they have no preserving, because they have been broken before YHWH and before His camp; and [those of Judah] carry away very much spoil,
 and strike all the cities around Gerar, for a fear of YHWH has been on them, and they spoil all the cities, for abundant spoil has been in them;
+
 And the Spirit of God has been on Azariah son of Oded,
 and he goes out before Asa and says to him, “Hear me, Asa, and all Judah and Benjamin; YHWH [is] with you—in your being with Him, and if you seek Him, He is found by you, and if you forsake Him, He forsakes you;
 and many days [are] to Israel without [the] true God, and without a teaching priest, and without law,
@@ -12385,6 +12451,12 @@ And I see, and rise up, and say to the nobles, and to the prefects, and to the r
 And it comes to pass, when our enemies have heard that it has been known to us, and God frustrates their counsel, and we return, all of us, to the wall, each to his work;
 indeed, it comes to pass, from that day, half of my servants are working in the business, and half of them are keeping hold of both the spears, the shields, and the bows, and the coats of mail; and the heads [are] behind all the house of Judah.
 The builders on the wall, and the bearers of the burden, those loading, [each] with one of his hands is working in the business, and one is laying hold of the missile.
+
+
+
+
+
+
 And there is a great cry of the people and their wives, concerning their brothers the Jews,
 indeed, there are [those] who are saying, “Our sons, and our daughters, we—are many, and we receive grain, and eat, and live.”
 And there are [those] who are saying, “Our fields, and our vineyards, and our houses, we are pledging, and we receive grain for the famine.”
@@ -12495,6 +12567,7 @@ camels, four hundred thirty-five; donkeys, six thousand seven hundred and twenty
 And from the extremity of the heads of the fathers they have given to the work; the Tirshatha has given to the treasure, one thousand drams of gold, fifty bowls, five hundred and thirty priests’ coats.
 And of the heads of the fathers they have given to the treasure of the work, twenty thousand drams of gold, and two thousand and two hundred pounds of silver.
 And that which the rest of the people have given [is] twenty thousand drams of gold, and two thousand pounds of silver, and sixty-seven priests’ coats.
+
 And all the people are gathered as one man to the broad place that [is] before the Water Gate, and they say to Ezra the scribe to bring the Scroll of the Law of Moses, that YHWH commanded Israel.
 And Ezra the priest brings the Law before the assembly, both of men and women, and everyone intelligent to hear, on the first day of the seventh month,
 and he reads in it before the broad place that [is] before the Water Gate, from the light until the middle of the day, in front of the men, and the women, and those intelligent, and the ears of all the people [are] toward the Scroll of the Law.
@@ -12550,6 +12623,7 @@ And our kings, our heads, || Our priests, and our fathers, || Have not done Your
 And they, in their kingdom, || And in Your abundant goodness, || That You have given to them, || And in the land, the large and the fat, || That You have set before them, || Have not served You, || Nor turned back from their evil doings.
 Behold, we—today—[are] servants, || And the land that You have given to our fathers, || To eat its fruit and its good, || Behold, we [are] servants on it,
 And its increase it is multiplying to the kings || Whom You have set over us || In our sins; And over our bodies they are ruling, || And over our livestock, || According to their pleasure, || And we [are] in great distress.
+
 And over those sealed [are] Nehemiah the Tirshatha, son of Hachaliah, and Zidkijah,
 Seraiah, Azariah, Jeremiah,
 Pashhur, Amariah, Malchijah,
@@ -13924,6 +13998,14 @@ The flakes of his flesh have adhered—Firm on him—it is not moved.
 His heart [is] firm as a stone, || Indeed, firm as the lower piece.
 The mighty are afraid at his rising, || From his breakings they keep themselves free.
 The sword of his overtaker does not stand, || Spear, dart, and breastplate.
+
+
+
+
+
+
+
+
 And Job answers YHWH and says:
 “You have known that [for] all things You are able, || And no purpose is withheld from You.
 [You said], Who [is] this hiding counsel without knowledge? Therefore, I have declared, and do not understand, || Too wonderful for me, and I do not know.
@@ -17485,6 +17567,7 @@ And this also [is] a painful evil, just as he came, so he goes, and what advanta
 He also consumes all his days in darkness, and sadness, and wrath, and sickness abound.
 Behold, that which I have seen: [It is] good, because beautiful, to eat, and to drink, and to see good in all one’s labor that he labors at under the sun, the number of the days of his life that God has given to him, for it [is] his portion.
 Every man also to whom God has given wealth and riches, and has given him power to eat of it, and to accept his portion, and to rejoice in his labor, this is a gift of God.
+
 There is an evil that I have seen under the sun, and it [is] great on man:
 A man to whom God gives wealth, and riches, and honor, and there is no lack to his soul of all that he desires, and God does not give him power to eat of it, but a stranger eats it; this [is] vanity, and it [is] an evil disease.
 If a man begets one hundred, and lives many years, and is great, because they are the days of his years, and his soul is not satisfied from the goodness, and also he has not had a grave, I have said, “Better than he [is] the untimely birth.”
@@ -17694,6 +17777,7 @@ One is my dove, my perfect one, || She [is] one of her mother, || She [is] the c
 “Who [is] this that is looking forth as morning, || Beautiful as the moon—clear as the sun, || Awe-inspiring as bannered hosts?”
 To a garden of nuts I went down, || To look on the buds of the valley, || To see to where the vine had flourished, || The pomegranates had blossomed—
 I did not know my soul, || It made me—chariots of my people Nadib.
+
 As the chorus of “Mahanaim.” How beautiful were your feet with sandals, O daughter of Nadib. The turnings of your sides [are] as ornaments, || Work of the hands of a craftsman.
 Your waist [is] a basin of roundness, || It does not lack the mixture, || Your body a heap of wheat, fenced with lilies,
 Your two breasts as two young ones, twins of a roe,
@@ -17918,6 +18002,7 @@ Therefore, the Lord does not rejoice over its young men, || And He does not pity
 For wickedness has burned as a fire, || It devours brier and thorn, || And it kindles in thickets of the forest, || And they lift themselves up, an exaltation of smoke!
 In the wrath of YHWH of Hosts || The land has been consumed, || And the people is as fuel of fire; A man has no pity on his brother,
 And cuts down on the right, and has been hungry, || And he devours on the left, || And they have not been satisfied, || They each devour the flesh of his own arm.
+
 “Woe [to] those decreeing decrees of iniquity, || And writers who have prescribed perverseness,
 Of My people, || That widows may be their prey, || That they may spoil the fatherless.
 And what do you do at a day of inspection? And at desolation that comes from afar? Near whom do you flee for help? And where do you leave your glory?
@@ -18964,6 +19049,7 @@ And now, O YHWH, You [are] our Father, || We [are] the clay, and You [are] our F
 Do not be angry, O YHWH, very severely, || Nor remember iniquity forever, || Behold, look attentively, we implore You, || We [are] all Your people.
 Your holy cities have been a wilderness, || Zion has been a wilderness, || Jerusalem a desolation.
 Our holy and our beautiful house, || Where our fathers praised You, || Has become burned with fire, || And all our desirable things have become a ruin.
+
 “I have been inquired of by those who did not ask, || I have been found by those who did not seek Me, || I have said, Behold Me, behold Me, || To a nation not calling on My Name.
 I have spread out My hands all the day || To an apostate people, || Who are going in the way [that is] not good, || After their own thoughts.
 The people who are continually provoking Me to anger, || To My face, || Sacrificing in gardens, and making incense on the bricks:
@@ -19268,6 +19354,7 @@ Speak thus, “A declaration of YHWH, || And the carcass of man has fallen, || A
 Thus said YHWH: “Do not let the wise boast himself in his wisdom, || Nor let the mighty boast himself in his might, || Do not let the rich boast himself in his riches,
 But let the boaster boast himself in this, || In understanding and knowing Me, || For I [am] YHWH, doing kindness, || Judgment, and righteousness, in the earth, || For I have delighted in these,” || A declaration of YHWH.
 “Behold, days are coming,” || A declaration of YHWH, || “And I have laid a charge on all circumcised in the foreskin,
+
 Hear the word, O house of Israel, || That YHWH has spoken for you.
 Thus said YHWH: “Do not accustom yourselves to the way of the nations, || And do not be frightened by the signs of the heavens, || For the nations are frightened by them.
 For the statutes of the peoples are vanity, || For one has cut a tree from a forest, || Work of the hands of a craftsman, with an axe,
@@ -21006,6 +21093,11 @@ With refreshing fragrance I accept you, || In My bringing you out from the peopl
 And you have known that I [am] YHWH, || In My bringing you to the ground of Israel, || To the land that I lifted up My hand || To give it to your fathers,
 And you have remembered your ways there, || And all your doings, || In which you have been defiled, || And you have been loathsome in your own faces, || For all your evils that you have done.
 And you have known that I [am] YHWH, || In My dealing with you for My Name’s sake, || Not according to your evil ways, || And according to your corrupt doings, O house of Israel, || A declaration of Lord YHWH.”
+
+
+
+
+
 And there is a word of YHWH to me, saying,
 “Son of man, set your face toward Jerusalem, and prophesy to the holy places, and prophesy to the ground of Israel;
 and you have said to the ground of Israel, Thus said YHWH: Behold, I [am] against you, || And have brought out My sword from its scabbard, || And have cut off righteous and wicked from you.
@@ -21941,6 +22033,9 @@ While the word is [in] the king’s mouth a voice from the heavens has fallen: �
 and from men they are driving you away, and your dwelling [is] with the beast of the field, they cause you to eat the herb as oxen, and pass over you seven times, until you know that the Most High is ruler in the kingdom of men, and to whom He wills He gives it.”
 In that hour the thing has been fulfilled on Nebuchadnezzar, and from men he is driven, and he eats the herb as oxen, and his body is wet by the dew of the heavens, until his hair has become great as eagles, and his nails as birds.
 “And at the end of the days I, Nebuchadnezzar, have lifted up my eyes to the heavens, and my understanding returns to me, and I have blessed the Most High, and the Perpetual Living One I have praised and honored, whose dominion [is] a continuous dominion, and His kingdom with generation and generation;
+
+
+
 Belshazzar the king has made a great feast to one thousand of his great men, and before the one thousand he is drinking wine;
 Belshazzar has said—while tasting the wine—to bring in the vessels of gold and of silver that his father Nebuchadnezzar had taken from the temple that [is] in Jerusalem, that the king may drink with them, and his great men, his wives, and his concubines.
 Then they have brought in the vessels of gold that had been taken out of the temple of the house of God that [is] in Jerusalem, and the king and his great men, his wives and his concubines, have drunk with them;
@@ -21971,6 +22066,7 @@ Weighed—You are weighed in the balances, and have been found lacking.
 Divided—Your kingdom is divided, and it has been given to the Medes and Persians.”
 Then Belshazzar has spoken, and they have clothed Daniel with purple, and a bracelet of gold [is] on his neck, and they have proclaimed concerning him that he is the third ruler in the kingdom.
 In that night Belshazzar king of the Chaldeans is slain,
+
 It has been good before Darius, and he has established over the kingdom satraps—one hundred and twenty—that they may be throughout the whole kingdom,
 and three presidents higher than they, of whom Daniel [is] first, that these satraps may give to them an account, and the king have no loss.
 Then this Daniel has been overseer over the presidents and satraps, because that an excellent spirit [is] in him, and the king has thought to establish him over the whole kingdom.
@@ -22170,6 +22266,8 @@ And she conceives again, and bears a daughter, and He says to him, “Call her n
 and I pity the house of Judah, and have saved them by their God YHWH, and do not save them by bow, and by sword, and by battle, by horses, and by horsemen.”
 And she weans Lo-Ruhamah, and conceives, and bears a son;
 and He says, “Call his name Lo-Ammi [(Not My People)], for you [are] not My people, and I am not for you;
+
+
 “Say to your brothers—Ammi, || And to your sisters—Ruhamah.
 Plead with your mother—plead || (For she [is] not My wife, and I [am] not her husband), || And she turns her whoredoms from before her, || And her adulteries from between her breasts,
 Lest I strip her naked. And have set her up as [in] the day of her birth, || And have made her as a wilderness, || And have set her as a dry land, || And have put her to death with thirst.
@@ -22318,6 +22416,7 @@ How do I give you up, O Ephraim? Do I deliver you up, O Israel? How do I make yo
 I do not do the fierceness of My anger, || I do not turn back to destroy Ephraim, || For I [am] God, and not a man—The Holy One in your midst, and I do not enter in enmity.
 They go after YHWH—He roars as a lion, || When He roars, then the sons from the west tremble.
 They tremble as a sparrow out of Egypt, || And as a dove out of the land of Asshur, || And I have caused them to dwell in their own houses,” || A declaration of YHWH.
+
 “Ephraim is enjoying wind, || And is pursuing an east wind, || All the day he multiplies lying and spoiling, || And they make a covenant with Asshur, || And oil is carried to Egypt.
 And YHWH has a controversy with Judah, || To lay a charge on Jacob according to his ways, || He returns to him according to his doings.
 In the womb he took his brother by the heel, || And by his strength he was a prince with God,
@@ -22348,6 +22447,7 @@ Bound up [is] the iniquity of Ephraim, || Hidden [is] his sin,
 Pangs of a travailing woman come to him, || He [is] not a wise son, || For he does not remain [at] the time for the breaking forth of sons.
 Will I ransom them from the hand of Sheol? Will I redeem them from death? Where [is] your plague, O death? Where your destruction, O Sheol? Comfort is hid from My eyes.
 Though he produces fruit among brothers, || An east wind comes in, a wind of YHWH, || From a wilderness it is coming up, || And it dries up his fountain, || And his spring becomes dry, || It—it spoils a treasure—every desirable vessel.
+
 “Turn back, O Israel, to your God YHWH, || For you have stumbled by your iniquity.
 Take words with you, and turn to YHWH, || Say to Him, Take away all iniquity, and give good, || And we render the fruit of our lips.
 Asshur does not save us, we do not ride on a horse, || Nor do we say anymore, Our god, to the work of our hands, || For in You the fatherless find mercy.
@@ -22405,11 +22505,32 @@ And the floors have been full [with] pure grain, || And the presses have overflo
 “And I have repaid to you the years that the locust consumed, || The cankerworm, and the caterpillar, and the palmer-worm, || My great force that I sent against you.
 And you have eaten, eating and being satisfied, || And have praised the Name of your God YHWH, || Who has dealt with you wonderfully, || And My people are not ashamed for all time.
 And you have known that I [am] in the midst of Israel, || And I [am] your God YHWH, and there is none else, || And My people are not ashamed for all time.
+
+
+
+
+
 “For behold, in those days, and in that time, || When I turn back [to] the captivity of Judah and Jerusalem,
 Then I have gathered all the nations, || And caused them to go down to the Valley of Jehoshaphat, || And I have been in judgment with them there, || Concerning My people and My inheritance—Israel, || Whom they scattered among nations, || And My land they have apportioned.
 And for My people they cast a lot, || And they give the young man for a harlot, || And have sold the young woman for wine, || That they may drink.
 And also, what [are] you to Me, O Tyre and Sidon, || And all circuits of Philistia? Are you rendering repayment to Me? And if you are giving repayment to Me, || Swiftly, quickly, I return your repayment on your head.
 In that My silver and My gold you took, || And My desirable things that are good, || You have brought into your temples.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ And the men row to turn back to the dry land, and are not able, for the sea is m
 And they cry to YHWH, and say, “Ah, now, O YHWH, please do not let us perish for this man’s life, and do not lay innocent blood on us! For You, YHWH, as You have pleased, You have done.”
 And they lift up Jonah, and cast him into the sea, and the sea ceases from its raging;
 and the men fear YHWH [with] a great fear, and sacrifice a sacrifice to YHWH, and vow vows.
+
 And Jonah prays to his God YHWH from the bowels of the fish.
 And he says: “I called, because of my distress, to YHWH, || And He answers me, || From the belly of Sheol I have cried, || You have heard my voice.
 When You cast me [into] the deep, || Into the heart of the seas, || Then the flood surrounds me, || All Your breakers and Your billows have passed over me.
@@ -22715,6 +22837,7 @@ And I have cut off the cities of your land, || And I have thrown down all your f
 And have cut off sorcerers out of your hand, || And observers of clouds—you have none.
 And I have cut off your carved images, || And your standing-pillars out of your midst, || And you do not bow yourself anymore || To the work of your hands.
 And I have plucked up your Asherim out of your midst, || And I have destroyed your enemies.
+
 Now hear that which YHWH is saying: “Rise—strive with the mountains, || And cause the hills to hear your voice.
 Hear, O mountains, the strife of YHWH, || You strong ones—foundations of earth! For a strife [is] to YHWH, with His people, || And with Israel He reasons.
 O My people, what have I done to you? And how have I wearied you? Testify against Me.
@@ -22765,6 +22888,7 @@ From you has come forth a deviser of evil || Against YHWH—a worthless counselo
 Thus said YHWH: “Though complete, and thus many, || Yet thus they have been cut off, || And he has passed away. Though I afflicted you, I afflict you no longer.
 And now I break his rod from off you, || And your bands I draw away.”
 And YHWH has commanded concerning you, || “No more of your name spreads abroad, || I cut off carved and molten image from the house of your gods, || I appoint your grave, for you have been vile.”
+
 A scatterer has come up to your face, || Keep the bulwark, watch the way, || Strengthen the loins, strengthen power mightily.
 For YHWH has turned back to the excellence of Jacob, || As [to] the excellence of Israel, || For emptiers have emptied them out, || And they have marred their branches.
 The shield of his mighty ones has become red, || Men of might [are in] scarlet, || With fiery torches [is] the chariot in a day of his preparation, || And the firs have been caused to tremble.
@@ -22962,6 +23086,10 @@ And the messenger who is speaking with me, says to me, “Call, saying, Thus sai
 And [with] great wrath I am angry against the nations who are at ease, || For I was a little angry, and they assisted—for evil.
 Therefore, thus said YHWH: I have turned to Jerusalem with mercies, || My house is built in it, || A declaration of YHWH of Hosts, || And a line is stretched over Jerusalem.
 Again call, saying, || Thus said YHWH of Hosts: Again My cities overflow from good, || And YHWH has again comforted Zion, || And He has fixed again on Jerusalem.”
+
+
+
+
 And I lift up my eyes, and look, and behold, a man, and in his hand a measuring line.
 And I say, “To where are you going?” And he says to me, “To measure Jerusalem, to see how much [is] its breadth and how much its length.”
 And behold, the messenger who is speaking with me is going out, and another messenger is going out to meet him,
@@ -23205,6 +23333,12 @@ And now, we are declaring the proud blessed, || Indeed, those doing wickedness h
 Then have those fearing YHWH spoken to one another, || And YHWH attends and hears, || And a scroll of memorial is written before Him || Of those fearing YHWH, || And of those esteeming His Name.
 And they have been to Me,” said YHWH of Hosts, || “In the day that I am appointing—a peculiar treasure, || And I have had pity on them, || As one has pity on his son who is serving him.
 And you have turned back and considered, || Between the righteous and the wicked, || Between the servant of God and him who is not His servant.”
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ For you brought these men, who are neither temple-robbers nor slandering of your
 if indeed, therefore, Demetrius and the craftsmen with him have a matter with anyone, court [days] are held, and there are proconsuls; let them accuse one another.
 And if you seek after anything concerning other matters, it will be determined in the legal assembly;
 for we are also in peril of being accused of insurrection in regard to this day, there being no occasion by which we will be able to give an account of this concourse”;
+
 And after the ceasing of the tumult, Paul having called near the disciples, and having embraced [them], went forth to go on to Macedonia;
 and having gone through those parts, and having exhorted them with many words, he came to Greece;
 and having continued three months—a counsel of the Jews having been against him—being about to set forth to Syria, there came [to him] a resolution of returning through Macedonia.
@@ -29122,6 +29257,7 @@ Because of this, these things—being absent—I write, that being present, I ma
 From now on, brothers, rejoice; be made perfect, be comforted, be of the same mind, be at peace, and the God of love and peace will be with you.
 Greet one another in a holy kiss.
 All the holy ones greet you.
+The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit, [is] with you all! Amen.   
 Paul, an apostle—not from men, nor through man, but through Jesus Christ, and God the Father, who raised Him out of the dead—
 and all the brothers with me, to the assemblies of Galatia:
 Grace to you and peace from God the Father and our Lord Jesus Christ,

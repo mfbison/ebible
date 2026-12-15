@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Βίβλος γενέσεως Ἰησοῦ Χριστοῦ, υἱοῦ Δαυίδ, υἱοῦ Ἁβραάμ·
 Ἁβραὰμ ἐγέννησεν τὸν Ἰσαάκ, Ἰσαὰκ δὲ ἐγέννησεν τὸν Ἰακώβ, Ἰακὼβ δὲ ἐγέννησεν τὸν Ἰούδαν καὶ τοὺς ἀδελφοὺς αὐτοῦ·
 Ἰούδας δὲ ἐγέννησεν τὸν Φαρὲς καὶ τὸν Ζαρὰ ἐκ τῆς Θάμαρ, Φαρὲς δὲ ἐγέννησεν τὸν Ἐσρώμ, Ἐσρὼμ δὲ ἐγέννησεν τὸν Ἀράμ·
@@ -27692,6 +27826,7 @@
 Εἰ μὲν οὖν Δημήτριος καὶ οἱ σὺν αὐτῷ τεχνῖται ἔχουσιν πρός τινα λόγον, ἀγοραῖοι ἄγονται, καὶ ἀνθύπατοί εἰσιν· ἐγκαλείτωσαν ἀλλήλοις.
 Εἰ δέ τι περὶ ἑτέρων ἐπιζητεῖτε, ἐν τῇ ἐννόμῳ ἐκκλησίᾳ ἐπιλυθήσεται.
 Καὶ γὰρ κινδυνεύομεν ἐγκαλεῖσθαι στάσεως, περὶ τῆς σήμερον, μηδενὸς αἰτίου ὑπάρχοντος περὶ οὗ οὐ δυνησόμεθα ἀποδοῦναι λόγον τῆς συστροφῆς ταύτης.»
+
 Μετὰ δὲ τὸ παύσασθαι τὸν θόρυβον, προσκαλεσάμενος ὁ Παῦλος τοὺς μαθητὰς καὶ ἀσπασάμενος, ἐξῆλθεν πορευθῆναι εἰς τὴν Μακεδονίαν.
 Διελθὼν δὲ τὰ μέρη ἐκεῖνα καὶ παρακαλέσας αὐτοὺς λόγῳ πολλῷ, ἦλθεν εἰς τὴν Ἑλλάδα.
 Ποιήσας τε μῆνας τρεῖς, γενομένης ἐπιβουλῆς αὐτῷ ὑπὸ τῶν Ἰουδαίων, μέλλοντι ἀνάγεσθαι εἰς τὴν Συρίαν, ἐγένετο γνώμη τοῦ ὑποστρέφειν διὰ Μακεδονίας.
@@ -29122,6 +29257,7 @@
 Λοιπόν, ἀδελφοί, χαίρετε· καταρτίζεσθε· παρακαλεῖσθε· τὸ αὐτὸ φρονεῖτε· εἰρηνεύετε· καὶ ὁ Θεὸς τῆς ἀγάπης καὶ τῆς εἰρήνης ἔσται μεθ᾿ ὑμῶν.
 Ἀσπάσασθε ἀλλήλους ἐν ἁγίῳ φιλήματι.
 Ἀσπάζονται ὑμᾶς οἱ ἅγιοι πάντες.
+Ἡ χάρις τοῦ Κυρίου ἡμῶν<a href="#FN19" class="notemark">‡<span class="popup">ημων <span class='bd'>f</span><span class='sup'>35</span> [40%] ¦ — 𝕻<span class='sup'>46</span>ℵA,B [60%] RP,HF,OC,TR,CP,NU</span></a> Ἰησοῦ Χριστοῦ, καὶ ἡ ἀγάπη τοῦ Θεοῦ, καὶ ἡ κοινωνία τοῦ Ἁγίου Πνεύματος μετὰ πάντων ὑμῶν. Ἀμήν.<a href="#FN20" class="notemark">§<span class="popup">αμην <span class='bd'>f</span><span class='sup'>35</span> [92%] RP,HF,OC,TR,CP ¦ — 𝕻<span class='sup'>46</span>ℵA,B [8%] NU</span></a><span class='sup'>,</span><a href="#FN21" class="notemark">*<span class="popup">The citation of <span class='bd'>f</span><span class='sup'>35</span> is based on the following thirty-six MSS—18, 35, 141, 201, 204, 328, 386, 432, 444, 757, 824, 928, 986, 1072, 1075, 1100, 1249, 1482, 1503, 1548, 1617, 1637, 1652, 1725, 1740, 1855, 1864, 1865, 1892, 1897, 2352, 2431, 2466, 2554, 2587 and 2723—all of which I collated myself. 2554 is a ‘perfect’ representative of <span class='bd'>f</span><span class='sup'>35</span> in 2 Corinthians, as it stands, as were the exemplars of 1865 and 2723. For a book this size the uniformity is impressive. Since these MSS come from all over the Mediterranean world (Sinai, Jerusalem, Aegean, Patmos, Constantinople, Bucharest, Trikala, Meteora, Athens, Mt. Athos [seven different monasteries], Grottaferrata, Vatican, etc.) they are certainly representative of the family, giving us the precise family profile—it is reflected in the Text without exception. <br/>In the statements of evidence I have included the percentage of manuscript attestation for each variant within either ( ) or [ ]. I have used ( ) for the evidence taken from <span class='it'>TuT</span>, which I take to be reasonably precise. For the variant sets that are not covered there I used Reuben Swanson’s excellent collations (<span class='it'>New Testament Greek Manuscripts: 2 Corinthians</span> [Ed. Reuben Swanson, Carol Stream, IL: Tyndale House Publishers, 2005]). For 2 Corinthians Swanson collated 83 MSS, five being fragmentary (for any given variant set there will usually be at least 75 MSS listed), and I occasionally supplemented from Scrivener and von Soden—the percentages offered, I have used [ ] for these, are extrapolations based on a comparison of these sources. <br/>I venture to predict, if complete collations ever become available, that for any non-Byzantine variants listed with 5 to 1% support (in my apparatus) the margin of error should not exceed ±1%; for non-Byzantine variants listed with 10 to 6% support the margin of error should hardly exceed ±2%; where there is some division among the Byzantine witnesses the margin of error should rarely exceed ±10%—by comparing Swanson with <span class='it'>TuT</span>, I believe one can make a fairly accurate extrapolation. However, I guarantee the witness of Family 35. Please see the last footnote for Matthew for further information.</span></a>   
 Παῦλος, ἀπόστολος—οὐκ ἀπ᾿ ἀνθρώπων οὐδὲ δι᾿ ἀνθρώπου, ἀλλὰ διὰ Ἰησοῦ Χριστοῦ καὶ Θεοῦ Πατρός, τοῦ ἐγείραντος αὐτὸν ἐκ νεκρῶν—
 καὶ οἱ σὺν ἐμοὶ πάντες ἀδελφοί, ταῖς ἐκκλησίαις τῆς Γαλατίας·
 Χάρις ὑμῖν καὶ εἰρήνη ἀπὸ Θεοῦ Πατρὸς καὶ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,

@@ -7127,6 +7127,38 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 In the time when the judges ruled, there was once a famine in the land. A man from Bethlehem in Judah took his wife and two sons to live in the territory of Moab.
 His name was Elimelech and his wife’s was Naomi, and his two sons were Mahlon and Chilion. They were Ephrathites from Bethlehem in Judah. After they had been living in Moab for some time,
 Elimelech died, and Naomi was left with her two sons,
@@ -7212,6 +7244,48 @@ Hezron of Ram, Ram of Amminadab,
 Amminidab of Nashon, Nashon of Salmon,
 Salmon of Boaz, Boaz of Obed,
 Obed of Jesse, Jesse of David.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12871,6 +12945,14 @@ And the commands of Esther confirmed these matters of Purim; and it was written 
 King Ahasuerus imposed a tribute on the land and the coasts.
 All the acts of his power and of his might, and the full account of the greatness of Mordecai to which the king advanced him, are they not recorded in the book of the chronicles of the kings of Media and Persia?
 For Mordecai the Jew was next in rank to King Ahasuerus, and great among the Jews, and loved by them all. He sought the good of his people and promoted the welfare of their descendants.
+
+
+
+
+
+
+
+
 
 
 
@@ -22161,6 +22243,20 @@ Let all that has breath praise the Lord. Hallelujah.
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The Lord’s message to Hosea son of Beeri during the reigns of Kings Uzziah, Jotham, Ahaz, and Hezekiah of Judah and during the reign of King Jeroboam, son of Joash of Israel.
 When the Lord began to speak through Hosea, he said to him: ‘Go marry an unfaithful woman who will bear you children by her adultery, for like an adulterous wife the land is unfaithful to the Lord.’
 So he married Gomer, the daughter of Dibliam, and when she conceived and bore him a son,
@@ -22170,6 +22266,8 @@ When she conceived again and bore a daughter, the Lord said to Hosea: ‘Call he
 But on Judah I will have compassion, I will deliver them by the Lord their God, but I will not deliver them by bow nor by sword, nor by battle nor by horses nor by horsemen.’
 After she had weaned No-Compassion, and when she conceived and bore a son, he said:
 ‘Call him Lo-Ammi – “Not-My-People” for you, Israel, are not my people, and I indeed am not your God.’
+
+
 So call your brothers, My People, and your sisters, Compassion.
 Accuse, accuse your mother: for she is not my wife, and I will not be her husband. Let her put her acts of infidelity out of her sight, and her lovers from between her breasts,
 else I will strip her bare, expose her as she was on the day of her birth, make her like the wilderness, let her become like a parched land, and let her die of thirst.
@@ -22318,6 +22416,7 @@ How can I give you up, Ephraim! Give you over, Israel! How am I to give you up a
 I will not carry into effect the fierceness of my anger, I will not turn to destroy Ephraim, for God am I, and not man, holy in the midst of you, therefore I will not consume.
 They will follow after the Lord. Like a lion he will roar, and when he roars his children will come trembling from the west.
 They will come trembling like the birds from Egypt, like doves from the land of Assyria. And I will bring them back to their houses, – declares the Lord.
+
 Ephraim herds the wind and hunts the sirocco. All day long they heap up falsehood and fraud, make a treaty with Assyria, and sends tribute of olive oil to Egypt.
 The Lord has a charge to bring against Israel, to punish Jacob for his acts, according to his deeds will he requite him,
 In the womb he supplanted his brother, in manhood he wrestled with God,
@@ -22348,6 +22447,7 @@ Ephrahn’s iniquity is gathered up, his sin is laid by in store.
 The pangs of childbirth come upon him, but he is an unwise child. For this is no time to refuse to leave the womb!
 Should I deliver them from the power of Sheol? Should I redeem them from death? Death, where are your plagues? Sheol, where is your pestilence? Compassion is forever hidden from my eyes.
 Though he is flourishing among his brothers, there will come an east wind, the Lord’s wind, coming up from the wilderness. His fountain will dry up, his spring shall be parched. The wind will strip the treasury, all the precious things.
+
 Return, Israel, to the Lord your God, for you have stumbled in your iniquity.
 Take words of repentance with you, and return to the Lord your God. Say to him: Wholly pardon our iniquity, accept that which is good, instead of sacrificing bulls, we offer our praise.
 Assyria will not save us, nor Egyptian warhorses, and we will no more call the work of our hands our gods. For in you orphan Israel finds mercy.
@@ -22405,11 +22505,32 @@ The threshing floors will be full of grain, and the vats will overflow with new 
 I will repay you for the years which the swarming locust has eaten. The hopping, the destroying, and the cutting locusts, my great army which I sent among you, and my people will never again be put to shame.
 You will eat your food and be satisfied, and praise the name of the Lord your God, who has dealt so wonderfully by you,
 and you will know that I am in the midst of Israel, that I am the Lord your God and none else, and my people will never again be put to shame.
+
+
+
+
+
 For, in those days and in that time, when I bring back again the captivity of Judah and Jerusalem,
 I will also gather all the nations and bring them down into the Valley of Jehoshaphat, and there I will enter into judgment with them for my people and my heritage Israel, whom they have scattered among the nations, and divided my land.
 They have cast lots for my people. They have traded boys for prostitutes, and sold girls for wine, and drunk it.
 What are you to me, Tyre and Sidon and all the districts of Philistia? Were you repaying any deed of mine, or were you doing something for me? Quickly will I return your deed upon your heads.
 You who have taken my silver and my gold, and you have brought my goodly jewels into your palaces,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ But instead the men rowed hard to get back to the land; they could not, however,
 So they cried to the Lord and said, ‘We beg you, Lord, we beg you, don’t let us die for this man’s life, and don’t let us be guilty of shedding innocent blood, for you are the Lord; you have done as it pleases you.’
 And they took up Jonah, and threw him into the sea; and the sea became calm.
 Then the men greatly feared the Lord, and they offered a sacrifice and made vows to him.
+
 Jonah prayed to the Lord his God, out of the belly of the fish,
 and said: I cried out of my distress, to the Lord and he answered me; out of the midst of Sheol I cried aloud, and you heard my voice.
 For you cast me into the deep, into heart of the seas, and the great flood rolled about me; all your breakers and your waves passed over me.
@@ -22715,6 +22837,7 @@ I will devastate the cities in your land, and tear down your fortresses.
 I will destroy your magic charms, and you will have no soothsayers.
 I will cut down your idols and sacred pillars, and you will not worship any more the work of your hands.
 I will uproot your sacred poles, and destroy your idols.
+
 Hear now what the Lord is saying: Arise, present your complaint before the mountains, let the hills hear your voice!
 Hear, mountains, the Lord’s accusation, listen, foundations of the earth. For the Lord has a case against his people. He has a dispute with Israel.
 ‘My people, what have I done to you. How have I displeased you? Answer me!
@@ -22765,6 +22888,7 @@ Nineveh! From you has arisen one who plots evil against the Lord, a counsellor o
 The Lord says: ‘Though they are many and strong, they will pass away and be gone. Though I have afflicted you, I will afflict you no more,
 and now I will break his yoke from your necks and snap your chains.’
 The Lord has given this command concerning you, Nineveh: ‘Your name will no longer be remembered. I will destroy every idol and image in the house of your God. I will destroy even your tomb, for you are worthless.’
+
 Nineveh! The destroyer has come up against you; mount guard upon the rampart; watch the road; brace yourselves; strengthen your might to the utmost.
 For the Lord is restoring the majesty of Jacob and of Israel, though the devastators have plundered them and destroyed their vines.
 The shields of his warriors are dyed red, his soldiers are clothed in scarlet, his chariots gleam like fire on the day he prepares for battle spears are shaken.
@@ -22962,6 +23086,10 @@ So the messenger who was talking with me said to me, ‘Proclaim now that the Lo
 But I am deeply angry with the arrogant, complacent nations. I was only a little angry with Israel but they made the suffering worse.
 Therefore, says the Lord, I am turning to show mercy to Jerusalem. My temple will be rebuilt in it, says the Lord of hosts, and a measuring line will be stretched over Jerusalem.
 Proclaim again: Thus says the Lord of hosts: My cities will again overflow with prosperity and the Lord will again comfort Zion and choose Jerusalem.’
+
+
+
+
 Then I looked up and saw a man with a measuring line in his hand.
 I said, ‘Where are you going?’ He replied, ‘To measure Jerusalem, to see what is its breadth and length.’
 Then the messenger who talked with me stepped forward, and another messenger went out to meet him,
@@ -23205,6 +23333,12 @@ So now we call the proud happy, evildoers thrive: they dare God and escape unhar
 Such things those who revered the Lord spoke to one another, and the Lord took notice, and a record was written before him of those who revered the Lord and those who keep in mind his name.
 ‘They will be mine,’ says the Lord of hosts, ‘my special possession on that day that I am preparing. I will spare them as a man spares his son who serves him.
 Once again my people will see the difference between the righteous and the wicked, between the person who serves God and the person who does not.’
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ for you have brought these men here, though they are neither robbers of Temples 
 If, however, Demetrius and the artisans who are acting with him have a charge to make against anyone, there are court days and there are Magistrates; let both parties take legal proceedings.
 But if you want anything more, it will have to be settled in the regular Assembly.
 For I tell you that we are in danger of being proceeded against for today’s riot, there being nothing to account for it; and in that case we will be at a loss to give any reason for this disorderly gathering.’
+
 When the uproar had ceased, Paul sent for the disciples, and, with encouraging words, bade them goodbye, and started on his journey to Macedonia.
 After going through those districts and speaking many encouraging words to the disciples, he went into Greece, where he stayed three months.
 He was about to sail to Syria, when he learned that a plot had been laid against him by several of the Jewish leaders; so he decided to return by way of Macedonia.
@@ -29122,6 +29257,7 @@ This is my reason for writing as I am now doing, while I am away from you, so th
 And now, friends, goodbye. Aim at perfection; take courage; agree together; live in peace. And then God, the source of all love and peace, will be with you.
 Greet one another with a sacred kiss.
 All Christ’s people here send you their greetings.
+May the blessing of the Lord Jesus Christ, and the love of God, and the communion with the Holy Spirit, be with you all.  
 To the churches in Galatia, from Paul, an apostle whose commission is not from any human authority and is given, not by human beings, but by Jesus Christ and God the Father who raised him from the dead;
 and from all the followers of the Lord here.
 May God, our Father, and the Lord Jesus Christ, bless you and give you peace. For Christ, to rescue us from this present wicked age,

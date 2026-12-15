@@ -926,6 +926,7 @@ And Laban said to Jacob, Behold this heap, and behold this pillar, which I have 
 this heap be witness, and this pillar be witness, that I will not pass over this heap to thee, and that thou shalt not pass over this heap and this pillar unto me, for harm.
 The God of Abraham, and the God of Nahor, the God of their father, judge betwixt us. And Jacob sware by the fear of his father Isaac.
 Then Jacob offered sacrifice upon the mount, and called his brethren to eat bread: and they did eat bread, and tarried all night in the mount.
+
 And Jacob went on his way, and the angels of God met him.
 And when Jacob saw them, he said, This is God’s host: and he called the name of that place Mahanaim.
 And Jacob sent messengers before him to Esau his brother unto the land of Seir, the country of Edom.
@@ -1741,6 +1742,10 @@ And Pharaoh called for Moses and for Aaron, and said, Go ye, sacrifice to your G
 And Moses said, It is not meet so to do; for we shall sacrifice the abomination of the Egyptians to the Lord our God: lo, shall we sacrifice the abomination of the Egyptians before their eyes, and will they not stone us?
 We will go three days’ journey into the wilderness, and sacrifice to the Lord our God, as he shall command us.
 And Pharaoh said, I will let you go, that ye may sacrifice to the Lord your God in the wilderness; only you shall not go very far away: intreat for me.
+
+
+
+
 Then the Lord said unto Moses, Go in unto Pharaoh, and tell him, Thus saith the Lord God of the Hebrews, Let my people go, that they may serve me.
 For if thou refuse to let them go, and wilt hold them still,
 behold, the hand of the Lord is upon thy cattle which is in the field, upon the horses, upon the asses, upon the camels, upon the oxen, and upon the sheep: there shall be a very grievous murrain.
@@ -2143,6 +2148,7 @@ for that is his covering only, it is his raiment for his skin: wherein shall he 
 Thou shalt not revile the gods, nor curse the ruler of thy people.
 Thou shalt not delay to offer the first of thy ripe fruits, and of thy liquors: the firstborn of thy sons shalt thou give unto me.
 Likewise shalt thou do with thine oxen, and with thy sheep: seven days it shall be with his dam; on the eighth day thou shalt give it me.
+
 Thou shalt not raise a false report: put not thine hand with the wicked to be an unrighteous witness.
 Thou shalt not follow a multitude to do evil; neither shalt thou speak in a cause to decline after many to wrest judgment:
 neither shalt thou countenance a poor man in his cause.
@@ -2878,6 +2884,13 @@ This is the offering of Aaron and of his sons, which they shall offer unto the L
 In a pan it shall be made with oil; and when it is baken, thou shalt bring it in: and the baken pieces of the meat offering shalt thou offer for a sweet savour unto the Lord.
 And the priest of his sons that is anointed in his stead shall offer it: it is a statute for ever unto the Lord; it shall be wholly burnt.
 For every meat offering for the priest shall be wholly burnt: it shall not be eaten.
+
+
+
+
+
+
+
 Likewise this is the law of the trespass offering: it is most holy.
 In the place where they kill the burnt offering shall they kill the trespass offering: and the blood thereof shall he sprinkle round about upon the altar.
 And he shall offer of it all the fat thereof; the rump, and the fat that covereth the inwards,
@@ -4228,6 +4241,21 @@ and the earth opened her mouth, and swallowed them up, and their houses, and all
 They, and all that appertained to them, went down alive into the pit, and the earth closed upon them: and they perished from among the congregation.
 And all Israel that were round about them fled at the cry of them: for they said, Lest the earth swallow us up also.
 And there came out a fire from the Lord, and consumed the two hundred and fifty men that offered incense.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And the Lord spake unto Moses, saying,
 Speak unto the children of Israel, and take of every one of them a rod according to the house of their fathers, of all their princes according to the house of their fathers twelve rods: write thou every man’s name upon his rod.
 And thou shalt write Aaron’s name upon the rod of Levi: for one rod shall be for the head of the house of their fathers.
@@ -4647,6 +4675,7 @@ but ye shall offer a burnt offering, a sacrifice made by fire, of a sweet savour
 their meat offering and their drink offerings for the bullock, for the ram, and for the lambs, shall be according to their number, after the manner:
 and one goat for a sin offering; beside the continual burnt offering, and his meat offering, and his drink offering.
 These things ye shall do unto the Lord in your set feasts, besides your vows, and your freewill offerings, for your burnt offerings, and for your meat offerings, and for your drink offerings, and for your peace offerings.
+
 And Moses spake unto the heads of the tribes concerning the children of Israel, saying, This is the thing which the Lord hath commanded.
 If a man vow a vow unto the Lord, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth.
 If a woman also vow a vow unto the Lord, and bind herself by a bond, being in her father’s house in her youth;
@@ -5271,6 +5300,7 @@ Observe and hear all these words which I command thee, that it may go well with 
 When the Lord thy God shall cut off the nations from before thee, whither thou goest to possess them, and thou succeedest them, and dwellest in their land;
 take heed to thyself that thou be not snared by following them, after that they be destroyed from before thee; and that thou inquire not after their gods, saying, How did these nations serve their gods? even so will I do likewise.
 Thou shalt not do so unto the Lord thy God: for every abomination to the Lord, which he hateth, have they done unto their gods; for even their sons and their daughters they have burnt in the fire to their gods.
+
 If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder,
 and the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them;
 thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the Lord your God proveth you, to know whether you love the Lord your God with all your heart and with all your soul.
@@ -5499,6 +5529,7 @@ but unto the damsel thou shalt do nothing; there is in the damsel no sin worthy 
 for he found her in the field, and the betrothed damsel cried, and there was none to save her.
 If a man find a damsel that is a virgin, which is not betrothed, and lay hold on her, and lie with her, and they be found;
 then the man that lay with her shall give unto the damsel’s father fifty shekels of silver, and she shall be his wife; because he hath humbled her, he may not put her away all his days.
+
 He that is wounded in the stones, or hath his privy member cut off, shall not enter into the congregation of the Lord.
 A bastard shall not enter into the congregation of the Lord; even to his tenth generation shall he not enter into the congregation of the Lord.
 An Ammonite or Moabite shall not enter into the congregation of the Lord; even to their tenth generation shall they not enter into the congregation of the Lord for ever:
@@ -5708,6 +5739,7 @@ Then men shall say, Because they have forsaken the covenant of the Lord God of t
 for they went and served other gods, and worshipped them, gods whom they knew not, and whom he had not given unto them:
 and the anger of the Lord was kindled against this land, to bring upon it all the curses that are written in this book:
 and the Lord rooted them out of their land in anger, and in wrath, and in great indignation, and cast them into another land, as it is this day.
+
 And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call them to mind among all the nations, whither the Lord thy God hath driven thee,
 and shalt return unto the Lord thy God, and shalt obey his voice according to all that I command thee this day, thou and thy children, with all thine heart, and with all thy soul;
 that then the Lord thy God will turn thy captivity, and have compassion upon thee, and will return and gather thee from all the nations, whither the Lord thy God hath scattered thee.
@@ -7839,6 +7871,7 @@ Saul also and his men went to seek him. And they told David: wherefore he came d
 And Saul went on this side of the mountain, and David and his men on that side of the mountain: and David made haste to get away for fear of Saul; for Saul and his men compassed David and his men round about to take them.
 But there came a messenger unto Saul, saying, Haste thee, and come; for the Philistines have invaded the land.
 Wherefore Saul returned from pursuing after David, and went against the Philistines: therefore they called that place Sela-hammahlekoth.
+
 And it came to pass, when Saul was returned from following the Philistines, that it was told him, saying, Behold, David is in the wilderness of En-gedi.
 Then Saul took three thousand chosen men out of all Israel, and went to seek David and his men upon the rocks of the wild goats.
 And he came to the sheepcotes by the way, where was a cave; and Saul went in to cover his feet: and David and his men remained in the sides of the cave.
@@ -8511,6 +8544,7 @@ And the king said, Is the young man Absalom safe? And Ahimaaz answered, When Joa
 And the king said unto him, Turn aside, and stand here. And he turned aside, and stood still.
 And behold, Cushi came; and Cushi said, Tidings, my lord the king: for the Lord hath avenged thee this day of all them that rose up against thee.
 And the king said unto Cushi, Is the young man Absalom safe? And Cushi answered, The enemies of my lord the king, and all that rise against thee to do thee hurt, be as that young man is.
+
 And it was told Joab, Behold, the king weepeth and mourneth for Absalom.
 And the victory that day was turned into mourning unto all the people: for the people heard say that day how the king was grieved for his son.
 And the people gat them by stealth that day into the city, as people being ashamed steal away when they flee in battle.
@@ -8865,6 +8899,20 @@ Jehoshaphat the son of Paruah, in Issachar:
 Shimei the son of Elah, in Benjamin:
 Geber the son of Uri was in the country of Gilead, in the country of Sihon king of the Amorites, and of Og king of Bashan; and he was the only officer which was in the land.
 Judah and Israel were many, as the sand which is by the sea in multitude, eating and drinking, and making merry.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 And Hiram king of Tyre sent his servants unto Solomon; for he had heard that they had anointed him king in the room of his father: for Hiram was ever a lover of David.
 And Solomon sent to Hiram, saying,
 Thou knowest how that David my father could not build a house unto the name of the Lord his God for the wars which were about him on every side, until the Lord put them under the soles of his feet.
@@ -9851,6 +9899,7 @@ And Jehoiada made a covenant between the Lord and the king and the people, that 
 And all the people of the land went into the house of Baal, and brake it down; his altars and his images brake they in pieces throughly, and slew Mattan the priest of Baal before the altars. And the priest appointed officers over the house of the Lord.
 And he took the rulers over hundreds, and the captains, and the guard, and all the people of the land; and they brought down the king from the house of the Lord, and came by the way of the gate of the guard to the king’s house. And he sat on the throne of the kings.
 And all the people of the land rejoiced, and the city was in quiet: and they slew Athaliah with the sword beside the king’s house.
+
 In the seventh year of Jehu Jehoash began to reign; and forty years reigned he in Jerusalem. And his mother’s name was Zibiah of Beer-sheba.
 And Jehoash did that which was right in the sight of the Lord all his days wherein Jehoiada the priest instructed him.
 But the high places were not taken away: the people still sacrificed and burnt incense in the high places.
@@ -10537,6 +10586,21 @@ Unto the sons of Merari were given by lot, throughout their families, out of the
 And the children of Israel gave to the Levites these cities with their suburbs.
 And they gave by lot out of the tribe of the children of Judah, and out of the tribe of the children of Simeon, and out of the tribe of the children of Benjamin, these cities, which are called by their names.
 And the residue of the families of the sons of Kohath had cities of their coasts out of the tribe of Ephraim.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimron, four.
 And the sons of Tola; Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Jibsam, and Shemuel, heads of their fathers’ house, to wit, of Tola: they were valiant men of might in their generations; whose number was in the days of David two and twenty thousand and six hundred.
 And the sons of Uzzi; Izrahiah: and the sons of Izrahiah; Michael, and Obadiah, and Joel, Ishiah, five: all of them chief men.
@@ -11232,6 +11296,7 @@ the son of a woman of the daughters of Dan, and his father was a man of Tyre, sk
 Now therefore the wheat, and the barley, the oil, and the wine, which my lord hath spoken of, let him send unto his servants:
 and we will cut wood out of Lebanon, as much as thou shalt need: and we will bring it to thee in flotes by sea to Joppa; and thou shalt carry it up to Jerusalem.
 And Solomon numbered all the strangers that were in the land of Israel, after the numbering wherewith David his father had numbered them; and they were found an hundred and fifty thousand and three thousand and six hundred.
+
 Then Solomon began to build the house of the Lord at Jerusalem in mount Moriah, where the Lord appeared unto David his father, in the place that David had prepared in the threshingfloor of Ornan the Jebusite.
 And he began to build in the second day of the second month, in the fourth year of his reign.
 Now these are the things wherein Solomon was instructed for the building of the house of God. The length by cubits after the first measure was threescore cubits, and the breadth twenty cubits.
@@ -11493,6 +11558,7 @@ And Asa cried unto the Lord his God, and said, Lord, it is nothing with thee to 
 So the Lord smote the Ethiopians before Asa, and before Judah; and the Ethiopians fled.
 And Asa and the people that were with him pursued them unto Gerar: and the Ethiopians were overthrown, that they could not recover themselves; for they were destroyed before the Lord, and before his host; and they carried away very much spoil.
 And they smote all the cities round about Gerar; for the fear of the Lord came upon them: and they spoiled all the cities; for there was exceeding much spoil in them.
+
 And the spirit of God came upon Azariah the son of Oded:
 and he went out to meet Asa, and said unto him, Hear ye me, Asa, and all Judah and Benjamin; The Lord is with you, while ye be with him; and if ye seek him, he will be found of you; but if ye forsake him, he will forsake you.
 Now for a long season Israel hath been without the true God, and without a teaching priest, and without law.
@@ -12385,6 +12451,12 @@ And I looked, and rose up, and said unto the nobles, and to the rulers, and to t
 And it came to pass, when our enemies heard that it was known unto us, and God had brought their counsel to nought, that we returned all of us to the wall, every one unto his work.
 And it came to pass from that time forth, that the half of my servants wrought in the work, and the other half of them held both the spears, the shields, and the bows, and the habergeons; and the rulers were behind all the house of Judah.
 They which builded on the wall, and they that bare burdens, with those that laded, every one with one of his hands wrought in the work, and with the other hand held a weapon.
+
+
+
+
+
+
 And there was a great cry of the people and of their wives against their brethren the Jews.
 For there were that said, We, our sons, and our daughters, are many: therefore we take up corn for them, that we may eat, and live.
 Some also there were that said, We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth.
@@ -12495,6 +12567,7 @@ their camels, four hundred thirty and five: six thousand seven hundred and twent
 And some of the chief of the fathers gave unto the work. The Tirshatha gave to the treasure a thousand drams of gold, fifty basons, five hundred and thirty priests’ garments.
 And some of the chief of the fathers gave to the treasure of the work twenty thousand drams of gold, and two thousand and two hundred pound of silver.
 And that which the rest of the people gave was twenty thousand drams of gold, and two thousand pound of silver, and threescore and seven priests’ garments.
+
 And all the people gathered themselves together as one man into the street that was before the water gate; and they spake unto Ezra the scribe to bring the book of the law of Moses, which the Lord had commanded to Israel.
 And Ezra the priest brought the law before the congregation both of men and women, and all that could hear with understanding, upon the first day of the seventh month.
 And he read therein before the street that was before the water gate from the morning until midday, before the men and the women, and those that could understand; and the ears of all the people were attentive unto the book of the law.
@@ -12550,6 +12623,7 @@ neither have our kings, our princes, our priests, nor our fathers, kept thy law,
 For they have not served thee in their kingdom, and in thy great goodness that thou gavest them, and in the large and fat land which thou gavest before them, neither turned they from their wicked works.
 Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:
 and it yieldeth much increase unto the kings whom thou hast set over us because of our sins: also they have dominion over our bodies, and over our cattle, at their pleasure, and we are in great distress.
+
 Now those that sealed were, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah,
 Seraiah, Azariah, Jeremiah,
 Pashur, Amariah, Malchijah,
@@ -13924,6 +13998,14 @@ The flakes of his flesh are joined together: They are firm in themselves; they c
 His heart is as firm as a stone; Yea, as hard as a piece of the nether millstone.
 When he raiseth up himself, the mighty are afraid: By reason of breakings they purify themselves.
 The sword of him that layeth at him cannot hold: The spear, the dart, nor the habergeon.
+
+
+
+
+
+
+
+
 Then Job answered the Lord, and said,
 I know that thou canst do every thing, And that no thought can be withholden from thee.
 Who is he that hideth counsel Without knowledge? Therefore have I uttered that I understood not; Things too wonderful for me, which I knew not.
@@ -17485,6 +17567,7 @@ And this also is a sore evil, that in all points as he came, so shall he go: and
 All his days also he eateth in darkness, and he hath much sorrow and wrath with his sickness.
 Behold that which I have seen: it is good and comely for one to eat and to drink, and to enjoy the good of all his labour that he taketh under the sun all the days of his life, which God giveth him: for it is his portion.
 Every man also to whom God hath given riches and wealth, and hath given him power to eat thereof, and to take his portion, and to rejoice in his labour; this is the gift of God.
+
 There is an evil which I have seen under the sun, and it is common among men:
 a man to whom God hath given riches, wealth, and honour, so that he wanteth nothing for his soul of all that he desireth, yet God giveth him not power to eat thereof, but a stranger eateth it: this is vanity, and it is an evil disease.
 If a man beget an hundred children, and live many years, so that the days of his years be many, and his soul be not filled with good, and also that he have no burial; I say, that an untimely birth is better than he.
@@ -17694,6 +17777,7 @@ My dove, my undefiled is but one; She is the only one of her mother, She is the 
 Who is she that looketh forth as the morning, Fair as the moon, clear as the sun, And terrible as an army with banners?
 I went down into the garden of nuts to see the fruits of the valley, And to see whether the vine flourished, and the pomegranates budded.
 Or ever I was aware, My soul made me like the chariots of Ammi-nadib.
+
 How beautiful are thy feet with shoes, O prince’s daughter! The joints of thy thighs are like jewels, The work of the hands of a cunning workman.
 Thy navel is like a round goblet, which wanteth not liquor: Thy belly is like a heap of wheat set about with lilies.
 Thy two breasts are like two young roes that are twins.
@@ -17918,6 +18002,7 @@ Therefore the Lord shall have no joy in their young men, Neither shall have merc
 For wickedness burneth as the fire: It shall devour the briers and thorns, And shall kindle in the thickets of the forest, And they shall mount up like the lifting up of smoke.
 Through the wrath of the Lord of hosts is the land darkened, And the people shall be as the fuel of the fire: No man shall spare his brother.
 And he shall snatch on the right hand, and be hungry; And he shall eat on the left hand, and they shall not be satisfied: They shall eat every man the flesh of his own arm:
+
 Woe unto them that decree unrighteous decrees, And that write grievousness which they have prescribed;
 To turn aside the needy from judgment, And to take away the right from the poor of my people, That widows may be their prey, And that they may rob the fatherless.
 And what will ye do in the day of visitation, And in the desolation which shall come from far? To whom will ye flee for help? And where will ye leave your glory?
@@ -18964,6 +19049,7 @@ But now, O Lord, thou art our father; We are the clay, and thou our potter; And 
 Be not wroth very sore, O Lord, Neither remember iniquity for ever: Behold, see, we beseech thee, we are all thy people.
 Thy holy cities are a wilderness, Zion is a wilderness, Jerusalem a desolation.
 Our holy and our beautiful house, Where our fathers praised thee, Is burnt up with fire: And all our pleasant things are laid waste.
+
 I am sought of them that asked not for me: I am found of them that sought me not: I said, Behold me, behold me, Unto a nation that was not called by my name.
 I have spread out mine hands all the day unto a rebellious people, Which walketh in a way that was not good, after their own thoughts;
 A people that provoketh me to anger continually to my face; That sacrificeth in gardens, and burneth incense upon altars of brick;
@@ -19268,6 +19354,7 @@ Speak, Thus saith the Lord, Even the carcases of men shall fall as dung upon the
 Thus saith the Lord, Let not the wise man glory in his wisdom, Neither let the mighty man glory in his might, Let not the rich man glory in his riches:
 But let him that glorieth glory in this, That he understandeth and knoweth me, That I am the Lord which exercise lovingkindness, judgment, and righteousness, in the earth: For in these things I delight, saith the Lord.
 Behold, the days come, saith the Lord, That I will punish all them which are circumcised with the uncircumcised;
+
 Hear ye the word which the Lord speaketh unto you, O house of Israel:
 Thus saith the Lord, Learn not the way of the heathen, And be not dismayed at the signs of heaven; For the heathen are dismayed at them.
 For the customs of the people are vain: For one cutteth a tree out of the forest, The work of the hands of the workman, with the axe.
@@ -21006,6 +21093,11 @@ I will accept you with your sweet savour, when I bring you out from the people, 
 And ye shall know that I am the Lord, when I shall bring you into the land of Israel, into the country for the which I lifted up mine hand to give it to your fathers.
 And there shall ye remember your ways, and all your doings, wherein ye have been defiled; and ye shall lothe yourselves in your own sight for all your evils that ye have committed.
 And ye shall know that I am the Lord, when I have wrought with you for my name’s sake, not according to your wicked ways, nor according to your corrupt doings, O ye house of Israel, saith the Lord God.
+
+
+
+
+
 And the word of the Lord came unto me, saying,
 Son of man, set thy face toward Jerusalem, and drop thy word toward the holy places, and prophesy against the land of Israel,
 and say to the land of Israel, Thus saith the Lord; Behold, I am against thee, and will draw forth my sword out of his sheath, and will cut off from thee the righteous and the wicked.
@@ -21941,6 +22033,9 @@ While the word was in the king’s mouth, there fell a voice from heaven, saying
 And they shall drive thee from men, and thy dwelling shall be with the beasts of the field: they shall make thee to eat grass as oxen, and seven times shall pass over thee, until thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.
 The same hour was the thing fulfilled upon Nebuchadnezzar: and he was driven from men, and did eat grass as oxen, and his body was wet with the dew of heaven, till his hairs were grown like eagles’ feathers, and his nails like birds’ claws.
 And at the end of the days I Nebuchadnezzar lift up mine eyes unto heaven, and mine understanding returned unto me, and I blessed the most High, and I praised and honoured him that liveth for ever, whose dominion is an everlasting dominion, and his kingdom is from generation to generation:
+
+
+
 Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.
 Belshazzar, whiles he tasted the wine, commanded to bring the golden and silver vessels which his father Nebuchadnezzar had taken out of the temple which was in Jerusalem; that the king, and his princes, his wives, and his concubines, might drink therein.
 Then they brought the golden vessels that were taken out of the temple of the house of God which was at Jerusalem; and the king, and his princes, his wives, and his concubines, drank in them.
@@ -21971,6 +22066,7 @@ TEKEL; Thou art weighed in the balances, and art found wanting.
 PERES; Thy kingdom is divided, and given to the Medes and Persians.
 Then commanded Belshazzar, and they clothed Daniel with scarlet, and put a chain of gold about his neck, and made a proclamation concerning him, that he should be the third ruler in the kingdom.
 In that night was Belshazzar the king of the Chaldeans slain.
+
 It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom;
 and over these three presidents; of whom Daniel was first: that the princes might give accounts unto them, and the king should have no damage.
 Then this Daniel was preferred above the presidents and princes, because an excellent spirit was in him; and the king thought to set him over the whole realm.
@@ -22170,6 +22266,8 @@ And she conceived again, and bare a daughter. And God said unto him, Call her na
 But I will have mercy upon the house of Judah, and will save them by the Lord their God, and will not save them by bow, nor by sword, nor by battle, by horses, nor by horsemen.
 Now when she had weaned Lo-ruhamah, she conceived, and bare a son.
 Then said God, Call his name Lo-ammi: for ye are not my people, and I will not be your God.
+
+
 Say ye unto your brethren, Ammi; And to your sisters, Ruhamah.
 Plead with your mother, plead: For she is not my wife, neither am I her husband: Let her therefore put away her whoredoms out of her sight, And her adulteries from between her breasts;
 Lest I strip her naked, and set her as in the day that she was born, And make her as a wilderness, and set her like a dry land, And slay her with thirst.
@@ -22318,6 +22416,7 @@ How shall I give thee up, Ephraim? How shall I deliver thee, Israel? How shall I
 I will not execute the fierceness of mine anger, I will not return to destroy Ephraim: For I am God, and not man; The Holy One in the midst of thee: And I will not enter into the city.
 They shall walk after the Lord: he shall roar like a lion: When he shall roar, then the children shall tremble from the west.
 They shall tremble as a bird out of Egypt, And as a dove out of the land of Assyria: And I will place them in their houses, saith the Lord.
+
 Ephraim feedeth on wind, and followeth after the east wind: He daily increaseth lies and desolation; And they do make a covenant with the Assyrians, And oil is carried into Egypt.
 The Lord hath also a controversy with Judah, And will punish Jacob according to his ways; According to his doings will he recompense him.
 He took his brother by the heel in the womb, And by his strength he had power with God:
@@ -22348,6 +22447,7 @@ The iniquity of Ephraim is bound up; his sin is hid.
 The sorrows of a travailing woman shall come upon him: He is an unwise son; For he should not stay long in the place of the breaking forth of children.
 I will ransom them from the power of the grave; I will redeem them from death: O death, I will be thy plagues; O grave, I will be thy destruction: Repentance shall be hid from mine eyes.
 Though he be fruitful among his brethren, An east wind shall come, the wind of the Lord shall come up from the wilderness, And his spring shall become dry, and his fountain shall be dried up: He shall spoil the treasure of all pleasant vessels.
+
 O Israel, return unto the Lord thy God; For thou hast fallen by thine iniquity.
 Take with you words, and turn to the Lord: Say unto him, Take away all iniquity, and receive us graciously: So will we render the calves of our lips.
 Asshur shall not save us: we will not ride upon horses: Neither will we say any more to the work of our hands, Ye are our gods: For in thee the fatherless findeth mercy.
@@ -22405,11 +22505,32 @@ And the floors shall be full of wheat, And the fats shall overflow with wine and
 And I will restore to you the years that the locust hath eaten, The cankerworm, and the caterpillar, and the palmerworm, My great army which I sent among you.
 And ye shall eat in plenty, and be satisfied, And praise the name of the Lord your God, That hath dealt wondrously with you: And my people shall never be ashamed.
 And ye shall know that I am in the midst of Israel, And that I am the Lord your God, and none else: And my people shall never be ashamed.
+
+
+
+
+
 For behold, in those days, and in that time, When I shall bring again the captivity of Judah and Jerusalem,
 I will also gather all nations, And will bring them down into the valley of Jehoshaphat, And will plead with them there for my people and for my heritage Israel, Whom they have scattered among the nations, and parted my land.
 And they have cast lots for my people; And have given a boy for a harlot, And sold a girl for wine, that they might drink.
 Yea, and what have ye to do with me, O Tyre, and Zidon, And all the coasts of Palestine? Will ye render me a recompence? And if ye recompense me, Swiftly and speedily will I return your recompence upon your own head;
 Because ye have taken my silver and my gold, And have carried into your temples my goodly pleasant things:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Nevertheless the men rowed hard to bring it to the land; but they could not: for
 Wherefore they cried unto the Lord, and said, We beseech thee, O Lord, we beseech thee, let us not perish for this man’s life, and lay not upon us innocent blood: for thou, O Lord, hast done as it pleased thee.
 So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.
 Then the men feared the Lord exceedingly, and offered a sacrifice unto the Lord, and made vows.
+
 Then Jonah prayed unto the Lord his God out of the fish’s belly,
 and said, I cried by reason of mine affliction unto the Lord, and he heard me; Out of the belly of hell cried I, and thou heardest my voice.
 For thou hadst cast me into the deep, in the midst of the seas; And the floods compassed me about: All thy billows and thy waves passed over me.
@@ -22715,6 +22837,7 @@ And I will cut off the cities of thy land, And throw down all thy strong holds:
 And I will cut off witchcrafts out of thine hand; And thou shalt have no more soothsayers:
 Thy graven images also will I cut off, And thy standing images out of the midst of thee; And thou shalt no more worship the work of thine hands.
 And I will pluck up thy groves out of the midst of thee: So will I destroy thy cities.
+
 Hear ye now what the Lord saith; Arise, contend thou before the mountains, And let the hills hear thy voice.
 Hear ye, O mountains, the Lord’s controversy, And ye strong foundations of the earth: For the Lord hath a controversy with his people, And he will plead with Israel.
 O my people, what have I done unto thee? And wherein have I wearied thee? Testify against me.
@@ -22765,6 +22888,7 @@ There is one come out of thee, that imagineth evil against the Lord, A wicked co
 Thus saith the Lord; Though they be quiet, and likewise many, Yet thus shall they be cut down, when he shall pass through. Though I have afflicted thee, I will afflict thee no more.
 For now will I break his yoke from off thee, And will burst thy bonds in sunder.
 And the Lord hath given a commandment concerning thee, That no more of thy name be sown: Out of the house of thy gods will I cut off the graven image and the molten image: I will make thy grave; for thou art vile.
+
 He that dasheth in pieces is come up before thy face: Keep the munition, watch the way, make thy loins strong, fortify thy power mightily.
 For the Lord hath turned away the excellency of Jacob, As the excellency of Israel: For the emptiers have emptied them out, And marred their vine branches.
 The shield of his mighty men is made red, The valiant men are in scarlet: The chariots shall be with flaming torches in the day of his preparation, And the fir trees shall be terribly shaken.
@@ -22962,6 +23086,10 @@ So the angel that communed with me said unto me, Cry thou, saying, Thus saith th
 And I am very sore displeased with the heathen that are at ease: For I was but a little displeased, and they helped forward the affliction.
 Therefore thus saith the Lord; I am returned to Jerusalem with mercies: My house shall be built in it, saith the Lord of hosts, And a line shall be stretched forth upon Jerusalem.
 Cry yet, saying, Thus saith the Lord of hosts; My cities through prosperity shall yet be spread abroad; And the Lord shall yet comfort Zion, And shall yet choose Jerusalem.
+
+
+
+
 I lift up mine eyes again, and looked, and behold, a man with a measuring line in his hand.
 Then said I, Whither goest thou? And he said unto me, To measure Jerusalem, to see what is the breadth thereof, and what is the length thereof.
 And behold, the angel that talked with me went forth, and another angel went out to meet him,
@@ -23205,6 +23333,12 @@ And now we call the proud happy; Yea, they that work wickedness are set up; Yea,
 Then they that feared the Lord spake often one to another: And the Lord hearkened, and heard it, And a book of remembrance was written before him For them that feared the Lord, and that thought upon his name.
 And they shall be mine, saith the Lord of hosts, In that day when I make up my jewels; And I will spare them, as a man spareth his own son that serveth him.
 Then shall ye return, and discern between the righteous and the wicked, Between him that serveth God and him that serveth him not.
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ For ye have brought hither these men, which are neither robbers of churches, nor
 Wherefore if Demetrius, and the craftsmen which are with him, have a matter against any man, the law is open, and there are deputies: let them implead one another.
 But if ye inquire any thing concerning other matters, it shall be determined in a lawful assembly.
 For we are in danger to be called in question for this day’s uproar, there being no cause whereby we may give an account of this concourse.
+
 And after the uproar was ceased, Paul called unto him the disciples, and embraced them, and departed for to go into Macedonia.
 And when he had gone over those parts, and had given them much exhortation, he came into Greece,
 and there abode three months: and when the Jews laid wait for him, as he was about to sail into Syria, he purposed to return through Macedonia.
@@ -29122,6 +29257,7 @@ Therefore I write these things being absent, lest being present I should use sha
 Finally, brethren, farewell. Be perfect, be of good comfort, be of one mind, live in peace; and the God of love and peace shall be with you.
 Greet one another with a holy kiss.
 All the saints salute you.
+The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, <span class='add'>be</span> with you all. Amen.  
 Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;)
 and all the brethren which are with me, unto the churches of Galatia:
 grace be to you and peace from God the Father, and from our Lord Jesus Christ,

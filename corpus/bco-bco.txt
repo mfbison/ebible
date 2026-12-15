@@ -926,6 +926,7 @@ Laban eyo꞉ towo꞉ kudu sa꞉laki a꞉la꞉sio꞉, “Tif amio꞉ giyo꞉ na�
 <range>
 Ablahamo꞉, ene ao Nahol o꞉lo꞉, a꞉la꞉ta꞉ga꞉ a꞉la꞉ma꞉ iya Telayo꞉lo꞉, ili Gode a꞉ma꞉yo꞉ na꞉nbo꞉wo꞉ alobana wida꞉mela꞉ib.” Laban eyo꞉ Ya꞉kobo꞉ a꞉la꞉sa꞉la꞉sa꞉ga꞉, Ya꞉kob eyo꞉ to a꞉no꞉ hendele kudu ha꞉na꞉no꞉ a꞉lakiyo꞉, iya Aisa꞉g a꞉ma꞉lo꞉ wabulu sa꞉la꞉sen Gode a꞉ma꞉ wiya iliki, towo꞉ a꞉na dinali saefa꞉.
 A꞉la꞉saeta꞉ga꞉yo꞉ Ya꞉kob eyo꞉ misio꞉lo꞉ a꞉lab a꞉na siliki, Godemo꞉ bobayo꞉ so꞉mea꞉sa꞉ga꞉, ene so꞉lo꞉wo꞉ kegeaki, ma꞉no꞉wo꞉ dowo꞉ta꞉sa꞉ga꞉ a꞉na mo꞉no꞉. Ma꞉no꞉wo꞉ na꞉sa꞉ga꞉, misio꞉ a꞉na ali.
+
 Ya꞉kob e hen a꞉no꞉ ta꞉ta꞉ga꞉ ha꞉na꞉sena, Godeya꞉ ma꞉mula꞉ kalu iyo꞉ ya꞉ga꞉, Ya꞉kobo꞉ a꞉na galili.
 Ya꞉kob eyo꞉ ma꞉mula꞉ kalu ba꞉dakiyo꞉ a꞉la꞉sio꞉, “Hena꞉ usamilo꞉ Godelo꞉ dowa꞉sen heno꞉ wilo꞉ka꞉.” A꞉la꞉sa꞉la꞉sa꞉ga꞉ hen a꞉no꞉ Mahanaim wikilo꞉.
 Ho꞉len a꞉namio꞉ Iso꞉ e Seil hen, Idom hen us a꞉na sen ko꞉lo꞉, Ya꞉kob eyo꞉ tolo꞉ sa꞉ma꞉no꞉ kalu nolo꞉ ene ao Iso꞉lo꞉wa iliga꞉fo꞉.
@@ -1531,6 +1532,37 @@ Yosa꞉b e ene A꞉flama꞉ inso꞉ o꞉lia꞉ a꞉ma꞉ inso꞉wo꞉lo꞉ ba꞉
 Yosa꞉b eyo꞉ ao imo꞉wo꞉ a꞉la꞉sio꞉, “Ne ko꞉na꞉ma soma꞉nigo꞉l ko꞉sega, Gode eyo꞉ gio꞉ asuwa꞉fa꞉ni mia꞉ib ko꞉lo꞉, Ablahambo꞉lo꞉, Aisa꞉gbo꞉lo꞉, Ya꞉kobo꞉lo꞉ dinali sio꞉ hen a꞉na, a꞉ma꞉la꞉ tililia꞉ga꞉ ha꞉na꞉ib.”
 A꞉la꞉ta꞉ga꞉ Yosa꞉b eyo꞉ Isolael eso꞉lo꞉mo꞉wo꞉ a꞉la꞉sio꞉, “Gode eyo꞉ gio꞉ mada asuwa꞉fa꞉ib ko꞉lo꞉, gio꞉ Isibo꞉ ta꞉ta꞉ga꞉ ha꞉nakiyo꞉, ni kiyo꞉ dia꞉ga꞉ ha꞉na꞉no꞉ a꞉la꞉liki nemo꞉wo꞉ dinali sama.”
 A꞉la꞉fo꞉ko꞉lo꞉ Yosa꞉b e donayo꞉ 110 a꞉la꞉fo꞉wo꞉ gulula꞉sa꞉ga꞉ sowabiki, ene do꞉mo꞉wo꞉ mo꞉hesema꞉ki, mulumulo꞉wo꞉ e do꞉mo꞉wa mulula꞉sa꞉ga꞉, i bokisi usa disa꞉la꞉sa꞉ga꞉, Isib a꞉na dia꞉fo꞉len.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23211,6 +23243,108 @@ Obeda꞉ inso꞉wo꞉, Ya꞉si. Ya꞉siya꞉ inso꞉wo꞉ Da꞉ibid. E so꞉lo�
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ya꞉su Keliso e Da꞉ibid eya a꞉la꞉ta꞉ga꞉ Ablahama꞉ so꞉lo꞉wa a꞉la꞉ta꞉ga꞉ fa꞉la꞉dowo꞉. Ya꞉su Kelisowa꞉ ene so꞉lo꞉ mio꞉wo꞉ we.
 Ablahama꞉ inso꞉wo꞉ Aisa꞉g, Aisa꞉ga꞉ inso꞉wo꞉ Ya꞉kob Ya꞉koba꞉ inso꞉wo꞉ Yuda, a꞉la꞉ta꞉ga꞉ ene ao i nolo꞉lo꞉ a꞉lab.
 Yudaya꞉ inso꞉wo꞉ Beles o꞉lia꞉ Sa꞉la o꞉lia꞉. A꞉la꞉ wema꞉ anowo꞉ Tema. Belesa꞉ inso꞉wo꞉ Heslon, Heslona꞉ inso꞉wo꞉ Lam.
@@ -27692,6 +27826,7 @@ Kalu a꞉la꞉ wema꞉yo꞉ gulugululan ayamilo꞉ kelego꞉ nowo꞉ mo꞉afale 
 Kalu noma꞉yo꞉ Demitius e o꞉lia꞉lo꞉ nanogdo꞉ dian o꞉lia꞉mo꞉wo꞉ hala nowo꞉ dimido꞉lalega, mo꞉walilima꞉no꞉wo꞉ digalo꞉ da꞉lab a꞉la꞉ta꞉ga꞉ gamani misa꞉ kalu iyo꞉ sab ko꞉lo꞉, a꞉na tililia꞉ga꞉, ililo꞉ hala dimido꞉ a꞉no꞉ fanda sa꞉ma꞉ni ha꞉na꞉bi.
 Giliyo꞉ hala dimido꞉ sa꞉ma꞉no꞉ nolo꞉ dowalega, nili ele difa꞉ a꞉no꞉ kudu ha꞉nakiyo꞉, kegea꞉sa꞉ga꞉ ua digalema꞉niki.
 Nilido꞉ o꞉gdo꞉ dimido꞉ wema꞉yo꞉ mo꞉lo꞉ma ka dimido꞉ ko꞉lo꞉, nio꞉ o꞉li ka mo꞉walilimabe ko꞉lo꞉ ne tagilab. Gamani kaluwa꞉yo꞉ dabu ba꞉dalega, nio꞉ tolo꞉ mo꞉sa꞉ma꞉no꞉ doma꞉ib.”
+
 Kaluka꞉isaleya꞉lo꞉ gadiakilo꞉ halaido꞉ to sa꞉la꞉leno꞉ edabikiyo꞉, Fo꞉l eyo꞉ tilidabu kaluwo꞉ ho꞉le kegea꞉sa꞉ga꞉yo꞉, iyo꞉ halale mesea꞉ki towo꞉ sa꞉lakiyo꞉ “Gio꞉ ta꞉biyo꞉” a꞉la꞉sa꞉la꞉sa꞉ga꞉, e Masedonia hena ha꞉na꞉ni ane.
 E a꞉na fa꞉la꞉dowa꞉sa꞉ga꞉yo꞉, amisa꞉n ko꞉lilo꞉ a꞉na tinia꞉li ha꞉nakiyo꞉, kaluka꞉isaleyo꞉ halale alitakiyo꞉ mano꞉ wida꞉li ha꞉na꞉la꞉ga꞉, Gilig hena fa꞉la꞉dowo꞉.
 E ele otaleno꞉ a꞉naka o꞉sa꞉ga꞉, ho꞉n ko꞉suwa a꞉la꞉ta꞉ga꞉ Silia hena ha꞉na꞉no꞉ asulabiki, Yu kaluwa꞉yo꞉ e a꞉namilo꞉ sa꞉ma꞉no꞉ saetab a꞉no꞉ eneno꞉ da꞉da꞉sa꞉ga꞉, e a꞉ma꞉la꞉ Masedonia hen doba꞉da꞉ ha꞉na꞉ni ane.
@@ -29122,6 +29257,7 @@ Gili tilidabuwo꞉ halale alifoma꞉kiyo꞉, Alan eyo꞉ nanog a꞉no꞉ nemo꞉
 Ni nao nado i, niyo꞉ to we sa kedetakiyo꞉, gio꞉ sagala꞉bi a꞉la꞉so꞉lo꞉l. Giliyo꞉ ni towo꞉ dinafa da꞉dakiyo꞉, gili tilidabuwo꞉ mada halaido꞉ doma꞉kiyo꞉, giliyo꞉ migi kuda꞉bi. A꞉la꞉ta꞉ga꞉ gio꞉ tambo asulo꞉wo꞉ imilise o꞉leo꞉ngo꞉ mada dowakiyo꞉, gegelebo꞉ ha꞉sa dowa꞉bi. A꞉la꞉galikiyo꞉ Gode e gi o꞉lia꞉ doma꞉ib. Gode a꞉no꞉ ha꞉fo꞉lo꞉ disa꞉lan a꞉la꞉ta꞉ga꞉ ha꞉salo꞉ dowano꞉ o꞉m.
 Gao nol o꞉lia꞉ sagale alitakiyo꞉, ebean aumbo꞉ mimila꞉bi.
 Godeya꞉no꞉ kaluka꞉isale tambowa꞉yo꞉ sagalo꞉ towo꞉ gimo꞉ saga꞉tab.
+Alan Ya꞉su Kelisowa꞉ ene ha꞉fo꞉ disa꞉lan man a꞉no꞉lo꞉, Godeya꞉ enedo꞉ alan asulan man a꞉no꞉lo꞉, a꞉la꞉ta꞉ga꞉ gio꞉ uwa ege doma꞉kilo꞉ ta꞉tan Mama Malilo꞉ a꞉no꞉lo꞉ gi o꞉lia꞉ dowa꞉biyo꞉.   
 Ne Fo꞉l, iliga꞉felo꞉ kalu nowo꞉ ne. Ne nanog dima꞉kiyo꞉, kaluwa꞉ halaido꞉ a꞉ma꞉ da꞉fea꞉sa꞉ga꞉ iliga꞉foma. Ya꞉su Keliso o꞉lia꞉ Do Gode, Ya꞉su sowo꞉lo꞉ a꞉ma꞉la꞉ dasi alifa꞉ a꞉no꞉lia꞉ma꞉yo꞉ ne ene nanog a꞉no꞉ dima꞉ki da꞉fea꞉sa꞉ga꞉ iliga꞉fo꞉.
 Mo꞉fo꞉s we ne o꞉lia꞉ Keliso kaluka꞉isale wilo꞉ sab niliyo꞉ sa꞉sa꞉la꞉sa꞉ga꞉, sa꞉s tambo Galasia hen a꞉namilo꞉ a꞉lab gimo꞉ iliga꞉to꞉l.
 Nili Do Gode o꞉lia꞉ Alan Ya꞉su Keliso o꞉lia꞉ma꞉ ha꞉fo꞉ disa꞉lan man a꞉no꞉lo꞉, ha꞉sa mesa꞉no꞉ man a꞉no꞉lo꞉ gi o꞉lia꞉ doma꞉ki dulugu so꞉lo꞉l.

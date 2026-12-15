@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Serɨ serɨ Sises tamokori ton ese' asi', kin pe te'sen Tepi' pa pe iyesi'pʉ, Epʉra'an pa pe nɨrɨ kanan iyesi'pʉ.
 Epʉra'an esi'pʉ Aisi' kʉipʉnʉ pe, Aisi' esi'pʉ Seko' kʉipʉnʉ pe, Seko' esi'pʉ Isuta mɨrɨ awonsi'kɨ iyakon non kʉipʉnʉ pe,
 Isuta esi'pʉ Peres mɨrɨ awonsi'kɨ Sera pokon kʉipʉnʉ pe, Temarʉ esi'pʉ na'ne' to' san pe. Peres esi'pʉ Esuran kʉipʉnʉ pe, Esuran esi'pʉ Ran kʉipʉnʉ pe,
@@ -27692,6 +27826,7 @@ Serɨ uya rɨ pʉsamoro asa'ron kon ka'pon amʉ' ne'to' auya'nokon wenai pe pʉr
 E'tane Temi'tʉriyas mɨrɨ awonsi'kɨ ɨpʉreman nɨto' ku'pɨ'nin nan uya pata eseru main i'kwɨ'sa' pe iyesi yau, serɨ rupɨ konekato' esi moro rɨ. Mɨrɨ yau, konekanin nan eke ton esi. Mɨrɨ yau, to' utɨto' pe iyesi teseru kon konekai'.
 E'tane miyarɨ rɨ ɨri i'se ɨwesi kon yau, ikonekato' pe iyesi pata eseru uya tasa' awɨrɨ.
 Ɨsɨ yau e'nɨ'nokon man, apʉne pʉra Roman amʉ' uya uyekama'popɨtʉ kon mɨrɨ serɨ pe ne'kupʉine' pɨ'. Ɨ'rɨ wenai ɨsɨ pe ukɨ'pɨ'nʉnpɨ' nɨ esi'pʉ tukai', ekama ton pʉra iye'tane mɨrɨ wenai tukai',” ta'pʉ iya.
+
 Ɨsɨ pe ukɨ'pɨ'nʉnpɨ' nɨ ereutasa' tʉpo, Paarʉ uya tʉtonpa ton kɨ'ma'pʉ, mɨrɨpan kon pori'mapɨtʉ tʉpo, Paarʉ uya, “Ɨisirɨ utɨyai',” ta'pʉ to' pɨ', mɨrɨpan utɨ'pʉ Ma'sitoniya pona, to' tʉnɨnse E'pe'sas po.
 Mɨrɨ awɨrɨ rɨ, itɨ'pʉ. Eke pe rɨ ka'pon amʉ' pori'ma'pʉ iya, tu'kan pɨ' rɨ, mɨrɨpan uyee'pʉ Kiris pona.
 Mɨrɨ yau, iko'mamʉ'pʉ osorʉwau kapʉi. Iye'kama koro'tau kanau epotorʉ'pʉ yau utɨn pɨ' Siriya pona, Esuwerʉ amʉ' ekonekasa' eta'pʉ iya ipɨ' te'to' kon pe. Mɨrɨ pe iyesi pɨ', iyekoneka'pʉ tenna'poto' pe Ma'sitoniya poro.
@@ -29122,6 +29257,7 @@ Mɨrɨ wenai serɨ ton menuka uya serɨ ɨpiyau'nokon pʉra esii'ma, utɨsa' a't
 Iu'matʉ pe, utonpa ton, ɨisirɨ'nokon. Wakʉ pe e'nɨto' pɨ' ɨse'se'tɨtɨ', ipan pe ɨyekama'poto' uya 'nokon etatɨ', tikin nɨ isenuminkato' e'tɨ', tʉusewa'nomai' pʉra ɨko'mantɨ'. Mɨrɨ awonsi'kɨ Papa usi'nʉnkan mɨrɨ awonsi'kɨ tʉusewankamai' pʉra e'nɨ ku'nin esi mɨrɨ ɨpiyau'nokon.
 Miyarɨ ta auya'nokon e'kwa pe ɨtonpa kon pɨ' wakʉ eseru yau ata'su'katɨ'.
 Tanporo wakʉ ton man miyarɨ ta pɨ' ɨpɨ'nokon.
+Tɨwɨ eke rɨ wakʉ Itepuru Sises Kʉrai nʉnonka'pʉ, mɨrɨ awonsi'kɨ Papa usi'nʉnkato', mɨrɨ awonsi'kɨ Wakʉ A'kwarʉ amʉtʉ pe e'nɨto' nesii tanporo ɨpiyau'nokon.   
 Paarʉ, enno'sa' itekare ekamai'—ka'pon amʉ' winɨpai enno'sa' pen, mɨrɨ pe pʉra ka'pon nennoko'pʉ pen, e'tane Sises Kʉrai mɨrɨ awonsi'kɨ Papa, Ikʉipʉnʉ, i'mʉ'sa'kanin nʉ'pʉ iyerikʉ'pʉ apai nennoko'pʉ winɨpaino—
 mɨrɨ awonsi'kɨ tanporon kon tonpa ton upiyawon kon winɨpaino, So'si ton Kare'siya po'nan enakan:
 Tɨwɨ wakʉ nonkasa' mɨrɨ awonsi'kɨ tʉusewankamai' pʉra ɨwe'to' kon Papa, ukʉipʉnʉ kon mɨrɨ awonsi'kɨ Itepuru Sises Kʉrai winɨpaino nesii ɨyenakan kon pe.

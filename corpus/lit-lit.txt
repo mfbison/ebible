@@ -945,6 +945,7 @@ Ir VIEŠPATS, matydamas, kad Lėja, lyginant su Rachele, buvo nekenčiama, atida
 
 
 
+
 ir sakykite: „Štai ir tavo tarnas Jokūbas yra mums iš paskos. (Nes jis tarė: „Aš sutaikinsiu jį dovana, kuri eina pirma manęs, o paskui išvysiu jo veidą; galbūt jis mane priims.“)
 
 
@@ -1748,6 +1749,10 @@ Kitaip, jeigu tu neišleisi mano tautos, štai aš užleisiu musių spiečiais t
 
 
 
+
+
+
+
 Ir VIEŠPATS tarė Mozei ir Aaronui: „Pasiimkite pilnas rieškučias krosnies pelenų, ir Mozė turi juos stipriai paberti į dangų faraono akivaizdoje.
 Ir jie taps smulkiomis dulkėmis virš viso Egipto šalies, ir visoje Egipto šalyje ant žmonių ir ant gyvulių atsiras votys, pūliuojančios opos.“
 Ir jie paėmė krosnies pelenų ir atsistojo faraono akivaizdoje ir Mozė juos stipriai pabėrė į dangų. Ir ant žmonių ir ant gyvulių atsirado votys, pūliuojančios opos.
@@ -2140,6 +2145,7 @@ nudeginimą už nudeginimą, žaizdą už žaizdą, randą už randą.
 
 Jeigu tik paimsi kaip užstatą savo artimo apdarą, tu turi jam sugrąžinti jį iki saulės laidos,
 nes tai yra jo vienintelis apklotas, tai jo odos drabužis: į ką kita įsivyniojęs jis atsiguls? Ir bus šitaip: kai jis šauksis manęs, išklausysiu, nes aš esu maloningas.
+
 
 
 
@@ -2707,6 +2713,13 @@ Ir Mozė baigė kalbėti su jais (ir jis užsidėjo ant veido gaubtuvą).
 
 
 Ir VIEŠPATS kalbėjo Mozei, sakydamas:
+
+
+
+
+
+
+
 
 
 
@@ -4275,6 +4288,21 @@ Mat turite turėti kutą, kad matydami jį atmintumėte visus VIEŠPATIES įsaky
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ir VIEŠPATS kalbėjo Aaronui: „Jų šalyje neturėsi veldinio nei turėsi dalies tarp jų: aš esu tavo dalis ir tavo veldinys tarp Izraelio vaikų.
 
 
@@ -4482,6 +4510,7 @@ Dievas nėra žmogus, kad meluotų, ir nėra žmogaus sūnus, kad persigalvotų.
 
 
 Todėl pasakyk: „Aš suteikiu jam taikos sandorą.
+
 
 
 
@@ -5274,6 +5303,7 @@ ir ten valgykite VIEŠPATIES, savo Dievo, akivaizdoje ir džiaukitės jūs ir j�
 
 
 
+
 Sekite paskui VIEŠPATĮ, savo Dievą, ir bijokite jo, ir laikykitės jo įsakymų, ir klausykite jo balso, ir tarnaukite jam, ir tvirtai laikykitės prie jo.
 
 
@@ -5529,7 +5559,9 @@ Vyro drabužis neturi būti moters dėvimas, ir vyrui neleidžiama vilkėti mote
 
 
 
+
 Kai vyras bus ką tik vedęs žmoną, jis neturi išeiti į karą, ir neturi būti įpareigotas jokiu reikalu; vienerius metus jis turi būti laisvas namuose, kad džiugintų savo žmoną, kurią yra paėmęs į žmonas.
+
 
 
 
@@ -8140,6 +8172,7 @@ Ir Dovydas išmintingai elgėsi visuose savo keliuose; ir VIEŠPATS buvo su juo.
 
 
 
+
 Ir tą dieną Dovydas tarė: „Kas sumuštų jebusiečius, tegul vandens tuneliu pasiekia ir „raišuosius“ ir „akluosius“, kurių nekenčia Dovydo siela.“ Todėl žmonės sakė: „Aklas ir raišas neturi įeiti į namus“.
 
 
@@ -8603,6 +8636,7 @@ O Ahitofelis, pamatęs, kad jo patarimas nebuvo vykdomas, pasibalnojo asilą, ir
 
 
 
+
 Ir Dovydas kalbėjo VIEŠPAČIUI šitos giesmės žodžius tą dieną, kai VIEŠPATS jį išgelbėjo iš visų jo priešų rankų ir iš Sauliaus rankų.
 Jis tarė: „VIEŠPATS yra mano uola ir mano tvirtovė ir mano išvaduotojas,
 mano Dievas, mano uola – bėgsiu prieglaudon pas jį. Jis yra mano skydas ir mano išgelbėjimo ragas, mano aukšta prieglauda ir mano priebėga, mano išgelbėtojas – tu išgelbsti mane nuo smurto!
@@ -8831,6 +8865,20 @@ VIEŠPATIES Dvasia kalbėjo per mane, ir jo žodis buvo ant mano liežuvio.
 
 
 Ir jei vaikščiosi mano keliais, laikydamasis mano nuostatų ir įsakymų, kaip vaikščiojo tavo tėvas Dovydas, tai prailginsiu tavo dienas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9938,6 +9986,7 @@ Ir sargybinis pranešė, sakydamas: „Jis pasiekė juos, bet negrįžta; o važ
 
 
 
+
 Šis buvo VIEŠPATIES žodis, kurį jis kalbėjo Jehuvui, sakydamas: „Tavo sūnūs sėdės Izraelio soste iki ketvirtosios kartos.“ Taip ir įvyko.
 
 
@@ -10503,6 +10552,21 @@ Jabecas šaukėsi Izraelio Dievo, sakydamas: „Ak, kad tu mane laiminte palaimi
 
 O šitie yra tie, kuriuos Dovydas pastatė vadovauti giedojimo tarnystei VIEŠPATIES namuose po to, kai skrynia buvo padėta į atilsio vietą,
 ir kurie, iki Saliamonas pastatė Viešpaties namus Jeruzalėje, tarnavo giedodami priešais susitikimo palapinės padangtę, eidami pareigas pagal jiems nustatytą tvarką.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11340,6 +11404,7 @@ Bet kas gi aš ir kas mano tauta, kad pajėgtume taip noriai šitaip aukoti? Juk
 
 
 
+
 ir jei nusižemins mano tauta, kuri vadinasi mano vardu, jei jie melsis ir ieškos mano veido, ir gręšis nuo savo nedorų kelių, tada aš tikrai klausysiuos iš dangaus, atleisiu jų nuodėmę ir išgydysiu jų šalį.
 
 
@@ -11490,6 +11555,7 @@ Ir štai su mumis yra pats Dievas kaip vadas ir jo kunigai su gaudžiančiais tr
 
 
 Tada Asa šaukėsi VIEŠPATIES, savo Dievo, ir tarė: „VIEŠPATIE, tau nesunku padėti tiek tiems, kurių daug, tiek tiems, kurie yra be galios! Padėk mums, o VIEŠPATIE, mūsų Dieve, nes mes remiamės tavimi ir tavo vardu einame prieš šitą daugybę. O VIEŠPATIE, tu esi mūsų Dievas! Neleisk jokiam žmogui savęs nugalėti!“
+
 
 
 
@@ -12403,6 +12469,12 @@ O mes toliau statėme sieną, ir visa siena iki pusės buvo sujungta, nes žmon�
 
 
 
+
+
+
+
+
+
 O mano Dieve, atsimink mane su palankumu dėl visko, ką esu nuveikęs šiai tautai!
 
 
@@ -12413,6 +12485,7 @@ O mano Dieve, atsimink mane su palankumu dėl visko, ką esu nuveikęs šiai tau
 
 
 Nes jie visi stengėsi mus įbauginti, sakydami: „Nusilpnintos jų rankos nukris nuo darbo ir jis nebus užbaigtas.“ Taigi dabar, o Dieve, sustiprink mano rankas!
+
 
 
 
@@ -12546,6 +12619,7 @@ Jie gi atsisakė klausyti ir neatsiminė tavo stebuklų, kuriuos tarp jų padare
 
 
 Tačiau tu esi teisus dėl viso, kas mus ištiko, nes tu darei teisingai, bet mes nedorai elgėmės.
+
 
 
 
@@ -13885,6 +13959,14 @@ Tada VIEŠPATS atsiliepdamas Jobui iš viesulo tarė:
 
 
 Jis yra Dievo veikalų šedevras; tik jo Kūrėjas gali priartinti savo kalaviją prie jo.
+
+
+
+
+
+
+
+
 
 
 
@@ -17498,6 +17580,7 @@ O tai irgi yra skaudi blogybė: kaip jis atėjo, lygiai taip nueis, tad kokia pa
 
 
 
+
 Geriau eiti į gedulo namus, negu eiti į pokylių namus, nes toks kiekvieno žmogaus galas, ir gyvas žmogus tai dėsis į širdį.
 
 
@@ -17637,6 +17720,7 @@ Gėlės pasirodė žemėje, atėjo paukščių čiulbėjimo metas, ir purplelio 
 
 
 Sugaukite mums lapes, tas laputes, kurios gadina vynuogynus, nes mūsų vynuogynai žydi.
+
 
 
 
@@ -17905,6 +17989,7 @@ Tauta, vaikščiojanti tamsoje, išvydo didžią šviesą; gyvenantiems mirties 
 
 Nes kūdikis yra mums gimęs, sūnus yra mums duotas, ir valdžia bus ant jo peties, ir jis bus vadinamas Nuostabusis, Patarėjas, Galingasis Dievas, Amžinasis Tėvas, Taikos Kunigaikštis.
 Jo valdžios didėjimui ir taikai nebus galo Dovydo soste ir jo karalystėje, kad ją įkurtų ir palaikytų teisingumu ir teisumu nuo dabar ir per amžius. Kareivijų VIEŠPATIES uolus užsidegimas tai įvykdys.
+
 
 
 
@@ -18977,6 +19062,7 @@ Bet mes visi esame kaip nešvarusis, ir visi mūsų teisūs veiksmai yra kaip su
 
 
 
+
 štai mano tarnai džiaugsmingai šūkaus iš širdies linksmumo, bet jūs šauksite iš skausmingos širdies ir staugsite iš palaužtos dvasios.
 
 
@@ -19267,6 +19353,7 @@ Aš klausiausi ir išgirdau, bet jie kalbėjo neteisingai; niekas neatgailavo d�
 
 Taip sako VIEŠPATS: „Išmintingasis tenesigiria savo išmintimi ir galingasis tenesigiria savo galia, turtingasis tenesigiria savo turtais,
 bet štai kuo tesigiria tas, kuris giriasi turėdamas supratimą ir pažindamas mane: kad aš esu VIEŠPATS, kuris įgyvendinu mielaširdystę, teisingumą ir teisumą žemėje; nes tais dalykais aš gėriuosi“, – sako VIEŠPATS.
+
 
 
 
@@ -21234,6 +21321,11 @@ Nes aš nenoriu mirštančiojo mirties, – sako Viešpats Jehova, – todėl at
 
 
 
+
+
+
+
+
 Man dar atėjo VIEŠPATIES žodis, sakydamas:
 „Žmogaus sūnau, užtrauk raudą apie Tyro karalių ir jam sakyk: „Taip sako Viešpats DIEVAS: Tu antspauduotas etalonas, pilnas išminties ir tobulai gražus.
 Tu buvai Edene, Dievo sode. Visokie brangakmeniai apklojo tave: sardis, topazas, ir deimantas; berilis, oniksas, ir jaspis; safyras, smaragdas, ir raudonasis granatas; taip pat auksas, tavo būgnelių ir tavo dūdelių meistriškumas, buvo tavyje. Jie buvo paruošti tą dieną, kai buvai sukurtas.
@@ -21996,6 +22088,10 @@ Jeigu taip yra, mūsų Dievas, kuriam tarnaujame, pajėgia mus išgelbėti iš u
 
 
 
+
+
+
+
 Išleidžiu įsaką, kad kiekvienoje mano karalystės valdoje žmonės drebėtų ir bijotų Danieliaus Dievo akivaizdoje, nes jis yra gyvasis Dievas, tvirtas per amžius. Ir jo karalystė nesunaikinama, ir jo valdžia yra begalinė.
 
 
@@ -22192,6 +22288,8 @@ Nuo to laiko, kai kasdienė auka bus pašalinta ir bus pastatyta išniekinanti b
 
 
 
+
+
 Pasėsiu ją krašte sau pačiam, meilingai elgsiuosi su ta, kuri nebuvo sulaukusi meilingumo ir sakysiu ne savo tautai: „Tu mano tauta“, o jie atsakys: „Tu mano Dievas!“
 
 
@@ -22336,7 +22434,9 @@ Sėkite sau teisumą, pjaukite pagal gailestingumą; plėškite dirvoną, nes ja
 
 
 
+
 Tačiau tavo Dievas esu aš, VIEŠPATS, nuo Egipto šalies, ir tu neturi pažinti kito dievo, tik mane, nes be manęs nėra išgelbėtojo.
+
 
 
 
@@ -22391,6 +22491,27 @@ Imkite su savimi žodžius ir grįžkite pas VIEŠPATĮ. Sakykite jam: „Pašal
 
 
 Persiplėškite savo širdis, o ne savo drabužius! Gręžkitės į VIEŠPATĮ, savo Dievą, nes jis yra maloningas bei gailestingas, lėtas pykti bei kupinas gerumo ir jam gaila užtraukti nelaimę.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22622,6 +22743,7 @@ Ir VIEŠPATIES žodis atėjo Amitajo sūnui Jonai, sakydamas:
 
 
 
+
 Bet aš padėkos balsu tau aukosiu; tai, ką pažadėjau, ištesėsiu. Išgelbėjimas yra iš VIEŠPATIES!
 
 
@@ -22720,6 +22842,7 @@ Ir jis išstovės ir ganys VIEŠPATIES galia, VIEŠPATIES, savo Dievo, vardo did
 
 
 
+
 Kuo nešinas ateisiu VIEŠPATIES akivaizdon ir nusilenksiu prieš aukštybių Dievą? Ar man ateiti jo akivaizdon su deginamosiomis aukomis, su vienerių metų veršiais?
 Ar VIEŠPAČIUI patiks tūkstančiai avinų ar dešimtys tūkstančių aliejaus upelių? Ar man atiduoti savo pirmagimį už savo nusižengimą, savo kūno vaisių už savo sielos nuodėmę?
 Tau, žmogau, jis parodė, kas gera: ko gi VIEŠPATS reikalauja iš tavęs, jeigu ne tik daryti, kas teisinga, mylėti gailestingumą ir vaikščioti nuolankiai su savo Dievu?
@@ -22758,6 +22881,7 @@ Kas yra toks Dievas, kaip tu, kuris pašalina kaltę ir atleidžia savo paveldo 
 
 
 VIEŠPATS yra geras, tvirtovė bėdos dieną; jis gi pažįsta tuos, kurie juo pasitiki.
+
 
 
 
@@ -23074,6 +23198,10 @@ Todėl sakyk jiems: „Taip kalba galybių VIEŠPATS: „Gręžkitės į mane, s
 
 
 
+
+
+
+
 Didžiai džiūgauk, o Siono dukterie! Šauk, o Jeruzalės dukterie! Štai tavo Karalius ateina pas tave! Jis teisus ir turintis išgelbėjimą, nusižeminęs ir jojantis ant asilo, ant asilaičio, asilės jauniklio.
 
 
@@ -23204,6 +23332,12 @@ Jūs jau nuo savo tėvų dienų atsitraukėte nuo mano nuostatų ir jų nesilaik
 
 Tada tie, kurie bijojo VIEŠPATIES, dažnai kalbėjosi vienas su kitu; o VIEŠPATS tai dėmėjosi ir klausėsi, ir jo akivaizdoje buvo parašyta atminimo knyga labui tų, kurie bijojo VIEŠPATIES ir mąstė apie jo vardą.
 „Manąją veikimo dieną, – sako Kareivijų VIEŠPATS, – jie man bus ypatinga brangenybė, ir jų gailėsiuos, kaip žmogus gailisi savo sūnaus, kuris jam tarnauja.“
+
+
+
+
+
+
 
 
 
@@ -27698,6 +27832,7 @@ Taip pat daugelis tų, kurie užsiiminėdavo magija, sunešę savo knygas, sudeg
 
 
 
+
 Ir pirmąją savaitės dieną, mokytiniams susirinkus laužti duonos, Paulius jiems dėstė, ketindamas išvykti rytojaus dieną, ir užtęsė savo kalbą iki vidurnakčio.
 
 
@@ -29122,6 +29257,7 @@ Patikrinkite save, ar esate tikėjime. Ištirkite save! Arba ar nepažįstate sa
 Galiausiai, broliai, linkiu jums sėkmės! Pasidarykite tobulai sunarinti, pasinaudokite paguoda, būkite vienos minties, sugyvenkite taikiai, o meilės ir ramybės Dievas bus su jumis.
 
 
+Viešpaties Jėzaus Kristaus malonė, Dievo meilė ir Šventosios Dvasios bendrystė su jumis visais!   
 Paulius, apaštalas – ne nuo žmonių, ir ne žmogaus įgaliojimu, bet įgaliojimu Jėzaus Kristaus ir Dievo Tėvo, kuris prikėlė jį iš numirusiųjų, –
 ir visi su manimi esantys broliai Galatijos bažnyčioms.
 Malonė jums ir ramybė nuo Dievo Tėvo ir mūsų Viešpaties Jėzaus Kristaus,
