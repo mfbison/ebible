@@ -926,6 +926,7 @@ Kaiwena veku talitalinna mekanakava veku malamalawena besiele tuki ugitai bwaite
 Yola labui kelabilabin kamwasana kaba nuwatu-kalatanna kilakilalana. Yau tabe nige sowasowana veku talitalinnane yalikwai na yalaowa yakaleya koliwo. Yo kowa tabe besiele nige sowana vekune talitalinnane yo vekune itotolo besiele tuki kulikwaili yo ukaleya koliyau.”
 Kabo Labana tabe iwaloyoi iba, “Tubum Abelamo ana Yaubada yo Abelamo tamana Nao ana yaubada kani siyamaisala tem kelabilabin kamwasana bwaite tagiginauline talikwai.” Yo Yakobo ikawalulu-sae tamana Aisake ana Yaubada esana mena iya mwa ipwalopwalou.
 Yo koyane koina Yakobo ebaebai yabo ikalai yo ipwaoliyan Yaubada koina yo ana bodao iyoganlima sikekan ebaebaiwa koina. Kekan mulina mena sikenowaya koya mena.
+Yanuwa ilayan malala kikiuna Labana itolo ilau natunao menatuliyao isapwalili yo inisoili yo iwalo-muloloili yo ikawa-kaiyoni kolili kabo me ana bodao sipileyoi ali yanuwa mena.   
 Yakobo me ana bodao sitolo yo silau. Silaulau kabo Yaubada ana aneloseyao Yakobo silobai.
 Saugana Yakobo anelose igitaili iwalo iba, “Yanuwa bwaite Yeoba ana kaba kaiyawasi.” Kabo esana ipei Miyaneima, na kana katai ‘kaba kaiyawasi labui’.
 Yo Yakobo tosagenawasa iyawasali sisagena baguna silau kanakava Iso koina kainana siwalowen yanuwa Seya koina yanuwa Idoma dedeina mena.
@@ -1741,6 +1742,10 @@ Na kin Mosese yo Eloni iyoganli iwaloba, “Sowasowana ami Yaubada koina kwatapw
 Mosese kainana iyamaisa iwaloba, “Kani nige sowasowamai kaginauli bwaite Itipita kalona mena. Kaiwena ama kaba pwaoline Yeoba ama Yaubada koina ebaebai, na komiu Itipita ami tapwalolo mumugana uloi. Tem na ebaebaine kapwaopwaolan Itipita manli mena, kani kaula-munamunaili yo veku mena sikoyamatemai. Iya kaiwena nuwanuwamai kalau kelamamalawe mena.
 Nuwanuwamai kalau kaliyate yaiyona dekawa bwagabwaga mena ule mena katapwalolo ebaebai koina kapwaoli Yeoba ama Yaubada koina besiele ana walo kolimai.”
 Na kin iwaloba, “Kwalau dekawa bwagabwaga mena ule mena kwatapwalolo Yeoba ami Yaubada koina yo ebaebai koina kwapwaoli, na tabu kwalolo-kelamamalawe. Ukawanoi kaiwegu na Yeoba yagu polowe ikelegabaen.”
+Na Mosese iwaloba, “Sauga bwaite yalau na yakawanoi Yeoba koina bwaliga nonowala simwawasi molosi, kowa yo kam tosaguwo yo am tomoyao kolimiu. Na tabu kumwamwakota-yagimai yoi. Tabu tomo ukakausili na kutalamwagili silau sipwaoli Yeoba koina.”   
+
+
+Na kin katena ikololo yoi kabo tomo nige itatalamwagili silolowasi.   
 Yeoba iwaloyoi Mosese koina iba, “Kulau kin koina kuwaloba, ‘Yeoba kai Ibeliu ama Yaubada iwaloba, Yagu tomoyao kutalamwagili silau sitapwalolo koliyau.
 Tem kusikote yoi na kunuwaili, kabo kani iyamaisa koliwo, am ebaebai meuloili kali kasiebwa naenaena ipei, am osi, donki, kameli, bulumakau, sipi yo gouti kolili.
 <range>
@@ -2071,6 +2076,33 @@ Saugana tomo tutu yo bwagigi kainana sibenalan yo pigabu yo koya mena bogau sigi
 Kabo siwalolau Mosese koina siba, “Kowamo tem kuedeedede kolimai kani kabenalan, na kamatausisosi tem Yaubada iedeedede kolimai kisi kaboita.”
 Mosese kainali iyamaisa iwaloba, “Tabu kwamamatausi, Yaubada ilaomako salimiu mena kaiwena nuwanuwana itonagimiu kabo kwamatausan na tabu kwalolopwano.”
 Na tomo iyaele kali mwayaga iyai dedei yabo mena sitotolo yo Mosese ibomamo ilau yaloyaloi dubadubana yo balubaluna salina mena bwaine Yaubada imiyamiya koina.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7839,6 +7871,7 @@ Deibida ilau yo ikeno-wadam koya kolili bwaine ule bwagabwaga mena esana Sip koi
 
 
 
+
 Saulo Pilistiya tokaleya itawoili yo ipileyoima kabo ana wasa siwolena siba, “Deibida iyaele ule bwagabwaga mena Engedi koina.”
 Kabo Saulo tomo igite-sipwaili Isileli kalona mena tili tausan (3,000) tokaleya ikalaili. Silau Deibida me ana kilakaiwo siloyaili yanuwa esana Ule Goutiliyao Kali Veku koina.
 Kabo silau siyawatagili sipi kali gana tupwaliyao kolili kamwasa papalina mena. Dupa yabo iyaele bwaine koina Saulo ilau ilusae koina sabi lodedei na Deibida me ana kilakaiwo siyaele dupane gamwana papali yabo mena.
@@ -8511,6 +8544,7 @@ Kabo kin ineli iwaloba, “Na kilakaine Abisalomi inamwanamwa?” Kainana Aimasi
 Kabo kin iwalo koina iwaloba, “Kutolowaya bwaine koina na kusanasana.” Mwa iginauli besiele ana walo.
 Mwa game Idiopiya iyawatagilima yo iwaloba, “Yagu guyau yo yagu kin, wasa namwanamwana kubenalan. Kabona Yeoba ileboiwo kam tokalomagigiliwo nimali mena.”
 Mwa kin ineli iba, “Na kilakaine Abisalomi inamwanamwa?” Kainana iyamaisa iwaloba, “Yagu guyau yo yagu kin, kilakaine Abisalomi isilae. Na temga kam kaleyayao yo siya sikalomagigi-lagiwo meuloili sisilae besiele kilakaine bwaite inamwanamwa.”
+Mwa kin nuwana inae lalakina mwa me ana valam ilau isae ana biliutusi mena kaba lusalusae pwatana mena ilolovalavalam iba, “O, natugu Abisalomi, natugu, natugu, Abisalomi. Tem kabona yau yaboita kowa tabu tabu. Abisalomi, natugu, natugu.”   
 Yowabi ana wasa siwolena siba, “Kin Deibida nuwana inae Abisalomi kaiwena mwa ivalavalam.”
 Tokaleya meuloili wasa sibenalani kin inuwanae natuna kaiwena kabo kaliyatenane koina ali yaliyaya ibui iyamala nuwanae.
 Mwa silomwanoumo silusae yanuwa mena besiele tokaleya siya simwalimwaline kali koleya besiele siyabubu kaleya koina.
@@ -8718,6 +8752,54 @@ Nige sowasowana tapei-gogonagili, nigele. Na kaba paisowa aeyan wedowedolina koi
 
 
 Kabo Deibida kaba pwaoli ikabi yo bulumakau tupwali ipwaoli-yagili igabu wolili yo tupwali ipwaoli-yagili yakato siya lolabin pwaolina. Mwa tomo ali kawakawanoi ali dedei kaiwena Yeoba ibenalagili kabo kasiebwa naenaena dedei Isileli koina imwawasi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17722,6 +17804,8 @@ Sinene maisana taolena ana paisowa namwanamwana kaiwena. Kabo ilonamwayagila tat
 
 
 
+
+
 Bwaite yakeyakenayanne yagitai yanuwa Yelusalema koina dedei Yuda kaiweli, Yeoba iyakenayagau yau Aiseya, Eimousi natuna, na yagitai Usaiya, Yotama, Eyasi yo Esekaiya ali sauga loina mena siya bwaite Yuda kana kinyao.
 Yeoba iwaloba, “Bulibuli yo yanuwa yaulina, komiu yayamayalemiu sauga bagubagunana koina, kwabenali. Tomo Yuda siya besiele yagu melumeluwo yagite-kalatagili silalaki na iyamo sigamwa-panapanawa.
 Bulumakau ikatai namwanamwai kana togite-kalatan, donki ikatai toweya koina kana togite-kalatan iebaebaiya. Na siya yagu tomoyao Isileli, nige ali katai kaiwegu.”
@@ -17918,6 +18002,7 @@ Koinaele, Yaubada kani nige iyayaliyaya ali kilakaiwo kolili yo tabe nige ikakat
 Ali yauyaule besiele mosomoso iwedoli yo ikalamka palipali kolili yo ikala-lalalaki gunuwala koina kabo bogauna ibalubalusosi besiele yaloyaloi.
 Mwa Yaubada Tokaiwesosi ana munamunai mena yanuwa igabu iwedoli yo tomo meuloili kani siwedoli besiele mayau iwedowedoli yo boita ilalakisosi, tomo kaigeda kaigeda nige kana tosagu yabo.
 Na tomo tawae sikwayai kani sikan na iyamo nige sowana diyali sisu nagamo meguliyamli. Mwa sauga polopolowena bwaite koina kani sitolo yo ali gagagiliwo bulumaliyao sikanli.
+Boda labuine bwaite siya boda Manase yo boda Epileim kani sibomayoi siekalekaleya-yagili kabo muli mena siboda kaigeda na sikaleya Yuda koina. Kabo tabe Yaubada imunamunai nimana ikeleisin kaigedai kolili.   
 Oo katekamkamnali siya loina naenaeli siginaulili kaiwena loinane nige sidududulai. Kaiwena tomo naenaeli loinaone siyapaisowaili na tem yagu tomoyao siyakamkamnali.
 Nige sitatalam tem tobubutumao ali solasola silobai yatala mena. Besiele tabe tonaenaeli sauga meuloina sikewakewali kwabukwabuliwo yo sinasinage yo tamatamage kolili.
 Tawae kani wagiginauline saugana Yaubada iyamaisamiu? Wowoli iyaele kelamamalawe mena ilalaoma, kani to kwayabubu kwalauya na lebo kwalobai? Na kani toweya koina ami wasawasao kwapeiliya?
@@ -17974,6 +18059,13 @@ Besiele waila tulutulu kaba yaliyaya siya galogaloli simagu kolili, Yeoba ana le
 Kaliyatenane koina kani kwawaloba, “Yaubada tatobalan esana mena tayogasae koina. Yo tawalo-masala ana paisowa kana koleya tomo meuloili siya simiyamiya kaba loinao meuloili kolili tawalo-masalan esana imiya-saesosi.
 Yaubada koina tawali kaiwena ginauli namwanamwasosili iginauliliko. Sowana tawalo-masalan yanuwa yaulina meuloina kolili.”
 Kabo komiu tomo Saiyoni kwayoga kaiwe tobali mena Isileli ana Yaubada yakayakasisina kaigedamo koina, iya ilalakisosi luwamiu mena.
+
+
+
+
+
+
+
 
 
 
@@ -21941,6 +22033,9 @@ Yagu walo nige yaemwawasi, yo kaina yabo yabenalan ilobima bulibuli mena, iba, �
 Kani nige kumiyamiya tomo luwali mena na kani sitawoiwo ule mena na yakayakan mekamkavao kwamiya toyawa, kabo kawasi ukekakekan besiele bulumakau bolime seben kalona mena, kanasiga tem ukwatai yakato Yaubada Tomiyasaesosi kaba loina meuloina yanuwa yaulina mena iya ibomamo iloinayagili yo iya sowasowana kaba loina isoiyan tomo igite-sipwai koina.”
 Sauga bwaite koina yau Nebukadinesa walone iyamala yawasosi koliyau yo sitawoiyau tomo manli mena na kawasi yakekakekan besiele bulumakau yo wabumali koina kwapigu ibuta. Kabo itogu ikin besiele magesubu wiyana. Yo nimagu gibuliyao simamalawe besiele man gibuliyao.
 Bolime seben simwawasi kabo mangu isae bulibuli mena yo yakawanoi kabo nuwatu namwanamwana ilaoma koliyau. Na Yaubada Tomiyasaesosi yatobalan yo yayakasisi-yan yo walo-mulolo yaolena koina, iya yawasina miyamiya yaina sauga meuloina. Ana loina, loina miyamiya yaina yo ana kaba loina imiyamiya yaso yo yaso kolili.
+Tomo meuloili yanuwa yaulina pwatana mena, ali katai igitai besiele ginauli bwagabwaga. Aneloseyao bulibuli mena yo tomo yanuwa yaulina mena simiyamiya ana loina yaulina mena. Nige sowana tomo yabo ana nuwatu itom yo nige sowasowana sineli ana paisowa kaiwena.    </div><div class='p'> 
+Saugana nuwatu namwanamwana iyawatagili koliyau yo yanamwanamwa kabo tomo siyakasisi-yagau besiele kin kali yakasisi. Yagu topaisowa lalakili yo yanuwa kana tobagunao sikalaiyau kabo yagu kaba miya kaba loina kalona mena siyeyama-yavivila kabo esagu ilalakisosi, nige besiele beyabeyana.   
+Yau Nebukadinesa, sauga bwaite Yaubada iya kin bulibuli mena esana yakeleisin, yatobalan yo yawaloseyan, kaiwena ginauli meuloina siya iginaginaulili sidudulai yo sitoyatoyawa. Na siya sigagasa iya sowasowana ipei-yataluli.   
 Nebukadinesa iboita kabo natuna esana Belisasa kaba loinane ikalai. Kin Belisasa soi lalakina iginauli, kabo mekanakavao towasawasa kali baibaiwa tausan kaigeda sikekan yo wain sinuma toyawa.
 Saugana Belisasa wain inuma-tonan mwa iloina komwa bwaimwana gole yo siliba koina siginauli sikalailima koina bwaine tamana Nebukadinesa ikalailiya Yaubada ana Nume Tabu Yelusalema koina. Kin nuwanuwana wainenao yawasosi yo wainenao tupwaliyao yo tabe towasawasa mekalikavao sinuma komwane kolili.
 Yo komwa sikalailima kabo kolili meuloili sinuma.
@@ -21971,6 +22066,7 @@ Liye, Yaubada kam polowe iliyeiyako kaba liye koina yo ilobai yakato kowa kumala
 Yakasa, am kaba loina iyaele kani ikelegabaen yo iyakasa iyauyan Mediya yo Pesiya kolili.”
 Kabo kin Belisasa iwalo ana topaisowa kolili towasawasa kali kwama sikalaiyama Daniela siyakwamai yo galogalo bwaine gole koina siginauli siyagalo-takikili galogalona mena. Kabo kin Belisasa Daniela ipeiseyan iyamala toloina yaiyonana Babilon koina.
 Boniyainane koina tomo Mediya silaoma Belisasa, Babilon ali kin siunuyamate.
+Kabo Daliyasi, tomo Mediya ana bolime sikisti tu (62) Belisasa ana kaba loina ikalai.   
 Daliyasi gavana kali baibaiwa andeledi yo tuwenti (120) igite-sipwaili ipeili ana kaba loina dedeina meuloina sigite-kalatan.
 Toloinao lalakili yaiyona tabe igite-sipwaili, yabo iya Daniela, yo gavana meuloili ali paisowa sigitagitai, tabu kin ana paisowa inanae.
 Kin igite-lobai Daniela ana paisowa toloinao yo gavana meuloili inamwanamwa-gabaegili kabo inuwanuwatu yakato kaba loina meuloina iwolena Daniela iloinayan.
@@ -21999,6 +22095,31 @@ Kin Daliyasi walo iyawasa yanuwa meuloili tomoliyao kolili kwapi uloi uloi yo ka
 Bwaite yagu loina tomo dedei meuloina yagu kaba loina kalona mena Daniela ana Yaubada kwanuwatu-kalatan yo kwayakasisi-yan. Iya Yaubada meyawasina yo iya miyamiya yaina. Ana kaba loina nige sowasowana kita tomo talikwai, ana kaiwe nige imwamwawasi.
 Iya kala toyamayale yo kala tolebo ginauli kaba nuwapwanopwano ipaisowaili bulibuli mena yo yanuwa yaulina mena. Daniela ileboi yo laiyon nige sikakan.”
 Kabo Daliyasi, yo Sailusa game Pesiya, ali sauga kin koina, Daniela ana miyamiya inamwanamwa yo esana ilalaki.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Na iyamo wagane kana topaisowa sikepate yakato waga siwoseyan silawan yanuwa men
 Kabo siyogasae Yona ana Yaubada koina siwaloba. “O Yeoba, kakawanoi koliwo, tabu tomone bwaite ana boita kana polowe ilalaoma kolimai kaiwena tomo bwaite nige ana nae ipapagan. Tabu kuyayamaisa naenaena kolimai kaiwena kowa kuwalo mwa wowoline bwaite iyawatagili kolimai.”
 Kabo silau Yona sikalai yo sigabaen kalita mena, kabo wowoli lalakinane ilopei idaumwali.
 Daumwaline sigitai kabo topaisowane me ali matausi lalakina Yeoba koina, mwa kaba pwaoli yabo sikalai yo sipwaoli koina yo siwaloyameli yakato sauga meuloina kani sitapwalolo koina.
+Na Yeoba iye lalakina yabo iyawasa ilau Yona isinoli ilobi diyana kalona mena kaliyate yaiyona yo boniyai yaiyona imiyamiya.   
 Yona iyaele iye diyana mena kabo ikawanoi Yeoba, iya ana Yaubada koina,
 iwaloba, “O Yeoba, yagu miya polowene bwaite koina yakawanoi koliwo, kainagu kuyamaisa. Boita lolonna mena yakawanoi sagu kaiwena. Yagu valam kubenalan.
 Ugabae-lobiyegauko dumwakali mena, kabo yalau dumwakali kalomolosina mena. Kalita imiya-takikilagau yo tabe kuwalo bagolu lalakili siguliguli pwatagu mena.
@@ -22646,6 +22768,8 @@ Dabwelo isaema kabo Yeoba yaumai wedowedolina bolibolime mena iyawasayama yo dab
 Kabo Yeoba iwalolau Yona koina iwaloba, “Nige kam lonamwa kumunamunai palipaline kaiwena.” Kabo Yona iwaloba, “Ilonamwayagau yamunamunai na sowasowana yagu munamunai iyaboitayau.”
 Kabo Yeoba iwaloba, “Palipaline bwaite ukwate-kamkamna-yan na nige ukwakabi-yasae tabe nige ginauli yabo ugiginauli kaiwena. Boniyai yabo ikin yo boniyai yabo iboita.
 Am katekamkamna palipaline kaiwena ilalaki na iyamo yagu katekamkamna tomo Ninibe kaiweli ilalakisosi, kaiwena taonne kalona mena tomo kali baibaiwa andeledi tuwenti tausan (120,000) yo bulumakau sibaibaiwa siyaelene.”
+
+
 
 
 
@@ -22945,6 +23069,18 @@ Kaliyatenane koina, Yaubada wasa labuina iyeyama koliyau iwaloba,
 “Selubabeli, kowa tomo Yuda ali gavana kaiwena kani bulibuli yo yanuwa yaulina yanukuili,
 yo kaba loinao uloili yasibayanaeli na ali kaiwe simwawasi. Ali saliyota waga niuniuli yo ali osi kani yabui-keileli, osi kani siboita yo kali tomwalisae kani sibomayoi siekalekaleya-yagili siboita.
 Kaliyatenane koina, kowa Selubabeli, kani yakalaiwo yo yapeiwo toloina lalakina yo kani esagu koina kuloiloina. Kowa yagite-sipwaiwo yagu topaisowa. Yau Yeoba Yaubada yawalowalo.”
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

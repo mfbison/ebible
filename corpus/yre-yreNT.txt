@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Zozi Crizi a David kluda min -a, ɛn e ya "nyian Abraam kluda min -a. Zozi tranun 'tɔ nɛn 'gʋ.
 Abraam Izak -ya. Ɛn Izak Zago 'ya. Ɛn Zago Zuda 'lee 'e "bʋɩnun yaa.
 Ɛn Zuda 'lee Tama bɛ, o Faras 'lee Zara -ya. Ɛn Faras Esrɔm -ya. Ɛn Esrɔm Aram -ya.
@@ -27692,6 +27826,7 @@ Min -tʋ 'ka 'kɔlaman -e 'e -sa -fɔ dɩ. -Yee "wɛan 'ka 'lɛbo 'pla "da -e 'k
 -Yee "wɛan -te Demetri 'lee 'yee 'nyranman 'panɔn a "vale o 'wɩ -tɔa "min man bɛ, yinun nɛn o tin 'ba "da "bɛ o ya, ɛn minnun nɛn o tin 'ba o va bɛ o ya. O va nɛn 'o 'kʋ o -sanman drɛ.
 Ɛn -te 'wɩ 'pee a "nyian 'ka 'ji -e 'ka vɩ bɛ, yi nɛn minnun 'o cin ye -e 'o 'wɩ tin 'ba bɛ -e 'ka 'wɩ 'bɔ zɩɛ -a bɔla -wlɛ.
 'Wɩ nɛn e drɛ cɛɛgʋɛ -yee "wɛan bɛ, o -kɔlaman -e 'o 'wɩ 'tɔ -kaa man 'nan, -kaa wluan minnun man. -Cee cin yɩdɩ 'gʋɛ -a -ci "ka "dɩ, ɛn -ka'a 'kɔlaman -e -kaa -ci tɩglɩ yɩ -e -kaa vɩ minnun lɛ dɩ.»
+Zɩ e cɛɛn 'wɩ zɩɛ -a vɩdɩ man bɛ, ɛn e 'nan minnun lɛ 'nan, 'o 'kʋ 'wee vɛ -nan.   
 Zɩ 'wɩ nɛn e 'fla nyɔɔn bɛ e -ta "tra "bɛ, ɛn Pɔl Zozinɔn cin 'yɩ, e o "koe "tɔ 'o da, ɛn e -wlɛ 'nan, 'e "ta -ko Masedɔa.
 Pɔl 'bɔla Masedɔa, ɛn e Zozinɔn "koe "tɔ 'o da wei "kaga "a. "Bɛ -sru, ɛn e -kʋ Grɛk.
 E mlɛn drɛ 'nan nun yaaga. Te Pɔl 'e 'man wʋʋ 'nan -e 'e -klʋ -dan nɛn e "ta -ko Siri bɛ -a 'sia bɛ, ɛn yaa 'man 'nan, Zuif 'nɔn 'o 'ci 'pa 'e man, -a -nan nɛn e 'nan, 'e lia 'e da -e 'e ciɩla Masedɔa "nyian.
@@ -29122,6 +29257,7 @@ An ya tian 'ka man -kɔɔbli ɛn an 'fluba 'gʋɛ -a crɛn -tɛ 'cɛɛ. Maan dr�
 'An "bʋɩ Zozinɔn, maan 'le -sɛanla -a vɩdɩ -a 'cɛɛ 'nan, 'ka 'ci 'e 'kɔn 'e "nrandɩ! Ɛn 'ka 'li 'ka da -e 'ka -sɔɔnla -si tɩglɩ da Bali -sru! Ɛn 'wɩnun nɛn maan 'vɩ 'cɛɛ bɛ 'ka 'sia 'wɩ 'a! Ɛn 'ka cin "koe "tɔ 'ka da! Ɛn 'ka 'ci "nrɔn 'wɩ 'tʋwli "da! Ɛn 'ka yei 'e 'kɔn 'e 'sɛndɩ 'e cin va! 'Ka drɛ zɩɛ -e Bali nɛn e min ye "yi ɛn e -fʋdɩ -trɔɔ -nɔan "min lɛ bɛ, 'e 'kɔn 'ka 'va.
 'Ka Zozinɔn pɛɛnɔn 'tɔ bʋ -atu -tɛdɩ -a o man! Minnun pɛɛnɔn nɛn o drɛ Bali -le vɛ -a 'kʋ 'va 'gʋɛ, o 'ka 'tɔ bo.
 -Kaa san Zozi Crizi -le "yi 'e 'kɔn 'ka pɛɛnɔn 'va! Ɛn -kaa "tɩ Bali -le min yɩdɩ "yi 'e 'kɔn 'ka pɛɛnɔn 'va! Ɛn 'ka 'vale Bali lei 'saun 'a, 'ka yei 'e 'kɔn 'e 'sɛndɩ 'e cin va!
+
 'An 'bɔ Pɔl 'bɛ 'fluba 'gʋɛ -a crɛn -tɛ. An ya Zozi 'le 'pasiazan -a. Minnun "cɛɛ 'an 'tɔ -a dɩ, ɛn min -tʋ 'ka 'tɔlɛ 'kʋ yei ɛn yaan -tɔ -a dɩ. 'Pian Zozi Crizi 'bɔ 'lee -kaa "tɩ Bali nɛn e Zozi wluan -kanɔn 'va bɛ, -wɛɛ 'an 'pa 'sia.
 'An 'bɔ 'lee 'an "bʋɩ Zozinɔn pɛɛnɔn nɛn kʋ cɩ waa 'gʋɛ, -leglizi -tʋdʋ pɛɛnɔn nɛn Galatɩ 'lɛglɔn 'ji bɛ, kʋ -a -jinɔn 'tɔ bo.
 -Kaa "tɩ Bali 'lee Minsan Zozi Crizi 'o 'wee "yi 'lee 'wee -fʋdɩ -trɔɔ -nɔn 'cɛɛ.

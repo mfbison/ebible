@@ -1,3 +1,4 @@
+
 E rɨghendako moli, mbaŋaniye Loi va i vakathaŋgiya buruburu na yambaneke;
 yambaneke va kokowae moli na mava bigi regha inawe. Vambe njighɨ eŋge vara ghawoke laghɨye na ina e momouwo tɨne, na Loi Une vama ina e njighɨko vwatae, i rorololoŋga.
 Amba Loi iŋa, “Manjamanjala u yomara e valɨvaŋgake iyake,” na e mbaŋako iyako manjamanjala i yomara.
@@ -926,7 +927,7 @@ Leiban tembe i dage weva Jeikob iŋa, “Wo u thuwe, varɨvarɨ wabwima iyake na
 Iya varɨvarɨke wabwike na iya i ndeghathɨke thiye ghandaraghaghayawo. Mane ya valaŋaniya wabwike na varɨke i ndeghathɨke na ya ghaona e len valɨvaŋgana na ya vakowanaŋge, na ghen tembe mane u valaŋaniyava wabwike na varɨke iya i ndeghathɨke na u mena e lo valɨvaŋgake na u vakowanaŋgo.
 Orumburumbunda lenji loiŋgi tembene thɨ ghethe thoŋgo ra renuwaŋakiki na ra vikikighathɨgha iya dageraweke iyake ghautuutuke wolaghɨye: thiye Eibraham le Loi na Neiho le loi.” Kaero Jeikob i tholo weya Loi iya ramae Aisake i mararuke e idae.
 I vakatha vowo gheko e ouko vwatae amba i kula vathaŋgiya le bodabodako na thɨ ghana ghanɨŋgako iyako weinji. Ghanɨŋgako e ghereiye mbowo thɨ ghenava gheko.
-
+Mbaŋambaŋa vena Leiban i thuweiru i vandamoŋgiya orumburumbuyeko na oyawarumbuyeŋgima na i mwaewo weŋgi. Amba i wareri na i njogha e ghambae.   
 Mbaŋa Jeikob i loŋgaloŋga e kamwathɨ mborowae, Loi le nyao thovuthovuye vavana thɨ lavolevole.
 Mbaŋa i thuweŋgi kaero iŋa, “Iyake Loi le ragagaithɨ lenji kiyamu.” Iya kaiwae Jeikob i rena ghembako idae Mahanaim.
 Jeikob i variyeŋgiya ghevarivariye thɨ raka viva e ghamwae na vethɨ thuwe ghaghae Iso. Iye va ina Seir e vanautuma Idom e tɨne.
@@ -1742,6 +1743,10 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -2144,6 +2149,7 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+ 
 
 
 
@@ -2879,6 +2885,13 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+  
+  
+  
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -4229,6 +4242,21 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -4648,6 +4676,7 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -5272,6 +5301,7 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -5500,6 +5530,7 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -5709,37 +5740,7 @@ Josep i mare Ijipt e tɨne na ghatheghathegha hothaŋarɨ na hoyaworo (110). Kak
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ <ul class='tnav'>
 
 
 
@@ -7871,6 +7872,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -8898,6 +8900,20 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+Kiŋ Solomon le ghamba rothanavuko iwo vara vanautumake wolaghɨye iri vara Walaghɨta Yupreitis na iwa vewo Pilistiya na ghaghada Ijipt gha teghala. Kiŋ Solomon yawaliyeko wolaghɨye ghambaŋa e tɨne, vanautumako wolaghɨye thɨ menawe amalaghɨniye na thɨ vamodo lenji takisi na thiye le rakakaiwoŋgi.  </div><div class='p'> 
+  
+  
+  
+Theghatheghako wolaghɨye e tɨne, mbaŋa Kiŋ Solomon vambe e laghalaghae na i mbaro, Juda na Isirel gharɨgharɨniye va thɨ yaku e malɨlɨ tɨne. Iri Den e ghaiwabuko na iwa Beyasiba e yaghalako, uu regha na regha vambe e lenji ghamba yaku na e lenji umauma. </div><div class='p'> 
+  
+  
+  
+  
+  
+  
+  
+  
+ 
 
 
 
@@ -9884,6 +9900,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -11280,6 +11297,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -11541,6 +11559,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -12433,6 +12452,12 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+  
+  
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -12543,6 +12568,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -12598,6 +12624,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -13972,6 +13999,14 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+  
+  
+  
+  
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -17533,6 +17568,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ 
 
 
 
@@ -17967,6 +18003,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ 
 
 
 
@@ -19013,6 +19050,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ 
 
 
 
@@ -19317,6 +19355,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -21055,6 +21094,11 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+  
+  
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -21990,6 +22034,9 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+  
+  
+ <ul class='tnav'>
 
 
 
@@ -22020,6 +22067,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -22219,6 +22267,8 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+  
+ 
 
 
 
@@ -22367,6 +22417,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
+ <ul class='tnav'>
 
 
 
@@ -22397,57 +22448,7 @@ Obedi nariya Jese, Jese nariya Deivid.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ <ul class='tnav'>
 
 
 
@@ -22735,7 +22736,7 @@ Iyemaeŋge waŋgako gharakakaiwo thɨ wodo na thɨ munjeva thɨ goru vanatɨna �
 Iya kaiwae thɨ goyawaru weya Jona le Loi thɨŋa, “Aee Giya Loi, wo naŋgo e ghen thava ne u lithɨ e ghime e mare kaiwae ne wo vakowana loloke iya ma ghawonjoweke yawaliye. Ghen mbe ghanɨmbereghana vara iya len renuwaŋa vakathake thiyake thɨ yomara.”
 Thɨ wovaira Jona e nɨmanɨmanji na thɨ wokiyathuutu e njighɨko tɨne. E mbaŋako iyako tad i ghagha.
 Iyako i vathaŋgiya waŋgako gharakakaiwo thɨ mararu laghɨye moli weya Giya Loi iya kaiwae thɨ vakatha vowo na i vorowe na thɨ vakatha ŋgoreiye lenji dagerawe.
-
+Ko iyemaeŋge Jona kaiwae, <span class='nd'>Giya Loi</span> i vivatharawa borogi laghɨye regha na i wovoŋgwa Jona. Jona va ina e borogiko ŋgamoiye ghararaghɨye thegheto na gougou gheneto.   
 Maya borogiko e ŋgamoiye tɨne, Jona i naŋgo weya Giya Loi le Loi.
 Iŋa: “Mbaŋa inaŋgu vuyowo laghɨye e tɨne, na ya una Giya Loi idan, kaero u thalavuŋgo. Bode moli ramaremare e ghambanji, ya una idan thalavu kaiwae, na u loŋwa ghalɨŋaŋgu.
 U duutuŋgo e ŋambuwoko tɨne bode moli, njighɨ i vaghɨliyaŋgo, len bagodu laghɨlaghɨye thɨ bebe e vwataŋgu.
@@ -22837,7 +22838,7 @@ Ko iyemaeŋge Giya Loi i dagewe iŋa, “Iya umbwako menda i mbuthuko na gougour
 
 
 
-
+ 
 
 
 
@@ -23086,10 +23087,10 @@ Giya Loi iŋa, “Ghemi gharɨgharɨ va hu numotharɨ na hu monjina kaiwae mava 
 
 
 
-
-
-
-
+  
+  
+  
+ 
 
 
 
@@ -23339,12 +23340,12 @@ Iya kaiwae kaero va ya vakatha gharɨgharɨ lemoya thɨ ndeghereiye wanaŋga, na
 
 
 
-
-
-
-
-
-
+Iyake budakai nyao lenji randeviva iŋa, tene mbaŋa regha i mena na ne ya vaghetheŋgi gharɨgharɨ na ya giya vuyowo weŋgi. Mbaŋako iyako ne i yomara ŋgoreiye ndɨghe dayaghawae laghɨye moli. E mbaŋako iyako gharɨgharɨ tawosirari na tharɨ gharavakathaŋgi ne thɨnda ŋgoreiye winjiwinji i nda. Na ma tembe i nda vareva bigi regha mun.   
+Ko ghemi thavala woyavwatata ina e ghemi, loloko iya ne i vamoruŋgako ne i mena e ghemi ŋgoreiye mbaŋambaŋa varaeniye i mbɨle, na i vakathaŋga na hu rumwaru, ne i vamoruŋga na i njimbukikiŋga ŋgoreiye maa i njimbukikigiya le ŋgamaŋgama e vinevineiyeko raberabe. Mbaŋa ne i mena, ne hu warari laghɨye moli, ŋgoreiye burumwaka le ŋgaŋga totogha thɨ raŋgi e ghanji gana tɨne na thɨ wa e nana thovuye, thɨ pitopito weiye lenji warari laghɨye.   
+  </div><div class='p'> 
+  </div><div class='p'> 
+  
+  
 Iyake Jisas Krais orumburumbuye utuutuninji. Jisas Krais iye Deivid rumbuye, Deivid iye Eibraham rumbuye.
 Eibraham nariya Aisake, Aisake nariya Jeikob, Jeikob le ŋgaŋgaŋgiya Juda na oghaghae,
 Juda le ŋgaŋgaŋgiya Peres na Seal, tɨnanjiya Tama, Peres nariya Hesɨron, Hesɨron nariya Ram,
@@ -27826,7 +27827,7 @@ Kaero mohu vaŋgumenaŋgiya gharɨgharɨke thiyake, ko iyemaeŋge ma thɨ wokav�
 Thoŋgo Dimitriyas na le valɨrakakaiwo nuwanjiya thɨ wonjowe lolo regha, ghamba kot mbe inawe na kot gharaghatha mbe inanjiwe. Valɨkaiwae thɨ wo renuwaŋako iyako na vethɨ wogiya weŋgi.
 Ko thoŋgo lemi renuwaŋa vavanava mbe inawe na nuwamiya hu woraŋgiya, tembene ra varumwaru e la mevathavatha tɨne ŋgoreiya la mbaro le woraŋgiya.
 Kaero ya mararu mbaŋake vakathaniye kaiwae. Ne thɨ wonjoweinda na thɨ munjeva mara gaithɨ. Thoŋgo thɨŋa ŋgoreiyako weinda ma valɨkaiwanda ne ra varumwaru kaiwae vwatubweke ma e rɨgherɨghe.”
-
+I utuvao iyako i dage weŋgi na thɨ rakawa.   
 Mbaŋa vama gaithɨ laghɨye e ghembako tɨne iko, Pol i kula vathavathaŋgiya raloŋweloŋweghathɨ, i giya vavurɨgheghe weŋgi na i ghaoloŋaŋgi, amba i iteteŋgi na i wa Masedoniya.
 I vaghɨliya e valɨvaŋgako iyako tɨne na i giya vavurɨgheghe i ghanagha weŋgiya gharɨgharɨ, ko amba ve vutha Grik ele valɨvaŋga,
 na manjala umboto i yaku gheko. I munje ma i kuki na i wa Siriya, ko iyemaeŋge i loŋwevaidiya Jiu thɨ vona ghae na thɨ munjeva ne thɨ unɨghɨ. I vɨva le renuwaŋa na tembe i ghatharava Masedoniya.
@@ -42033,3 +42034,7 @@ Giya Jisas ghare weŋga taulaghɨna e ghemi.
 
 
 
+
+="footnote">
+
+f='index.htm'>Raŋgi</a></li>

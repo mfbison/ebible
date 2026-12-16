@@ -926,7 +926,7 @@ Labani tún sọ síwájú fún Jakọbu pé, “Òkìtì àti ọ̀wọ̀n tí 
 yóò jẹ́ ẹ̀rí wí pé èmi kò ni ré ọ̀wọ̀n àti òkìtì yìí kọjá láti bá ọ jà àti pé ìwọ pẹ̀lú kì yóò kọjá òkìtì tàbí ọ̀wọ̀n yìí láti ṣe mí ní ibi.
 Ǹjẹ́ kí Ọlọ́run Abrahamu àti Ọlọ́run Nahori, àti Ọlọ́run baba wọn ṣe ìdájọ́ láàrín wa.” Jakọbu sì fi ẹ̀rù Isaaki baba rẹ̀ búra.
 Jakọbu sì rú ẹbọ níbẹ̀ ni orí òkè, ó sì pe àwọn ẹbí rẹ̀ láti jẹun. Lẹ́yìn ìgbà tí wọ́n ti jẹun, ibẹ̀ náà ni wọ́n sùn ní ọjọ́ náà.
-
+Ní kùtùkùtù òwúrọ̀ ọjọ́ kejì, Labani fi ẹnu ko àwọn ọmọ ọmọ rẹ̀ lẹ́nu àti àwọn ọmọbìnrin rẹ̀ pẹ̀lú, ó sì súre fún wọn. Labani sì padà lọ sí ilé.   
 Jakọbu sì ń bá ọ̀nà tirẹ̀ lọ, àwọn angẹli Ọlọ́run sì pàdé rẹ̀.
 Nígbà tí Jakọbu rí wọn, ó wí pé, “Àgọ́ Ọlọ́run ni èyí!” Ó sì pe orúkọ ibẹ̀ ni Mahanaimu.
 Jakọbu sì rán àwọn oníṣẹ́ ṣáájú ara rẹ̀ sí Esau arákùnrin rẹ̀ ni ilẹ̀ Seiri ní orílẹ̀-èdè Edomu.
@@ -1742,10 +1742,10 @@ Nígbà náà ni Farao ránṣẹ́ pe Mose àti Aaroni, ó sì wí fún wọn p
 Ṣùgbọ́n Mose sọ pé, “Èyí ló tọ́, ẹbọ tí a ó rú sí Olúwa Ọlọ́run wa yóò jẹ́ ohun ìríra sí àwọn ará ilẹ̀ Ejibiti. Bí a bá ṣe ìrúbọ ti yóò jẹ́ ìríra ni ojú wọn ṣé wọn, ó ní sọ òkúta lù wá?
 A gbọdọ̀ lọ ni ìrìn ọjọ́ mẹ́ta sí inú aginjù láti rú ẹbọ sí Olúwa Ọlọ́run gẹ́gẹ́ bí ó ti pàṣẹ fún wa.”
 Nígbà náà ni Farao wí pé, “Èmi yóò jẹ́ ki ẹ lọ rú ẹbọ sí Olúwa Ọlọ́run yín nínú aginjù, ṣùgbọ́n ẹ kò gbọdọ̀ rìn jìnnà jù. Ẹ gbàdúrà fún mi.”
-
-
-
-
+Mose dáhùn ó wí pé, “Bí èmi bá ti kúrò ní ọ̀dọ̀ rẹ, èmi yóò gbàdúrà sí <span class='nd'>Olúwa</span>, àwọn ọ̀wọ́ eṣinṣin yóò fi Farao, àwọn ìjòyè rẹ, àti àwọn ènìyàn rẹ sílẹ̀ ní ọ̀la ṣùgbọ́n ǹjẹ́ ìdánilójú wa pé Farao kò tún ni lo ẹ̀tàn láti má jẹ́ kí àwọn ènìyàn kí ó lọ rú ẹbọ sí <span class='nd'>Olúwa</span>.”   </div><div class='p'> 
+Nígbà náà ni Mose kúrò ni ọ̀dọ̀ Farao, ó sì gbàdúrà sí <span class='nd'>Olúwa</span>;   
+<span class='nd'>Olúwa</span> sì ṣe gẹ́gẹ́ bí Mose ti béèrè. Àwọn ọ̀wọ́ eṣinṣin kúrò lára Farao àti àwọn ìjòyè rẹ̀ àti lára àwọn ènìyàn rẹ̀ pẹ̀lú, eṣinṣin kan kò sì ṣẹ́kù.   
+Ṣùgbọ́n ni àkókò yìí náà, Farao sé ọkàn rẹ le, kò sì jẹ́ kí àwọn ènìyàn ó lọ.   
 Nígbà náà ni Olúwa sọ fún Mose pé, “Lọ sọ fún Farao, ‘Èyí ni Olúwa Ọlọ́run àwọn Heberu sọ, “Jẹ́ kí àwọn ènìyàn Mi kí ó lọ, kí wọn bá à lè sìn Mí.”
 Bí ìwọ bá kọ̀ láti jẹ́ kí wọn ó lọ, tí ó sì dá wọn dúró.
 Ọwọ́ Olúwa yóò mú ààrùn búburú wá sí ara ẹran ọ̀sìn nínú oko, sí ara ẹṣin, kẹ́tẹ́kẹ́tẹ́, ìbákasẹ, màlúù, àgùntàn àti ewúrẹ́ yín.
@@ -2148,7 +2148,7 @@ nítorí aṣọ yìí nìkan ní ó ní ti ó lè fi bo àṣírí ara. Kí ni 
 “Ìwọ kò gbọdọ̀ sọ̀rọ̀-òdì sí Ọlọ́run tàbí gégùn lé orí ìjòyè àwọn ènìyàn rẹ.
 “Ìwọ kò gbọdọ̀ lọ́ra láti mú ọrẹ wá fún mi láti inú ìre oko rẹ àti láti inú wáìnì rẹ. “Àkọ́bí ọmọ rẹ ọkùnrin ni ìwọ yóò fi fún mi.
 Ṣe bẹ́ẹ̀ gẹ́gẹ́ pẹ̀lú agbo màlúù rẹ àti agbo àgùntàn rẹ. Jẹ́ kí wọn wà lọ́dọ̀ ìyá wọn fún ọjọ́ méje, kí ìwọ kí ó sì fi wọ́n fún mi ní ọjọ́ kẹjọ.
-
+ “Ẹ̀yin yóò jẹ́ ènìyàn mímọ́ mi. Nítorí náà má ṣe jẹ ẹran ti ẹranko búburú fàya: ẹ fi fún ajá jẹ.   
 “Ìwọ kò gbọdọ̀ tan ìròyìn èké kalẹ̀. Ìwọ kò gbọdọ̀ ran ènìyàn búburú lọ́wọ́ láti jẹ́rìí èké.
 “Ìwọ kò gbọdọ̀ tẹ̀lé ọ̀pọ̀ ènìyàn láti ṣe aburú. Nígbà tí ìwọ bá jẹ́rìí sí ẹjọ́, ìwọ kò gbọdọ̀ yí ìdájọ́ po nípa gbígbé lẹ́yìn ọ̀pọ̀ ènìyàn.
 Bẹ́ẹ̀ ni ìwọ kò gbọdọ̀ ṣe ojúsàájú sí tálákà nínú ẹjọ́ rẹ̀.
@@ -2884,13 +2884,13 @@ Olúwa sọ fún Mose pé,
 Ẹ pèsè rẹ̀ pẹ̀lú òróró nínú àwo fífẹ̀, ẹ pò ó pọ̀ dáradára, kí ẹ sì gbé ọrẹ ohun jíjẹ náà wá ní ègé kéékèèké bí òórùn dídùn sí Olúwa.
 Ọmọkùnrin Aaroni tí yóò rọ́pò rẹ̀ gẹ́gẹ́ bí àlùfáà tí a fi òróró yàn ni yóò rú ẹbọ náà. Ó jẹ́ ìpín ti Olúwa títí láé, wọn sì gbọdọ̀ sun ún pátápátá.
 Gbogbo ọrẹ ohun jíjẹ ti àlùfáà ni wọ́n gbọdọ̀ sun pátápátá, wọn kò gbọdọ̀ jẹ ẹ́.”
-
-
-
-
-
-
-
+<span class='nd'>Olúwa</span> sọ fún Mose pé,   
+“Sọ fún Aaroni àti àwọn ọmọ rẹ̀ ọkùnrin, ‘Wọ̀nyí ni ìlànà fún ẹbọ ẹ̀ṣẹ̀, kí ẹ sì pa ẹran ẹbọ ẹ̀ṣẹ̀ níwájú <span class='nd'>Olúwa</span>, níbi tí ẹ ti ń pa ẹran ẹbọ sísun, ó jẹ́ mímọ́ jùlọ.   
+Àlùfáà tó rú ẹbọ náà ni kí ó jẹ ẹ́, ibi mímọ́ ni kí ó ti jẹ ẹ́, ní àgbàlá àgọ́ ìpàdé.   
+Ohunkóhun tí ó bá kàn án yóò di mímọ́, bí ẹ̀jẹ̀ rẹ̀ bá sì ta sí ara aṣọ kan, ẹ gbọdọ̀ fọ̀ ọ́ ní ibi mímọ́.   
+Ẹ gbọdọ̀ fọ́ ìkòkò amọ̀ tí ẹ fi se ẹran náà, ṣùgbọ́n bí ó bá ṣe ìkòkò idẹ ni ẹ fi sè é, ẹ gbọdọ̀ bó o, kí ẹ sì fi omi sìn ín dáradára.   
+Gbogbo ọkùnrin ní ìdílé àlùfáà ló lè jẹ ẹ́, ó jẹ́ mímọ́ jùlọ.   
+Ẹ kò gbọdọ̀ jẹ ẹbọ ẹ̀ṣẹ̀ kankan, èyí tí wọ́n bá mú ẹ̀jẹ̀ rẹ̀ wá sínú àgọ́ ìpàdé láti fi ṣe ètùtù ní Ibi Mímọ́, sísun ni kí ẹ sun ún.   
 “ ‘Wọ̀nyí ni àwọn ìlànà fún rírú ẹbọ ẹ̀bi, tí ó jẹ́ mímọ́ jùlọ.
 Níbi tí wọn ti ń pa ẹran ẹbọ sísun ni kí ẹ ti pa ẹran ẹbọ ẹ̀bi, kí ẹ sì wọ́n ẹ̀jẹ̀ rẹ̀ yí pẹpẹ náà ká.
 Gbogbo ọ̀rá rẹ̀ ni kí ẹ sun, ọ̀rá ìrù rẹ̀ àti ọ̀rá tí ó bo nǹkan inú rẹ̀.
@@ -4241,21 +4241,21 @@ ilẹ̀ sì lanu ó sì gbé wọn mì pẹ̀lú gbogbo ará ilé wọn àti àw
 Gbogbo wọn sì sọ̀kalẹ̀ sínú ibojì wọn láààyè pẹ̀lú ohun gbogbo tí wọ́n ní, ilẹ̀ sì padé mọ́ wọn, wọ́n sì ṣègbé kúrò láàrín ìjọ ènìyàn.
 Gbogbo ènìyàn Israẹli tí ó yí wọn ká sì sálọ tí àwọn yòókù gbọ́ igbe wọn, wọ́n wí pé, “Ilẹ̀ yóò gbé àwa náà mì pẹ̀lú.”
 Iná sì jáde láti ọ̀dọ̀ Olúwa ó sì run àádọ́ta lé nígba (250) ọkùnrin tí wọ́n mú tùràrí wá.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<span class='nd'>Olúwa</span> sọ fún Mose pé,   
+“Sọ fún Eleasari ọmọ Aaroni tí í ṣe àlùfáà, pé kí ó mú àwọn àwo tùràrí jáde kúrò nínú iná nítorí pé wọ́n jẹ́ mímọ́, kí ó sì tan iná náà káàkiri sí ibi tó jìnnà.   
+Èyí ni àwo tùràrí àwọn tí ó kú nítorí ẹ̀ṣẹ̀ wọn. Kí ẹ gún àwo tùràrí yìí, kí ẹ sì fi ṣe ìbòrí fún pẹpẹ, wọ́n jẹ́ mímọ́ nítorí pé wọ́n ti mú wọn wá síwájú <span class='nd'>Olúwa</span>. Kí wọ́n jẹ́ àmì fún àwọn ọmọ Israẹli.”   </div><div class='p'> 
+Eleasari tí í ṣe àlùfáà sì kó gbogbo àwo tùràrí tí àwọn tí ó jóná mú wa, ó gún wọn pọ̀, ó fi ṣe ìbòrí fún pẹpẹ,   
+gẹ́gẹ́ bí <span class='nd'>Olúwa</span> ṣe sọ láti ẹnu Mose. Èyí yóò jẹ́ ohun ìrántí fún àwọn ọmọ Israẹli pé, àlejò yàtọ̀ sí irú-ọmọ Aaroni kò gbọdọ̀ jó tùràrí níwájú <span class='nd'>Olúwa</span>, ẹni tí ó bá ṣe bẹ́ẹ̀, yóò dàbí Kora àti àwọn ẹgbẹ́ rẹ̀.   </div><div class='p'> 
+Ní ọjọ́ kejì gbogbo ìjọ àwọn ọmọ Israẹli kùn sí Mose àti Aaroni pé, “Ẹ ti pa àwọn ènìyàn <span class='nd'>Olúwa</span>.”   </div><div class='p'> 
+Ṣùgbọ́n nígbà tí gbogbo ìjọ ènìyàn péjọ lòdì sí Mose àti Aaroni, níwájú àgọ́ ìpàdé, lójijì ni ìkùùkuu bolẹ̀, ògo <span class='nd'>Olúwa</span> sì fi ara hàn.   
+Nígbà náà ni Mose àti Aaroni lọ síwájú àgọ́ ìpàdé,   
+<span class='nd'>Olúwa</span> sì sọ fún Mose pé,   
+“Yàgò kúrò láàrín ìjọ ènìyàn yìí, kí ń ba le run wọ́n ní ìṣẹ́jú kan.” Wọ́n sì dojúbolẹ̀.   </div><div class='p'> 
+Mose sì sọ fún Aaroni pé, “Mú àwo tùràrí, kí o fi iná sí i lórí pẹpẹ, fi tùràrí sínú rẹ̀, kí o sì tètè mu lọ sí àárín ìjọ ènìyàn láti ṣe ètùtù fún wọn nítorí pé ìbínú <span class='nd'>Olúwa</span> ti jáde, àjàkálẹ̀-ààrùn sì ti bẹ̀rẹ̀.”   
+Aaroni ṣe bí Mose ti wí, ó sáré lọ sí àárín àwọn ènìyàn, ṣùgbọ́n àjàkálẹ̀-ààrùn ti bẹ̀rẹ̀ láàrín wọn, ṣùgbọ́n Aaroni fín tùràrí, ó sì ṣe ètùtù fún wọn.   
+Ó dúró láàrín àwọn alààyè àti òkú, àjàkálẹ̀-ààrùn náà sì dúró.   
+Ṣùgbọ́n àjàkálẹ̀-ààrùn ti pa ẹgbàá méje ó lé lẹ̀ẹ́dẹ́gbẹ̀rin (14,700) ènìyàn ní àfikún sí àwọn tí ó kú níbi ìṣẹ̀lẹ̀ Kora.   
+Aaroni padà tọ Mose lọ ní ẹnu-ọ̀nà àgọ́ ìpàdé nítorí pé àjàkálẹ̀-ààrùn náà ti dúró.   
 Olúwa sì sọ fún Mose pé,
 “Sọ fún àwọn ọmọ Israẹli kí o sì gba ọ̀pá méjìlá lọ́wọ́ wọn, ọ̀kọ̀ọ̀kan lọ́wọ́ olórí ìdílé ẹ̀yà ìran wọn, kọ orúkọ ènìyàn kọ̀ọ̀kan sí ara ọ̀pá rẹ̀.
 Lórí ọ̀pá Lefi kọ orúkọ Aaroni, nítorí ọ̀pá kọ̀ọ̀kan gbọdọ̀ wà fún olórí ìdílé kọ̀ọ̀kan tí yóò jẹ́ orí fún ẹ̀yà ìran kọ̀ọ̀kan.
@@ -4675,7 +4675,7 @@ Kí ẹ̀yin ṣe ìgbékalẹ̀ ẹbọ tí a fi iná ṣe tí ó ní òórùn 
 Pẹ̀lú akọ màlúù, àgbò, àti ọ̀dọ́-àgùntàn, pèsè fún wọn ẹbọ ohun jíjẹ àti ẹbọ ohun mímu gẹ́gẹ́ bí iye wọn.
 Àti akọ ewúrẹ́ kan fún ẹbọ ẹ̀ṣẹ̀ pẹ̀lú ẹbọ sísun gbogbo ìgbà àti ẹbọ ohun jíjẹ àti ẹbọ ohun mímu.
 “ ‘Pẹ̀lú ẹ̀jẹ́ yín, àti ẹbọ àtinúwá yín, kí ẹ̀yin kí o pèsè fún Olúwa ní àjọ̀dún tí a yàn yín, ẹbọ sísun, ẹbọ ohun jíjẹ, ẹbọ ohun mímu àti ẹbọ ìkẹ́gbẹ́ yín.’ ”
-
+Mose sì sọ fún àwọn ọmọ Israẹli gbogbo ohun tí <span class='nd'>Olúwa</span> ti pàṣẹ fún un.   
 Mose sì sọ fún olórí àwọn ẹ̀yà ọmọ Israẹli pé, “Èyí ni ohun tí Olúwa pàṣẹ,
 nígbà tí ọkùnrin kan bá jẹ́ ẹ̀jẹ́ sí Olúwa tàbí búra láti fi de ara rẹ̀ ní ìdè kí òun má bà ba ọ̀rọ̀ rẹ̀ jẹ́ kí ó ṣe gẹ́gẹ́ bí ó ti ṣe sọ.
 “Nígbà tí ọmọbìnrin kan bá sì wà ní ilé baba rẹ̀ tó bá jẹ́ ẹ̀jẹ́ fún Olúwa tàbí búra láti fi de ara rẹ̀
@@ -5300,7 +5300,7 @@ Bí ibi tí Olúwa Ọlọ́run yín bá yàn fún orúkọ rẹ̀ bá jìnnà s
 Olúwa Ọlọ́run yín yóò gé àwọn orílẹ̀-èdè tí ẹ fẹ́ lé kúrò tí ẹ sì fẹ́ gba ilẹ̀ wọn kúrò níwájú u yín. Ṣùgbọ́n nígbà tí ẹ bá ti lé wọn jáde tí ẹ sì ń gbé ilẹ̀ wọn.
 Lẹ́yìn ìgbà tí a bá ti pa wọ́n run níwájú u yín, ẹ ṣọ́ra kí ẹ má ba à bọ́ sínú àdánwò nípa bíbéèrè nípa àwọn òrìṣà wọn wí pé, “Báwo ni àwọn orílẹ̀-èdè yìí ṣe ń sin àwọn òrìṣà wọn? Àwa náà yóò ṣe bẹ́ẹ̀”.
 Ẹ kò gbọdọ̀ sin Olúwa Ọlọ́run yín bí àwọn, torí pé, nípa sínsin ọlọ́run wọn, wọ́n ń ṣe ọ̀pọ̀lọpọ̀ ohun ìríra tí Ọlọ́run kórìíra. Wọ́n ń dáná sun àwọn ọmọkùnrin àti àwọn ọmọbìnrin wọn láti fi rú ẹbọ sí ère òrìṣà wọn.
-
+ Ẹ rí i pé ẹ̀ ń ṣe gbogbo ohun tí mo ti pàṣẹ fún un yín. Ẹ má ṣe fi kún un, ẹ má sì ṣe yọ kúrò níbẹ̀.   
 Bí wòlíì tàbí alásọtẹ́lẹ̀ nípa àlá lílá bá farahàn láàrín yín, tí ó sì ń kéde iṣẹ́ àmì tàbí iṣẹ́ ìyanu,
 bí iṣẹ́ àmì tàbí iṣẹ́ ìyanu tí ó sọ̀rọ̀ rẹ̀ bá ṣẹ tí òun sì wí pé, “ẹ wá ẹ jẹ́ kí a tẹ̀lé ọlọ́run mìíràn” (àwọn ọlọ́run tí ẹ kò mọ̀ rí) “kí ẹ sì jẹ́ kí a máa sìn wọ́n,”
 ẹ má fetí sí ọ̀rọ̀ wòlíì tàbí àlá náà, Olúwa Ọlọ́run yín ń dán an yín wò ni, láti mọ̀ bóyá ẹ fẹ́ràn rẹ̀ pẹ̀lú gbogbo àyà yín àti gbogbo ọkàn an yín.
@@ -5529,7 +5529,7 @@ Má ṣe fi ohunkóhun ṣe ọmọbìnrin náà; kò ṣẹ ẹ̀ṣẹ̀ tí �
 Nítorí ọkùnrin náà rí ọmọbìnrin náà ní ìta ibodè, bí ó tilẹ̀ jẹ́ pé ọmọbìnrin àfẹ́sọ́nà kígbe, kò sí ẹnìkankan níbẹ̀ láti gbà á kalẹ̀.
 Bí ó bá ṣẹlẹ̀ pé ọkùnrin pàdé wúńdíá tí kò ì tí ì ní àfẹ́sọ́nà tí ó sì fi tipátipá bá a ṣe tí a gbá wọn mú.
 Ó ní láti san àádọ́ta fàdákà fún baba obìnrin náà, nítorí tí ó ti bà á jẹ́. Kò lè kọ̀ ọ́ sílẹ̀ níwọ̀n ìgbà tí ó sì wà láààyè.
-
+ Ọkùnrin kò gbọdọ̀ fẹ́ ìyàwó baba rẹ̀; kò gbọdọ̀ sọ ìtẹ́ baba rẹ̀ di àìlọ́wọ̀.   
 Kí ẹnikẹ́ni tí a fọ́ ní kóró ẹpọ̀n nípa rírùn tàbí gígé má ṣe wọ inú ìjọ Olúwa wá.
 Kí ọmọ àlè má ṣe wọ ìpéjọ Olúwa, pàápàá títí dé ìran kẹwàá.
 Kí ọmọ Ammoni tàbí ọmọ Moabu, kì yóò wọ ìjọ Olúwa, àní títí dé ìran kẹwàá, ènìyàn wọn kan kì yóò wọ inú ìjọ ènìyàn Olúwa láéláé.
@@ -5739,7 +5739,7 @@ Gbogbo orílẹ̀-èdè yóò béèrè pé, “Kí ló dé tí Olúwa fi ṣe è
 Wọ́n lọ wọ́n sì sin ọlọ́run mìíràn, wọ́n sì foríbalẹ̀ fún wọn, ọlọ́run tí wọn kò mọ̀, ọlọ́run tí kò fi fún wọn.
 Nígbà náà ni ìbínú Olúwa ru sí ilẹ̀ wọn, dé bi pé ó mú gbogbo ègún tí a kọ sínú ìwé yìí wá sórí i rẹ̀.
 Ní ìbínú àti ní ìkáàánú, àti ní ìrunú ńlá, Olúwa sì fà wọ́n tu kúrò ní ilẹ̀ wọn, ó sì lé wọn lọ sí ilẹ̀ mìíràn, bí ó ti rí ní òní yìí.”
-
+Ohun ìkọ̀kọ̀ jẹ́ ti <span class='nd'>Olúwa</span> Ọlọ́run wa, ṣùgbọ́n ohun tí a fihàn jẹ́ ti wa àti ti àwọn ọmọ wa títí láé, kí a lè tẹ̀lé gbogbo ọ̀rọ̀ inú òfin yìí.   
 Nígbà tí gbogbo ìbùkún àti ègún wọ̀nyí tí mo ti gbé kalẹ̀ síwájú u yín bá wá sórí i yín àti tí o bá mú wọn sí àyà rẹ níbikíbi tí Olúwa Ọlọ́run rẹ bá tú ọ ká sí láàrín àwọn orílẹ̀-èdè,
 àti nígbà tí ìwọ àti àwọn ọmọ rẹ bá yípadà sí Olúwa Ọlọ́run rẹ tí o sì gbọ́rọ̀ sí pẹ̀lú gbogbo àyà rẹ àti gbogbo ọkàn rẹ gẹ́gẹ́ bí gbogbo ohun tí mo ti paláṣẹ fún un yín lónìí.
 Nígbà náà ni Olúwa Ọlọ́run rẹ yóò mú ohun ìní rẹ bọ̀ sípò yóò sì ṣàánú fún ọ, yóò sì tún ṣà yín jọ láti gbogbo orílẹ̀-èdè níbi tí ó ti fọ́n yín ká sí.
@@ -7871,7 +7871,7 @@ Saulu àti àwọn ọmọkùnrin rẹ̀ sì lọ ń wá a. Wọ́n sì sọ fú
 Saulu sì ń rin apá kan òkè kan, Dafidi àti àwọn ọmọkùnrin rẹ̀ ní apá kejì òkè náà. Dafidi sì yára láti sá kúrò níwájú Saulu; nítorí pé Saulu àti àwọn ọmọkùnrin rẹ̀ ti rọ̀gbà yí Dafidi àti àwọn ọmọkùnrin rẹ̀ ká láti mú wọn.
 Ṣùgbọ́n oníṣẹ́ kan sì tọ Saulu wá ó sì wí pé, “Ìwọ yára kí o sì wá, nítorí tí àwọn Filistini ti gbé ogun ti ilẹ̀ wa.”
 Saulu sì padà kúrò ní lílépa Dafidi, ó sì lọ pàdé àwọn Filistini nítorí náà ni wọ́n sì ṣe ń pe ibẹ̀ náà ní Selahamalekoti (èyí tí ó túmọ̀ sí “Òkúta Ìpinyà”).
-
+Dafidi sì gòkè láti ibẹ̀ lọ, ó sì jókòó níbi tí ó sá pamọ́ sí ní En-Gedi.   
 Nígbà tí Saulu padà kúrò lẹ́yìn àwọn Filistini a sì sọ fún un pé, “Wò ó, Dafidi ń bẹ́ ni aginjù En-Gedi.”
 Saulu sì mú ẹgbẹ̀rún mẹ́ta (3,000) akọni ọkùnrin tí a yàn nínú gbogbo Israẹli ó sì lọ láti wá Dafidi àti àwọn ọmọkùnrin rẹ̀ lórí òkúta àwọn ewúrẹ́ igbó.
 Ó sì dé ibi àwọn agbo àgùntàn tí ó wà ní ọ̀nà, ihò kan sì wà níbẹ̀, Saulu sì wọ inú rẹ̀ lọ láti bo ẹsẹ̀ rẹ̀, Dafidi àti àwọn ọmọkùnrin rẹ̀ sì ń bẹ lẹ́bàá ihò náà.
@@ -8544,7 +8544,7 @@ Ahimasi sì dé, ó sì wí fún ọba pé, “Àlàáfíà!” Ó sì wólẹ̀
 Ọba sì wí fún un pé, “Yípadà kí o sì dúró níhìn-ín.” Òun sì yípadà, ó sì dúró jẹ́ẹ́.
 Sì wò ó, Kuṣi sì wí pé, “Ìyìnrere fún olúwa mi ọba, nítorí tí Olúwa ti gbẹ̀san rẹ lónìí lára gbogbo àwọn tí ó dìde sí ọ.”
 Ọba sì bi Kuṣi pé, “Àlàáfíà kọ́ Absalomu ọ̀dọ́mọdékùnrin náà wá bí?” Kuṣi sì dáhùn pe, “Kí àwọn ọ̀tá olúwa mi ọba, àti gbogbo àwọn tí ó dìde sí ọ ní ibi, rí bí ọ̀dọ́mọdékùnrin náà.”
-
+Ọba sì kẹ́dùn púpọ̀ ó sì gòkè lọ, sí yàrá tí ó wà lórí òkè ibodè, ó sì sọkún; báyìí ni ó sì ń wí bí ó ti ń lọ, “Ọmọ mi Absalomu! Ọmọ mi, ọmọ mí Absalomu! Á à! Ìbá ṣe pé èmi ni ó kú ní ipò rẹ̀! Absalomu ọmọ mi, ọmọ mi!”   
 A sì rò fún Joabu pe, “Wò ó, ọba ń sọkún, ó sì ń gbààwẹ̀ fún Absalomu.”
 Ìṣẹ́gun ọjọ́ náà sì di àwẹ̀ fún gbogbo àwọn ènìyàn náà, nítorí àwọn ènìyàn náà gbọ́ ní ọjọ́ náà bí inú ọba ti bàjẹ́ nítorí ọmọ rẹ̀.
 Àwọn ènìyàn náà sì yọ́ lọ sí ìlú ní ọjọ́ náà gẹ́gẹ́ bí àwọn bí ènìyàn tí a dójútì ṣe máa ń yọ́ lọ nígbà tí wọ́n bá sá lójú ìjà.
@@ -8899,20 +8899,20 @@ Jehoṣafati ọmọ Parua ni ó wà ní Isakari;
 Ṣimei ọmọ Ela ni Benjamini;
 Geberi ọmọ Uri ní Gileadi (orílẹ̀-èdè Sihoni ọba àwọn ará Amori àti orílẹ̀-èdè Ogu ọba Baṣani). Òun nìkan ni ìjòyè lórí ilẹ̀ náà.
 Àwọn ènìyàn Juda àti ti Israẹli pọ̀ gẹ́gẹ́ bí iyanrìn tí ń bẹ ní etí Òkun; wọ́n ń jẹ, wọ́n sì ń mu, wọ́n sì ń yọ ayọ̀.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Solomoni sì ń ṣàkóso lórí gbogbo àwọn ìjọba láti odò Eufurate títí dé ilẹ̀ àwọn ará Filistini, àti títí dé etí ilẹ̀ Ejibiti. Àwọn orílẹ̀-èdè yìí ń mú owó òde wá, wọ́n sì ń sin Solomoni ní gbogbo ọjọ́ ayé rẹ̀.   </div><div class='p'> 
+Oúnjẹ Solomoni fún ọjọ́ kan jásí ọgbọ̀n ìyẹ̀fun kíkúnná àti ọgọ́ta òsùwọ̀n ìyẹ̀fun,   
+Màlúù mẹ́wàá tí ó sanra, àti ogún màlúù láti inú pápá wá, àti ọgọ́rùn-ún àgùntàn àti ewúrẹ́, láìka àgbọ̀nrín àti èsúró, àti ogbúgbu, àti ẹyẹ tí ó sanra.   
+Nítorí òun ni ó ṣàkóso lórí gbogbo agbègbè ní ìhà ìwọ̀-oòrùn odò Eufurate, láti Tifisa títí dé Gasa, lórí gbogbo àwọn ọba ní ìhà ìhín odò, ó sì ní àlàáfíà ní gbogbo ìlú tí ó yí i káàkiri.   
+Nígbà ayé Solomoni, Juda àti Israẹli, láti Dani títí dé Beerṣeba, wọ́n ń gbé ní àlàáfíà, olúkúlùkù lábẹ́ àjàrà rẹ̀ àti lábẹ́ igi ọ̀pọ̀tọ́ rẹ̀.   </div><div class='p'> 
+Solomoni sì ní ẹgbàajì (4,000) ilé ẹṣin fún kẹ̀kẹ́ rẹ̀, àti ẹgbàá mẹ́fà (12,000) ẹlẹ́ṣin.   </div><div class='p'> 
+Àwọn ìjòyè agbègbè, olúkúlùkù ní oṣù rẹ̀, ń pèsè oúnjẹ fún Solomoni ọba àti gbogbo àwọn tí ń wá sí ibi tábìlì ọba, wọ́n sì rí i pé ohun kankan kò ṣẹ́kù.   
+Wọ́n tún máa ń mú ọkà barle àti koríko fún ẹṣin àti fún ẹṣin sísáré wá pẹ̀lú sí ibi tí ó yẹ, olúkúlùkù gẹ́gẹ́ bí ìlànà tirẹ̀.   </div><div class='s'>Ọgbọ́n Solomoni </div> <div class='p'> 
+Ọlọ́run sì fún Solomoni ní ọgbọ́n, àti òye ní ọ̀pọ̀lọpọ̀, àti ìmọ̀ gbígbòòrò òye tí a kò le è fiwé iyanrìn tí ó wà létí Òkun.   
+Ọgbọ́n Solomoni sì pọ̀ ju ọgbọ́n ọkùnrin ìlà-oòrùn lọ, ó sì pọ̀ ju gbogbo ọgbọ́n Ejibiti lọ.   
+Ó sì ní òye ju gbogbo ènìyàn lọ, ju Etani, ará Esra, àti Hemani àti Kalkoli, àti Darda àwọn ọmọ Maholi lọ. Òkìkí rẹ̀ sì kàn ní gbogbo orílẹ̀-èdè yíká.   
+Ó sì pa ẹgbẹ̀rún mẹ́ta (3,000) òwe, àwọn orin rẹ̀ sì jẹ́ ẹgbẹ̀rún ó lé márùn-ún (1,005).   
+Ó sì sọ̀rọ̀ ti igi, láti kedari tí ń bẹ ní Lebanoni dé Hísópù tí ń dàgbà lára ògiri. Ó sì tún sọ ti àwọn ẹranko àti ti àwọn ẹyẹ, àti ohun tí ń rákò àti ti ẹja.   
+Àwọn ènìyàn sì ń wá láti gbogbo orílẹ̀-èdè láti gbọ́ ọgbọ́n Solomoni, láti ọ̀dọ̀ àwọn ọba ayé láti wá gbọ́ nípa ọgbọ́n rẹ̀.   
 Nígbà tí Hiramu ọba Tire sì gbọ́ pé, a ti fi òróró yan Solomoni ní ọba ní ipò Dafidi baba rẹ̀, ó sì rán àwọn ikọ̀ rẹ̀ sí Solomoni, nítorí ó ti fẹ́ràn Dafidi ní ọjọ́ rẹ̀ gbogbo.
 Solomoni sì ránṣẹ́ yìí padà sí Hiramu pé,
 “Ìwọ mọ̀ pé Dafidi baba mi kò le kọ́ ilé fún orúkọ Olúwa Ọlọ́run rẹ̀, nítorí ogun tí ó wà yí i káàkiri, títí Olúwa fi fi gbogbo àwọn ọ̀tá rẹ̀ sábẹ́ àtẹ́lẹsẹ̀ rẹ̀.
@@ -9899,7 +9899,7 @@ Nígbà náà ni Jehoiada dá májẹ̀mú láàrín Olúwa àti ọba àti àw�
 Gbogbo àwọn ènìyàn ilẹ̀ náà lọ sí ilé tí a kọ́ fún òrìṣà Baali wọ́n sì ya á bolẹ̀. Wọ́n fọ́ àwọn pẹpẹ àti òrìṣà sí wẹ́wẹ́. Wọ́n sì pa Mattani àlùfáà Baali níwájú àwọn pẹpẹ. Nígbà náà, Jehoiada àlùfáà náà sì yan àwọn olùṣọ́ sí ilé tí a kọ́ fún Olúwa.
 Ó mú pẹ̀lú u rẹ̀ àwọn olórí ọ̀rọ̀ọ̀rún àti gbogbo balógun àti àwọn olùṣọ́ àti gbogbo àwọn ènìyàn ilẹ̀ náà àti lápapọ̀, wọ́n mú ọba sọ̀kalẹ̀ wá láti ilé tí a kọ́ fún Olúwa. Wọ́n sì wọ inú ààfin lọ, wọ́n sì wọlé nípa ìlẹ̀kùn ti àwọn olùṣọ́. Ọba sì mú ààyè rẹ̀ ní orí ìtẹ́ ọba.
 Gbogbo àwọn ènìyàn ilẹ̀ náà sì yọ̀, ìlú náà sì dákẹ́ jẹ́ẹ́. Nítorí a pa Ataliah pẹ̀lú idà náà ní ààfin ọba.
-
+Joaṣi jẹ́ ọmọ ọdún méje nígbà tí ó bẹ̀rẹ̀ ìjọba rẹ̀.   
 Ní ọdún keje tí Jehu, Jehoaṣi di ọba, ó sì jẹ ọba ní Jerusalẹmu fún ogójì ọdún. Orúkọ ìyá rẹ̀ a máa jẹ́ Sibia: Ó wá láti Beerṣeba.
 Jehoaṣi ṣe ohun tí ó tọ́ ní ojú Olúwa ní gbogbo ọdún tí Jehoiada àlùfáà fi àṣẹ fún un.
 Àwọn ibi gíga, bí ó ti wù kí ó rí, a kò sí wọn ní ìdí, àwọn ènìyàn sì tẹ̀síwájú láti máa rú ẹbọ àti sísun tùràrí níbẹ̀.
@@ -10586,21 +10586,21 @@ Sebuluni àwọn ìran ọmọ Merari, ìdílé sí ìdílé, ní a pín ìlú m
 Bẹ́ẹ̀ ni àwọn ọmọ Israẹli fún àwọn ará Lefi ní ìlú wọ̀nyí pẹ̀lú pápá oko tútù ilẹ̀ wọn.
 Láti ẹ̀yà Juda, Simeoni àti Benjamini ni a pín ìlú tí a ti dárúkọ wọn sẹ́yìn fún.
 Lára àwọn ìdílé Kohati ni a fún ní ìlú láti ẹ̀yà Efraimu gẹ́gẹ́ bí ìlú agbègbè wọn.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Ní òkè orílẹ̀-èdè Efraimu, a fún wọn ní Ṣekemu (ìlú ńlá ti ààbò), àti Geseri   
+Jokimeamu, Beti-Horoni.   
+Aijaloni àti Gati-Rimoni lápapọ̀ pẹ̀lú pápá oko tútù ilẹ̀ wọn.   </div><div class='li'> 
+Pẹ̀lú láti apá ààbọ̀ ẹ̀yà Manase àwọn ọmọ Israẹli fún Aneri àti Bileamu lápapọ̀ pẹ̀lú pápá oko tútù ilẹ̀ wọn, fún ìyókù àwọn ìdílé Kohati.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Àwọn ará Gerṣoni gbà nǹkan wọ̀nyí.  </div><div class='li'>Láti ààbọ̀ ẹ̀yà ti Manase wọ́n gba Golani ní Baṣani àti pẹ̀lú Aṣtarotu, lápapọ̀ pẹ̀lú pápá oko tútù wọn.   </div><div class='li'> 
+Láti ẹ̀yà Isakari wọ́n gba Kedeṣi, Daberati   
+Ramoti àti Anenu, lápapọ̀ pẹ̀lú pápá oko tútù ilẹ̀ wọn.   </div><div class='li'> 
+Láti ẹ̀yà Aṣeri wọ́n gba Maṣali, Abdoni,   
+Hukoki àti Rehobu lápapọ̀ pẹ̀lú pápá oko tútù ilẹ̀ wọn.   </div><div class='li'> 
+Pẹ̀lú láti ẹ̀yà Naftali wọ́n gba Kedeṣi ní Galili, Hammoni àti Kiriataimu, lápapọ̀ pẹ̀lú pápá oko tútù ilẹ̀ wọn.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Àwọn ará Merari (ìyókù àwọn ará Lefi) gbà nǹkan wọ̀nyí.  </div><div class='li'>Láti ẹ̀yà Sebuluni wọ́n gba Jokneamu, Karta, Rimoni àti Tabori, lápapọ̀ pẹ̀lú ilẹ̀ pápá oko tútù wọn.   </div><div class='li'> 
+Láti ẹ̀yà Reubeni rékọjá Jordani ìlà-oòrùn Jeriko wọ́n gba Beseri nínú aginjù Jahisa,   
+Kedemoti àti Mefaati, lápapọ̀ pẹ̀lú ilẹ̀ pápá oko tútù wọn.   </div><div class='li'> 
+Pẹ̀lú láti ẹ̀yà Gadi wọ́n gba Ramoti ní Gileadi Mahanaimu,   
+Heṣboni àti Jaseri lápapọ̀ pẹ̀lú àwọn ilẹ̀ pápá oko tútù wọn.   
 Àwọn ọmọ Isakari: Tola, Pua, Jaṣubu àti Ṣimroni, mẹ́rin ni gbogbo rẹ̀.
 Àwọn ọmọ Tola: Ussi, Refaiah, Jehieli, Jamai, Ibsamu àti Samuẹli olórí àwọn ìdílé wọn. Ní àkókò ìjọba, Dafidi, àwọn ìran ọmọ Tola tò lẹ́sẹẹsẹ gẹ́gẹ́ bí àwọn ọkùnrin alágbára ní ìtàn ìdílé láti ọ̀dọ̀ baba ńlá wọn, tí iye wọn sì jẹ́ ẹgbẹ̀rún méjìlélógún ó lé ẹgbẹ̀ta (22,600).
 Àwọn ọmọ, Ussi: Israhiah. Àwọn ọmọ Israhiah: Mikaeli, Obadiah, Joẹli àti Iṣiah. Gbogbo àwọn márààrún sì jẹ́ olóyè.
@@ -11296,7 +11296,7 @@ Hiramu fi kún un pe, “Ìyìn ni fún Olúwa, Ọlọ́run Israẹli, tí ó d
 “Nísinsin yìí, jẹ́ kí olúwa mi rán àwọn ìránṣẹ́ rẹ̀ ní alikama àti barle àti òróró Olifi náà àti ọtí tí ó ti ṣe ìlérí.
 Àwa yóò sì gé gbogbo àwọn ìtí igi láti Lebanoni tí ìwọ yóò lò pẹ̀lú a ó gbé wọn fò lójú omi òkun lọ sí Joppa. Lẹ́yìn náà ìwọ lè kó wọn gòkè lọ sí Jerusalẹmu.”
 Solomoni ka iye àwọn àjèjì tí ó wà ní Israẹli lẹ́yìn kíka iye wọn tí baba a rẹ̀ Dafidi ti ṣe; a sì ka iye wọn sí ọ̀kẹ́ mẹ́jọ ó dín egbèjìlélọ́gbọ̀n (153,600).
-
+Ó sì yan ẹgbẹ̀rún ní ọ̀nà àádọ́rin (70,000) nínú wọn láti ru ẹrù, àti ọ̀kẹ́ mẹ́rin (80,000) láti ṣe àgọ́ òkúta lórí òkè, àti egbèjìdínlógún (3,600) alábojútó láti kó àwọn ènìyàn ṣiṣẹ́.   
 Nígbà náà, Solomoni bẹ̀rẹ̀ sí ní kọ́ ilé Olúwa ní Jerusalẹmu lórí òkè Moria, níbi tí Olúwa ti farahan baba a rẹ̀ Dafidi. Ní orí ilẹ̀ ìpakà Arauna ará Jebusi, ibi tí Dafidi pèsè.
 Ó bẹ̀rẹ̀ sí kíkọ́ rẹ̀ ní ọjọ́ kejì oṣù kejì ní ọdún kẹrin ìjọba rẹ̀.
 Ìpìlẹ̀ tí Solomoni gbé kalẹ̀ fún kíkọ́ ilé Ọlọ́run jẹ́ ọgọ́ta gígùn ìgbọ̀nwọ́ àti ogún fífẹ̀ ìgbọ̀nwọ́.
@@ -11558,7 +11558,7 @@ Nígbà náà, Asa ké pe Olúwa Ọlọ́run baba a rẹ̀, ó sì wí pé “O
 Olúwa lu àwọn ará Kuṣi bolẹ̀ níwájú Asa àti Juda. Àwọn ará Kuṣi sálọ.
 Asa àti àwọn ọmọ-ogun rẹ̀ sá tẹ̀lé wọn ní jìnnà réré sí Gerari. Ọ̀pọ̀lọpọ̀, àwọn ará Kuṣi ṣubú, wọn kò sì le sán padà mọ́. Wọn rún wọn mọ́lẹ̀ níwájú Olúwa àti ọmọ-ogun rẹ̀. Àwọn ọkùnrin Juda kó ọ̀pọ̀lọpọ̀ ìkógun.
 Wọ́n pa gbogbo àwọn ìletò tí ó wà ní ẹ̀bá Gerari, nítorí tí ìpayà Olúwa ti sọ̀kalẹ̀ sórí wọn. Wọ́n kó gbogbo ìkógun àwọn ìletò yìí lọ, níwọ̀n ìgbà tí ọ̀pọ̀ ìkógun ti wà níbẹ̀.
-
+Wọ́n kọlu àwọn ibùdó àwọn darandaran, wọ́n sì gbé àwọn ọ̀wọ́ ẹran àgùntàn àti àwọn ewúrẹ́ àti àwọn ìbákasẹ. Nígbà náà wọ́n padà sí Jerusalẹmu.   
 Ẹ̀mí Ọlọ́run wá sórí Asariah ọmọ Odedi.
 Ó jáde lọ bá Asa, ó sì wí fún un pé, “Tẹ́tí si mi Asa, àti gbogbo Juda àti Benjamini. Olúwa wà pẹ̀lú rẹ, nígbà tí ìwọ bá wà pẹ̀lú rẹ̀. Ti ìwọ bá wá a, ìwọ yóò rí i ní ẹ̀bá ọ̀dọ̀ rẹ ṣùgbọ́n tí ìwọ bá kọ̀ ọ́ sílẹ̀, òun yóò kọ̀ ọ́ sílẹ̀.
 Fún ọjọ́ pípẹ́ ni Israẹli ti wà láì sin Ọlọ́run òtítọ́, àti láìní àlùfáà ti ń kọ́ ni, àti láìní òfin.
@@ -12451,12 +12451,12 @@ Lẹ́yìn ìgbà tí mo wo àwọn nǹkan yíká, mo dìde mo sì wí fún àw�
 Nígbà tí àwọn ọ̀tá wa gbọ́ pé àwa ti mọ èrò wọn àti wí pé Ọlọ́run ti bà á jẹ́, gbogbo wa padà sí ibi odi, ẹnìkọ̀ọ̀kan sí ibi iṣẹ́ tirẹ̀.
 Láti ọjọ́ náà lọ, ìdajì àwọn ènìyàn ń ṣe iṣẹ́ náà, nígbà tí àwọn ìdajì tókù múra pẹ̀lú ọ̀kọ̀, asà, ọrun àti ìhámọ́ra. Àwọn ìjòyè sì pín ara wọn sẹ́yìn gbogbo ènìyàn Juda.
 Àwọn ẹni tí ó ń mọ odi. Àwọn tí ń ru àwọn ohun èlò ṣe iṣẹ́ náà pẹ̀lú ọwọ́ kan, wọ́n sì fi ọwọ́ kejì di ohun ìjà mú,
-
-
-
-
-
-
+olúkúlùkù àwọn ọ̀mọ̀lé fi idà wọn sí ẹ̀gbẹ́ wọn bí wọ́n ṣe ń ṣiṣẹ́. Ṣùgbọ́n ọkùnrin tí ń fọn ìpè dúró pẹ̀lú mi.   </div><div class='p'> 
+Nígbà náà ni mo sọ fún àwọn ọlọ́lá, àwọn ìjòyè àti àwọn ènìyàn tókù pé, “Iṣẹ́ náà fẹ̀ ó sì pọ̀, a sì ti jìnnà sí ara wa púpọ̀ lórí odi.   
+Níbikíbi tí ẹ bá ti gbọ́ ohùn ìpè, ẹ da ara pọ̀ mọ́ wa níbẹ̀. Ọlọ́run wa yóò jà fún wa!”   </div><div class='p'> 
+Bẹ́ẹ̀ ni àwa ṣe iṣẹ́ náà pẹ̀lú àwọn ìdajì ènìyàn tí ó di ọ̀kọ̀ mú, láti òwúrọ̀ kùtùkùtù títí di ìgbà tí ìràwọ̀ yóò fi yọ.   
+Ní ìgbà náà mo tún sọ fún àwọn ènìyàn pé, “Jẹ́ kí olúkúlùkù ènìyàn àti olùrànlọ́wọ́ rẹ̀ dúró ní Jerusalẹmu ní òru, nítorí kí wọn le jẹ́ ẹ̀ṣọ́ fún wa ní òru, kí wọn sì le ṣe iṣẹ́ ní ọ̀sán.”   
+Bẹ́ẹ̀ ni èmi àti àwọn arákùnrin mi àti àwọn ènìyàn mi àti àwọn ẹ̀ṣọ́ tí ó wà pẹ̀lú mi kò bọ́ aṣọ wa, olúkúlùkù wa ní ohun ìjà tirẹ̀, kódà nígbà tí wọ́n bá ń lọ pọn omi.   
 Nísinsin yìí àwọn ènìyàn àti àwọn ìyàwó wọn kígbe ńlá sókè sí àwọn Júù arákùnrin wọn.
 Àwọn kan ń wí pé, “Àwa àti àwọn ọmọkùnrin àti àwọn ọmọbìnrin wa pọ̀; kí àwa kí ó le è jẹ, kí a sì wà láààyè, a gbọdọ̀ rí oúnjẹ.”
 Àwọn mìíràn wí pé, “Àwa ti fi oko wa ọgbà àjàrà wa àti ilé wa dógò kí àwa kí ó lè rí oúnjẹ ní àkókò ìyàn.”
@@ -12567,7 +12567,7 @@ yàtọ̀ sí àwọn ìránṣẹ́kùnrin àti ìránṣẹ́bìnrin tí wọ�
 Díẹ̀ lára àwọn olórí ìdílé náà kópa nínú ṣíṣe iṣẹ́ náà. Baálẹ̀ fún ilé ìṣúra ní ẹgbẹ̀rún (1,000) dariki wúrà, àádọ́ta àwo koto àti ọ̀rìndínlẹ́gbẹ̀ta lé mẹ́wàá (530) ẹ̀wù fún àwọn àlùfáà.
 Díẹ̀ lára àwọn olórí ìdílé fún ilé ìṣúra ní ogún ẹgbẹ̀rún (20,000) dariki wúrà àti ẹgbọ̀kànlá (2,200) mina fàdákà.
 Àròpọ̀ gbogbo ohun tí àwọn ènìyàn tókù fi sílẹ̀ jẹ́ ogún ẹgbẹ̀rún (20,000) dariki wúrà, ẹgbẹ̀rún méjì (2,000) mina fàdákà àti ẹẹ́tàdínláàdọ́rin ẹ̀wù fún àwọn àlùfáà.
-
+Àwọn àlùfáà, àwọn Lefi, àwọn aṣọ́bodè, àwọn akọrin, àwọn ènìyàn díẹ̀, àwọn ìránṣẹ́ ilé Ọlọ́run, àti gbogbo ènìyàn Israẹli wà ní ìlú wọn.  
 gbogbo àwọn ènìyàn kó ara wọn jọ bí ẹnìkan ní gbangba ìta níwájú ibodè omi. Wọ́n sọ fún Esra akọ̀wé pé kí ó gbé ìwé òfin Mose jáde, èyí tí Olúwa ti pàṣẹ fún Israẹli.
 Ní ọjọ́ kìn-ín-ní oṣù keje ni àlùfáà Esra gbé ìwé òfin jáde ní iwájú ìjọ ènìyàn, èyí tí ó jẹ́ àpapọ̀ ọkùnrin àti obìnrin àti gbogbo àwọn ènìyàn tí wọ́n le è gbọ́ ọ ní àgbọ́yé.
 Ó kà á sókè láti òwúrọ̀ títí di ọ̀sán bí ó ti kọjú sí ìta ní iwájú ibodè omi ní ojú u gbogbo ọkùnrin, obìnrin àti àwọn ènìyàn tókù tí òye le è yé tí wọ́n wà níbẹ̀. Gbogbo ènìyàn sì fetísílẹ̀ sí ìwé òfin náà pẹ̀lú ìfarabalẹ̀.
@@ -12623,7 +12623,7 @@ Fún ọ̀pọ̀lọpọ̀ ọdún ni ìwọ fi ní sùúrù pẹ̀lú wọn. N�
 Àní nígbà tí wọ́n wà nínú ìjọba wọn, tí wọ́n ń gbádùn oore ńlá tí ìwọ fi fún wọn, ní ilẹ̀ tí ó tóbi tí ó sì lọ́ràá, wọn kò sìn ọ́ tàbí padà kúrò nínú àwọn ọ̀nà búburú wọn.
 “Ṣùgbọ́n wò ó, àwa jẹ́ ẹrú lónìí, àwa jẹ́ ẹrú ní ilẹ̀ tí ìwọ fún àwọn baba ńlá wa, nítorí kí wọn bá máa jẹ èso rẹ̀ àti ìre mìíràn tí ó mú jáde.
 Nítorí àwọn ẹ̀ṣẹ̀ wa, ọ̀pọ̀lọpọ̀ ìkórè rẹ lọ sí ọ̀dọ̀ àwọn ọba tí ó fi ṣe olórí wa. Wọ́n ń ṣe àkóso lórí wa àti lórí ẹran wa bí ó ti wù wọ́n, àwa sì wà nínú ìpọ́njú ńlá.
-
+“Nítorí gbogbo èyí, a ń ṣe àdéhùn tí ó fẹsẹ̀múlẹ̀, a sì kọ ọ́ sínú ìwé, àwọn olórí ọmọ Lefi àwọn àlùfáà sì fi èdìdì dì í.”   
 Àwọn tí ó fi èdìdì dì í ni: Nehemiah baálẹ̀, ọmọ Hakaliah. Sedekiah
 Seraiah, Asariah, Jeremiah,
 Paṣuri, Amariah, Malkiah,
@@ -13998,14 +13998,14 @@ Jabajaba ẹran rẹ̀ dìjọ pọ̀, wọ́n múra gírí fún ara wọn, a k�
 Àyà rẹ̀ dúró gbagidi bí òkúta, àní, ó le bi ìyá ọlọ.
 Nígbà tí ó bá gbé ara rẹ̀ sókè, àwọn alágbára bẹ̀rù; nítorí ìbẹ̀rù ńlá, wọ́n dààmú.
 Ọ̀kọ̀ tàbí idà, tàbí ọfà, ẹni tí ó ṣá a kò lè rán an.
-
-
-
-
-
-
-
-
+Ó ká irin sí ibi koríko gbígbẹ  </div><div class='q2'>àti idẹ si bi igi híhù.   </div><div class='q'> 
+Ọfà kò lè mú un sá;  </div><div class='q2'>òkúta kànnakánná lọ́dọ̀ rẹ̀ dàbí àgékù koríko.   </div><div class='q'> 
+Ó ka ẹṣin sí bí àgékù ìdì koríko;  </div><div class='q2'>ó rẹ́rìn-ín sí mímì ọ̀kọ̀.   </div><div class='q'> 
+Òkúta mímú ń bẹ nísàlẹ̀ abẹ́ rẹ̀,  </div><div class='q2'>ó sì tẹ́ ohun mímú ṣóńṣó sórí ẹrẹ̀.   </div><div class='q'> 
+Ó mú ibú omi hó bí ìkòkò;  </div><div class='q2'>ó sọ̀ agbami òkun dàbí kólòbó ìkunra.   </div><div class='q'> 
+Ó mú ipa ọ̀nà tan lẹ́yìn rẹ̀;  </div><div class='q2'>ènìyàn a máa ka ibú sí ewú arúgbó.   </div><div class='q'> 
+Lórí ilẹ̀ ayé kò sí ẹni tí ó dàbí rẹ̀,  </div><div class='q2'>tí a dá láìní ìbẹ̀rù.   </div><div class='q'> 
+Ó bojú wo ohun gíga gbogbo,  
 Nígbà náà ní Jobu dá Olúwa lóhùn, ó sì wí pé,
 “Èmi mọ̀ pé, ìwọ lè e ṣe ohun gbogbo, àti pé, kò si ìrò inú tí a lè fa sẹ́yìn kúrò lọ́dọ̀ rẹ.
 Ìwọ béèrè, ta ni ẹni tí ń fi ìgbìmọ̀ pamọ́ láìní ìmọ̀? Nítorí náà ní èmi ṣe ń sọ èyí tí èmi kò mọ̀, ohun tí ó ṣe ìyanu jọjọ níwájú mi, ti èmi kò mòye.
@@ -17567,7 +17567,7 @@ Ohun búburú gbá à ni eléyìí pàápàá. Bí ènìyàn ṣe wá, ni yóò 
 Ó ń jẹ nínú òkùnkùn ní gbogbo ọjọ́ ọ rẹ̀, pẹ̀lú iyè ríra tí ó ga, ìnira àti ìbínú.
 Nígbà náà ni mo wá rí i dájú pé, ó dára, ó sì tọ̀nà fún ènìyàn láti jẹ, kí ó mu, kí ó sì ní ìtẹ́lọ́rùn nínú iṣẹ́ wàhálà rẹ̀ lábẹ́ oòrùn, ní àkókò ọjọ́ ayé díẹ̀ tí Ọlọ́run ti fi fún un, nítorí ìpín rẹ̀ ni èyí.
 Síwájú sí, nígbà tí Ọlọ́run fún ẹnikẹ́ni ní ọrọ̀ àti ohun ìní, tí ó sì fún un lágbára láti gbádùn wọn, láti gba ìpín rẹ̀ kí inú rẹ̀ sì dùn sí iṣẹ́ rẹ—ẹ̀bùn Ọlọ́run ni èyí.
-
+Ó máa ń ronú lẹ́ẹ̀kọ̀ọ̀kan nípa ọjọ́ ayé rẹ lẹ́ẹ̀kọ̀ọ̀kan nítorí pé Ọlọ́run ń pa á mọ́ pẹ̀lú inú dídùn ní ọkàn rẹ̀.   
 Mo ti rí ibi mìíràn lábẹ́ oòrùn.
 Ọlọ́run fún ọkùnrin kan ní ọrọ̀, ọlá àti ọlà kí ó má ba à ṣe aláìní ohunkóhun tí ọkàn rẹ̀ ń fẹ́. Ṣùgbọ́n, Ọlọ́run kò fún un ní àǹfààní láti gbádùn wọn, dípò èyí, àlejò ni ó ń gbádùn wọn. Asán ni èyí, ààrùn búburú gbá à ni.
 Ọkùnrin kan le è ní ọgọ́rùn-ún ọmọ kí ó sì wà láààyè fún ọ̀pọ̀lọpọ̀ ọdún, síbẹ̀ kò sí bí ó ti le wà láààyè pẹ́ tó, bí kò bá le è gbádùn ohun ìní rẹ̀ kí ó sì gba ìsìnkú tí ó tọ́, mo sọ wí pé ọlẹ̀ ọmọ tí a sin sàn jù ú lọ.
@@ -17777,7 +17777,7 @@ Eyín rẹ rí bí ọ̀wọ́ àgùntàn, tí ó gòkè láti ibi ìwẹ̀ rẹ
 Ta ni èyí tí ó tàn jáde bí i ìràwọ̀ òwúrọ̀, tí ó dára bí òṣùpá, tí ó mọ́lẹ̀ bí oòrùn, tí ó ní ẹ̀rù bí i jagunjagun pẹ̀lú ọ̀págun?
 Èmi sọ̀kalẹ̀ lọ sí ibi ọgbà èso igi láti wo àwọn ẹ̀ka igi tuntun ní àfonífojì, láti rí i bí àjàrà rúwé, tàbí bí pomegiranate ti rudi.
 Kí èmi tó mọ̀, àárẹ̀ ọkàn mú mi, mo sì fẹ́ kí ń wà láàrín àwọn ènìyàn mi.
-
+Padà wá, padà wá, ìwọ ọmọ Ṣulamati;  
 Báwo ni ẹsẹ̀ rẹ ti ní ẹwà tó nínú bàtà. Ìwọ ọmọbìnrin ọba! Oríkèé itan rẹ rí bí ohun ọ̀ṣọ́ iṣẹ́ ọlọ́gbọ́n oníṣọ̀nà
 Ìdodo rẹ rí bí àwo tí kì í ṣe aláìní ọtí, ìbàdí rẹ bí òkìtì alikama tí a fi lílì yíká.
 Ọmú rẹ rí bí abo egbin méjì tí wọ́n jẹ́ ìbejì àgbọ̀nrín.
@@ -18002,7 +18002,7 @@ Nítorí náà, Olúwa kì yóò dunnú sí àwọn ọ̀dọ́mọkùnrin tàb�
 Nítòótọ́ ìwà búburú ń jóni bí iná, yóò jó ẹ̀wọ̀n àti ẹ̀gún run, yóò sì rán nínú pàǹtí igbó, tó bẹ́ẹ̀ tí yóò fi gòkè lọ bí ọ̀wọ́n èéfín ti í gòkè.
 Nípasẹ̀ ìbínú Olúwa àwọn ọmọ-ogun ilẹ̀ náà yóò di gbígbẹ àwọn ènìyàn yóò sì di ohun ìdáná, ẹnìkan kì yóò sì dá arákùnrin rẹ̀ sí.
 Ní apá ọ̀tún wọn yóò jẹrun, síbẹ̀ ebi yóò sì máa pa wọ́n, ní apá òsì, wọn yóò jẹ, ṣùgbọ́n, kò ní tẹ́ wọn lọ́rùn. Ẹnìkọ̀ọ̀kan yóò sì máa jẹ ẹran-ara apá rẹ̀.
-
+Manase yóò máa jẹ Efraimu, nígbà tí Efraimu yóò jẹ Manase  
 Ègbé ni fún àwọn ti ń ṣe òfin àìṣòdodo,
 láti dún àwọn aláìní ní ẹ̀tọ́ wọn àti láti fa ọwọ́ ìdájọ́ sẹ́yìn kúrò níwájú àwọn olùpọ́njú ènìyàn mi, wọ́n sọ àwọn ọ̀pọ̀ di ìjẹ fún wọn, wọ́n sì ń ja àwọn aláìní baba lólè.
 Kí ni ìwọ yóò ṣe ní ọjọ́ ìṣirò nígbà tí ìparun bá ti ọ̀nà jíjìn wá? Ta ni ìwọ yóò sá tọ̀ fún ìrànlọ́wọ́? Níbo ni ìwọ yóò fi ọrọ̀ rẹ sí?
@@ -19049,7 +19049,7 @@ Síbẹ̀síbẹ̀, Olúwa, ìwọ ni Baba wa. Àwa ni amọ̀, ìwọ ni amọ�
 Má ṣe bínú kọjá ààlà, ìwọ Olúwa, má ṣe rántí gbogbo ẹ̀ṣẹ̀ wa títí láé. Jọ̀wọ́, bojú wò wá, ni a gbàdúrà, nítorí ènìyàn rẹ ni gbogbo wa.
 Àwọn ìlú mímọ́ rẹ ti di aṣálẹ̀; Sioni pàápàá di aṣálẹ̀, Jerusalẹmu di ahoro.
 Tẹmpili mímọ́ ológo wa, níbi tí àwọn baba wa ti yìn ọ́, ni a ti fi iná sun, àti ohun gbogbo tí í ṣe ìṣúra wa ti dahoro.
-
+Lẹ́yìn gbogbo nǹkan wọ̀nyí, <span class='nd'>Olúwa</span>, ìwọ ó ha sì tún fi ara rẹ pamọ́ bí?  
 “Èmi fi ara mi hàn fún àwọn tí kò béèrè fún mi; àwọn tí kò wá mi ni wọ́n rí mi. Sí àwọn orílẹ̀-èdè tí kò pe orúkọ mi, ni èmi wí pé, ‘Èmi nìyìí, Èmi nìyìí.’
 Gbogbo ọjọ́ ni mo ti nawọ́ mi síta sí àwọn ènìyàn ọlọ́rùn líle, tí wọn ń rìn lọ́nà tí kò dára, tí wọ́n sì gbára lé èrò ara wọn
 àwọn ènìyàn tí wọ́n bí mi nínú nígbà gbogbo lójú ara mi gan an, wọ́n ń rú ẹbọ nínú ọgbà wọ́n sì ń sun tùràrí lórí i pẹpẹ bíríkì;
@@ -19354,7 +19354,7 @@ Sọ pé, “Èyí ni ohun tí Olúwa wí: “ ‘Òkú àwọn ènìyàn yó�
 Èyí ni ohun tí Olúwa wí: “Má ṣe jẹ́ kí ọlọ́gbọ́n yangàn nítorí agbára ọgbọ́n rẹ̀, tàbí alágbára nítorí agbára rẹ̀, tàbí ọlọ́rọ̀ nítorí ọrọ̀ rẹ̀.
 Ẹ jẹ́ kí ẹni tí ń ṣògo nípa èyí nì wí pé: òun ní òye, òun sì mọ̀ mí wí pé, Èmi ni Olúwa tí ń ṣe òtítọ́, ìdájọ́ àti òdodo ní ayé, nínú èyí ni mo ní inú dídùn sí,” Olúwa wí.
 “Ọjọ́ ń bọ̀,” ni Olúwa wí, “tí Èmi yóò fi ìyà jẹ gbogbo àwọn tí a kọ ilà fún nínú ara nìkan.
-
+Ejibiti, Juda, Edomu, Ammoni, Moabu àti gbogbo àwọn tí ń gbé ní ọ̀nà jíjìn réré ní aginjù. Nítorí pé gbogbo àwọn orílẹ̀-èdè wọ̀nyí jẹ́ aláìkọlà gbogbo àwọn ará ilé Israẹli sì jẹ́ aláìkọlà ọkàn.”   
 Gbọ́ ọ̀rọ̀ tí Olúwa sọ fún yín ẹ̀yin ilé Israẹli.
 Báyìí ni Olúwa wí: “Má ṣe kọ́ ìwà àwọn kèfèrí, kí àmì ọ̀run kí ó má sì dààmú yín, nítorí pé wọ́n ń dààmú orílẹ̀-èdè.
 Nítorí pé asán ni àṣà àwọn ènìyàn, wọ́n gé igi láti inú igbó, oníṣọ̀nà sì gbẹ́ ẹ pẹ̀lú àáké rẹ̀.
@@ -21093,11 +21093,11 @@ Nítorí lórí òkè mímọ́ mi, lórí òkè gíga Israẹli, ni Olúwa Oló
 Nígbà náà ni ẹ o mọ̀ pé èmi ní Olúwa, nígbà tí mo bá mú yín wa sí ilẹ̀ Israẹli; sí ilẹ̀ tí mo gbọ́wọ́ mí sókè nínú ẹ̀jẹ́ láti fún àwọn baba yín.
 Níbẹ̀ ni ẹ ó wa rántí ìwà àti gbogbo ìṣesí yín, èyí tí ẹ̀yin fi sọ ara yín di aláìmọ́, ẹ̀yin yóò sì kórìíra ara yín fún gbogbo ibi tí ẹ̀yin ti ṣe.
 Nígbà náà ní ẹ̀yin yóò mọ̀ pé, Èmi ni Olúwa, nígbà tí mo bá hùwà sí yín nítorí orúkọ mi ni, tí ń kò hùwà sí yín gẹ́gẹ́ bí ọ̀nà ibi àti ìwà ìríra yín. Ẹ̀yin ilé Israẹli, ni Olúwa Olódùmarè wí.’ ”
-
-
-
-
-
+Ọ̀rọ̀ <span class='nd'>Olúwa</span> tọ̀ mí wá:   
+“Ọmọ ènìyàn, dojúkọ ìhà gúúsù; wàásù lòdì sí gúúsù kí ìwọ sì sọtẹ́lẹ̀ sí igbó ilẹ̀ gúúsù.   
+Sọ fún igbó ìhà gúúsù pé: ‘Gbọ́ ọ̀rọ̀ <span class='nd'>Olúwa</span>. Èyí ní ohun tí <span class='nd'>Olúwa</span> Olódùmarè wí: Kíyèsi í, èmi yóò dá iná kan nínú rẹ̀, yóò sì jó olúkúlùkù igi tútù nínú rẹ̀, àti olúkúlùkù igi gbígbẹ. Jíjò ọwọ́ iná náà ní kí yóò ṣé é pa, àti gbogbo ojú láti gúúsù dé àríwá ni a ó sun nínú rẹ̀.   
+Gbogbo ènìyàn yóò sì mọ̀ pé, Èmi <span class='nd'>Olúwa</span> ni ó dá a, a kì yóò sì le è pa á.’ ”   </div><div class='p'> 
+Nígbà náà ni mo wí pé, “Háà! <span class='nd'>Olúwa</span> Olódùmarè! Wọn ń wí fún mi pé, ‘Kì í wa ṣe pé òwe lo ń pa bí?’ ”   
 Ọ̀rọ̀ Olúwa tọ mi wá:
 “Ọmọ ènìyàn, kọ ojú rẹ sí ìhà Jerusalẹmu, kí o sì wàásù lòdì sí ibi mímọ́. Sọ àsọtẹ́lẹ̀ sí ilẹ̀ Israẹli.
 Kí ó sì sọ fún un pe, ‘Èyí yìí ni Olúwa wí, Èmi lòdì sí ọ. Èmi yóò fa idà mi yọ kúrò nínú àkọ̀ rẹ̀, Èmi yóò sì ké olódodo àti ènìyàn búburú kúrò ni àárín yín.
@@ -22033,9 +22033,9 @@ Bí ọba ṣe ń sọ ọ̀rọ̀ náà lọ́wọ́ ohùn kan wá láti ọ̀r
 A ó lé ọ kúrò láàrín àwọn ènìyàn, ìwọ yóò sì lọ máa gbé àárín àwọn ẹranko igbó; ìwọ yóò jẹ koríko bí i màlúù, ìgbà méje yóò kọjá lórí i rẹ títí ìwọ yóò fi mọ̀ wí pé, Ọ̀gá-ògo jẹ ọba lórí ìjọba ènìyàn àti pé ó ń fi fún ẹni tí ó bá wù ú.”
 Lẹ́sẹ̀kẹsẹ̀ ni ohun tí a sọ nípa Nebukadnessari ṣẹlẹ̀ sí i. A lé e kúrò láàrín ènìyàn, ó sì ń jẹ koríko bí i màlúù, ìrì ọ̀run sì ń sẹ̀ sí ara rẹ̀, títí irun orí rẹ̀ fi gùn bí i ti ìyẹ́ ẹyẹ idì, tí èékánná rẹ̀ sì dàbí i ti ẹyẹ.
 Ní òpin ìgbà náà, èmi, Nebukadnessari gbé ojú mi sókè sí ọ̀run, iyè mi sì sọjí. Mo fi ọpẹ́ fún Ọ̀gá-ògo; mo fi ọlá àti ògo fún ẹni tí ó wà láéláé. Ìjọba rẹ̀ ìjọba títí ayé ni ìjọba rẹ̀ wà láti ìran dé ìran.
-
-
-
+Gbogbo àwọn ènìyàn ayé   </div><div class='qm2'>ni a kà sí asán.  </div><div class='qm'>Ó ń ṣe bí ó ti wù ú,  </div><div class='qm2'>pẹ̀lú àwọn ogun ọ̀run,  </div><div class='qm2'>àti gbogbo àwọn ènìyàn ayé  </div><div class='qm'>tí kò sì ṣí ẹnìkankan tí ó lè dí i lọ́wọ́  </div><div class='qm2'>tàbí sọ fún un wí pé: “Kí ni ìwọ ń ṣe?”  </div><div class='pm'> 
+Ní àkókò kan náà, iyè mi padà, ọlá àti ògo dídán mi padà tọ̀ mí wá fún ògo ìjọba mi. Àwọn ìgbìmọ̀ àti àwọn ọlọ́lá mi, wá mi rí, wọ́n sì dá mi padà sórí ìjọba mi, mo sì di alágbára ju ti ìṣáájú lọ.   
+Báyìí, èmi, Nebukadnessari fi ọpẹ́, mo sì gbé Ọlọ́run ga, mo sì fi ògo fún ọba ọ̀run, nítorí pé gbogbo nǹkan tí ó ṣe ló dára, gbogbo ọ̀nà rẹ̀ sì tọ́. Gbogbo àwọn tó sì ń rìn ní ìgbéraga ni ó le rẹ̀ sílẹ̀.   
 Belṣassari, ọba ṣe àsè ńlá fún ẹgbẹ̀rún (1,000) kan nínú àwọn ọlọ́lá rẹ̀, ó sì mu wáìnì pẹ̀lú u wọn.
 Bí Belṣassari ṣe ń mu wáìnì, ó pàṣẹ pé kí wọn kó kọ́ọ̀bù wúrà àti ti fàdákà wá, èyí tí Nebukadnessari baba rẹ̀ kó wá láti inú tẹmpili ní Jerusalẹmu, kí ọba àti àwọn ọlọ́lá rẹ̀, àwọn ìyàwó àti àwọn àlè rẹ̀ kí ó ba à le fi mu wáìnì.
 Wọ́n sì kó kọ́ọ̀bù wúrà àti fàdákà àti fàdákà èyí tí wọ́n kó jáde láti inú tẹmpili, ilé Ọlọ́run ní Jerusalẹmu, ọba àti àwọn ìjòyè rẹ̀, àwọn ìyàwó àti àwọn àlè rẹ̀, sì fi mu wáìnì.
@@ -22066,7 +22066,7 @@ Nítorí náà, ó rán ọwọ́ tí ó kọ àkọlé yìí.
 “Peresini: A ti pín ìjọba rẹ a sì ti fi fún àwọn Media àti àwọn Persia.”
 Nígbà náà ni Belṣassari pàṣẹ pé kí a wọ Daniẹli ní aṣọ elése àlùkò, kí a sì fi ẹ̀gbà wúrà sí i lọ́rùn, a sì kéde rẹ̀ gẹ́gẹ́ bí olórí kẹta ní ìjọba rẹ̀.
 Ní alẹ́ ọjọ́ náà ni a pa Belṣassari, ọba àwọn ara Kaldea.
-
+Dariusi ará Media sì gba ìjọba nígbà tí ó di ọmọ ọdún méjìlélọ́gọ́ta.   
 Ó dára lójú Dariusi láti yan ọgọ́fà àwọn baálẹ̀ sórí ìjọba,
 pẹ̀lú alákòóso mẹ́ta, Daniẹli sì jẹ́ ọ̀kan nínú wọn, kí àwọn baálẹ̀ lè wá máa jẹ́ ààbọ̀ fún wọn, kí ọba má ba à ní ìpalára.
 Daniẹli ya ara rẹ̀ sọ́tọ̀ láàrín àwọn alákòóso àti àwọn baálẹ̀ nítorí ẹ̀mí tí ó tayọ wà lára rẹ̀ dé bi pé ọba sì ń gbèrò láti fi ṣe olórí i gbogbo ìjọba.
@@ -22266,8 +22266,8 @@ Gomeri sì tún lóyún, ó sì bí ọmọbìnrin kan. Olúwa sọ fún un pé,
 Síbẹ̀, èmi yóò ṣàánú fún ilé Juda, èmi ó gbà wọ́n—kì í ṣe nípa ọfà, idà tàbí ogun, ẹṣin tàbí kẹ̀kẹ́ ẹlẹ́ṣin bí kò ṣe nípa Olúwa Ọlọ́run wọn.”
 Lẹ́yìn ìgbà tí ó gba ọmú lẹ́nu Lo-ruhama, ó sì lóyún ó sì bí ọmọkùnrin mìíràn. Nígbà náà ni
 Olúwa sì sọ fún un pé, “Pe orúkọ rẹ̀ ní Lo-Ammi, nítorí pé ẹ kì í ṣe ènìyàn mi, èmi náà kì í sì í ṣe Ọlọ́run yín.
-
-
+“Ṣùgbọ́n àwọn ọmọ Israẹli yóò pọ̀ bí i iyanrìn etí Òkun tí a kò le wọ́n, tí a kò sì le è kà, yóò sì ṣe. Ní ibi tí wọ́n ti sọ fún wọn pé. ‘Ẹ̀yin kì í ṣe ènìyàn mi,’ níbẹ̀ ni a ó ti máa pè wọ́n ní ‘Ọmọ Ọlọ́run alààyè.’   
+Àwọn ènìyàn Juda àti àwọn ènìyàn Israẹli yóò parapọ̀, wọn yóò sì yan olórí kan tí yóò jáde láti ilẹ̀ náà, nítorí pé ọjọ́ ńlá ni ọjọ́ Jesreeli yóò jẹ́.   
 “Sọ fún àwọn arákùnrin rẹ, ‘Ènìyàn mi,’ kí o sì wí fún àwọn arábìnrin rẹ ‘Àyànfẹ́ mi.’
 “Ẹ bá ìyá yín wí, ẹ bá a wí, nítorí pé kì í ṣe ìyàwó mi, Èmi náà kì í sì í ṣe ọkọ rẹ̀. Jẹ́ kí ó yọ àgbèrè rẹ̀ kúrò lójú rẹ̀ àti àìṣòótọ́ kúrò ní àyà rẹ̀.
 Àìṣe bẹ́ẹ̀ èmi yóò tú u sí ìhòhò, Èmi yóò sì gbé e kalẹ̀ bí ọjọ́ tí a bí i. Èmi yóò ṣe ọ́ bí i aṣálẹ̀ ilẹ̀, Èmi yóò sì sọ ọ́ di ìyàngbẹ ilẹ̀ Èmi yóò sì fi òǹgbẹ gbẹ ẹ́.
@@ -22416,7 +22416,7 @@ Idà yóò kọ mọ̀nà ní gbogbo ìlú wọn yóò si bá gbogbo irin ẹnu 
 Èmi kò ni mú ìbínú gbígbóná mi ṣẹ, tàbí kí èmi wá sọ Efraimu di ahoro. Nítorí pé èmi ni Ọlọ́run, àní, èmi kì í ṣe ènìyàn. Ẹni mímọ́ láàrín yín, Èmi kò ní í wá nínú ìbínú.
 Wọn yóò máa tẹ̀lé Olúwa; òun yóò bú ramúramù bí i kìnnìún. Nígbà tó bá bú, àwọn ọmọ rẹ yóò wá ní ìwárìrì láti ìwọ̀-oòrùn.
 Wọn ó wá pẹ̀lú ẹ̀rù bí i ẹyẹ láti Ejibiti, bí i àdàbà láti Asiria, Èmi ó mú wọn padà sí ilé wọn,” ni Olúwa wí.
-
+Efraimu tí fi irọ́ yí mi ká  
 Efraimu ń jẹ afẹ́fẹ́; o ń lépa afẹ́fẹ́ ìwọ̀-oòrùn ní gbogbo ọjọ́. O sì ń gbèrú nínú irọ́ o dá májẹ̀mú pẹ̀lú Asiria o sì fi òróró olifi ránṣẹ́ sí Ejibiti.
 Olúwa ní ẹjọ́ kan tí yóò bá Juda rò, yóò fì ìyà jẹ Jakọbu gẹ́gẹ́ bí ọ̀nà rẹ̀ yóò sì sán fún un gẹ́gẹ́ bí i ìṣe rẹ̀.
 Láti inú oyún ni ó ti di arákùnrin rẹ̀ mú ni gìgísẹ̀, àti nípa ipá rẹ̀ ó ni agbára pẹ̀lú Ọlọ́run
@@ -22447,7 +22447,7 @@ Nítorí èyí nínú ìbínú mi ni mo fún un yín ní ọba, nínú ìbínú 
 Ìrora bí obìnrin tó fẹ́ bímọ ti dé bá a, ṣùgbọ́n ó jẹ́ ọmọ tí kò lọ́gbọ́n, nígbà tí àsìkò tó, ó kọ̀ láti jáde síta láti inú.
 “Èmi yóò rà wọ́n padà kúrò lọ́wọ́ agbára isà òkú. Èmi yóò rà wọ́n padà lọ́wọ́ ikú, ikú, àjàkálẹ̀-ààrùn rẹ dà? Isà òkú, ìparun rẹ dà? “Èmi kò ní ṣàánú mọ́.
 Bí ó tilẹ̀ gbilẹ̀ láàrín àwọn arákùnrin rẹ̀ afẹ́fẹ́ ìlà-oòrùn láti ọ̀dọ̀ Olúwa yóò wá, yóò fẹ́ wá láti inú aginjù orísun omi rẹ̀ yóò gbẹ kànga rẹ̀ yóò gbẹ pẹ̀lú olè yóò fọ́ ilé ẹrù àti gbogbo ilé ìṣúra rẹ̀.
-
+Ará Samaria gbọdọ̀ ru ẹ̀bi wọn,  
 Yípadà ìwọ Israẹli sí Olúwa Ọlọ́run rẹ. Ẹ̀ṣẹ̀ rẹ ló fa ìparun rẹ!
 Ẹ gba ọ̀rọ̀ Olúwa gbọ́, kí ẹ sì yípadà sí Olúwa. Ẹ sọ fún un pé, “Darí gbogbo ẹ̀ṣẹ̀ wa jì wá kí o sì fi oore-ọ̀fẹ́ gbà wá, kí àwa kí ó lè fi ètè wa sán an fún ọ
 Asiria kò le gbà wá là; a kò ní í gorí ẹṣin ogun. A kò sì ní tún sọ ọ́ mọ́ láé, ‘Àwọn ni òrìṣà wa’ sí àwọn ohun tí ó fi ọwọ́ wa ṣe; nítorí pé lọ́dọ̀ rẹ ni àwọn aláìní baba tí ń rí àánú.”
@@ -22505,32 +22505,32 @@ Má bẹ̀rù, ìwọ ilẹ̀; jẹ́ kí inú rẹ̀ dùn kí o sì yọ̀, ní
 “Èmi yóò sì mú ọdún wọ̀nyí ti eṣú jẹ run padà fún un yín. Èyí tí eṣú agénijẹ àti eṣú jewéjewé ọwọ́ eṣú agénijẹ àti kòkòrò ajẹnirun mìíràn ti fi jẹ àwọn ogun ńlá mi tí mo rán sí àárín yín.
 Ẹ̀yin yóò ni ọ̀pọ̀lọpọ̀ láti jẹ, títí ẹ̀yin yóò fi yó ẹ ó sì yín orúkọ Olúwa Ọlọ́run yín, ẹni tí ó fi ìyanu bá yín lò; ojú kì yóò sì ti àwọn ènìyàn mi láéláé.
 Ẹ̀yin yóò sì mọ̀ pé, èmi wà láàrín Israẹli, àti pé; Èmi ni Olúwa Ọlọ́run yín, àti pé kò sí ẹlòmíràn, ojú kì yóò sì ti àwọn ènìyàn mí láéláé.
-
-
-
-
-
+ “Yóò sì ṣe níkẹyìn ọjọ́,  </div><div class='q2'>èmi yóò tú nínú Ẹ̀mí mí sí ara ènìyàn gbogbo;  </div><div class='q'>àwọn ọmọ yín ọkùnrin àti àwọn ọmọ yín obìnrin yóò máa sọtẹ́lẹ̀,  </div><div class='q2'>àwọn arúgbó yín yóò máa lá àlá,  </div><div class='q'>àwọn ọ̀dọ́mọkùnrin yín yóò máa ríran.   </div><div class='q'> 
+Àti pẹ̀lú sí ara àwọn ọmọ ọ̀dọ̀ ọkùnrin,  </div><div class='q2'>àti sí ara àwọn ọmọ ọ̀dọ̀ obìnrin,  </div><div class='q2'>ní èmi yóò tú ẹ̀mí mí jáde ní ọjọ́ wọ̀n-ọn-nì.   </div><div class='q'> 
+Èmi yóò sì fi iṣẹ́ ìyanu hàn ní ọrun  </div><div class='q2'>àti ní ayé,  </div><div class='q2'>ẹ̀jẹ̀ àti iná, àti ọ̀wọ́n èéfín.   </div><div class='q'> 
+ A á sọ oòrùn di òkùnkùn,  </div><div class='q2'>àti òṣùpá di ẹ̀jẹ̀,  </div><div class='q2'>kí ọjọ́ ńlá àti ọjọ́ ẹ̀rù <span class='nd'>Olúwa</span> tó dé.   </div><div class='q'> 
+ Yóò sí ṣe, ẹnikẹ́ni tí ó ba ké pè  
 “Ní ọjọ́ wọ̀n-ọn-nì, àti ní àkókò náà, nígbà tí èmi tún mú ìgbèkùn Juda àti Jerusalẹmu padà bọ̀.
 Èmi yóò kó gbogbo orílẹ̀-èdè jọ pẹ̀lú èmi yóò sì mú wọn wá sí àfonífojì Jehoṣafati. Èmi yóò sì bá wọn wíjọ́ níbẹ̀ nítorí àwọn ènìyàn mi, àti nítorí Israẹli ìní mi, tí wọ́n fọ́nká sí àárín àwọn orílẹ̀-èdè, wọ́n sì pín ilẹ̀ mi.
 Wọ́n si ti di ìbò fún àwọn ènìyàn mi; wọ́n sì ti fi ọmọdékùnrin kan fún panṣágà obìnrin kan, wọ́n sì ta ọmọdébìnrin kan fún ọtí wáìnì, kí wọ́n kí ó lè mu.
 “Nísinsin yìí, kí ni ẹ̀yin ní fi mí ṣe Tire àti Sidoni, àti gbogbo ẹ̀yin ẹkún Filistia? Ẹ̀yin yóò ha sàn ẹ̀san fún mi? Bí ẹ̀yin bá sì san ẹ̀san fún mi, ní kánkán àti ní kíákíá ní èmi yóò san ẹ̀san ohun ti ẹ̀yin ṣe padà sórí ara yín.
 Nítorí tí ẹ̀yin tí mú fàdákà mi àti wúrà mi, ẹ̀yin si tí mú ohun rere dáradára mi lọ sínú tẹmpili yín.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Àti àwọn ọmọ Juda, àti àwọn ọmọ Jerusalẹmu ní ẹ̀yin ti tà fún àwọn ará Giriki, kí ẹ̀yin bá à lè sí wọn jìnnà kúrò ní agbègbè ilẹ̀ ìní wọn.   </div><div class='p'> 
+“Kíyèsi í, èmi yóò gbé wọ́n dìde kúrò níbi tì ẹ̀yin ti tà wọ́n sí, èmi yóò sì san ẹ̀san ohun ti ẹ ṣe padà sórí ara yín.   
+Èmi yóò si tà àwọn ọmọkùnrin yín àti àwọn ọmọbìnrin yín sí ọwọ́ àwọn ọmọ Juda, wọ́n yóò sì tà wọ́n fún àwọn ara Sabeani, fún orílẹ̀-èdè kan tí ó jìnnà réré.” Nítorí <span class='nd'>Olúwa</span> ní o ti sọ ọ.   </div><div class='q'> 
+Ẹ kéde èyí ní àárín àwọn kèfèrí;  </div><div class='q2'>ẹ dira ogun,  </div><div class='q'>ẹ jí àwọn alágbára.  </div><div class='q2'>Jẹ kí àwọn ajagun kí wọn bẹ̀rẹ̀ ogun.   </div><div class='q'> 
+ Ẹ fi irin ìtulẹ̀ yín rọ idà,  </div><div class='q2'>àti dòjé yín rọ ọ̀kọ̀.  </div><div class='q'>Jẹ́ kí aláìlera wí pé,  </div><div class='q2'>“Ara mi le koko.”   </div><div class='q'> 
+Ẹ wá kánkán, gbogbo ẹ̀yin kèfèrí láti gbogbo àyíká,  </div><div class='q2'>kí ẹ sì gbá ara yín jọ yí káàkiri.  </div><div class='b'> &#160; </div> <div class='q'>Níbẹ̀ ní kí o mú àwọn alágbára rẹ sọ̀kalẹ̀, <span class='nd'>Olúwa</span>.   </div><div class='b'> &#160; </div> <div class='q'> 
+“Ẹ jí, ẹ sì gòkè wá sí àfonífojì  </div><div class='q2'>Jehoṣafati ẹ̀yin kèfèrí:  </div><div class='q'>nítorí níbẹ̀ ní èmi yóò jókòó láti ṣe  </div><div class='q2'>ìdájọ́ àwọn kèfèrí yí káàkiri.   </div><div class='q'> 
+Ẹ tẹ dòjé bọ̀ ọ́,  </div><div class='q2'>nítorí ìkórè pọ́n.  </div><div class='q'>Ẹ wá, ẹ sọ̀kalẹ̀,  </div><div class='q2'>nítorí ìfúntí kún,  </div><div class='q2'>nítorí àwọn ọpọ́n kún àkúnwọ́sílẹ̀,  </div><div class='q'>nítorí ìwà búburú wọn pọ̀!”   </div><div class='b'> &#160; </div> <div class='q'> 
+Ọ̀pọ̀lọpọ̀, ọ̀pọ̀lọpọ̀  </div><div class='q2'>ní àfonífojì ìpinnu!  </div><div class='q'>Nítorí ọjọ́ <span class='nd'>Olúwa</span> kù si dẹ̀dẹ̀  </div><div class='q2'>ní àfonífojì ìdájọ́.   </div><div class='q'> 
+Oòrùn àti òṣùpá yóò ṣú òkùnkùn,  </div><div class='q2'>àti àwọn ìràwọ̀ kí yóò tan ìmọ́lẹ̀ wọn mọ́.   </div><div class='q'> 
+<span class='nd'>Olúwa</span> yóò sí ké ramúramù láti Sioni wá,  </div><div class='q2'>yóò sì fọ ohùn rẹ̀ jáde láti Jerusalẹmu wá;  </div><div class='q2'>àwọn ọ̀run àti ayé yóò sì mì tìtì.  </div><div class='q'>Ṣùgbọ́n <span class='nd'>Olúwa</span> yóò ṣe ààbò àwọn ènìyàn rẹ̀,  </div><div class='q2'>àti agbára àwọn ọmọ Israẹli.   </div><div class='s'>Ìbùkún fún àwọn ènìyàn Ọlọ́run </div> <div class='q'> 
+“Nígbà náà ni ẹ̀yin yóò mọ̀ pé, èmi ni <span class='nd'>Olúwa</span> Ọlọ́run yín,  </div><div class='q2'>tí ń gbé Sioni òkè mímọ́ mi.  </div><div class='q'>Ìgbà náà ni Jerusalẹmu yóò jẹ́ mímọ́;  </div><div class='q2'>àwọn àjèjì kì yóò sì kó o mọ́.   </div><div class='b'> &#160; </div> <div class='q'> 
+“Ní ọjọ́ náà, àwọn òkè ńlá yóò máa kán ọtí wáìnì tuntun sílẹ̀,  </div><div class='q2'>àwọn òkè kéékèèké yóò máa sàn fún wàrà;  </div><div class='q2'>gbogbo odò Juda tí ó gbẹ́ yóò máa sàn fún omi.  </div><div class='q'>Orísun kan yóò sì ṣàn jáde láti inú ilé <span class='nd'>Olúwa</span> wá,  </div><div class='q2'>yóò sì rin omi sí àfonífojì Ṣittimu.   </div><div class='q'> 
+Ṣùgbọ́n Ejibiti yóò di ahoro,  </div><div class='q2'>Edomu yóò sì di aṣálẹ̀ ahoro,  </div><div class='q'>nítorí ìwà ipá tí a hù sì àwọn ọmọ Juda,  </div><div class='q2'>ní ilẹ̀ ẹni tí wọ́n ti ta ẹ̀jẹ̀ aláìṣẹ̀ sílẹ̀.   </div><div class='q'> 
+Ṣùgbọ́n Juda yóò jẹ́ ibùgbé títí láé,  </div><div class='q2'>àti Jerusalẹmu láti ìran dé ìran.   </div><div class='q'> 
+Nítorí èmi yóò wẹ ẹ̀bi ẹ̀jẹ̀ wọn nù, tí èmi kò tí ì wẹ̀nù.   
 
 
 
@@ -22735,7 +22735,7 @@ Nígbà náà ni wọ́n wí fún un pé, “Kí ni kí àwa ó ṣe sí ọ kí
 Nítorí náà wọ́n kígbe sí Olúwa, wọ́n sì wí pé, “Olúwa àwa bẹ̀ ọ́, má ṣe jẹ́ kí àwa ṣègbé nítorí ẹ̀mí ọkùnrin yìí. Má sì ka ẹ̀jẹ̀ aláìṣẹ̀ sí wa ní ọrùn, nítorí ìwọ, Olúwa, ti ṣe bí ó ti wù ọ́.”
 Bẹ́ẹ̀ ni wọ́n gbé Jona, tí wọ́n sì sọ ọ́ sínú Òkun, Òkun sì dẹ́kun ríru rẹ̀.
 Nígbà náà ni àwọn ọkùnrin náà bẹ̀rù Olúwa gidigidi, wọn si rú ẹbọ sí Olúwa, wọ́n sì jẹ́ ẹ̀jẹ́.
-
+Ṣùgbọ́n <span class='nd'>Olúwa</span> ti pèsè ẹja ńlá kan láti gbé Jona mì. Jona sì wà nínú ẹja náà ni ọ̀sán mẹ́ta àti òru mẹ́ta.   
 Nígbà náà ni Jona gbàdúrà sí Olúwa Ọlọ́run rẹ̀ láti inú ẹja náà wá,
 Ó sì wí pé: “Nínú ìpọ́njú mi ni mo kígbe sí Olúwa, òun sì gbọ́ ohùn mi. Mo kígbe láti inú ipò òkú, mo pè fún ìrànwọ́, ìwọ sì gbọ́ ohùn mi.
 Nítorí tí ìwọ ti sọ mí sínú ibú, ní àárín Òkun, ìṣàn omi sì yí mi káàkiri; gbogbo bíbì omi àti rírú omi rékọjá lórí mi.
@@ -22837,7 +22837,7 @@ A ó gbé ọwọ́ rẹ̀ sókè ní ìṣẹ́gun lórí àwọn ọ̀tá rẹ
 Èmi yóò gé ìwà àjẹ́ kúrò lọ́wọ́ rẹ̀, ìwọ kì yóò sì ní aláfọ̀ṣẹ mọ́.
 Èmi yóò pa àwọn ère fínfín rẹ̀ run, àti ọwọ̀n rẹ̀ kúrò láàrín rẹ̀; ìwọ kì yóò sì le è foríbalẹ̀ fún iṣẹ́ ọwọ́ rẹ mọ́.
 Èmi yóò fa ère Aṣerah tu kúrò láàrín rẹ̀, èmi yóò sì pa ìlú ńlá rẹ̀ run.
-
+Èmi yóò gbẹ̀san ní ìbínú àti ìrunú  
 Ẹ fi etí sí ohun tí Olúwa wí: “Dìde dúró, bẹ ẹ̀bẹ̀ fún ẹjọ́ rẹ níwájú òkè ńlá; sì jẹ́ kí àwọn òkè kéékèèké gbọ́ ohun tí ó fẹ́ wí.
 “Gbọ́, ìwọ òkè ńlá, ẹ̀sùn Olúwa; gbọ́, ìwọ ìpìlẹ̀ ilé ayérayé. Nítorí Olúwa ń bá àwọn ènìyàn rẹ̀ wíjọ́; òun yóò sì bá Israẹli rojọ́.
 “Ẹ̀yin ènìyàn mi, kí ni mo ṣe fún yín? Àti nínú kí ni mo ti dá yin lágara? Dá mi lóhùn.
@@ -22888,7 +22888,7 @@ Láti ọ̀dọ̀ rẹ, ìwọ Ninefe, ni ẹnìkan ti jáde wá tí ó ń gbèr
 Báyìí ni Olúwa wí: “Bí wọ́n tilẹ̀ ni ìfọwọ́sowọ́pọ̀, tí wọ́n sì pọ̀ níye, ṣùgbọ́n, báyìí ní a ó ké wọn lulẹ̀, nígbà tí òun ó bá kọjá. Bí mo tilẹ̀ ti pọ́n ọ lójú ìwọ Juda, èmi kì yóò pọ́n ọ lójúmọ́.
 Nísinsin yìí ni èmi yóò já àjàgà wọn kúrò ní ọrùn rẹ èmi yóò já ṣẹ́kẹ́ṣẹkẹ̀ rẹ dànù.”
 Olúwa ti fi àṣẹ kan lélẹ̀ nítorí tìrẹ Ninefe: “Ìwọ kì yóò ni irú-ọmọ láti máa jẹ́ orúkọ rẹ mọ́, Èmi yóò pa ère fínfín àti ère dídà run tí ó wà nínú tẹmpili àwọn ọlọ́run rẹ. Èmi yóò wa ibojì rẹ, nítorí ẹ̀gbin ni ìwọ.”
-
+ Wò ó, lórí àwọn òkè,  
 Àwọn apanirun ti dìde sí ọ, ìwọ Ninefe. Pa ilé ìṣọ́ mọ́, ṣọ́ ọ̀nà náà, di àmùrè, ẹ̀gbẹ́ rẹ kí ó le múra gírí.
 Olúwa yóò mú ọláńlá Jakọbu padà sípò gẹ́gẹ́ bí ọláńlá Israẹli bí ó tilẹ̀ jẹ́ pé àwọn apanirun ti pa ibẹ̀ run, tí wọ́n sì ba ẹ̀ka àjàrà wọn jẹ́.
 Asà àwọn ọmọ-ogun rẹ̀ sì di pupa; àwọn ológun wọn sì wọ aṣọ òdòdó. Idẹ tí ó wà lórí kẹ̀kẹ́ ogun ń kọ mọ̀nàmọ́ná ní ọjọ́ tí a bá pèsè wọn sílẹ̀ tán; igi firi ni a ó sì mì tìtì.
@@ -23086,10 +23086,10 @@ Angẹli ti ń bá mi sọ̀rọ̀ sì wí fún mi pé, “Ìwọ kígbe wí pé
 Èmi sì bínú púpọ̀púpọ̀ si àwọn orílẹ̀-èdè tí ó rò wí pé òun ní ààbò. Nítorí nígbà tí mo bínú díẹ̀, wọ́n ran ìparun lọ́wọ́ láti tẹ̀síwájú.’
 “Nítorí náà, báyìí ni Olúwa wí: ‘Mo padà tọ Jerusalẹmu wá pẹ̀lú àánú; ni Olúwa àwọn ọmọ-ogun wí, a ó kọ́ ilé mi sínú rẹ̀, a o sí ta okùn ìwọ̀n kan jáde sórí Jerusalẹmu.’
 “Máa ké síbẹ̀ pé, báyìí ni Olúwa àwọn ọmọ-ogun wí, ‘A o máa fi ìre kún ìlú ńlá mi síbẹ̀; Olúwa yóò sì máa tu Sioni nínú síbẹ̀, yóò sì yan Jerusalẹmu síbẹ̀.’ ”
-
-
-
-
+Mo si gbé ojú sókè, mo sì rí, sì kíyèsi i, ìwo mẹ́rin.   
+Mo sì sọ fún angẹli tí ó ń bá mi sọ̀rọ̀ pé, “Kí ni nǹkan wọ̀nyí?”  </div><div class='p'>Ó si dà mí lóhùn pé, “Àwọn ìwo wọ̀nyí ni ó tí tú Juda, Israẹli, àti Jerusalẹmu ká.”   </div><div class='p'> 
+<span class='nd'>Olúwa</span> sì fi alágbẹ̀dẹ mẹ́rin kan hàn mí.   
+Nígbà náà ni mo wí pé, “Kí ni àwọn wọ̀nyí wá ṣe?”  
 Mó si tún gbé ojú mi, sókè, mo sì wò, sì kíyèsi i, ọkùnrin kan ti o mú okùn ìwọ̀n lọ́wọ́ rẹ̀.
 Mo sí wí pé, “Níbo ni ìwọ ń lọ?” O sí wí fún mí pé, “Láti wọn Jerusalẹmu, láti rí iye ìbú rẹ̀, àti iye gígùn rẹ̀.”
 Sì kíyèsi i, angẹli tí ó ń bá mi sọ̀rọ̀ jáde lọ, angẹli mìíràn si jáde lọ pàdé rẹ̀.
@@ -23339,12 +23339,12 @@ Nígbà náà ni ẹ̀yin yóò rí ìyàtọ̀, ìyàtọ̀ láàrín olódodo 
 
 
 
-
-
-
-
-
-
+“Dájúdájú, ọjọ́ náà ń bọ̀; tí yóò máa jó bi iná ìléru. Gbogbo àwọn agbéraga, àti gbogbo àwọn olùṣe búburú yóò dàbí àgékù koríko: ọjọ́ náà tí ń bọ̀ yóò si jó wọn run,” ni <span class='nd'>Olúwa</span> àwọn ọmọ-ogun wí, “Ti ki yóò fi kù gbòǹgbò kan tàbí ẹ̀ka kan fún wọn.   
+Ṣùgbọ́n fún ẹ̀yin tí ó bẹ̀rù orúkọ mi, oòrùn òdodo yóò yọ, pẹ̀lú ìmúláradá ni ìyẹ́ apá rẹ̀. Ẹ̀yin yóò sì jáde lọ, ẹ̀yin yóò sì máa fò fún ayọ̀ bi àwọn ẹgbọrọ màlúù tí a tú sílẹ̀ lórí ìso.   
+Ẹ̀yin yóò sì tẹ àwọn ènìyàn búburú mọ́lẹ̀: nítorí wọn yóò di eérú lábẹ́ àtẹ́lẹsẹ̀ yín, ní ọjọ́ náà tí èmi yóò ṣe nǹkan wọ̀nyí,” ni <span class='nd'>Olúwa</span> àwọn ọmọ-ogun wí.   </div><div class='p'> 
+“Ẹ rántí òfin Mose ìránṣẹ́ mi, àwọn ìlànà àti òfin èyí tí mo fún un ní Horebu fún gbogbo Israẹli.”   </div><div class='p'> 
+ “Wò ó, èmi yóò rán wòlíì Elijah sí i yín, ki ọjọ́ ńlá, ọjọ́ ẹ̀rù <span class='nd'>Olúwa</span> to dé.   
+ Òun yóò sì pa ọkàn àwọn baba dà sí ti àwọn ọmọ, àti ọkàn àwọn ọmọ sì ti àwọn baba wọn, bí bẹ́ẹ̀ kọ́, èmi yóò wá, èmi yóò sì fi ilẹ̀ náà gégùn.”   
 Ìwé ìran Jesu Kristi, ẹni tí í ṣe ọmọ Dafidi, ọmọ Abrahamu:
 Abrahamu ni baba Isaaki; Isaaki ni baba Jakọbu; Jakọbu ni baba Juda àti àwọn arákùnrin rẹ̀,
 Juda ni baba Peresi àti Sera, Tamari sì ni ìyá rẹ̀, Peresi ni baba Hesroni: Hesroni ni baba Ramu;
@@ -27826,7 +27826,7 @@ Nítorí ti ẹ̀yin mú àwọn ọkùnrin wọ̀nyí wá, wọn kò ja ilé ò
 Ǹjẹ́ nítorí náà tí Demetriusi, àti àwọn oníṣẹ́-ọnà tí o wà pẹ̀lú rẹ̀ bá ní gbólóhùn asọ̀ kan sí ẹnikẹ́ni, ilé ẹjọ́ ṣí sílẹ̀, àwọn onídàájọ́ sì ń bẹ: jẹ́ kí wọn lọ fi ara wọn sùn.
 Ṣùgbọ́n bí ẹ ba ń wádìí ohun kan nípa ọ̀ràn mìíràn, a ó parí rẹ̀ ni àjọ tí ó tọ́.
 Nítorí àwa ṣa wà nínú ewu, nítorí rògbòdìyàn tí ó bẹ́ sílẹ̀ lónìí yìí; kò ṣáá ní ìdí kan tí rògbòdìyàn yìí fi bẹ́ sílẹ̀, nítorí èyí àwa kì yóò lè dáhùn fún ìwọ́jọ yìí.”
-
+Nígbà tí ó sì ti sọ bẹ́ẹ̀ tan, ó tú ìjọ náà ká.   
 Nígbà tí ariwo náà sí rọlẹ̀, Paulu ránṣẹ́ pe àwọn ọmọ-ẹ̀yìn, ó sì gbà wọ́n ní ìyànjú, ó dágbére fún wọn, ó dìde láti lọ sí Makedonia.
 Nígbà tí ó sì tí la apá ìhà wọ̀nyí kọjá, tí ó sì ti fi ọ̀rọ̀ púpọ̀ gbà wọ́n ní ìyànjú, ó wá sí ilẹ̀ Giriki.
 Ó sì dúró níbẹ̀ ní oṣù mẹ́ta, nígbà tí àwọn Júù sì dènà dè é, bí ó ti ń pète àti bá ọkọ̀ ojú omi lọ sí Siria, ó pinnu rẹ̀ láti gbà Makedonia padà lọ.

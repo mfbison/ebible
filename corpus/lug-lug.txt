@@ -926,7 +926,7 @@ Awo Labbaani n’agamba Yakobo nti, “Laba entuumu eno n’empagi bye ntadde wa
 Entuumu eno ye mujulirwa era n’empagi nayo mujulirwa nga nze sirisukka ntuumu eno na mpagi eno okukukola akabi.
 Katonda wa Ibulayimu, era Katonda wa Nakoli, Katonda wa kitaabwe atulamule.” Yakobo naye n’alayirira bw’atyo Katonda, Entiisa ya kitaawe Isaaka.
 Yakobo n’awaayo ssaddaaka ku lusozi; n’ayita abantu be okulya; ne balya, ne basula ku lusozi ekiro ekyo.
-
+Ku makya ennyo Labbaani n’agolokoka n’asiibula bazzukulu be ne bawala be ng’abagwa mu kifuba; n’abawa omukisa, n’addayo ewuwe.   
 Awo Yakobo n’akwata ekkubo lye, bamalayika ba Katonda ne bamusisinkana.
 Yakobo bwe yabalaba n’agamba nti, “Lino ggye lya Katonda.” Ekifo ekyo n’alyoka akituuma Makanayimu.
 Awo Yakobo n’atuma ababaka eri Esawu muganda we, mu kitundu kya Seyiri mu nsi ya Edomu.
@@ -1742,10 +1742,10 @@ Awo Falaawo n’atumira Musa ne Alooni, n’abagamba nti, “Kale, muweereeyo wa
 Naye Musa n’addamu nti, “Ekyo bwe tukikola, tekijja kuba kituufu. Kubanga ssaddaaka ze tuwaayo eri Mukama Katonda waffe, Abamisiri tebajja kuzaagala. Kale singa tuddira ssaddaaka Abamisiri ze bakyawa ennyo bwe batyo, ne tuziwaayo nga balaba, tebajja kutukuba amayinja?
 Kitugwanira tutambule olugendo lwa nnaku ssatu mu ddungu, tuweeyo ssaddaaka eri Mukama Katonda waffe nga bw’anaatulagira.”
 Falaawo n’agamba nti, “Nzija kubaleka mugende muweeyo ssaddaaka eri Mukama Katonda wammwe mu ddungu, kyokka temugenda ewala ennyo. Kale munsabire.”
-
-
-
-
+Musa n’addamu nti, “Bwe nnaaba nakava wano w’oli nzija kusaba <span class='nd'>Mukama</span>, enkya ensowera ziviire Falaawo n’abakungu be awamu n’abantu be. Naye kirungi Falaawo aleme nate kulimbalimba, n’atakkiriza bantu kugenda kuwaayo ssaddaaka eri <span class='nd'>Mukama</span>.”   </div><div class='p'> 
+Musa n’avaayo ewa Falaawo, n’asaba <span class='nd'>Mukama</span>.   
+<span class='nd'>Mukama</span> n’akola nga Musa bwe yamusaba, n’aggyawo ebikuukuulu by’ensowera ewa Falaawo ne mu baweereza be, ne mu bantu be; ne watasigala nsowera n’emu.   
+Kyokka ne ku mulundi guno, Falaawo yakakanyaza omutima gwe, abantu n’atabakkiriza kugenda.   
 Awo Mukama n’agamba Musa nti, “Genda ewa Falaawo omugambe nti, Mukama Katonda wa Abaebbulaniya agambye nti, ‘Leka abantu bange bagende, bansinze.
 Singa ogaana okubakkiriza okugenda, n’oyongera okubakuumira wano,
 Mukama ajja kusindika nsotoka omukambwe ennyo mu magana go agali mu malundiro, ne mu mbalaasi ne mu ndogoyi, ne mu ŋŋamira, ne mu zisseddume z’ente ne mu ndiga.
@@ -2148,7 +2148,7 @@ kubanga ekyambalo kye ekyo kye ky’okwebikka kye kyokka ky’alina. Kale bw’o
 “Tovumanga Katonda, wadde okwogera obubi ku bafuzi bammwe.
 “Tolwangawo kuwaayo ku bibala ebibereberye nga byengedde. “Mutabani wo omubereberye onoomumpanga.
 Ente zo n’endiga zo nazo onookolanga bw’otyo. Onoozirekeranga bannyina baazo okumala ennaku musanvu; onoozimpanga ku lunaku olw’omunaana.
-
+“Mujjanga kuba bantu bange batukuvu. Noolwekyo temuulyenga nnyama ya nsolo etaaguddwataaguddwa ebisolo eby’omu nsiko. Munaagirekeranga mbwa.   
 “Tosaasaanyanga ŋŋambo. Teweegattanga na muntu mubi, ng’owa obujulirwa obw’obulimba bulyoke bumuyambe.
 “Tokolagananga na kibiina ky’omanyi nga bye kiriko bikyamu. Bw’obanga owa obujulirwa mu musango, tokkirizanga kusikibwa kibiina ne kikuweesa obujulizi obw’obulimba nga weekubira ku ludda lwe kiriko;
 era towanga bujulirwa bukyamu oyambe omuntu yenna olwokubanga mwavu.
@@ -2884,13 +2884,13 @@ Mukama n’agamba Musa nti,
 Bunaafumbibwanga n’amafuta ag’omuzeeyituuni ku fulampeni, ne butabulwa bulungi, ne buweebwayo eri Mukama nga kye kiweebwayo eky’emmere ey’empeke, ekivaamu evvumbe eddungi erisanyusa Mukama.
 Kabona ow’omu baana ba Alooni anaabanga afukiddwako amafuta ag’omuzeeyituuni okumusikira, y’anaakiwangayo eri Mukama ng’amateeka bwe galagira emirembe gyonna; ekiweebwayo kyonna kinaayokebwanga.
 Buli kiweebwayo kyonna eky’emmere ey’empeke kabona ky’anaawangayo kinaayokebwanga bulambalamba; tekiiriibwenga.”
-
-
-
-
-
-
-
+<span class='nd'>Mukama</span> n’agamba Musa nti,   
+“Tegeeza Alooni ne batabani be nti bino bye biragiro eby’ekiweebwayo olw’ekibi. Ekiweebwayo olw’ekibi kinattirwanga mu maaso ga <span class='nd'>Mukama</span> awo wennyini ebiweebwayo ebyokebwa we bittirwa; kiweebwayo kitukuvu nnyo.   
+Kabona anaakiwangayo olw’ekibi y’anaakiryanga. Kinaalirwanga mu kifo ekitukuvu mu luggya lwa Weema ey’Okukuŋŋaanirangamu.   
+Buli ekinaakoonanga ku nnyama y’ekiweebwayo ekyo, kinaafuukanga kitukuvu; era ogumu ku musaayi gwakyo bwe gunaamansukiranga ekyambalo, kinaayozerwanga mu kifo ekitukuvu.   
+Ensaka ey’ebbumba mwe kinaafumbirwanga eneeyasibwanga; naye bwe kinaafumbirwanga mu nsaka ey’ekyuma, eneekuutibwanga n’emunyunguzibwamu n’amazzi.   
+Buli kabona omusajja anaayinzanga okukiryako; kiweebwayo kitukuvu nnyo.   
+Naye ekiweebwayo olw’ekibi, omusaayi gwakyo nga guleeteddwako mu Weema ey’Okukuŋŋaanirangamu olw’okwetangirira mu kifo ekyo ekitukuvu, tekiiriibwenga, kyonna kinaayokebwanga.   
 “ ‘Bino bye biragiro eby’ekiweebwayo olw’omusango; kinaabanga kitukuvu nnyo.
 Ekiweebwayo olw’omusango kinattirwanga awo wennyini ekiweebwayo ekyokebwa we kittirwa, era omusaayi gwakyo gunaamansirwanga ku njuyi zonna ez’ekyoto okukyebungulula.
 Amasavu gaakyo gonna ganaawebwangayo: omukira ogwa ssava, amasavu agabikka ku byenda,
@@ -4241,21 +4241,21 @@ ensi n’eyasamya akamwa kaayo n’ebamira n’ebintu byabwe byonna eby’omu ma
 Baagwayo wansi mu gunnya nga balamu, n’ebintu byabwe byonna bye baalina; ensi n’ebabuutikira, ne basaanirawo ddala okuva mu bannaabwe.
 Abayisirayiri bonna abaaliwo bwe baabawulira nga bakaaba ne badduka nga bwe bagamba nti, “Si kulwa nga naffe ensi etumira!”
 Olwo omuliro ne gujja nga guva eri Mukama ne gwokera ddala abasajja ebikumi ebibiri mu ataano abaali bawaayo ekiweebwayo eky’obubaane.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Awo <span class='nd'>Mukama</span> Katonda n’agamba Musa nti,   
+“Gamba Eriyazaali mutabani wa Alooni kabona aggye ebyoterezo mu muliro, kubanga bitukuvu, amanda ag’omuliro agasaasaanyize wala.   
+Ebyoterezo ebyo bya basajja abaayonoona era n’okufa ne bafa; noolwekyo biweesebwemu amasowaane gakozesebwenga ng’ebibikka ku kyoto kubanga baabiwaayo eri <span class='nd'>Mukama</span> Katonda; noolwekyo bitukuvu. Kale binaabanga kabonero ka kijjukizo eri abaana ba Isirayiri.”   </div><div class='p'> 
+Bw’atyo Eriyazaali kabona n’addira ebyoterezo eby’ekikomo, ebyali biweereddwayo bali abaayokebwa, ne biweesebwamu ebibikka ku kyoto,   
+kiyambe abaana ba Isirayiri okujjukiranga nti omuntu atali kabona, atava mu lulyo lwa Alooni, taasemberenga kumpi na kyoto okunyookeza obubaane eri <span class='nd'>Mukama</span>, si kulwa ng’afuuka nga Koola n’ekibiina kye. Eriyazaali bw’atyo bwe yabikola byonna ng’ekiragiro kya <span class='nd'>Mukama</span> Katonda bwe kyali kye yayisa mu Musa.   </div><div class='s'>Kawumpuli mu Bantu </div> <div class='p'> 
+Naye enkeera ekibiina kyonna eby’abaana ba Isirayiri ne beemulugunyiza Musa ne Alooni, nga bagamba nti, “Musse abantu ba <span class='nd'>Mukama</span> Katonda.”   
+Kyokka ekibiina ky’abantu bwe baakuŋŋaana okusoomooza Musa ne Alooni ne bakyuka okwolekera Eweema ey’Okukuŋŋaanirangamu, amangwago ekire ne kigibikka n’ekitiibwa kya <span class='nd'>Mukama</span> Katonda ne kyeyoleka.   
+Musa ne Alooni ne balaga ku mulyango gwa Weema ey’Okukuŋŋaanirangamu,   
+<span class='nd'>Mukama</span> n’agamba Musa nti,   
+“Muve mu bantu bano ndyoke mbazikirize embagirawo.” Ne bavuunama wansi.   </div><div class='p'> 
+Awo Musa n’agamba Alooni nti, “Ddira ekyoterezo kyo okisseemu obubaane, n’omuliro ng’oguggya mu kyoto kya <span class='nd'>Mukama</span>, oyanguwe ogende mu kibiina obatangiririre. Kubanga obusungu bubuubuuse okuva eri <span class='nd'>Mukama</span> Katonda era kawumpuli atandise.”   
+Alooni n’akola nga Musa bwe yamulagira, n’adduka n’agenda wakati mu kibiina. Yasanga kawumpuli yatandise dda mu bantu, naye Alooni n’awaayo eri <span class='nd'>Mukama</span> Katonda obubaane okubatangiririra;   
+n’ayimirira wakati w’abafu n’abalamu, kawumpuli n’aziyizibwa.   
+Bwe kityo abantu abaafa kawumpuli baawera omutwalo gumu mu enkumi nnya mu lusanvu, nga bali abaafa olw’emitawaana gya Koola tobataddeeko.   
+Alooni n’akomawo eri Musa mu mulyango gwa Weema ey’Okukuŋŋaanirangamu, nga kawumpuli amaze okuziyizibwa.   
 Awo Mukama n’agamba Musa nti,
 “Tegeeza abaana ba Isirayiri baleete emiggo kkumi n’ebiri nga gireetebwa abakulembeze baabwe mu buli kika, omuggo gumu buli kika. Owandiike erinnya lya buli musajja ku muggo gwe gw’aleese.
 Wandiika erinnya lya Alooni ku muggo oguvudde mu kika kya Leevi. Kubanga buli mukulembeze w’ekika ky’obujjajja ajja kubeera n’omuggo ggumu.
@@ -4675,7 +4675,7 @@ Munaawangayo ekiweebwayo ekyokye omuva akaloosa akalungi akasanyusa Mukama Katon
 Ku nte ne ku ndiga ento ennume ne ku baana b’endiga, byonna munaabiteekerateekerangako ebiweebwayo byako eby’emmere y’empeke n’ebiweebwayo byako ebyokunywa ng’emiwendo egyalagirwa bwe giri.
 Era munaawangayo embuzi emu ennume nga kye kiweebwayo olw’ekibi, nga mwongerereza ku kiweebwayo ekyokebwa ekya bulijjo, n’ekiweebwayo kyako eky’emmere y’empeke n’ekiweebwayo ekyokunywa.
 “Ebiweebwayo ebyo munaabiwangayo eri Mukama Katonda ku mbaga entongole ezaategekebwa era ezaalagirwa; nga mubyongera ku biweebwayo bye mweyama, n’ebya kyeyagalire, n’ebiweebwayo ebyokebwa, n’ebiweebwayo eby’emmere y’empeke, n’ebiweebwayo ebyokunywa n’ebiweebwayo olw’emirembe.”
-
+Awo Musa n’ategeeza abaana ba Isirayiri buli kimu kyonna nga <span class='nd'>Mukama</span> Katonda bwe yamulagira Musa.   
 Musa n’agamba abakulembeze b’ebika by’abaana ba Isirayiri nti, “Kino Mukama Katonda ky’alagidde:
 Omusajja bw’aneeyamanga eri Mukama Katonda, oba bw’anaalayiranga okutuukiriza ekisuubizo kye, ekigambo kye ekyo taakimenyengawo, naye anaakolanga nga bw’anaabanga asuubizza.
 “Omukazi omuvubuka anaabeeranga akyasula mu maka ga kitaawe, bw’aneeyamanga eri Mukama Katonda, oba bw’anaalayiranga okutuukiriza ekisuubizo kye, kale, obweyamo bwe bwonna n’ebyo by’anaabanga asuubizza binaasigalanga nga bwe biri.
@@ -5300,7 +5300,7 @@ Weegenderezenga okugoberera ebiragiro bino byonna bye nkuwa, olyoke obeenga bulu
 Amawanga ago g’ogenda okulumba ogatwaleko ensi yaabwe, Mukama agenda kugazikiriza nga naawe olaba. Naye bw’obanga omaze okubagoba mu nsi yaabwe, n’okugibeeramu n’ogibeeramu,
 era ng’amawanga ago gamaze okuzikirizibwa nga naawe olaba, weekuumanga n’otabuuliriza ku bya bakatonda baabwe ng’ogamba nti, “Ab’omu mawanga ago baasinzanga batya bakatonda baabwe, nange njagala nkole bwe ntyo?”
 Mukama Katonda wo tomusinzanga mu ngeri efaanana ng’eya bali, kubanga mu kusinza bakatonda baabwe bakoleramu ebikolobero bingi Mukama by’atayagala, by’akyawa. Bayokya ne batabani baabwe ne bawala baabwe mu muliro nga ssaddaaka eri bakatonda baabwe.
-
+Kibagwanidde okunyiikiranga okukolanga buli kintu kye mbalagira, tokyongerangako wadde okukikendeezangako.   
 Mu mmwe bwe mulabikangamu nnabbi oba omuntu n’akutegeeza eby’omu maaso nga yeeyambisa ebirooto, n’alangirira ebyamagero oba ebyewuunyisa ebijja okubeerawo,
 era ebyamagero ebyo, oba ebyewuunyisa ebyo by’anaabanga alangiridde ne bituukirira, n’alyoka akugamba nti, “Ka tugoberere bakatonda abalala era tubaweerezenga” (bakatonda ggwe b’otomanyangako),
 towulirizanga bigambo bya nnabbi oyo, oba omuloosi w’ebirooto oyo. Kubanga Mukama Katonda wammwe anaabanga abagezesa bugezesa ategeere obanga munaabanga mumwagala n’omutima gwammwe gwonna n’emmeeme yammwe yonna.
@@ -5529,7 +5529,7 @@ Omuwala oyo temumukolangako kintu kyonna, kubanga anaabanga talina kibi kyonna k
 Olwokubanga omuwala ono anaabanga ayogerezebwa okufumbirwa yasangibwa omusajja ku ttale etali bantu, anaayinzanga okuba nga yeekubira enduulu naye ne watabaawo amudduukirira okumuyamba.
 Omusajja bw’anasisinkananga omuwala embeerera naye nga taliiko amwogereza, n’amukwata ne yeebaka naye, ne bakwatibwa nga bali mu kikolwa ekyo,
 omusajja anaabanga yeebase n’omuwala oyo anaasasulanga kitaawe w’omuwala sekeri eza ffeeza amakumi ataano. Omusajja anaawasanga omuwala oyo okuba mukazi we, kubanga anaabanga amaze okumusobyako. Era taamugobenga okumala ebbanga lyonna omusajja oyo nga mulamu.
-
+Omusajja taawasenga mukyala wa kitaawe aleme kuweebuulanga kitiibwa kya buliri bwa kitaawe.   
 “Omuntu yenna ng’ebitundu by’omubiri gwe eby’ekyama byabetentebwa oba nga byasalibwako, taayingirenga mu kuŋŋaaniro lya Mukama Katonda.
 “Abantu bonna abanaazaalibwanga mu bufumbo obutaabenga butukuvu tebaayingirenga mu kuŋŋaaniro lya Mukama Katonda. Bazzukulu baabwe okutuusa ku mulembe ogw’ekkumi, nabo tebayingiranga mu kuŋŋaaniro lya Mukama Katonda.
 “Abamoni n’Abamowaabu ne bazzukulu baabwe okutuusa ku mulembe ogw’ekkumi tebayingiranga mu kuŋŋaaniro lya Mukama Katonda.
@@ -5739,7 +5739,7 @@ Na kino kye kiriba eky’okuddamu nti, “Kubanga abantu bano basudde eri endaga
 Baagenda ne basinza bakatonda abalala, ne babaweereza, bakatonda be baali batamanyi, era Katonda waabwe be yali tabawadde.
 Bwe butyo obusungu bwa Mukama ne bubuubuukira ku nsi eyo, n’agireetako ebikolimo byonna ebiwandiikiddwa mu Kitabo kino.
 Mukama n’abasiguukulula mu nsi yaabwe ng’aliko ekiruyi, era ng’ajjudde obusungu bungi, n’abakasuka mu nsi endala, nga bwe kiri leero.”
-
+Ebintu eby’ekyama bya <span class='nd'>Mukama</span> Katonda waffe, naye ebyo ebyabikkulibwa bye byaffe n’abaana baffe emirembe gyonna, tulyoke tugonderenga ebigambo byonna ebiri mu mateeka gano.   
 Emikisa n’ebikolimo ebyo byonna bye nkutegeezezza, bwe binaakutuukangako n’ojjukiranga ng’oli eyo mu nsi ezo zonna Mukama Katonda wo gy’anaabanga akusaasaanyizza,
 n’okyuka n’odda eri Mukama Katonda wo, n’omugonderanga, n’abaana bo bonna, n’omutima gwo gwonna, n’emmeeme yo yonna, nga bwe nkulagira leero,
 kale Mukama Katonda wo anaakusaasiranga n’akuzza mu mbeera yo ennungi eneekweyagazanga, ng’akuwumbyewumbye okukuggya eyo gy’anaabanga akusaasaanyirizza.
@@ -7871,7 +7871,7 @@ Awo Sawulo n’abasajja be ne bagenda okumunoonya. Dawudi n’akiwulira, kyeyava
 Sawulo n’ayambukira ku luuyi olumu olw’olusozi, Dawudi ne basajja be ne bambukira ku luuyi olulala, nga banguwa okudduka Sawulo. Naye Sawulo ne basajja be bwe baali nga banaatera okuzingiza Dawudi n’abasajja be,
 ne wajja omubaka eri Sawulo ng’agamba nti, “Yanguwako! Abafirisuuti balumbye ensi.”
 Awo Sawulo n’alekayo okunoonya Dawudi, n’agenda okulwanyisa Abafirisuuti. Ekifo ekyo kyekyava kituumibwa Serakammalekosi.
-
+Awo Dawudi n’avaayo n’agenda n’abeera mu bifo ebya Engedi.   
 Awo Sawulo bwe yakomawo ng’ava okugoba Abafirisuuti, ne bamutegeeza nti, “Dawudi ali mu ddungu erya Engedi.”
 Sawulo n’alonda abasajja enkumi ssatu okuva mu Isirayiri yenna, n’agenda nabo okunoonya Dawudi n’abasajja be, ku luuyi olw’enjazi embulabuzi gye Zaabeeranga.
 Sawulo n’atuuka okumpi n’awaali ebisibo by’endiga ebyali ku mabbali g’ekkubo, n’alaba empuku, n’ayingira omwo okuwummulako. Dawudi n’abasajja be baali mu mpuku omwo mu bifo ebikomererayo.
@@ -8544,7 +8544,7 @@ Awo kabaka n’abuuza nti, “Omuvubuka Abusaalomu ali bulungi?” Akimaazi n’
 Kabaka n’amugamba nti, “Ggwe dda wabbali.” N’adda wabbali n’ayimirira awo.
 Awo Omukusi n’atuuka, n’ayogera nti, “Wulira amawulire amalungi mukama wange kabaka. Mukama akulokodde leero mu mukono gw’abo bonna abakuyimukiramu.”
 Kabaka n’abuuza Omukusi nti, “Omuvubuka Abusaalomu mulamu?” Omukusi n’addamu nti, “Ekituuse ku muvubuka oyo, kituuke ku balabe ba mukama wange kabaka, n’abo bonna abamuyimukiramu okumukola akabi.”
-
+Kabaka n’afuna ensisi, n’ayambuka mu kisenge ekyali waggulu wa wankaaki, n’akaaba. N’agenda nga bw’ayogera nti, “Mutabani wange Abusaalomu, mutabani wange, mutabani wange Abusaalomu. Singa nze nfudde mu kifo kyo, Abusaalomu, mutabani wange!”   
 Yowaabu n’ategeezebwa nti, “Kabaka akaaba era akungubagira Abusaalomu.”
 Ku lunaku olwo obuwanguzi ne bufuuka okukungubaga eri abantu bonna, kubanga baawulira nti, “Kabaka anakuwadde olwa mutabani we.”
 Abantu ne bebbirira ne bayingira mu kibuga, ng’abantu abakwatiddwa ensonyi bwe bafaanana nga badduse mu lutalo.
@@ -8899,20 +8899,20 @@ Yekosafaati mutabani wa Paluwa, mu Isakaali;
 Simeeyi mutabani wa Era, mu Benyamini;
 Geberi mutabani wa Uli, mu Gireyaadi, ensi ya Sikoni kabaka w’Abamoli, n’ensi ya Ogi kabaka w’e Basani. Ye yali omwami yekka akulira essaza.
 Abantu ba Yuda ne Isirayiri baali bangi nga bali ng’omusenyu ku lubalama lw’ennyanja, era baalyanga, ne banywanga nga basanyuka.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Sulemaani n’afuga obwakabaka bwonna okuva ku Mugga Fulaati okutuuka ku nsi ey’Abafirisuuti n’okutuuka ku nsalo ey’e Misiri, era baamuleeteranga ebirabo, era ne bamuweerezanga ennaku zonna ez’obulamu bwe<a href="#FN2" class="notemark">†<span class="popup">Ensalo z’obwakabaka bwa Sulemaani zaakoma yonna Katonda gye yali asuubizza Ibulayimu (Lub 15:18-21; Ma 1:7; 11:24; Yos 1:4).</span></a>.   </div><div class='p'> 
+Bye baasoloolezanga Sulemaani ebya buli lunaku byali ebigero by’obutta obulungi kilo mukaaga n’obutundu mukaaga, n’ebigero eby’obutta obutaali buse, kilo kumi na ssatu n’obutundu bubiri;   
+ente eza ssava kkumi, n’ente ezaavanga mu ddundiro amakumi abiri, wamu n’endiga kikumi, n’enjaza, n’empeewo, n’ennangaazi, n’enkoko ze baalondangamu.   
+Yafuganga ensi yonna eri emitala w’Omugga Fulaati, okuva e Tifusa<a href="#FN3" class="notemark">‡<span class="popup">Tifusa kyali kibuga kikulu nga kisangibwa ku lubalama lw’Omugga Fulaati, nga kiri ku nsalo ey’omu bukiikakkono bw’obuvanjuba obw’obwakabaka. Gaaza ne Bufirisuuti okumpi n’ennyanja ya Meditereniyaani ye yali ensalo ey’omu bukiikaddyo bw’obuvanjuba obw’obwakabaka.</span></a> okutuuka e Gaaza, era yalina emirembe enjuuyi zonna okumwetooloola.   
+Mu mirembe gya Sulemaani, Yuda ne Isirayiri yonna, okuva e Ddaani okutuuka e Beeruseba buli muntu yalina emirembe, era ng’alina ennimiro ye ey’emizabbibu n’ey’emitiini.   </div><div class='p'> 
+Sulemaani yalina ebisibo by’embalaasi ezisika amagaali enkumi nnya, n’abasajja abeebagala embalaasi omutwalo gumu mu enkumi bbiri.   </div><div class='p'> 
+Abaami ba masaza, buli mwezi baalabiriranga Kabaka Sulemaani wamu n’abaatuulanga ku mmeeza ye, nga bamuweereza ebyokulya.   
+Era baaleetanga sayiri n’essubi olw’embalaasi ez’embiro n’embalaasi endala, buli muntu ng’omulimu gwe bwe gwali gwe yalagirwa.   </div><div class='s'>Amagezi ga Sulemaani </div> <div class='p'> 
+Katonda n’awa Sulemaani amagezi n’okutegeera kungi nnyo n’obugunjufu bungi, ng’omusenyu oguli ku mabbali g’ennyanja.   
+Amagezi ga Sulemaani gaali mangi nnyo okukira ag’abasajja bonna ab’ebuvanjuba<a href="#FN4" class="notemark">§<span class="popup">Ekitundu eky’Obuvanjuba kitegeeza amawanga g’Abawalabu abaabeeranga mu buvanjuba bwa Bufirisuuti</span></a>, ate n’okusinga ago ag’e Misiri.   
+Yali mugezi okukira abantu bonna, era n’okukira Esani Omwezulaki, ne Kemani, ne Kalukoli ne Daluda batabani ba Makoli, era erinnya lye ne lyatiikirira mu mawanga gonna ageetoolodde.   
+Yagera engero enkumi ssatu, n’ennyimba ze zaali lukumi mu ttaano.   
+Yayogera ku bulamu bwe bimera, okuva ku muvule gwa Lebanooni okutuuka ku ezobu amera ku bbugwe. Ate era yayogera ne ku nsolo n’ennyonyi, n’ebyewalula n’ebyennyanja.   
+Era abantu bangi okuva mu mawanga gonna ne bajjanga okuwuliriza amagezi ga Sulemaani, nga batumiddwa bakabaka okuva mu nsi yonna, abaali bawulidde ku magezi ge.   
 Awo Kiramu kabaka w’e Ttuulo bwe yawulira nga Sulemaani bamufuseeko amafuta okuba kabaka, ng’asikidde kitaawe Dawudi, n’atuma ababaka be eri Sulemaani, kubanga yali mukwano gwa Dawudi.
 Sulemaani n’atumira Kiramu ng’ayogera nti,
 “Omanyi nti, Olw’entalo ennyingi ezeetooloola Dawudi kitange, teyasobola kuzimbira linnya lya Mukama Katonda we yeekaalu, okutuusa Mukama lwe yamala okuteeka abalabe be wansi w’ebigere bye.
@@ -9899,7 +9899,7 @@ Awo Yekoyaada n’akola endagaano ne Mukama, ne kabaka n’abantu, nti banaabeer
 Abantu bonna ab’omu nsi ne bagenda ku ssabo lya Baali ne balimenyaamenya; ne bamenyaamenya ebyoto n’ebifaananyi, era ne battira Matani kabona wa Baali mu maaso g’ebyoto ebyo. Yekoyaada kabona n’ateekawo abakuumi ku yeekaalu ya Mukama.
 Awo n’alaga n’abaduumizi ab’ebibinja b’ekikumi, n’Abakali, n’abakuumi, n’abantu bonna ab’omu nsi ku yeekaalu, n’aggyayo kabaka mu yeekaalu ya Mukama n’amutwala mu lubiri ng’ayita mu mulyango ogw’abakuumi. Kabaka n’atuula ku ntebe ey’obwakabaka,
 abantu bonna ab’omu nsi ne bajaguza, n’ekibuga n’ekitereera, kubanga Asaliya yali attiddwa n’ekitala okumpi n’olubiri.
-
+Yekoyaasi yali aweza emyaka musanvu bwe yatandika okufuga.   
 Mu mwaka ogw’omusanvu ogw’obufuzi bwa Yeeku, Yekoyaasi, nnyina nga ye Zebbiya ow’e Beeruseba, n’atandika okuba kabaka, n’afugira emyaka amakumi ana mu Yerusaalemi.
 Yekoyaasi n’akola ebirungi mu maaso ga Mukama, ebbanga lyonna, kubanga Yekoyaada kabona ye yamuyigirizanga.
 Wabula, ebifo ebigulumivu tebyaggibwawo, n’abantu ne beeyongeranga okuwaayo ssaddaaka n’okwoterezanga obubaane ku bifo ebyo.
@@ -10586,21 +10586,21 @@ Bazzukulu ba Merali ng’enda zaabwe bwe zaali, baaweebwa ebibuga kkumi na bibir
 Awo Abayisirayiri ne bawa Abaleevi ebibuga ebyo ne babaweerako n’amalundiro byabyo.
 N’ebibuga okuva mu bika bya Yuda, ne Simyoni ne Benyamini ebyogeddwako byabaweebwa nga bakuba akalulu.
 Enda ezimu eza Kokasi zaaweebwa ebibuga okuva eri ensi y’ekika kya Efulayimu.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Okuva eri ensi ya Efulayimu baaweebwa Sekemu, ekibuga ky’obuddukiro, Gezeri,   
+ne Yokumyamu, ne Besukolooni,   
+ne Ayalooni ne Gasulimmoni, n’amalundiro gaabyo.   </div><div class='li'> 
+N’okuva eri ekitundu ky’ekika kya Manase, Abayisirayiri ne babagabira Aneri ne Biryamu, wamu n’amalundiro byako eri enda ezaali zisigaddewo eza Kokasi.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Abagerusomu baaweebwa ebifo bino wansi:  </div><div class='li'>okuva eri ekitundu ky’ekika kya Manase baafuna Golani mu Basani ne Asutoleesi, wamu n’amalundiro byako.   </div><div class='li'> 
+Okuva eri ekika kya Isakaali baafuna Kedesi, Daberasi   
+Lamosi ne Anemu wamu n’amalundiro gaabyo (byako);   </div><div class='li'> 
+okuva eri ekika kya Aseri, baafuna Masali, Abudoni,   
+Kukkoki ne Lekobu wamu n’amalundiro gaabyo;   </div><div class='li'> 
+n’okuva eri ekika kya Nafutaali baafuna Kedesi eky’omu Ggaliraaya, ne Kammoni ne Kiriyasayimu wamu n’amalundiro byako.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Abaleevi abaali basigaddewo, be bazzukulu ba Merali, baaweebwa ebifo bino wansi:  </div><div class='li'>okuva eri ekika kya Zebbulooni baafuna Limunono ne Taboli wamu n’amalundiro byabyo;   </div><div class='li'> 
+okuva eri ekika kya Lewubeeni, emitala wa Yoludaani ku luuyi olw’ebuvanjuba lw’e Yeriko, baafuna Bezeri ekiri mu ddungu, Yaza,   
+Kedemosi ne Mefaasi wamu n’amalundiro byabyo;   </div><div class='li'> 
+n’okuva eri ekika kya Gaadi baafuna Lamosi ekiri mu Gireyaadi, Makanayimu,   
+Kesuboni ne Yazeri wamu n’amalundiro byabyo.   
 Abaana ba Isakaali baali bana: Tola, ne Puwa, ne Yasubu, ne Simuloni.
 Batabani ba Tola baali Uzzi, Lefaya, Yeryeri, Yamayi, Ibusamu ne Semweri, era be baali abakulu b’enda zaabwe. Ku mulembe gwa Dawudi, bazzukulu ba Tola baali abasajja abalwanyi nga bawera emitwalo ebiri mu enkumi bbiri mu lukaaga.
 Uzzi n’azaala Izulakiya. Izulakiya n’azaala Mikayiri, ne Obadiya, ne Yoweeri ne Issiya, era bonna baali bakulu.
@@ -11296,7 +11296,7 @@ ne nnyina y’omu ku bazzukulu ba Ddaani, nga ne kitaawe musajja w’e Ttuulo. Y
 “Kaakano mukama wange aweereze abaddu be eŋŋaano ne sayiri, n’amafuta ag’omuzeeyituuni ne wayini gwe yasuubiza,
 tulyoke tuteme emiti gyonna gye weetaaga okuva e Lebanooni. Tunaagiseeyeeyeteza ku nnyanja okutuuka e Yopa, naawe oligyambusa e Yerusaalemi.”
 Awo Sulemaani n’abala bannaggwanga bonna abaali mu nsi eya Isirayiri, ng’okubala Dawudi kitaawe kwe yakola bwe kwali; baali abasajja emitwalo kkumi n’ettaano mu enkumi ssatu mu lukaaga.
-
+N’alonda mu bo emitwalo musanvu okuba abeetissi, n’abalala emitwalo munaana okutemanga amayinja mu nsozi, n’abalala enkumi ssatu mu lukaaga okulabiriranga abantu abaakolanga.   
 Awo Sulemaani n’atandika okuzimba yeekaalu ya Mukama mu Yerusaalemi ku lusozi Moliya, Mukama gye yalabikira Dawudi kitaawe, ekifo Dawudi kye yali alonze ku gguuliro lya Olunaani Omuyebusi.
 Yatandika okugizimba mu mwezi ogwokubiri mu mwaka ogwokuna ogw’obufuzi bwe.
 Omusingi Sulemaani gwe yasima ogwa yeekaalu ya Katonda gwali obuwanvu mita amakumi abiri mu musanvu ng’obugazi mita mwenda, mu kukozesa ebipimo okw’edda.
@@ -11558,7 +11558,7 @@ Awo Asa n’akoowoola Mukama Katonda we ng’agamba nti, “Mukama, tewali akwen
 Awo Mukama n’akubira Abaesiyopiya mu maaso ga Asa ne mu maaso ga Yuda, Abaesiyopiya ne badduka.
 Asa n’eggye lye ne babagoba okutuuka e Gerali, era bangi ku Baesiyopya ne bagwa, ne wataba n’omu ku bo alama, kubanga eggye lya Mukama lyabazikiriza. Abasajja aba Yuda ne beetikka omunyago mungi.
 Ne bazikiriza ebibuga byonna ebyali byetoolodde Gerali, kubanga entiisa ya Mukama yabagwira. Ne banyaga ebyalo byonna, kubanga byalimu omunyago mungi.
-
+Ne balumba n’ebibinja by’abalaalo, ne batwala ente, n’endiga, n’embuzi, n’eŋŋamira nnyingi nnyo, ne balyoka baddayo e Yerusaalemi.   
 Awo Omwoyo wa Katonda n’akka ku Azaliya mutabani wa Obedi,
 n’agenda n’asisinkana Asa n’amugamba nti, “Mumpulirize, mmwe Asa, ne Yuda ne Benyamini mwenna, Mukama ali nammwe bwe muba mu ye. Bwe munaamunoonyanga, munaamulabanga, naye bwe munaamulekuliranga naye anaabalekuliranga.
 Isirayiri yamala ebbanga ddene nga tegondera Katonda ow’amazima, nga tebalina kabona abayigiriza, wadde okuba n’amateeka.
@@ -12451,12 +12451,12 @@ Bwe namala okulaba embeera bwe yali, ne ngolokoka ne ŋŋamba abakungu, n’abak
 Awo abalabe baffe bwe baawulira nga tutegedde olukwe lwabwe, nga Katonda alemesezza enteekateeka yaabwe, ffenna ne tuddayo ku bbugwe, buli muntu ku mulimu gwe.
 Okuva ku lunaku olwo, ekitundu ku basajja bange bazimbanga n’ekitundu ekirala nga bakutte amafumu, n’engabo, n’obusaale n’ebyokulwanyisa ebirala. Abakulembeze bonna ne bawagira abantu bonna aba Yuda abaali bazimba bbugwe.
 Abeetikkanga, baasitulanga n’omukono gumu eby’okuzimbisa n’omulala ne gukwata ekyokulwanyisa,
-
-
-
-
-
-
+na buli muzimbi yalina ekitala mu kiwato kye ng’akola. Naye omusajja eyafuwanga ekkondeere yambeeranga kumpi.   </div><div class='p'> 
+Ne ŋŋamba abakungu n’abakulu n’abantu abalala nti, “Omulimu munene ate mugazi, ate twesudde amabanga ku bbugwe, buli muntu ali wala ne munne.   
+Buli kifo gye munaawuliriranga eddoboozi ly’ekkondeere nga mujja okutudduukirira. Katonda waffe alitulwanirira.”   </div><div class='p'> 
+Ne tweyongerayo n’omulimu, ekitundu ekimu ne kikwatanga amafumu obudde we bwakereranga okutuusa emmunyeenye lwe zaalabikanga.   
+Mu biro ebyo, ne nnyongera okutegeeza abantu nti, “Buli muntu n’oyo amubeera, basigalenga mu Yerusaalemi ekiro, bakuumenga ekiro, naye emisana babe nga bakola.”   
+Tewaali n’omu ku ffe newaakubadde nze newaakubadde baganda bange newaakubadde abasajja bange wadde abakuumi, eyayambulangamu engoye; buli omu yalina ekyokulwanyisa kye, ne bwe yagendanga ku luzzi.   
 Awo ekibinja ky’abasajja ne bakazi baabwe ne bakaayana nnyo olwa baganda baabwe Abayudaaya.
 Abamu ku bo ne boogera nti, “Ffe, ne batabani baffe ne bawala baffe tuli bangi nnyo, tulina okufuna eŋŋaano ey’okulya okutubeezaawo nga tuli balamu.”
 Abamu ne boogera nti, “Twasingawo ebibanja byaffe, n’ennimiro zaffe ez’emizabbibu n’amaka gaffe tuleme okufa enjala mu kyeya.”
@@ -12567,7 +12567,7 @@ n’eŋŋamira ebikumi bina mu asatu mu ttaano (435), n’endogoyi kakaaga mu lu
 Abamu ku bakulu b’obusolya baawaayo ensimbi okukola omulimu. Gavana n’awaayo, kilo munaana n’ekitundu eza zaabu, n’ebbensani amakumi ataano (50), n’ebyambalo bya bakabona ebikumi bitaano mu asatu (530) mu ggwanika.
 Abamu ku bakulu b’obusolya ne baawaayo kilo kikumi mu nsanvu eza zaabu, ne ttani emu n’obutundu bubiri obwa ffeeza mu ggwanika, olw’omulimu ogwali gukolebwa.
 Omuwendo gwonna awamu ogwawebwayo abantu abalala gwali kilo kikumi mu nsanvu eza zaabu, ne ttani emu n’akatundu kamu aka ffeeza, n’ebyambalo bya bakabona nkaaga mu musanvu.
-
+Awo bakabona, n’Abaleevi, n’abaakuumanga wankaaki, n’abayimbi, n’abamu ku bantu, abaaweerezanga mu yeekaalu, ne Isirayiri yenna, ne batereera mu bibuga byabwe.  
 abantu bonna nga bassa kimu ne bakuŋŋaanira mu kifo ekigazi ekyali mu maaso g’Omulyango gw’Amazzi. Ne bagamba Ezera omuwandiisi, okuleeta Ekitabo ky’Amateeka ga Musa, Mukama ge yalagira Isirayiri.
 Ku lunaku olw’olubereberye olw’omwezi ogw’omusanvu, Ezera kabona n’aleeta Ekitabo ky’Amateeka mu maaso g’ekibiina ekyalimu abasajja n’abakazi n’abalala abaali basobola okutegeera.
 N’akisomera mu kifo ekigazi mu maaso g’Omulyango gw’Amazzi mu ddoboozi ery’omwanguka, okuva ku makya okutuusa essaawa mukaaga ez’omu tuntu, mu maaso g’abasajja n’abakazi n’abalala abasobola okutegeera. Abantu bonna ne batega amatu okuwulira ebyava mu Kitabo ky’Amateeka.
@@ -12623,7 +12623,7 @@ Bakabaka baffe, n’abakulembeze baffe, ne bakabona baffe, ne bajjajjaffe, tebaa
 Ne bwe baali mu bwakabaka bwabwe, nga basanyuka nnyo, mu nsi engazi era enjimu, tebaakuweerezanga newaakubadde okukyuka okuleka amakubo gaabwe amabi.
 “Laba, tuli baddu leero, abaddu mu nsi gye wawa bajjajjaffe okulya ebibala byamu n’ebirungi ebirala by’ereeta.
 Olw’ebibi byaffe, ebikungulwa eby’ensi eyo ebingi bitwalibwa bakabaka be wassaawo okutufuga. Batufuga n’ente zaffe nga bwe baagala, era tuli mu nnaku nnyingi nnyo.”
-
+“Olw’ebyo byonna, tukola naawe endagaano ey’enkalakkalira, ne tugiteeka mu buwandiike; abakulembeze baffe, n’Abaleevi baffe, ne bakabona baffe ne bagissaako omukono n’envumbo zaabwe.”   
 Abassaako emikono be bano: Nekkemiya owessaza, mutabani wa Kakaliya. Ne Zeddekiya,
 ne Seraya, ne Azaliya, ne Yeremiya,
 ne Pasukuli, ne Amaliya, ne Malukiya,
@@ -13998,14 +13998,14 @@ Emiwula gy’ennyama yaayo gyegasse; gikutte nnyo era tegisobola kwenyeenya.
 Ekifuba kyayo kigumu ng’olwazi, kigumu ng’olubengo.
 Bwesituka ab’amaanyi batya. Badduka olw’okubwatuka kwayo.
 Ekitala bwe kigituukako tekirina kye kiyinza kumukolako, oba ffumu, oba omuwunda wadde akasaale akasongovu.
-
-
-
-
-
-
-
-
+Emenya ebyuma gy’obeera nti ekutulakutula bisasiro,  </div><div class='q2'>ebyo ebikomo ebimenyaamenya ng’emiti emivundu.   </div><div class='q'> 
+Akasaale tekayinza kugiddusa,  </div><div class='q2'>amayinja ag’envumuulo gaba nga biti gy’eri.   </div><div class='q'> 
+Embukuuli nayo eri ng’ebisusunku gy’eri.  </div><div class='q2'>Esekerera amafumu agakasukibwa.   </div><div class='q'> 
+Amagalagamba g’oku lubuto lwayo gali ng’engyo z’ensuwa.  </div><div class='q2'>Bwe yeekulula mu bitosi ebeera ng’ekyuma ekiwuula.   </div><div class='q'> 
+Ereetera obuziba bw’ennyanja okuba ng’entamu eyeesera.  </div><div class='q2'>Ennyanja n’eba ng’entamu y’omuzigo ogufumbibwa.   </div><div class='q'> 
+Mu mazzi mw’eyise, erekamu ekkubo ery’amayengo ameeru;  </div><div class='q2'>ne kireeta n’ekirowoozo nti obuziba bulina envi.   </div><div class='q'> 
+Tewali kigyenkana ku nsi;  </div><div class='q2'>ekitonde ekitatya.   </div><div class='q'> 
+Enyooma buli kisolo.  
 Awo Yobu n’addamu Mukama nti,
 “Mmanyi ng’oyinza okukola ebintu byonna, era tewali kyotegeka kyonna kiyinza kuziyizibwa.
 Wabuuza nti, ‘Ani ono aziyiza okuteesa kwange atalina magezi?’ Mazima ddala nayogera ebintu bye sitegeera, ebintu ebyassukirira okutegeera kwange.
@@ -17567,7 +17567,7 @@ Na kino kya bulumi bwereere: nga bwe yajja era bw’atyo bw’aligenda; mugaso k
 Era yamala obulamu bwe bwonna mu kizikiza ne mu buyinike, ne mu kweraliikirira, ne mu bulumi ne mu kunyiiga.
 Ne ndyoka ntegeera nti kituufu omuntu okulya n’okunywa n’okulaba nga yeyagalira mu kutakabana ne mu kukola kwe wansi w’enjuba, mu nnaku ze entono Katonda z’amuwadde, kubanga ekyo gwe mugabo gwe.
 Ate Katonda bw’awa omuntu obugagga, n’ebintu n’amusobozesa okubyeyagaliramu, n’okutegeera omugabo gwe n’okusanyukira by’akoze, ekyo kiba kirabo ekivudde ewa Katonda.
-
+Emirundi giba mitono gy’alowoolezaamu ekiseera ky’obulamu ky’amaze, kubanga Katonda ajjuza omutima gw’omuntu oyo essanyu.   
 Waliwo ekibi ekirala kye ndabye wansi w’enjuba era kibuutikidde abantu.
 Katonda awa omuntu obugagga, n’amuwa ebintu ebingi awamu n’ekitiibwa, na buli mutima gwe kye gwetaaga n’akifuna; naye Katonda n’amumma okubisanyukiramu, kyokka omugwira n’ajja n’abisanyukiramu. Kino butaliimu era kya bubalagaze!
 Omuntu ayinza okuba n’abaana kikumi, n’awangaala; bw’atasanyukira mu bugagga bwe, era n’ataziikwa mu kitiibwa, ne bw’aba ng’awangadde nnyo, omwana afiira mu lubuto ng’agenda okuzaalibwa amusingira wala.
@@ -17777,7 +17777,7 @@ ejjiba lyange, owange ataliiko bbala, ow’enjawulo, mwana muwala eyazaalibwa ye
 Ani ono alabika ng’emmambya, omulungi ng’omwezi, atangalijja ng’enjuba, alina ekitiibwa ng’eky’emunnyeenye?
 Naserengeta mu nnimiro ey’emiti egy’ensigo okwetegereza okumulisa okw’ebimera eby’omu kiwonvu, okulaba omuzabbibu obanga gwamulisa, n’okulaba emikomamawanga oba nga gyamera.
 Bwe nnali nkyali awo emmeeme yange n’egenda eri amagaali ag’obwakabaka ag’omu bantu bange.
-
+Komawo, Komawo, ggwe Omusulamu;  
 Ebigere byo nga birabika bulungi mu ngatto, ggwe omumbejja! Amagulu go gali ng’amayinja ag’omuwendo, omulimu gw’omuweesi omukalabakalaba.
 Ekkundi lyo kibya kyekulungirivu, ekitaggwaamu nvinnyo entabule obulungi. Ekiwato kyo ntuumu ya ŋŋaano eyeetooloddwa amalanga.
 Amabeere go gali ng’abaana b’empeewo, abalongo.
@@ -18002,7 +18002,7 @@ Noolwekyo, Mukama tajja kusanyukira bavubuka, wadde okukwatirwa ekisa abo abatal
 Ddala ekibi kyokya ng’omuliro; gumalawo emyeramannyo n’obusaana. Era gukoleeza eby’omu kibira, omukka ne gunyooka ne gutumbiira waggulu.
 Olw’obusungu bwa Mukama Katonda ow’Eggye ensi eggiiridde ddala, era n’abantu bali ng’enku ez’okukuma omuliro, tewali muntu alekawo muganda we.
 Balimalawo eby’oku mukono ogwa ddyo, naye balisigala bayala; balirya n’eby’oku kkono, naye tebalikkuta. Buli omu alirya ku mubiri gw’ezzadde lye.
-
+Manase alirya Efulayimu ne Efulayimu n’alya Manase  
 Nga zibasanze abo abateeka amateeka agatali ga bwenkanya, n’abo abawa ebiragiro ebinyigiriza,
 okulemesa abaavu ne batafuna nsala ebagwanidde; era n’okunyaga ku bantu bange abaavu ebyabwe, ne bafuula bannamwandu omunyago gwabwe, n’abatalina ba kitaabwe omuyiggo gwabwe!
 Mulikola mutya ku lunaku Mukama lwalisalirako omusango ne mu kuzikirira okuliva ewala? Muliddukira w’ani alibayamba? Obugagga bwammwe mulibuleka wa?
@@ -19049,7 +19049,7 @@ Ate ng’era, Ayi Mukama Katonda, ggwe Kitaffe. Ffe tuli bbumba, ggwe mubumbi, f
 Tosunguwala kisukkiridde nnyo, Ayi Mukama Katonda, tojjukira bibi byaffe mirembe gyonna. Weewaawo, tutunuulire, tusaba, kubanga tuli bantu bo.
 Ebibuga byo ebitukuvu bifuuse malungu ne Sayuuni kifuuse ddungu, ne Yerusaalemi nakyo kifulukwa.
 Yeekaalu yaffe entukuvu ey’ekitiibwa bakitaffe gye bakutendererezangamu eyokebbwa omuliro, era byonna eby’obugagga bye twakuumanga byazikirira.
-
+Nga bino byonna biguddewo, <span class='nd'>Mukama</span>, era toofeeyo?  
 Mukama n’alyoka agamba nti, “Nze nnali mwetegefu okweyoleka eri abo abaali tebannoonya. Neeraga abo abaali tebannoonya. Eri eggwanga eryali litakoowoola linnya lyange nneyoleka gye bali ng’aŋŋamba nti, ‘Ndi wano, Ndi wano.’
 Nagolola emikono gyange olunaku lwonna okutuusa obudde okuziba eri abantu abeewagguzze, abatambulira mu makubo amabi abagoberera entegeka ezaabwe ku bwabwe;
 abantu bulijjo abansomooza mu maaso gange gennyini nga bawaayo ebiweebwayo mu nnimiro ne bookera n’ebiweebwayo ku byoto eby’amatoffaali;
@@ -19354,7 +19354,7 @@ Kubanga okufa kutuyingiridde mu madirisa, kuyingidde mu mbiri zaffe, okugoba aba
 Bw’ati bw’ayogera Mukama nti, “Omusajja omugezi aleme kwenyumiririza mu magezi ge, oba omusajja ow’amaanyi okwenyumiririza mu maanyi ge oba omugagga mu bugagga bwe.
 Naye leka oyo eyeenyumiriza yeenyumirizenga mu kino: nti antegeera era ammanyi, nti nze Mukama akola ebyekisa n’eby’ensonga n’eby’obutuukirivu mu nsi, kubanga mu byo mwe nsanyukira,” bw’ayogera Mukama.
 “Ennaku zijja,” bw’ayogera Mukama, “lwe ndibonereza abo bonna abakomole obukomozi mu mubiri:
-
+Misiri, ne Yuda, ne Edomu, n’abaana ba Amoni, ne Mowaabu, era n’abo bonna ababeera mu ddungu mu bifo eby’ewala. Kubanga amawanga gano gonna ddala si makomole, ate era n’ennyumba ya Isirayiri yonna si nkomole mu mutima.”   
 Muwulire ekigambo Katonda ky’abagamba, mmwe ennyumba ya Isirayiri.
 Bw’ati bw’ayogera Mukama nti, “Temugobereranga makubo g’amawanga oba okweraliikirira obubonero obw’oku ku ggulu, kubanga amawanga ge byeraliikirira.
 Kubanga empisa ez’amawanga tezigasa; batema omuti mu kibira, omubazzi n’aguyooyoota n’ebyuma bye.
@@ -21093,11 +21093,11 @@ Bwe ndibaggya mu mawanga ne mbakuŋŋaanya okuva mu nsi gye mwasaasaanira, ndiba
 Mulimanya nga nze Mukama, bwe ndibaleeta mu nsi ya Isirayiri ensi gye nalayirira bajjajjammwe n’omukono ogugoloddwa.
 Era eyo gye mulijjuukirira enneeyisa yammwe n’ebikolwa byammwe byonna bye mweyonoonyesa, era mulyetukuza olw’ebibi byonna bye mwakola.
 Mulimanya nga nze Mukama, bwe ndibakola ng’erinnya lyange bwe liri so si ng’ebibi byammwe bwe biri, n’ebikolwa byammwe eby’obukumpanya bwe biri, mmwe ennyumba ya Isirayiri, bw’ayogera Mukama Katonda.’ ”
-
-
-
-
-
+Ekigambo kya <span class='nd'>Mukama</span> ne kinzijira nti,   
+“Omwana w’omuntu, simba amaaso go mu bukiikaddyo, obabuulire era owe obunnabbi gye bali n’eri ekibira eky’ensi ey’Obukiikaddyo.   
+Yogera eri ekibira eky’omu bukiikaddyo nti, ‘Wulira ekigambo kya <span class='nd'>Mukama</span>. Bw’ati bw’ayogera <span class='nd'>Mukama</span> Katonda nti, Nnaatera okukukumako omuliro, era gulizikiriza emiti gyonna, omubisi n’omukalu. Ennimi ez’omuliro tezirizikizibwa, na buli ludda okuva mu bukiikaddyo okutuuka mu bukiikakkono bulyokebwa.   
+Buli muntu aliraba nga nze <span class='nd'>Mukama</span> abyokezza, era tegulizikizibwa.’ ”   </div><div class='p'> 
+Awo ne njogera nti, “Ayi <span class='nd'>Mukama</span> Katonda, banjogerako nti, ‘Oyo tanyumya ngero bugero.’ ”   
 Awo ekigambo kya Mukama Katonda ne kinzijira, n’aŋŋamba nti,
 “Omwana w’omuntu tunuulira Yerusaalemi oyogere ku bifo ebitukuvu. Wa ekigambo ky’obunnabbi eri ensi ya Isirayiri,
 oyogere nti, ‘Bw’ati bw’ayogera Mukama Katonda nti, nnina oluyombo naawe, era ndisowola ekitala kyange okuva mu kiraato kyakyo ne nzikiriza abatuukirivu n’abatali batuukirivu abali mu ggwe.
@@ -22033,9 +22033,9 @@ Awo bwe yali ng’akyayogera, eddoboozi ne liva mu ggulu nga ligamba nti, “Kun
 Oligobebwa mu bantu era olibeera n’ensolo okumala emyaka musanvu okutuusa lw’olitegeera ng’Oyo Ali Waggulu ennyo y’afuga obwakabaka obw’abantu era abuwa buli gw’asiima.”
 Amangwago ebyayogerwa ku Nebukadduneeza ne bituukirira. N’agobebwa mu bantu era n’alya omuddo ng’ente. Omubiri gwe ne gutoba omusulo ogw’omu ggulu okutuusa enviiri ze lwe zaakula ng’ebyoya by’empungu n’enjala ze ng’enjala z’ennyonyi.
 Oluvannyuma lw’ebbanga eryo, nze, Nebukadduneeza, ne nnyimusa amaaso gange eri eggulu, amagezi gange ne gakomawo. Ne ntendereza Oyo Ali Waggulu Ennyo, ne muwa ekitiibwa ne mugulumiza oyo abeera omulamu emirembe n’emirembe. Okufuga kwe tekuliggwaawo, n’obwakabaka bwe bwa mirembe na mirembe.
-
-
-
+Abantu bonna ab’oku nsi   </div><div class='qm2'>abalaba nga si kintu,  </div><div class='qm'>eggye ery’omu ggulu  </div><div class='qm2'>n’abantu ab’oku nsi  </div><div class='qm2'>abayisa nga bw’asiima.  </div><div class='qm'>Tewali ayinza okumuziyiza,  </div><div class='qm2'>newaakubadde okumubuuza nti, “Okola ki?”  </div><div class='pm'> 
+Mu kiseera kyekimu okutegeera kwange ne kukomawo, n’ekitiibwa n’obuyinza obw’obwakabaka bwange ne bunzirira. Abawi b’amagezi bange n’abakungu bange ne bannoonya, ne banziriza entebe yange ey’obwakabaka ne nnyongerwako obukulu bungi okusinga ne bwe nalina.   
+Kale nze Nebukadduneeza kyennaava mmutendereza era ne mmuwa ekitiibwa ne mmugulumiza Kabaka ow’eggulu, kubanga emirimu gye gyonna gya mazima n’amakubo ge ga nsonga, n’abo ab’amalala abakkakkanya.   
 Kabaka Berusazza n’agabula embaga nnene eri abakungu be lukumi, ne banywa omwenge naye.
 Awo Berusazza, yali ng’anywa omwenge, n’atumya ebikompe ebya zaabu n’ebya ffeeza, Nebukadduneeza kitaawe bye yaggya mu yeekaalu mu Yerusaalemi, ye n’abakungu be, n’abakyala be n’abazaana be babinyweremu.
 Era ne baleeta ebikompe ebya zaabu n’ebya ffeeza ebyaggyibwa mu yeekaalu ya Katonda mu Yerusaalemi, kabaka n’abakungu be, n’abakyala be n’abazaana be ne babinyweramu.
@@ -22066,7 +22066,7 @@ Kale kyeyavudde akusindikira omukono ogwawandiise ebigambo ebyo.
 “Peres: Obwakabaka bwo bugabanyiziddwamu, era buweereddwa Abameedi n’Abaperusi.”
 Awo amangwago Berusazza n’alagira Danyeri ayambazibwe engoye ez’effulungu, era bamwambaze omukuufu ogwa zaabu, era n’ekiragiro ne kiyita nga bw’ali omukulembeze owookusatu mu bwakabaka.
 Ekiro ekyo Berusazza kabaka w’Abakaludaaya n’attibwa.
-
+Daliyo Omumeedi n’alya obwakabaka nga wa myaka nkaaga mu ebiri.   
 Daliyo yalonda abaamasaza kikumi mu abiri mu bwakabaka bwonna,
 era mu abo n’alonda abaabakuliranga basatu, Danyeri nga y’omu ku bo. Abaamasaza baateekebwawo okutegeezanga ng’obwakabaka bwe, bwe bwaddukanyizibwanga, kabaka aleme kufiirizibwa. Era ekyo ne kisanyusa Daliyo.
 Mu biro ebyo Danyeri n’ayatiikirira nnyo okusinga abakulu abalala bonna n’abaamasaza bonna kubanga yalimu omwoyo omulungi, era kabaka n’ateekateeka okumukuza okuvunaanyizibwanga ensonga zonna z’obwakabaka bwonna.
@@ -22266,8 +22266,8 @@ Gomeri n’aba olubuto olulala, n’azaala omwana wabuwala. Mukama n’agamba Ko
 Naye ab’ennyumba ya Yuda ndibaagala, era ndibalokola, si na kasaale, newaakubadde ekitala, newaakubadde entalo, newaakubadde embalaasi newaakubadde abeebagala embalaasi, wabula nze kennyini Mukama Katonda waabwe nze ndibaagala era ne mbalokola.”
 Awo Gomeri bwe yamala okuggya Lolukama ku mabeere, n’aba olubuto olulala n’azaala omwana wabulenzi.
 Mukama n’ayogera nti, “Mmutuume erinnya Lowami, kubanga temukyali bantu bange, nange sikyali Katonda wammwe.
-
-
+“Naye ekiseera kirituuka abantu ba Isirayiri ne baba bangi ng’omusenyu ogw’oku nnyanja, ogutayinzika kupimibwa newaakubadde okubalibwa olw’obungi bwagwo. Mu kifo ky’okuyitibwa abatali bantu bange, baliyitibwa, baana ba Katonda omulamu.   
+Abantu ba Yuda baliddamu okwegatta n’abantu ba Isirayiri ne beerondamu omukulembeze, ne bava mu buwaŋŋanguse, era olunaku lwa Yezuleeri luliba lukulu.”   
 “Mwogere ku baganda bammwe nti, ‘bantu bange,’ mwogere ne ku bannyinammwe nti, ‘baagalwa bange.’ ”
 Munenye nnyammwe, mumunenye, kubanga si mukazi wange, so nange siri bba. Aggyewo obukaba obuli mu maaso ge, n’obwenzi obuva wakati w’amabeere ge;
 nneme okumwambulira ddala ne mmulekeraawo nga bwe yali ku lunaku kwe yazaalibwa; ne mmufuula ng’eddungu, ne mmulekawo ng’ensi enkalu eteriiko ky’egasa, ne mmussa ennyonta.
@@ -22416,7 +22416,7 @@ Abantu bange bamaliridde okunvaako. Ne bwe banaakoowoola oyo Ali Waggulu Ennyo, 
 Siikole ng’obusungu bwange obungi bwe buli, so siridda kuzikiriza Efulayimu; kubanga siri muntu wabula ndi Katonda, Omutukuvu wakati mu mmwe: sirijja na busungu.
 Baligoberera Mukama; era aliwuluguma ng’empologoma. Bw’aliwuluguma, abaana be balijja nga bakankana okuva ebugwanjuba.
 Balijja nga bakankana ng’ebinyonyi ebiva e Misiri, era ng’enjiibwa eziva mu Bwasuli. Ndibafuula abatuuze mu maka gaabwe,” bw’ayogera Mukama.
-
+Efulayimu aneebunguluzza obulimba,  
 Efulayimu alya mpewo; agoba empewo ez’ebuvanjuba olunaku lwonna, era bongera ku bulimba ne ku ttemu. Bakola endagaano n’Obwasuli, n’aweereza n’amafuta e Misiri.
 Mukama alina ensonga ne Yuda, era alibonereza Yakobo ng’engeri ze bwe ziri. Amusasule ng’ebikolwa bye bwe biri.
 Bwe yali mu lubuto lwa nnyina yakwata muganda we ku kisinziiro, ne mu bukulu bwe n’ameggana ne Katonda.
@@ -22447,7 +22447,7 @@ Omusango gwa Efulayimu guterekeddwa, era n’ekibi kye kimanyiddwa.
 Obubalagaze ng’obw’omukyala alumwa okuzaala bumujjira, naye omwana olw’obutaba n’amagezi, ekiseera bwe kituuka, tavaayo mu lubuto.
 “Ndibanunulayo mu maanyi g’emagombe, era ndibalokola mu kufa. Ggwe kufa, endwadde zo ziri ludda wa? Ggwe Magombe, okuzikiriza kwo kuli ludda wa? “Sirimusaasira,
 ne bw’anaakulaakulana mu baganda be. Empewo ey’ebuvanjuba erijja okuva eri Mukama, ng’eva mu ddungu, n’ensulo ze ne zikalira, n’oluzzi lwe ne lukalira. Eggwanika lye lirinyagibwa, eby’omuwendo byonna ne bitwalibwa.
-
+Abantu b’e Samaliya balivunaanibwa omusango gwabwe  
 Mudde eri Mukama Katonda wammwe, ggwe Isirayiri. Ebibi byammwe bye bibaleetedde okugwa.
 Mudde eri Mukama nga mwogera ebigambo bino nti, “Tusonyiwe ebibi byaffe byonna, otwanirize n’ekisa, bwe tutyo tunaawaayo ebibala by’akamwa kaffe, ng’ebiweebwayo eby’ente ennume.
 Obwasuli tebusobola kutulokola; Tetujja kwebagala mbalaasi ez’omu ntalo. Tetuliddayo kwogera nate nti, ‘Bakatonda baffe,’ nga twogera ku bintu bye twekoledde n’emikono gyaffe, kubanga mu ggwe, bamulekwa mwe bajja okusaasirwa.”
@@ -22505,32 +22505,32 @@ Amawuuliro gammwe galijjula eŋŋaano, n’amasogolero gammwe galijjula envinnyo
 “Ndibaddizaawo byonna enzige bye zaalya mu myaka egyo. Lyali ggye lyange ery’amaanyi lye nabasindikira nga lirimu lusejjera, n’enzige ezisala obusazi, awamu n’ezo ezizikiririza ddala.
 Kale, munaabanga n’ebyokulya bingi nga bwe muneetaaganga. Munaatenderezanga erinnya lya Mukama Katonda wammwe abakoledde ebintu ebirungi bwe bityo. Era abantu bange tebakyaddayo kuswazibwa.
 Mulimanya nga ndi wakati mu Isirayiri, era nga Nze, Mukama, Nze Katonda wammwe, so tewali mulala; n’abantu bange tebakyaddayo kuswazibwa.
-
-
-
-
-
+“Awo olulituuka oluvannyuma lw’ebyo,  </div><div class='q2'>ndifuka Omwoyo wange ku bantu bonna.  </div><div class='q'>Batabani bammwe ne bawala bammwe balitegeeza eby’omu maaso;  </div><div class='q2'>abakadde baliroota ebirooto,  </div><div class='q2'>n’abavubuka bammwe balyolesebwa.   </div><div class='q'> 
+Mu biro ebyo  </div><div class='q2'>ndifuka Omwoyo wange ku baweereza bange abasajja n’abakazi.   </div><div class='q'> 
+Era ndyolesa ebyamagero mu ggulu  </div><div class='q2'>ne ku nsi:  </div><div class='q2'>omusaayi n’omuliro n’ekikoomi eky’omukka.   </div><div class='q'> 
+Enjuba erifuuka ekizikiza,  </div><div class='q2'>n’omwezi gulimyuka ng’omusaayi,  </div><div class='q2'>olunaku lwa <span class='nd'>Mukama</span> olukulu era olw’entiisa nga terunnatuuka.   </div><div class='q'> 
+Awo olulituuka buli alikoowoola  
 “Mu nnaku ezo, era mu biseera ebyo, Yuda n’ekibuga Yerusaalemi ndibiddiza emikisa gyabyo nga bwe gyabanga edda.
 Ndikuŋŋaanya abamawanga bonna ne mbaserengesa mu kiwonvu Yekosafaati, ne mbasalira omusango olwa byonna bye baakola abantu bange Abayisirayiri ab’obusika bwange. Kubanga baasaasaanya Abayisirayiri mu mawanga, ne bagabana ensi yange.
 Baagabana abantu bange nga babakubirako obululu; ne batunda abalenzi olw’abakazi bamalaaya, n’abawala ne babatundamu omwenge ne beenywera.
 “Mwe Ttuulo ne Sidoni n’enjuyi zonna ez’Abafirisuuti, mmwe b’ani ku Nze? Nnina kye nabakola kye mugezaako okwesasuza? Bwe munaaba nga mugezaako kwesasuza, ebikolwa byammwe nzija kubibakyusizaako mangwago.
 Kubanga mwatwala effeeza yange ne zaabu yange n’ebintu byange eby’omuwendo omungi ne mubissa mu masabo gammwe.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Mwatwala abantu b’omu Yuda ne mu Yerusaalemi ne mubatunza Abayonaani.   </div><div class='p'> 
+“Laba, ndibaggyayo mu mawanga gye mwabatunda; mmwe mbakole nga bwe mwabakola.   
+Batabani bammwe ne bawala bammwe ndibaguza batabani ba Yuda, nabo balibaguza abantu ab’omu ggwanga ery’ewala ennyo, ery’e Seba.” Ebyo <span class='nd'>Mukama</span> y’abyogedde.   </div><div class='s'>Bakabona Balangirira Omusango eri Abaamawanga </div> <div class='q'> 
+Bakabona mulangirire mu mawanga bwe muti nti,  </div><div class='q2'>Mwetegekere olutalo!  </div><div class='q'>Muyite abalwanyi bammwe ab’amaanyi,  </div><div class='q2'>buli mulwanyi yenna asembere ajje mu lutalo.   </div><div class='q'> 
+Enkumbi zammwe muziweeseemu ebitala,  </div><div class='q2'>n’obwambe bwammwe mubuweeseemu amafumu;  </div><div class='q'>omunafu agambe nti,  </div><div class='q2'>“Ndi wa maanyi.”   </div><div class='q'> 
+Mujje mangu mwe mwenna abamawanga agatwetoolodde,  </div><div class='q2'>mukuŋŋaanire mu kiwonvu.  </div><div class='q'>Ayi <span class='nd'>Mukama</span>, weereza eggye lyo libalumbe.   </div><div class='q'> 
+“Amawanga geeteeketeeke  </div><div class='q2'>gajje mu kiwonvu ekya Yekosafaati;  </div><div class='q'>kubanga eyo gye ndisinzira  </div><div class='q2'>ne nsalira amawanga gonna ageetoolodde wano omusango.   </div><div class='q'> 
+Kozesa oluwabyo lwo,  </div><div class='q2'>kubanga ekiseera eky’amakungula kituuse.  </div><div class='q'>Mujje mubabetente nga bwe mulinnyirira emizabbibu mu ssogolero  </div><div class='q2'>okutuusa envinnyo lw’ekulukuta,  </div><div class='q2'>ekibi kyabwe kinene nnyo.”   </div><div class='b'> &#160; </div> <div class='q'> 
+Abantu bukadde na bukadde  </div><div class='q2'>abali mu kiwonvu eky’okusalirwamu omusango!  </div><div class='q'>Kubanga olunaku lwa <span class='nd'>Mukama</span> lusembedde  </div><div class='q2'>lwaliramulirako mu kiwonvu eky’okusalirwamu omusango.   </div><div class='q'> 
+Ekizikiza kibuutikidde enjuba n’omwezi,  </div><div class='q2'>n’emmunyeenye tezikyayaka.   </div><div class='q'> 
+<span class='nd'>Mukama</span> aliwuluguma ng’ayima ku Sayuuni;  </div><div class='q2'>alibwatuka n’eddoboozi lye ng’asinziira mu Yerusaalemi.  </div><div class='q2'>Eggulu n’ensi birikankana.  </div><div class='q'>Naye <span class='nd'>Mukama</span> aliba ekiddukiro ky’abantu be,  </div><div class='q2'>era ekigo ky’abaana ba Isirayiri eky’amaanyi.   </div><div class='q'> 
+“Kale mulimanya nga Nze <span class='nd'>Mukama</span> Katonda wammwe,  </div><div class='q2'>abeera ku lusozi lwange olutukuvu Sayuuni.  </div><div class='q'>Era Yerusaalemi kinaabeeranga kitukuvu,  </div><div class='q2'>nga ne bannamawanga tebakyakirumba.   </div><div class='b'> &#160; </div> <div class='q'> 
+“Olunaku luli bwe lulituuka, ensozi ziritonnyesa wayini omuggya,  </div><div class='q2'>n’obusozi bulikulukusa amata,  </div><div class='q2'>n’emigga gyonna egya Yuda emikalu girikulukusa amazzi.  </div><div class='q'>Ensulo eriva mu nnyumba ya <span class='nd'>Mukama</span>  </div><div class='q2'>n’efukirira ekiwonvu kya Sittimu.   </div><div class='q'> 
+Misiri erifuuka amatongo  </div><div class='q2'>n’ensi ya Edomu erifuuka ddungu jjereere  </div><div class='q'>olw’ebikolobero bye baakola ku bantu ba Yuda,  </div><div class='q2'>ensi mwe battira abantu abatalina musango.   </div><div class='q'> 
+Naye mu Yuda mulibeeramu abantu ennaku zonna,  </div><div class='q2'>ne Yerusaalemi kiribeerawo emirembe gyonna.   </div><div class='q'> 
+Ndyesasuza olw’omusaayi ogw’abo abattibwa,  
 
 
 
@@ -22735,7 +22735,7 @@ Naye abalunnyanja ne bagezaako nnyo okugoba ku ttale, kyokka ne batayinza, kuban
 Kyebaava bakaabirira Mukama ng’abagamba nti, “Tukwegayiridde Ayi Mukama, totuleka kufa olw’obulamu bw’omusajja ono, era totuteekako musango olw’omusaayi gwe n’okufa kwe, kubanga oleese omuyaga olw’esonga.”
 Awo ne basitula Yona ne bamusuula mu nnyanja eyali eyira. Amangwago omuyaga ne gusirika.
 Abasajja ne batya nnyo Mukama, ne bawaayo ekiweebwayo gy’ali ne beeyama obweyamo.
-
+<span class='nd'>Mukama</span> yateekateeka ekyennyanja ekinene ennyo ne kimira Yona; Yona n’amala mu kyennyanja ekyo ennaku ssatu emisana n’ekiro.   
 Awo Yona n’asinziira mu kyennyanja n’asaba Mukama Katonda we, ng’agamba
 nti, “Mu nnaku yange ennyingi nakaabirira Mukama n’anziramu; mu buziba ewala mu magombe nakukoowoola, era n’owulira eddoboozi lyange!
 Kubanga wansuula ewala mu buziba mu nnyanja, ne nzika, amayengo gonna, ensozi n’ensozi z’amazzi ebikunta ne bimbikka ne binneetooloola.
@@ -22837,7 +22837,7 @@ Ndizikiriza ebibuga eby’omu nsi yo era mmenyemenye n’ebigo byo byonna.
 Obulogo bwo ndibumalawo era toliddayo kukolima nate.
 N’ebibumbe bye musinza ndibizikiriza. Ne nziggyawo n’amayinja ge mwawonga; temuliddayo nate kuvuunamira bakatonda be mwekoledde n’emikono gyammwe.
 Era ndisigula Baasera okuva mu mmwe, ebibuga byammwe n’embizikiriza.
-
+Era ndyesasuza ku mawanga agataŋŋondedde  
 Muwulire Mukama by’ayogera ng’agamba nti, “Muyimuke leero tuwoze ensonga zammwe mu maaso g’ensozi, n’obusozi buwulire bye mugamba.
 “Kaakano mmwe ensozi muwulire Mukama ky’abavunaana; nammwe emisingi gy’ensi egy’olubeerera muwulire. Mukama alina ensonga ku bantu be era agenda kuwawabira Isirayiri.
 “Mmwe abantu bange kiki kye nnali mbakoze? Nnali mbazitooweredde? Munziremu.
@@ -22888,7 +22888,7 @@ Mu ggwe Nineeve muvuddemu omuntu alowooza akabi era ateesa ebibi ku Mukama.
 Bw’ati bw’ayogera Mukama nti, “Newaakubadde nga balina be bakolagana nabo bangi, ate nga bangi, balizikirizibwa ne baggwaawo. Newaakubadde nga mbabonereza mmwe abantu bange, siriddayo kukikola nate.
 Kaakano nzija kumenya ekikoligo kyabwe nkibaggyeko era n’ebibasibye nnaabikutulakutula.”
 Kino Mukama ky’alagidde ekikwata ku Nineeve: “Erinnya lyo terikyayala nate. Ndizikiriza ekifaananyi ekyole n’ekifaananyi ekisaanuuse ebiri mu masabo g’abakatonda bo; ndisima entaana yo kubanga oyinze obugwagwa.”
-
+Yimusa amaaso, tunula ku nsozi, laba,  
 Nineeve, olumbiddwa omulabe; kuuma ekigo, Kuuma ekkubo, weesibire ddala onywere mu kiwato, kuŋŋaanya amaanyi go gonna.
 Kubanga Mukama alizzaawo ekitiibwa kya Yakobo, kibe ng’ekitiibwa kya Isirayiri, newaakubadde ng’abazikiriza baabasaanyawo, ne boonoona emizabbibu gyabwe.
 Engabo z’eggye erikutabadde zonna myufu n’engoye ze bambadde nazo bwe zityo. Amagaali g’ebyuuma gamasamasa ku lunaku lwe gategekebwa, era n’amafumu gagalulwa mu ngeri ey’entiisa!
@@ -23086,10 +23086,10 @@ Awo malayika eyali ayogera nange n’agamba nti, “Langirira ogambe nti, Bw’a
 naye nyiigidde nnyo amawanga agali mu mirembe, kubanga abantu bange nnali mbanyiigiddeko katono naye bo ne bababonyaabonyeza ddala.’
 “Noolwekyo, bw’ati bw’ayogera Mukama nti, ‘Nkomyewo mu Yerusaalemi n’ekisa. Ennyumba yange ne Yerusaalemi kyonna, bijja kuzimbibwa,’ bw’ayogera Mukama Katonda ow’Eggye.
 “Yogera n’eddoboozi ery’omwanguka nti, Mukama Katonda ow’Eggye alangiridde nti, ‘Ebibuga byange bijja kuddamu okukulukuta obugagga, era Mukama alizzaamu Sayuuni amaanyi, ne yeeroboza Yerusaalemi.’ ”
-
-
-
-
+Awo ne nnyimusa amaaso gange, era laba, ne ndaba amayembe ana.   
+Malayika eyali ayogera nange ne mubuuza nti, “Amayembe ago gategeeza ki?”  </div><div class='p'>N’anziramu nti, “Gategeeza obuyinza obwasaasaanya abantu ab’omu Yuda, n’ab’omu Isirayiri, n’ab’omu Yerusaalemi.”   </div><div class='p'> 
+Awo <span class='nd'>Mukama</span> n’andaga abaweesi bana.   
+Ne mbuuza nti, “Abo bazze kukola ki?”  
 Awo ne nnyimusa amaaso gange, ne ndaba, omusajja ng’alina mu mukono gwe olukoba olupima.
 Ne mubuuza nti, “Ogenda wa?” Nanziramu nti, “Ŋŋenda kupima Yerusaalemi okulaba obuwanvu n’obugazi bwakyo.”
 Awo malayika eyali ayogera nange n’agenda, malayika omulala n’amusisinkana.
@@ -23339,12 +23339,12 @@ Omulundi omulala mulyawula omutuukirivu n’omubi, oyo aweereza Katonda n’oyo 
 
 
 
-
-
-
-
-
-
+“Kubanga, laba, olunaku lujja, lwokya ng’ekikoomi, n’ab’amalala bonna n’abo bonna abakola ebibi baliba bisasiro: ku lunaku lwennyini balyokerwa ddala,” bw’ayogera <span class='nd'>Mukama</span> ow’Eggye, “obutabalekerawo mulandira newaakubadde ettabi.   
+Naye mmwe abatya erinnya lyange, enjuba ey’obutuukirivu eribaviirayo ng’erina okuwonya mu biwaawaatiro byayo. Mulifuluma ne muligita ng’ennyana ez’omu kiraalo.   
+Era mulirinnya ku babi, kubanga baliba vvu wansi w’ebigere byammwe, ku lunaku lwe ndibalokolerako,” bw’ayogera <span class='nd'>Mukama</span> ow’Eggye.   </div><div class='p'> 
+“Mujjukire okugonderanga amateeka ga Musa omuddu wange, ebiragiro n’amateeka bye namukwasa ku Kolebu olwa Isirayiri yenna.   </div><div class='p'> 
+“Laba, ndibatumira nnabbi Eriya, olunaku lwa <span class='nd'>Mukama</span> olukulu olw’entiisa nga terunnatuuka,   
+era alikomyawo omutima gwa bazadde eri abaana baabwe, n’omutima gw’abaana eri bazadde baabwe; nneme okukolimira ensi.”   
 Luno lwe lulyo lwa Yesu Kristo, omwana wa Dawudi omwana wa Ibulayimu:
 Ibulayimu yazaala Isaaka, Isaaka n’azaala Yakobo, Yakobo n’azaala Yuda ne baganda be.
 Yuda n’azaala Pereezi ne Zeera mu Tamali, Pereezi n’azaala Kezirooni, Kezirooni n’azaala Laamu.
@@ -27826,7 +27826,7 @@ Kale muleese wano abasajja bano abatabbye kintu kya Atemi n’ekimu, wadde okumu
 Obanga Demeteriyo n’abakozi be balina ensonga ze bavunaana abasajja bano, embuga z’amateeka weeziri era abalamuzi bajja kuyingira mangu mu nsonga zaabwe. Kirungi bakwate amakubo amatongole.
 Obanga waliwo abeemulugunya ku nsonga endala, ebyo biyinza okutereezebwa mu Lukiiko lw’Ekibuga olwa bulijjo.
 Kubanga singa tetwegendereza, tujja kuvunaanibwa olw’akasasamalo ka leero, kubanga tetujja kuba na kya kwogera.”
-
+Awo n’abasiibula, ne basaasaana.   
 Awo akasasamalo bwe kakkakkana, Pawulo n’atumya abayigirizwa, ne bakuŋŋaana, n’ababuulira ekigambo kya Katonda ng’abasiibula n’okubagumya, n’alyoka asitula n’alaga mu Makedoniya.
 N’agenda ng’ayitaayita mu bitundu ebyo ng’ayogera n’abantu ebigambo bingi eby’okubagumya n’okubanyiikiza mu kukkiriza kwabwe. Oluvannyuma n’atuuka mu Buyonaani,
 n’amalamu emyezi esatu. Bwe yali ateekateeka okusaabala ku nnyanja okulaga mu Siriya, n’avumbula olukwe Abayudaaya lwe baali basaze okumutta, kyeyava asalawo okuddayo mu Makedoniya gy’aba ayita.

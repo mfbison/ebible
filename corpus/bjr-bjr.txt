@@ -926,6 +926,7 @@ Maaqoo qinee ooni aaku aaku maqaunanoo anindiri qara qambaana maridanoo. Maaqoo 
 Maa ooni aaku aaku irafa faqa rakiqarafa faqa anindiri daaqoo auqarafa maridanoo. Qinee sia mina fiaaqaree ani aruanaura. Anee faqa sia mina aiaaqaree qini darua.
 Abaraqaammana Anutufa faqa Naqoorana Anutufa faqa maasa qambaana andeeqa qisaannoo. Rabannafa miqi qufanoo Yakooboofa qinau. Qini qikoofa Isakeefa innaaru qimamaqee mari Anutuna auqusaa qimasee afaqaanauree qimasee qima afeekaikinau.
 Miqi qimaseenoo Yakooboofa aandau aruseenoo mi aaqannasaa Anutuna aandau tatufusee suqaminau. Suqa amiseenoo Yakooboofa narí aiku asauku naaramasoofaqa moodaaqoo ooqu mari fufaqa mi aandauna ataraasa naqau. Namasee mi aaqannasaa faiqaqau.
+Kananaana findifufanoo Rabannafa narí anaiqimara faqa araamuna qara faqa nimooqa namasee nimandamasee amaaqa finau.   
 Yakooboofa miqooqari findi fufanoo narí anaukoo unnai aanai fimaru fanoo Anutuna angiroouqa aanai ani paquriqau.
 Yakooboofa nindafamaseenoo qinau. Maa maqa maaqafa Anutuna uiqaana maqusa maridanoo. Miqi qimasee mi maqusana auqureenoo Maqannaimmee qinau.
 Yakooboofa narí faiqi namu qaaramoo ufa maree narí afasaafa Eesau funnai fuaqeera niiqoofaqa Eedoomma maqa maaqai fiqau.
@@ -1741,6 +1742,10 @@ Miqimmasoofanoo Faraoofa Mooseesa Aaroonasa naaramaseenoo qimanniminau. Innee ma
 Mooseefa narí qimaminoo qinau. Maasa sia amana miqianaura. Isipa maqannaasa Yaaweena maasa Anutuna tatufirana suqa amiranara nikooqaandoora. Maasa maa aandausannoo tatufirana suqarafa Isipa maqannaasa nikooqarana nimianaqa maasa qiqafamaseeqa oonisamu maasa kuqa darifoora.
 Maasa qaaramoo faasaana aadana maqa maaqaki oonuree aandau tatufirana Yaaweena maasa Anutuna narí qimannimundee kai iqa suqa amianaura.
 Faraoofa iriseenoo qinau. Doo amana innee aadana maqa maaqai oonu maridaqa aandau tatufirana suqasee Yaaweena inneeqa Anutuna amiaqa. Sia nianai fuaqa, adeedi maridaqa innaaru qidaqa qiniara faqa innaaru qiaqa.
+Mooseefa Faraoona ufa iriseenoo qimaminau. Ani maaqakiqari raudeeqa qumureeqa innaaru qianaura. Duna kananaana faufaari taikaannoo. Ani maaqaki faqa ani ainainiranasaa rakisirausa maaqaki faqa ani maqannaasa maaqaki faqa duna kananaana taikaannoo. Faraoo sia kaifaa unna qimaseenana qaoo qia. Isaraee maqannaasa Yaaweena tatufirana suqamiranara sia kafaa qaoo qia.   
+Miqi qimaseenoo Mooseefa Faraoona maaqaki aiseenoo raudamafinoo Yaaweenara innaaru qinau.   
+Yaaweefa Mooseena irara ufa iriseenoo faufaari Faraoona maaqakinaana faqa mina ainainiranasaa rakisi marusa maaqakinaana faqa mina maqannaasa maaqakinaana faqa aiqama taikannisanau. Sia moodaa faufaari kaqi marinau.   
+Miqi marufanoo Faraoofa kafaa kaukaata qimaseenoo sia Isaraee maqannaasa idukusoofaqa fiqau.   
 Anutufa kaifaa Mooseena qimaminau. Anee Faraoo finnai oonureenana maaqi qimaseenana qimamia. Oo Faraoo, Yaaweefa Heeburu maqannaa Anutufa aniara maaqi qidanoo. Anee qini qiku qisauku idukusainaqa qiniara innaaru qimaseeqa qimooqiaqee qinoo.
 Anee kaifaa qaoo qimasee Isaraee maqannaasa sia idukinaqa, qinee manda auriranara qiananoo ani aandau qoosauqa faqa doonkiuqa faqa kameerauqa faqa burimakauqa faqa sipsipauqa faqa mimmiuqa faqa mi aurirana nimianauranoo.
 <range>
@@ -2143,6 +2148,7 @@ Mi suara siutafa tootooqirana amianifeera quqaqaina marifanoo nanee moo ainaina 
 Innee sia qini Anutusara manda ufa qiaqa. Inniqa rakisirausara faqa sia miqi qiaqa.
 Innee fuka narana afiana neeqa sakuma faqa uainna faqa oorifa fadameena faqa inneeqa ooqa faiqi faqa qini Anutusa naaree qimiaqa.
 Inneeqa burimakau sipsipa ooqasaa maqarana akoonauqa dinni taikaseenoo dinni oonu qaara marasee 7 faasaana narí anoona faqa mariseenoo dinni oonu qaaramoo 8 faasaanaikinaqa mina arusee tatufirana suqa qimiaqa.
+Innee qini faiqí anaasee marianara kaasau faini fannoo aru quqaqainna aandauna amaqi sia suqasee naaqa. Faini mara nimifaqa naaqa.   
 Innee aatata qaraa unna ufa iriseeqa sia moona munu qimamia. Innee sia aaqee mari fasiqana unna ufannai mina dadaaqiaqa.
 Kootaki oonureeqa moomoosa unna ufa qifana anee sia misa dadaaqia. Misa ufaki kikiqa mafi andeeqara ufa mara furufarifana sia misa dadaaqia.
 Kudi fasiqa moo fannoo kootaki kikiqa mafinana sia kudi marinnana roo qimasee dadaaqia. Andeeqara nara kai qiaqa.
@@ -2744,6 +2750,74 @@ Miqimmafunara Mooseefa sia uiqaana maqa keeqanau.
 Qasuru fannoo uqeeree fukari kai Isaraee maqannaasa nári uiqaana maqa faqa Yaaweena uiqaana maqa faqa aiqama ainaina faqa tatu maree fiqau.
 Qasuru fannoo kaqi miqoo marufaqa misa faqa kaqi miqoo mariqau.
 Isaraee maqannaasa fida marufanoo qasuru fannoo aiqama faasaana Yaaweena uiqaana maqa akiiaaqa marinau. Aiqama eendaki idauruara foora mina akiiaaqa marufaqa qafee mariqau. Miqinoo marufaqa fifiiufaqa Yaaweefa nimiraree qu maqa maaqanaki oonu raqau.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13941,6 +14015,14 @@ Mi Yuda maqannaa fasiqafa Moodeekaifa kinna Serkisisana namba 2 marinau. Yuda ma
 
 
 
+
+
+
+
+
+
+
+
 Manda oosana maree mariasa iriranamau sia fimariasa faqa Anutuna ufa rukiee mariasa faqa sia moodaanaki kimariasa faqa andeeqara oosanara fidiaqaa imariasa faqa sia ooqu maria fasiqausa mi manda oosanausara rufiee mariasa misa asasiranaki maridaqa.
 Miqi maria andeeqara fasiqa anaaseesa Anutuna sandufamau fuanara asasirana maraidaqa. Misa faasaana faqa eendanaki faqa mi sandufana asaana rumasee irimaree fidaqa.
 Miqi maria fasiqa anaaseesa saqari nammari aaqa ummaqirafara foora iqa mariasa maridaqa narí qanaa mina aqama amiqimmasee iraidanoo mina amanee sia kakasidanoo. Miqira fasiqa anaasee nana ainainee auqaafanoo anoonaikidanoo.
@@ -17383,6 +17465,58 @@ Mi anaaseena faiqi namu nári ninoonara asasiafanoo mina afaaqi fannoo faqa mina
 Moomoo anaasee amiqira ainaina auqee mariasa maridaqa, anee misa narusee uriqararafa mariananoo.
 Moo anaasee fifau reendeenirafa maridanoo. Amiqira afaaqa faqaafa mina amiqirafa dauni taikaannoo. Yaaweena ufa mau fimari aanaaseena kai amooqiaqa.
 Mifa auqai ainaina akiiqara uriqarara auqu amia. Mifa auqai ainainna fannoo mina auqu uqeerarana amidanoo.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -27692,6 +27826,7 @@ Maa fasiqa qanda innee maramaree aniana sia moo amaana maqakinaana qummuari mari
 Deemeetiriusafa faqa narí moodaa saika faqaasa faqa moo fasiqa ufa amiraree qinanoo maasa ufa irira suqirafa maridanoo ufa andeeqee maria fasiqausa miqoo maridaqa misa miqookai nári ufa andeeqaaqa.
 Ufa andeeqee mariasa sia amanaikifanoo faiqí anaasee ufa suqirafa narí qaanaa kai ufa suquaqa.
 Roomma maqannaasa maa fifau tutuqirana iriseeqa maasa diqifaara, misa maasara iraifaqa nana ufa fee qimannimianuree sia ufa oosana maridanoo.
+Miqi qimaseenoo aiqamausa niqiqoofaqa fifainiqau.   
 Eefeesusa maqusaki firaa tutuqirafa taikoofanoo Pauroofa Yisuna ufa irimarusa suqu quqaseenoo pooduqara ufa qimannimiseenoo nimandamaseenoo doo quqasee Maseedoonia maqa maaqai finau.
 Maseedoonia maqa maaqaki oonuree aniree idanoo Yisuna ufa irimarusa pooduqara ufa maqee maqee qimannimimarinau. Miqoo qaraasa pooduqama nimaqaseenoo quqasee Kirisa maqa maaqai ooqureenoo miqooqari moo quqoona maranau.
 Pauroofa Kirisa maqa maaqaindari sipaki akaramafufanoo Asia maqa maaqai firaree qufaqa Yuda maqannaasa irisee mina arirarufanoo moo fannoo iriseenoo Pauroona qimamufanoo rufiaseenoo kafaa Maseedoonia maqa maaqakinai fiqummakufanoo Tarooasa maqusai firaree qinau.
@@ -29122,6 +29257,7 @@ Karaambaiqa afeeka uriqararana qimuna, sia inni rapeepaamma aqira uriqararana qi
 Qini qikaqaafasaa doo maqee akara taikaanaura. Innee kaaqa andeeqaranara afeekaikamasee marararee qimariasa mariafanoo, qini ufa qunnana amiqimasee iriaqa, sia nariara nariara rairaiqiaqa, moodaanaki maridaqa asooaranaki mariaqa. Faiqí aanaaseera nimuqusirana nimimari Anutufa faqa naundura asooarana nimimari Anutufa faqa inni faqa mariani.
 Anutuna ufa irimaria fasiqa anaaseesa aiqama inni nimandaidaqa.
 Asauku mundirafa Yisufa maasa karaambaiqa mina asasamasee dadaaqira oosana faqa Anutufa faiqí aanaaseera nimuqusirana faqa naaquqara andeeqara maraquna moodaanaki kirana faqa inni aiqamausaki faqa mariani.
+
 Qinee Pauroosa Yisufa diqiqoo fasiqausa maridaqa maa pasana akara rumannimaqaidaqa. Sia faiqí faiqi moo fannoo qini mareeqee Yisufa niqiqoo saikanaki quqaqoosa maridaqa, sia Anutufa moo fasiqara qufanoo qini mara quqanau. Anutuna asauku mundirafa Yisufa faqa narí akoona Anutuna faqa Yisuna kuqiranakinaana uqeera quqoofa miqandakai qini rafaaqafusee mara quqaqoosa maridaqa maa saikanara qidaqa.
 Maaqoo maria nikaqaafasaasa dadaaqida inni Karatia maqannaasa nimandaidaqa, Karatia maqa maaqaki Yisuna ufara suqimariasa inni nimandaidaqa.
 Maasa aiqamausa qikoofa Anutufa faqa mina asauku mundirafa Yisufa maasa Karaambaiqa faqa Anutuna idaaqira amiqi amiqirana faqa naundura asooarana faqa inni nimiani.

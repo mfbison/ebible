@@ -926,7 +926,7 @@ Dijo más Labán á Jacob: He aquí este majano, y he aquí este título, que he
 Testigo sea este majano, y testigo sea este título, que ni yo pasaré contra ti este majano, ni tú pasarás contra mí este majano ni este título, para mal.
 El Dios de Abraham, y el Dios de Nachôr juzgue entre nosotros, el Dios de sus padres. Y Jacob juró por el temor de Isaac su padre.
 Entonces Jacob inmoló víctimas en el monte, y llamó á sus hermanos á comer pan: y comieron pan, y durmieron aquella noche en el monte.
-
+Y levantóse Labán de mañana, y besó sus hijos y sus hijas, y los bendijo; y retrocedió y volvióse á su lugar.  
 Y JACOB se fué su camino, y saliéronle al encuentro ángeles de Dios.
 Y dijo Jacob cuando los vió: El campo de Dios es este: y llamó el nombre de aquel lugar Mahanaim.
 Y envió Jacob mensajeros delante de sí á Esaú su hermano, á la tierra de Seir, campo de Edom.
@@ -1742,10 +1742,10 @@ Entonces Faraón llamó á Moisés y á Aarón, y díjoles: Andad, sacrificad á
 Y Moisés respondió: No conviene que hagamos así, porque sacrificaríamos á Jehová nuestro Dios la abominación de los Egipcios. He aquí, si sacrificáramos la abominación de los Egipcios delante de ellos, ¿no nos apedrearían?
 Camino de tres días iremos por el desierto, y sacrificaremos á Jehová nuestro Dios, como él nos dirá.
 Y dijo Faraón: Yo os dejaré ir para que sacrifiquéis á Jehová vuestro Dios en el desierto, con tal que no vayáis más lejos: orad por mí.
-
-
-
-
+Y respondió Moisés: He aquí, en saliendo yo de contigo, rogaré á Jehová que las diversas suertes de moscas se vayan de Faraón, y de sus siervos, y de su pueblo mañana; con tal que Faraón no falte más, no dejando ir al pueblo á sacrificar á Jehová.  
+Entonces Moisés salió de con Faraón, y oró á Jehová.  
+Y Jehová hizo conforme á la palabra de Moisés; y quitó todas aquellas moscas de Faraón, y de sus siervos, y de su pueblo, sin que quedara una.  
+Mas Faraón agravó aún esta vez su corazón, y no dejó ir al pueblo.  
 ENTONCES Jehová dijo á Moisés: Entra á Faraón, y dile: Jehová, el Dios de los Hebreos, dice así: Deja ir á mi pueblo, para que me sirvan;
 Porque si no lo quieres dejar ir, y los detuvieres aún,
 He aquí la mano de Jehová será sobre tus ganados que están en el campo, caballos, asnos, camellos, vacas y ovejas, con pestilencia gravísima:
@@ -2148,7 +2148,7 @@ Porque sólo aquello es su cubierta, es aquél el vestido para cubrir sus carnes
 No denostarás á los jueces, ni maldecirás al príncipe de tu pueblo.
 No dilatarás la primicia de tu cosecha, ni de tu licor: me darás el primogénito de tus hijos.
 Así harás con el de tu buey y de tu oveja: siete días estará con su madre, y al octavo día me lo darás.
-
+Y habéis de serme varones santos: y no comeréis carne arrebatada de las fieras en el campo; á los perros la echaréis.  
 NO admitirás falso rumor. No te concertarás con el impío para ser testigo falso.
 No seguirás á los muchos para mal hacer; ni responderás en litigio inclinándote á los más para hacer agravios;
 Ni al pobre distinguirás en su causa.
@@ -2884,13 +2884,13 @@ Esta es la ofrenda de Aarón y de sus hijos, que ofrecerán á Jehová el día q
 En sartén se aderezará con aceite; frita la traerás, y los pedazos cocidos del presente ofrecerás á Jehová en olor de suavidad.
 Y el sacerdote que en lugar de Aarón fuere ungido de entre sus hijos, hará la ofrenda; estatuto perpetuo de Jehová: toda ella será quemada.
 Y todo presente de sacerdote será enteramente quemado; no se comerá.
-
-
-
-
-
-
-
+Y habló Jehová á Moisés, diciendo:  
+Habla á Aarón y á sus hijos, diciendo: Esta es la ley de la expiación: en el lugar donde será degollado el holocausto, será degollada la expiación por el pecado delante de Jehová: es cosa santísima.  
+El sacerdote que la ofreciere por expiación, la comerá: en el lugar santo será comida, en el atrio del tabernáculo del testimonio.  
+Todo lo que en su carne tocare, será santificado; y si cayere de su sangre sobre el vestido, lavarás aquello sobre que cayere, en el lugar santo.  
+Y la vasija de barro en que fuere cocida, será quebrada: y si fuere cocida en vasija de metal, será fregada y lavada con agua.  
+Todo varón de entre los sacerdotes la comerá: es cosa santísima.  
+Mas no se comerá de expiación alguna, de cuya sangre se metiere en el tabernáculo del testimonio para reconciliar en el santuario: al fuego será quemada.  
 ASIMISMO esta es la ley de la expiación de la culpa: es cosa muy santa.
 En el lugar donde degollaren el holocausto, degollarán la víctima por la culpa; y rociará su sangre en derredor sobre el altar:
 Y de ella ofrecerá todo su sebo, la cola, y el sebo que cubre los intestinos.
@@ -4241,21 +4241,21 @@ Y abrió la tierra su boca, y tragólos á ellos, y á sus casas, y á todos los
 Y ellos, con todo lo que tenían, descendieron vivos al abismo, y cubriólos la tierra, y perecieron de en medio de la congregación.
 Y todo Israel, los que estaban en derredor de ellos, huyeron al grito de ellos; porque decían: No nos trague también la tierra.
 Y salió fuego de Jehová, y consumió los doscientos y cincuenta hombres que ofrecían el sahumerio.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Entonces Jehová habló á Moisés, diciendo:  
+Di á Eleazar, hijo de Aarón sacerdote, que tome los incensarios de en medio del incendio, y derrame más allá el fuego; porque son santificados:  
+Los incensarios de estos pecadores contra sus almas: y harán de ellos planchas extendidas para cubrir el altar: por cuanto ofrecieron con ellos delante de Jehová, son santificados; y serán por señal á los hijos de Israel.  
+Y el sacerdote Eleazar tomó los incensarios de metal con que los quemados habían ofrecido; y extendiéronlos para cubrir el altar,  
+En recuerdo á los hijos de Israel que ningún extraño que no sea de la simiente de Aarón, llegue á ofrecer sahumerio delante de Jehová, porque no sea como Coré, y como su séquito; según se lo dijo Jehová por mano de Moisés.  
+El día siguiente toda la congregación de los hijos de Israel murmuró contra Moisés y Aarón, diciendo: Vosotros habéis muerto al pueblo de Jehová.  
+Y aconteció que, como se juntó la congregación contra Moisés y Aarón, miraron hacia el tabernáculo del testimonio, y he aquí la nube lo había cubierto, y apareció la gloria de Jehová.  
+Y vinieron Moisés y Aarón delante del tabernáculo del testimonio.  
+Y Jehová habló á Moisés, diciendo:  
+Apartaos de en medio de esta congregación, y consumirélos en un momento. Y ellos se echaron sobre sus rostros.  
+Y dijo Moisés á Aarón: Toma el incensario, y pon en él fuego del altar, y sobre él pon perfume, y ve presto á la congregación, y haz expiación por ellos; porque el furor ha salido de delante de la faz de Jehová: la mortandad ha comenzado.  
+Entonces tomó Aarón <span class='add'>el incensario</span>, como Moisés dijo, y corrió en medio de la congregación: y he aquí que la mortandad había comenzado en el pueblo: y él puso perfume, é hizo expiación por el pueblo.  
+Y púsose entre los muertos y los vivos; y cesó la mortandad.  
+Y los que murieron en aquella mortandad fueron catorce mil y setecientos, sin los muertos por el negocio de Coré.  
+Después se volvió Aarón á Moisés á la puerta del tabernáculo del testimonio, cuando la mortandad había cesado.  
 Y HABLÓ Jehová á Moisés, diciendo:
 Habla á los hijos de Israel, y toma de ellos una vara por cada casa de los padres, de todos los príncipes de ellos, doce varas conforme á las casas de sus padres; y escribirás el nombre de cada uno sobre su vara.
 Y escribirás el nombre de Aarón sobre la vara de Leví; porque cada cabeza de familia de sus padres tendrá una vara.
@@ -5300,7 +5300,7 @@ Guarda y escucha todas estas palabras que yo te mando, porque te vaya bien á ti
 Cuando hubiere devastado delante de ti Jehová tu Dios las naciones á donde tú vas para poseerlas, y las heredares, y habitares en su tierra,
 Guárdate que no tropieces en pos de ellas, después que fueren destruídas delante de ti: no preguntes acerca de sus dioses, diciendo: De la manera que servían aquellas gentes á sus dioses, así haré yo también.
 No harás así á Jehová tu Dios; porque todo lo que Jehová aborrece, hicieron ellos á sus dioses; pues aun á sus hijos é hijas quemaban en el fuego á sus dioses.
-
+Cuidaréis de hacer todo lo que yo os mando: no añadirás á ello, ni quitarás de ello.  
 CUANDO se levantare en medio de ti profeta, ó soñador de sueños, y te diere señal ó prodigio,
 Y acaeciere la señal ó prodigio que él te dijo, diciendo: Vamos en pos de dioses ajenos, que no conociste, y sirvámosles;
 No darás oído á las palabras de tal profeta, ni al tal soñador de sueños: porque Jehová vuestro Dios os prueba, para saber si amáis á Jehová vuestro Dios con todo vuestro corazón, y con toda vuestra alma.
@@ -5529,7 +5529,7 @@ Y á la moza no harás nada; no tiene la moza culpa de muerte: porque como cuand
 Porque él la halló en el campo: dió voces la moza desposada, y no hubo quien la valiese.
 Cuando alguno hallare moza virgen, que no fuere desposada, y la tomare, y se echare con ella, y fueren hallados;
 Entonces el hombre que se echó con ella dará al padre de la moza cincuenta piezas de plata, y ella será su mujer, por cuanto la humilló: no la podrá despedir en todos sus días.
-
+No tomará alguno la mujer de su padre, ni descubrirá el regazo de su padre.  
 NO entrará en la congregación de Jehová el que fuere quebrado, ni el castrado.
 No entrará bastardo en la congregación de Jehová: ni aun en la décima generación entrará en la congregación de Jehová.
 No entrará Ammonita ni Moabita en la congregación de Jehová; ni aun en la décima generación entrará en la congregación de Jehová para siempre:
@@ -5739,7 +5739,7 @@ Y responderán: Por cuanto dejaron el pacto de Jehová el Dios de sus padres, qu
 Y fueron y sirvieron á dioses ajenos, é inclináronse á ellos, dioses que no conocían, y que ninguna cosa les habían dado:
 Encendióse por tanto, el furor de Jehová contra esta tierra, para traer sobre ella todas las maldiciones escritas en este libro;
 Y Jehová los desarraigó de su tierra con enojo, y con saña, y con furor grande, y los echó á otra tierra, como hoy.
-
+Las cosas secretas pertenecen á Jehová nuestro Dios: mas las reveladas son para nosotros y para nuestros hijos por siempre, para que cumplamos todas las palabras de esta ley.  
 Y SERÁ que, cuando te sobrevinieren todas estas cosas, la bendición y la maldición que he puesto delante de ti, y volvieres á tu corazón en medio de todas las gentes á las cuales Jehová tu Dios te hubiere echado,
 Y te convirtieres á Jehová tu Dios, y obedecieres á su voz conforme á todo lo que yo te mando hoy, tú y tus hijos, con todo tu corazón y con toda tu alma,
 Jehová también volverá tus cautivos, y tendrá misericordia de ti, y tornará á recogerte de todos los pueblos á los cuales te hubiere esparcido Jehová tu Dios.
@@ -8544,7 +8544,7 @@ Y el rey dijo: ¿El mozo Absalom tiene paz? Y Ahimaas respondió: Vi yo un grand
 Y el rey dijo: Pasa, y ponte allí. Y él pasó, y paróse.
 Y luego vino Cusi, y dijo: Reciba nueva mi señor el rey, que hoy Jehová ha defendido tu causa de la mano de todos los que se habían levantado contra ti.
 El rey entonces dijo á Cusi: ¿El mozo Absalom tiene paz? Y Cusi respondió: Como aquel mozo sean los enemigos de mi señor el rey, y todos los que se levantan contra ti para mal.
-
+Entonces el rey se turbó, y subióse á la sala de la puerta, y lloró; y yendo, decía así: ¡Hijo mío Absalom, hijo mío, hijo mío Absalom! ¡Quién me diera que muriera yo en lugar de ti, Absalom, hijo mío, hijo mío!  
 Y DIERON aviso á Joab: He aquí el rey llora, y hace duelo por Absalom.
 Y volvióse aquel día la victoria en luto para todo el pueblo; porque oyó decir el pueblo aquel día que el rey tenía dolor por su hijo.
 Entróse el pueblo aquel día en la ciudad escondidamente, como suele entrar á escondidas el pueblo avergonzado que ha huído de la batalla.
@@ -8899,20 +8899,20 @@ Josaphat hijo de Pharua, en Issachâr;
 Semei hijo de Ela, en Benjamín;
 Geber hijo de Uri, en la tierra de Galaad, la tierra de Sehón rey de los Amorrheos, y de Og rey de Basán; éste era el único gobernador en aquella tierra.
 Judá é Israel eran muchos, como la arena que está junto á la mar en multitud, comiendo y bebiendo y alegrándose.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Y Salomón señoreaba sobre todos los reinos, desde el río de la tierra de los Filisteos hasta el término de Egipto: y traían presentes, y sirvieron á Salomón todos los días que vivió.  
+Y la despensa de Salomón era cada día treinta coros de flor de harina, y sesenta coros de harina.  
+Diez bueyes engordados, y veinte bueyes de pasto, y cien ovejas; sin los ciervos, cabras, búfalos, y aves engordadas.  
+Porque él señoreaba en toda la región que estaba de la otra parte del río, desde Tiphsa hasta Gaza, sobre todos los reyes de la otra parte del río; y tuvo paz por todos lados en derredor suyo.  
+Y Judá é Israel vivían seguros, cada uno debajo de su parra y debajo de su higuera, desde Dan hasta Beer-seba, todos los días de Salomón.  
+Tenía además de esto Salomón cuarenta mil caballos en sus caballerizas para sus carros, y doce mil jinetes.  
+Y estos gobernadores mantenían al rey Salomón, y á todos los que á la mesa del rey Salomón venían, cada uno un mes; y hacían que nada faltase.  
+Hacían también traer cebada y paja para los caballos y para las bestias de carga, al lugar donde él estaba, cada uno conforme al cargo que tenía.  
+Y dió Dios á Salomón sabiduría, y prudencia muy grande, y anchura de corazón como la arena que está á la orilla del mar.  
+Que fué mayor la sabiduría de Salomón que la de todos los orientales, y que toda la sabiduría de los Egipcios.  
+Y aun fué más sabio que todos los hombres; más que Ethán Ezrahita, y que Emán y Calchôl y Darda, hijos de Mahol: y fué nombrado entre todas las naciones de alrededor.  
+Y propuso tres mil parábolas; y sus versos fueron mil y cinco.  
+También disertó de los árboles, desde el cedro del Líbano hasta el hisopo que nace en la pared. Asimismo disertó de los animales, de las aves, de los reptiles, y de los peces.  
+Y venían de todos los pueblos á oir la sabiduría de Salomón, y de todos los reyes de la tierra, donde había llegado la fama de su sabiduría.  
 HIRAM rey de Tiro envió también sus siervos á Salomón, luego que oyó que lo habían ungido por rey en lugar de su padre: porque Hiram había siempre amado á David.
 Entonces Salomón envió á decir á Hiram:
 Tú sabes como mi padre David no pudo edificar casa al nombre de Jehová su Dios, por las guerras que le cercaron, hasta que Jehová puso sus enemigos bajo las plantas de sus pies.
@@ -9899,7 +9899,7 @@ Entonces Joiada hizo alianza entre Jehová y el rey y el pueblo, que serían pue
 Y todo el pueblo de la tierra entró en el templo de Baal, y derribáronlo: asimismo despedazaron enteramente sus altares y sus imágenes, y mataron á Mathán sacerdote de Baal delante de los altares. Y el sacerdote puso guarnición sobre la casa de Jehová.
 Después tomó los centuriones, y capitanes, y los de la guardia, y á todo el pueblo de la tierra, y llevaron al rey desde la casa de Jehová, y vinieron por el camino de la puerta de los de la guardia á la casa del rey; y sentóse el rey sobre el trono de los reyes.
 Y todo el pueblo de la tierra hizo alegrías, y la ciudad estuvo en reposo, habiendo sido Athalía muerta á cuchillo junto á la casa del rey.
-
+Era Joas de siete años cuando comenzó á reinar.  
 EN el séptimo año de Jehú comenzó á reinar Joas, y reinó cuarenta años en Jerusalem. El nombre de su madre fué Sibia, de Beer-seba.
 Y Joas hizo lo recto en ojos de Jehová todo el tiempo que le dirigió el sacerdote Joiada.
 Con todo eso los altos no se quitaron; que aun sacrificaba y quemaba el pueblo perfumes en los altos.
@@ -10586,21 +10586,21 @@ Y á los hijos de Merari, por sus linajes, de la tribu de Rubén, y de la tribu 
 Y dieron los hijos de Israel á los Levitas ciudades con sus ejidos.
 Y dieron por suerte de la tribu de los hijos de Judá, y de la tribu de los hijos de Simeón, y de la tribu de los hijos de Benjamín, las ciudades que nombraron por sus nombres.
 Y á los linajes de los hijos de Coath dieron ciudades con sus términos de la tribu de Ephraim.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Y diéronles las ciudades de acogimiento, á Sichêm con sus ejidos en el monte de Ephraim, y á Gezer con sus ejidos,  
+Y á Jocmeam con sus ejidos, y á Beth-oron con sus ejidos,  
+Y á Ajalón con sus ejidos, y á Gath-rimmón con sus ejidos.  
+De la media tribu de Manasés, á Aner con sus ejidos, y á Bilam con sus ejidos, para los del linaje de los hijos de Coath que habían quedado.  
+Y á los hijos de Gersón <span class='add'>dieron</span> de la familia de la media tribu de Manasés, á Golan en Basán con sus ejidos y á Astharoth con sus ejidos;  
+Y de la tribu de Issachâr, á Cedes con sus ejidos, á Dobrath con sus ejidos,  
+Y á Ramoth con sus ejidos, y á Anem con sus ejidos;  
+Y de la tribu de Aser, á Masal con sus ejidos, y á Abdón con sus ejidos,  
+Y á Ucoc con sus ejidos, y á Rehob con sus ejidos;  
+Y de la tribu de Nephtalí, á Cedes en Galilea con sus ejidos, y á Ammón con sus ejidos, á Chîriath-jearim con sus ejidos.  
+Y á los hijos de Merari que habían quedado, <span class='add'>dieron</span> de la tribu de Zabulón á Rimmono con sus ejidos, y á Thabor con sus ejidos;  
+Y de la otra parte del Jordán de Jericó, al oriente del Jordán, <span class='add'>dieron</span>, de la tribu de Rubén, á Beser en el desierto con sus ejidos; y á Jasa con sus ejidos,  
+Y á Chêdemoth con sus ejidos, y á Mephaath con sus ejidos;  
+Y de la tribu de Gad, á Ramot en Galaad con sus ejidos, y á Mahanaim con sus ejidos,  
+Y á Hesbón con sus ejidos, y á Jacer con sus ejidos.  
 LOS hijos de Issachâr, cuatro: Thola, Phúa, Jabsub, y Simrón.
 Los hijos de Thola: Uzzi, Rephaías, Jeriel, Jamai, Jibsam y Samuel, cabezas en las familias de sus padres. De Thola fueron contados por sus linajes en el tiempo de David, veintidós mil seiscientos hombres muy valerosos.
 Hijo de Uzzi fué Izrahías; y los hijos de Izrahías: Michâel, Obadías, Joel, é Isías: todos, cinco príncipes.
@@ -11296,7 +11296,7 @@ Hijo de una mujer de las hijas de Dan, mas su padre fué de Tiro; el cual sabe t
 Ahora pues, enviará mi señor á sus siervos el trigo y cebada, y aceite y vino, que ha dicho;
 Y nosotros cortaremos en el Líbano la madera que hubieres menester, y te la traeremos en balsas por la mar hasta Joppe, y tú la harás llevar hasta Jerusalem.
 Y contó Salomón todos los hombres extranjeros que estaban en la tierra de Israel, después de haberlos ya contado David su padre, y fueron hallados ciento cincuenta y tres mil seiscientos.
-
+Y señaló de ellos setenta mil para llevar cargas, y ochenta mil que cortasen en el monte, y tres mil y seiscientos por sobrestantes para hacer trabajar al pueblo.  
 Y COMENZÓ Salomón á edificar la casa en Jerusalem, en el monte Moria que había sido mostrado á David su padre, en el lugar que David había preparado en la era de Ornán Jebuseo.
 Y comenzó á edificar en el mes segundo, á dos del mes, en el cuarto año de su reinado.
 Estas son las medidas de que Salomón fundó el edificio de la casa de Dios. La primera medida fué, la longitud de sesenta codos; y la anchura de veinte codos.
@@ -11558,7 +11558,7 @@ Y clamó Asa á Jehová su Dios, y dijo: Jehová, no tienes tú más con el gran
 Y Jehová deshizo los Etiopes delante de Asa y delante de Judá; y huyeron los Etiopes.
 Y Asa, y el pueblo que con él estaba, lo siguió hasta Gerar: y cayeron los Etiopes hasta no quedar en ellos aliento; porque fueron deshechos delante de Jehová y de su ejército. Y les tomaron muy grande despojo.
 Batieron también todas las ciudades alrededor de Gerar, porque el terror de Jehová fué sobre ellos: y saquearon todas las ciudades, porque había en ellas gran despojo.
-
+Asimismo dieron sobre las cabañas de los ganados, y trajeron muchas ovejas y camellos, y volviéronse á Jerusalem.  
 Y FUÉ el espíritu de Dios sobre Azarías hijo de Obed;
 Y salió al encuentro á Asa, y díjole: Oidme, Asa, y todo Judá y Benjamín: Jehová es con vosotros, si vosotros fuereis con él: y si le buscareis, será hallado de vosotros; mas si le dejareis, él también os dejará.
 Muchos días ha estado Israel sin verdadero Dios y sin sacerdote, y sin enseñador y sin ley:
@@ -12451,12 +12451,12 @@ Después miré, y levantéme, y dije á los principales y á los magistrados, y 
 Y sucedió que como oyeron nuestros enemigos que lo habíamos entendido, Dios disipó el consejo de ellos, y volvímonos todos al muro, cada uno á su obra.
 Mas fué que desde aquel día la mitad de los mancebos trabajaba en la obra, y la otra mitad de ellos tenía lanzas y escudos, y arcos, y corazas; y los príncipes estaban tras toda la casa de Judá.
 Los que edificaban en el muro, y los que llevaban cargas y los que cargaban, con la una mano trabajaban en la obra, y en la otra tenían la espada.
-
-
-
-
-
-
+Porque los que edificaban, cada uno tenía su espada ceñida á sus lomos, y así edificaban: y el que tocaba la trompeta estaba junto á mí.  
+Y dije á los principales, y á los magistrados y al resto del pueblo: La obra es grande y larga, y nosotros estamos apartados en el muro, lejos los unos de los otros:  
+En el lugar donde oyereis la voz de la trompeta, reuníos allí á nosotros: nuestro Dios peleará por nosotros.  
+Nosotros pues trabajábamos en la obra; y la mitad de ellos tenían lanzas desde la subida del alba hasta salir las estrellas.  
+También dije entonces al pueblo: Cada uno con su criado se quede dentro de Jerusalem, y hágannos de noche centinela, y de día á la obra.  
+Y ni yo, ni mis hermanos, ni mis mozos, ni la gente de guardia que me seguía, desnudamos nuestro vestido: cada uno se desnudaba <span class='add'>solamente</span> para lavarse.  
 ENTONCES fué grande el clamor del pueblo y de sus mujeres contra los Judíos sus hermanos.
 Y había quien decía: Nosotros, nuestros hijos y nuestras hijas, somos muchos: hemos por tanto tomado grano para comer y vivir.
 Y había quienes decían: Hemos empeñado nuestras tierras, y nuestras viñas, y nuestras casas, para comprar grano en el hambre.
@@ -12567,7 +12567,7 @@ Camellos, cuatrocientos treinta y cinco; asnos, seis mil setecientos y veinte.
 Y algunos de los príncipes de las familias dieron para la obra. El Tirsatha dió para el tesoro mil dracmas de oro, cincuenta tazones, y quinientas treinta vestiduras sacerdotales.
 Y de los príncipes de las familias dieron para el tesoro de la obra, veinte mil dracmas de oro, y dos mil y doscientas libras de plata.
 Y lo que dió el resto del pueblo fué veinte mil dracmas de oro, y dos mil libras de plata, y sesenta y siete vestiduras sacerdotales.
-
+Y habitaron los sacerdotes y los Levitas, y los porteros, y los cantores, y los del pueblo, y los Nethineos, y todo Israel, en sus ciudades. Y venido el mes séptimo, los hijos de Israel estaban en sus ciudades.  
 Y JUNTÓSE todo el pueblo como un solo hombre en la plaza que está delante de la puerta de las Aguas, y dijeron á Esdras el escriba, que trajese el libro de la ley de Moisés, la cual mandó Jehová á Israel.
 Y Esdras el sacerdote, trajo la ley delante de la congregación, así de hombres como de mujeres, y de todo entendido para escuchar, el primer día del mes séptimo.
 Y leyó en el libro delante de la plaza que está delante de la puerta de las Aguas, desde el alba hasta el medio día, en presencia de hombres y mujeres y entendidos; y los oídos de todo el pueblo estaban atentos al libro de la ley.
@@ -12623,7 +12623,7 @@ Y nuestros reyes, nuestros príncipes, nuestros sacerdotes, y nuestros padres, n
 Y ellos en su reino y en tu mucho bien que les diste, y en la tierra espaciosa y pingüe que entregaste delante de ellos, no te sirvieron, ni se convirtieron de sus malas obras.
 He aquí que hoy somos siervos, henos aquí, siervos en la tierra que diste á nuestros padres para que comiesen su fruto y su bien.
 Y se multiplica su fruto para los reyes que has puesto sobre nosotros por nuestros pecados, quienes se enseñorean sobre nuestros cuerpos, y sobre nuestras bestias, conforme á su voluntad, y estamos en grande angustia.
-
+A causa pues de todo eso nosotros hacemos fiel alianza, y la escribimos, signada de nuestros príncipes, de nuestros Levitas, y de nuestros sacerdotes.  
 Y LOS que firmaron fueron, Nehemías el Tirsatha, hijo de Hachâlías, y Sedecías,
 Seraías, Azarías, Jeremías,
 Pashur, Amarías, Malchías,
@@ -13998,14 +13998,14 @@ Las partes momias de su carne están apretadas: están en él firmes, y no se mu
 Su corazón es firme como una piedra, y fuerte como la muela de abajo.
 De su grandeza tienen temor los fuertes, y á causa de su desfallecimiento hacen por purificarse.
 Cuando alguno lo alcanzare, ni espada, ni lanza, ni dardo, ni coselete durará.
-
-
-
-
-
-
-
-
+El hierro estima por pajas, y el acero por leño podrido.  
+Saeta no le hace huir; las piedras de honda se le tornan aristas.  
+Tiene toda arma por hojarascas, y del blandir de la pica se burla.  
+ Por debajo <span class='add'>tiene</span> agudas conchas; Imprime <span class='add'>su</span> agudez en el suelo.  
+Hace hervir como una olla la profunda mar, y tórnala como una olla de ungüento.  
+En pos de sí hace resplandecer la senda, que parece que la mar es cana.  
+No hay sobre la tierra su semejante, hecho para nada temer.  
+Menosprecia toda cosa alta: es rey sobre todos los soberbios.  
 Y RESPONDIÓ Job á Jehová, y dijo:
 Yo conozco que todo lo puedes, y que no hay pensamiento que se esconda de ti.
 ¿Quién es el que oscurece el consejo sin ciencia? por tanto yo denunciaba lo que no entendía; cosas que me eran ocultas, y que no las sabía.
@@ -17567,7 +17567,7 @@ Este también es un gran mal, que como vino, así haya de volver. ¿Y de qué le
 Demás de esto, todos los días de su vida comerá en tinieblas, con mucho enojo y dolor y miseria.
 He aquí pues el bien que yo he visto: Que lo bueno es comer y beber, y gozar uno del bien de todo su trabajo con que se fatiga debajo del sol, todos los días de su vida que Dios le ha dado; porque esta es su parte.
 Asimismo, á todo hombre á quien Dios dió riquezas y hacienda, y le dió también facultad para que coma de ellas, y tome su parte, y goce su trabajo; esto es don de Dios.
-
+Porque no se acordará mucho de los días de su vida; pues Dios le responderá con alegría de su corazón.  
 HAY un mal que he visto debajo del cielo, y muy común entre los hombres:
 Hombre á quien Dios dió riquezas, y hacienda, y honra, y nada le falta de todo lo que su alma desea; mas Dios no le dió facultad de comer de ello, sino que los extraños se lo comen. Esto vanidad es, y enfermedad trabajosa.
 Si el hombre engendrare ciento, y viviere muchos años, y los días de su edad fueren numerosos; si su alma no se hartó del bien, y también careció de sepultura, yo digo que el abortivo es mejor que él.
@@ -17777,7 +17777,7 @@ Mas una es la paloma mía, la perfecta mía; única es á su madre, escogida á 
 ¿Quién es ésta que se muestra como el alba, hermosa como la luna, esclarecida como el sol, imponente como ejércitos en orden?
 Al huerto de los nogales descendí á ver los frutos del valle, y para ver si brotaban las vides, si florecían los granados.
 No lo supe: hame mi alma hecho como los carros de Amminadab.
-
+ Tórnate, tórnate, oh Sulamita; tórnate, tórnate, y te miraremos. ¿Qué veréis en la Sulamita? Como la reunión de dos campamentos.  
 ¡CUÁN hermosos son tus pies en los calzados, oh hija de príncipe! Los contornos de tus muslos son como joyas, obra de mano de excelente maestro.
 Tu ombligo, como una taza redonda, que no le falta bebida. Tu vientre, como montón de trigo, cercado de lirios.
 Tus dos pechos, como dos cabritos mellizos de gama.
@@ -18002,7 +18002,7 @@ Por tanto, el Señor no tomará contentamiento en sus mancebos, ni de sus huérf
 Porque la maldad se encendió como fuego, cardos y espinas devorará; y encenderáse en lo espeso de la breña, y serán alzados como humo.
 Por la ira de Jehová de los ejércitos se oscureció la tierra, y será el pueblo como pábulo del fuego: el hombre no tendrá piedad de su hermano.
 Cada uno hurtará á la mano derecha, y tendrá hambre; y comerá á la izquierda, y no se hartará: cada cual comerá la carne de su brazo:
-
+Manasés á Ephraim, y Ephraim á Manasés, y entrambos contra Judá. Ni con todo esto ha cesado su furor, antes todavía extendida su mano.  
 ¡AY de los que establecen leyes injustas, y determinando prescriben tiranía,
 Por apartar del juicio á los pobres, y por quitar el derecho á los afligidos de mi pueblo; por despojar las viudas, y robar los huérfanos!
 ¿Y qué haréis en el día de la visitación? ¿y á quién os acogeréis que os ayude, cuando viniere de lejos el asolamiento? ¿y en dónde dejaréis vuestra gloria?
@@ -19049,7 +19049,7 @@ Ahora pues, Jehová, tú eres nuestro padre; nosotros lodo, y tú el que nos for
 No te aires, oh Jehová, sobremanera, ni tengas perpetua memoria de la iniquidad: he aquí mira ahora, pueblo tuyo somos todos nosotros.
 Tus santas ciudades están desiertas, Sión es un desierto, Jerusalem una soledad.
 La casa de nuestro santuario y de nuestra gloria, en la cual te alabaron nuestros padres, fué consumida al fuego; y todas nuestras cosas preciosas han sido destruídas.
-
+ ¿Te estarás quieto, oh Jehová, sobre estas cosas? ¿callarás, y nos afligirás sobremanera?  
 FUÍ buscado de los que no preguntaban por mi; fuí hallado de los que no me buscaban. Dije á gente que no invocaba mi nombre: Heme aquí, heme aquí.
 Extendí mis manos todo el día á pueblo rebelde, el cual anda por camino no bueno, en pos de sus pensamientos;
 Pueblo que en mi cara me provoca de continuo á ira, sacrificando en huertos, y ofreciendo perfume sobre ladrillos;
@@ -19354,7 +19354,7 @@ Habla: Así ha dicho Jehová: Los cuerpos de los hombres muertos caerán como es
 Así dijo Jehová: No se alabe el sabio en su sabiduría, ni en su valentía se alabe el valiente, ni el rico se alabe en sus riquezas.
 Mas alábese en esto el que se hubiere de alabar: en entenderme y conocerme, que yo soy Jehová, que hago misericordia, juicio, y justicia en la tierra: porque estas cosas quiero, dice Jehová.
 He aquí que vienen días, dice Jehová, y visitaré sobre todo circuncidado, y sobre todo incircunciso:
-
+A Egipto, y á Judá, y á Edom, y á los hijos de Ammón y de Moab, y á todos los arrinconados en el postrer rincón, que moran en el desierto; porque todas las gentes tienen prepucio, y toda la casa de Israel tiene prepucio en el corazón.  
 OID la palabra que Jehová ha hablado sobre vosotros, oh casa de Israel.
 Así dijo Jehová: No aprendáis el camino de las gentes, ni de las señales del cielo tengáis temor, aunque las gentes las teman.
 Porque las ordenanzas de los pueblos son vanidad: porque leño del monte cortaron, obra de manos de artífice con azuela.
@@ -21093,11 +21093,11 @@ En olor de suavidad os aceptaré, cuando os hubiere sacado de entre los pueblos,
 Y sabréis que yo soy Jehová, cuando os hubiere metido en la tierra de Israel, en la tierra por la cual alcé mi mano que la daría á vuestros padres.
 Y allí os acordaréis de vuestros caminos, y de todos vuestros hechos en que os contaminasteis; y seréis confusos en vuestra misma presencia por todos vuestros pecados que cometisteis.
 Y sabréis que yo soy Jehová cuando hiciere con vosotros por amor de mi nombre, no según vuestros caminos malos, ni según vuestras perversas obras, oh casa de Israel, dice el Señor Jehová.
-
-
-
-
-
+Y fué á mí palabra de Jehová, diciendo:  
+Hijo del hombre, pon tu rostro hacia el mediodía, y derrama <span class='add'>tu palabra</span> hacia la parte austral, y profetiza contra el bosque del campo del mediodía.  
+Y dirás al bosque del mediodía: Oye palabra de Jehová: Así ha dicho el Señor Jehová: He aquí que yo enciendo en ti fuego, el cual consumirá en ti todo árbol verde, y todo árbol seco: no se apagará la llama del fuego; y serán quemados en ella todos rostros, desde el mediodía hasta el norte.  
+Y verá toda carne que yo Jehová lo encendí; no se apagará.  
+Y dije: ¡Ah, Señor Jehová! ellos dicen de mí: ¿No profiere éste parábolas?  
 Y FUÉ á mí palabra de Jehová, diciendo:
 Hijo del hombre, pon tu rostro contra Jerusalem, y derrama palabra sobre los santuarios, y profetiza sobre la tierra de Israel;
 Y dirás á la tierra de Israel: Así ha dicho Jehová: He aquí, que yo contra ti, y sacaré mi espada de su vaina, y talaré de ti al justo y al impío.
@@ -22033,9 +22033,9 @@ Aun estaba la palabra en la boca del rey, cuando cae una voz del cielo: A ti dic
 Y de entre los hombres te echan, y con las bestias del campo será tu morada, y como á los bueyes te apacentarán: y siete tiempos pasarán sobre ti, hasta que conozcas que el Altísimo se enseñorea en el reino de los hombres, y á quien él quisiere lo da.
 En la misma hora se cumplió la palabra sobre Nabucodonosor, y fué echado de entre los hombres; y comía hierba como los bueyes, y su cuerpo se bañaba con el rocío del cielo, hasta que su pelo creció como de águila, y sus uñas como de aves.
 Mas al fin del tiempo yo Nabucodonosor alcé mis ojos al cielo, y mi sentido me fué vuelto; y bendije al Altísimo, y alabé y glorifiqué al que vive para siempre; porque su señorío es sempiterno, y su reino por todas las edades.
-
-
-
+Y todos los moradores de la tierra por nada son contados: y en el ejército del cielo, y en los habitantes de la tierra, hace según su voluntad: ni hay quien estorbe su mano, y le diga: ¿Qué haces?  
+En el mismo tiempo mi sentido me fué vuelto, y la majestad de mi reino, mi dignidad y mi grandeza volvieron á mí, y mis gobernadores y mis grandes me buscaron; y fuí restituído á mi reino, y mayor grandeza me fué añadida.  
+Ahora yo Nabucodonosor alabo, engrandezco y glorifico al Rey del cielo, porque todas sus obras son verdad, y sus caminos juicio; y humillar puede á los que andan con soberbia.  
 EL rey Belsasar hizo un gran banquete á mil de sus príncipes, y en presencia de los mil bebía vino.
 Belsasar, con el gusto del vino, mandó que trajesen los vasos de oro y de plata que Nabucodonosor su padre había traído del templo de Jerusalem; para que bebiesen con ellos el rey y sus príncipes, sus mujeres y sus concubinas.
 Entonces fueron traídos los vasos de oro que habían traído del templo de la casa de Dios que estaba en Jerusalem, y bebieron con ellos el rey y sus príncipes, sus mujeres y sus concubinas.
@@ -22066,7 +22066,7 @@ TEKEL: Pesado has sido en balanza, y fuiste hallado falto.
 PERES: Tu reino fué rompido, y es dado á Medos y Persas.
 Entonces, mandándolo Belsasar, vistieron á Daniel de púrpura, y en su cuello fué puesto un collar de oro, y pregonaron de él que fuese el tercer señor en el reino.
 La misma noche fué muerto Belsasar, rey de los Caldeos.
-
+Y Darío de Media tomó el reino, <span class='add'>siendo</span> de sesenta y dos años.  
 PARECIÓ bien á Darío constituir sobre el reino ciento veinte gobernadores, que estuviesen en todo el reino.
 Y sobre ellos tres presidentes, de los cuales Daniel era el uno, á quienes estos gobernadores diesen cuenta, porque el rey no recibiese daño.
 Pero el mismo Daniel era superior á estos gobernadores y presidentes, porque había en él más abundancia de espíritu: y el rey pensaba de ponerlo sobre todo el reino.
@@ -22266,8 +22266,8 @@ Y concibió aún, y parió una hija. Y díjole Dios: Ponle por nombre Lo-ruhama:
 Mas de la casa de Judá tendré misericordia, y salvarélos en Jehová su Dios: y no los salvaré con arco, ni con espada, ni con batalla, ni con caballos ni caballeros.
 Y después de haber destetado á Lo-ruhama, concibió y parió un hijo.
 Y dijo Dios: Ponle por nombre Lo-ammi: porque vosotros no sois mi pueblo, ni yo seré vuestro Dios.
-
-
+Con todo será el número de los hijos de Israel como la arena de la mar, que ni se puede medir ni contar. Y será, que donde se les ha dicho: Vosotros no sois mi pueblo, les será dicho: Sois hijos del Dios viviente.  
+Y los hijos de Judá y de Israel serán congregados en uno, y levantarán para sí una cabeza, y subirán de la tierra: porque el día de Jezreel será grande.  
 DECID á vuestros hermanos, Ammi, y á vuestras hermanas, Ruhama:
 Pleitead con vuestra madre, pleitead; porque ella no es mi mujer, ni yo su marido; quite pues sus fornicaciones de su rostro, y sus adulterios de entre sus pechos;
 No sea que yo la despoje desnuda, y la haga tornar como el día en que nació, y la ponga como un desierto, y la deje como tierra seca, y la mate de sed.
@@ -22447,7 +22447,7 @@ Atada está la maldad de Ephraim; su pecado está guardado.
 Dolores de mujer de parto le vendrán: es un hijo ignorante, que de otra manera no estuviera tanto tiempo en el rompimiento de los hijos.
 De la mano del sepulcro los redimiré, librarélos de la muerte. Oh muerte, yo seré tu muerte; y seré tu destrucción, oh sepulcro; arrepentimiento será escondido de mis ojos.
 Aunque él fructificará entre los hermanos, vendrá el solano, viento de Jehová, subiendo de la parte del desierto, y secarse ha su vena, y secaráse su manadero: él saqueará el tesoro de todas las preciosas alhajas.
-
+Samaria será asolada, porque se rebeló contra su Dios: caerán á cuchillo: sus niños serán estrellados, y sus preñadas serán abiertas.  
 CONVIÉRTETE, oh Israel, á Jehová tu Dios: porque por tu pecado has caído.
 Tomad con vosotros palabras, y convertíos á Jehová, y decidle: Quita toda iniquidad, y acepta el bien, y daremos becerros de nuestros labios.
 No nos librará Assur; no subiremos sobre caballos, ni nunca más diremos á la obra de nuestras manos: Dioses nuestros: porque en ti el huérfano alcanzará misericordia.
@@ -22505,32 +22505,32 @@ Y las eras se henchirán de trigo, y los lagares rebosarán de vino y aceite.
 Y os restituiré los años que comió la oruga, la langosta, el pulgón, y el revoltón; mi grande ejército que envié contra vosotros.
 Y comeréis hasta saciaros, y alabaréis el nombre de Jehová vuestro Dios, el cual hizo maravillas con vosotros: y nunca jamás será mi pueblo avergonzado.
 Y conoceréis que en medio de Israel estoy yo, y que yo soy Jehová vuestro Dios, y no hay otro: y mi pueblo nunca jamás será avergonzado.
-
-
-
-
-
+Y será que después de esto, derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas; vuestros viejos soñarán sueños, y vuestros mancebos verán visiones.  
+Y aun también sobre los siervos y sobre las siervas derramaré mi Espíritu en aquellos días.  
+Y daré prodigios en el cielo y en la tierra, sangre, y fuego, y columnas de humo.  
+El sol se tornará en tinieblas, y la luna en sangre, antes que venga el día grande y espantoso de Jehová.  
+Y será que cualquiera que invocare el nombre de Jehová, será salvo: porque en el monte de Sión y en Jerusalem habrá salvación, como Jehová ha dicho, y en los que quedaren, á los cuales Jehová habrá llamado.  
 PORQUE he aquí que en aquellos días, y en aquel tiempo en que haré tornar la cautividad de Judá y de Jerusalem,
 Juntaré todas las gentes, y harélas descender al valle de Josaphat, y allí entraré en juicio con ellos á causa de mi pueblo, y de Israel mi heredad, á los cuales esparcieron entre las naciones, y partieron mi tierra:
 Y echaron suertes sobre mi pueblo, y á los niños dieron por una ramera, y vendieron las niñas por vino para beber.
 Y también, ¿qué tengo yo con vosotras, Tiro y Sidón, y todos los términos de Palestina? ¿Queréis vengaros de mí? Y si de mí os vengáis, bien pronto haré yo recaer la paga sobre vuestra cabeza.
 Porque habéis llevado mi plata y mi oro, y mis cosas preciosas y hermosas metisteis en vuestros templos:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Y vendisteis los hijos de Judá y los hijos de Jerusalem á los hijos de los Griegos, por alejarlos de sus términos.  
+He aquí los levantaré yo del lugar donde los vendisteis, y volveré vuestra paga sobre vuestra cabeza:  
+Y venderé vuestros hijos y vuestras hijas en la mano de los hijos de Judá, y ellos los venderán á los Sabeos, nación apartada; porque Jehová ha hablado.  
+Pregonad esto entre las gentes, proclamad guerra, despertad á los valientes, lléguense, vengan todos los hombres de guerra.  
+Haced espadas de vuestros azadones, lanzas de vuestras hoces; diga el flaco: Fuerte soy.  
+Juntaos y venid, gentes todas de alrededor, y congregaos: haz venir allí, oh Jehová, tus fuertes.  
+Las gentes se despierten, y suban al valle de Josaphat: porque allí me sentaré para juzgar todas las gentes de alrededor.  
+Echad la hoz, porque la mies está ya madura. Venid, descended; porque el lagar está lleno, rebosan las lagaretas: porque mucha es la maldad de ellos.  
+Muchos pueblos en el valle de la decisión: porque cercano está el día de Jehová en el valle de la decisión.  
+El sol y la luna se oscurecerán, y las estrellas retraerán su resplandor.  
+Y Jehová bramará desde Sión, y dará su voz desde Jerusalem, y temblarán los cielos y la tierra: mas Jehová será la esperanza de su pueblo, y la fortaleza de los hijos de Israel.  
+Y conoceréis que yo soy Jehová vuestro Dios, que habito en Sión, monte de mi santidad: y será Jerusalem santa, y extraños no pasarán más por ella.  
+Y será en aquel tiempo, que los montes destilarán mosto, y los collados fluirán leche, y por todos los arroyos de Judá correrán aguas: y saldrá una fuente de la casa de Jehová, y regará el valle de Sittim.  
+Egipto será destruído, y Edom será vuelto en asolado desierto, por la injuria hecha á los hijos de Judá: porque derramaron en su tierra la sangre inocente.  
+Mas Judá para siempre será habitada, y Jerusalem en generación y generación.  
+Y limpiaré la sangre de los que no limpié; y Jehová morará en Sión.  
 
 
 
@@ -22837,7 +22837,7 @@ Haré también destruir las ciudades de tu tierra, y arruinaré todas tus fortal
 Asimismo destruiré de tu mano las hechicerías, y no se hallarán en ti agoreros.
 Y haré destruir tus esculturas y tus imágenes de en medio de ti, y nunca más te inclinarás á la obra de tus manos;
 Y arrancaré tus bosques de en medio de ti, y destruiré tus ciudades.
-
+Y con ira y con furor haré venganza en las gentes que no escucharon.  
 OID ahora lo que dice Jehová: Levántate, pleitea con los montes, y oigan los collados tu voz.
 Oid, montes, y fuertes fundamentos de la tierra, el pleito de Jehová: porque tiene Jehová pleito con su pueblo, y altercará con Israel.
 Pueblo mío, ¿qué te he hecho, ó en qué te he molestado? Responde contra mí.
@@ -22888,7 +22888,7 @@ De ti salió el que pensó mal contra Jehová, un consultor impío.
 Así ha dicho Jehová: Aunque reposo tengan, y sean tantos, así serán talados, y él pasará. Bien que te he afligido, no más te afligiré.
 Porque ahora quebraré su yugo de sobre ti, y romperé tus coyundas.
 Mas acerca de ti mandará Jehová, que nunca más sea sembrado alguno de tu nombre: de la casa de tu dios talaré escultura y estatua de fundición, haréla tu sepulcro; porque fuiste vil.
-
+He aquí sobre los montes los pies del que trae buenas nuevas, del que pregona la paz. Celebra, oh Judá, tus fiestas, cumple tus votos: porque nunca más pasará por ti el malvado; pereció del todo.  
 SUBIÓ destruidor contra ti: guarda la fortaleza, mira el camino, fortifica los lomos, fortalece mucho la fuerza.
 Porque Jehová restituirá la gloria de Jacob como la gloria de Israel; porque vaciadores los vaciaron, y estropearon sus mugrones.
 El escudo de sus valientes será bermejo, los varones de su ejército vestidos de grana: el carro como fuego de hachas; el día que se aparejará, temblarán las hayas.
@@ -23086,10 +23086,10 @@ Y díjome el ángel que hablaba conmigo: Clama diciendo: Así ha dicho Jehová d
 Y con grande enojo estoy airado contra las gentes que están reposadas; porque yo estaba enojado un poco, y ellos ayudaron para el mal.
 Por tanto, así ha dicho Jehová: Yo me he tornado á Jerusalem con miseraciones; en ella será edificada mi casa, dice Jehová de los ejércitos, y la plomada será tendida sobre Jerusalem.
 Clama aún, diciendo: Así dice Jehová de los ejércitos: Aun serán ensanchadas mis ciudades por la abundancia del bien; y aun consolará Jehová á Sión, y escogerá todavía á Jerusalem.
-
-
-
-
+Después alcé mis ojos, y miré, y he aquí cuatro cuernos.  
+Y dije al ángel que hablaba conmigo: ¿Qué son éstos? Y respondióme: Estos son los cuernos que aventaron á Judá, á Israel, y á Jerusalem.  
+Mostróme luego Jehová cuatro carpinteros.  
+Y yo dije: ¿Qué vienen éstos á hacer? Y respondióme, diciendo: Estos son los cuernos que aventaron á Judá, tanto que ninguno alzó su cabeza; mas éstos han venido para hacerlos temblar, para derribar los cuernos de las gentes, que alzaron el cuerno sobre la tierra de Judá para aventarla.  
 ALCÉ después mis ojos, y miré y he aquí un varón que tenía en su mano un cordel de medir.
 Y díjele: ¿A dónde vas? Y él me respondió: A medir á Jerusalem, para ver cuánta es su anchura, y cuánta su longitud.
 Y he aquí, salía aquel ángel que hablaba conmigo, y otro ángel le salió al encuentro,
@@ -23339,12 +23339,12 @@ Entonces os tornaréis, y echaréis de ver la diferencia entre el justo y el mal
 
 
 
-
-
-
-
-
-
+PORQUE he aquí, viene el día ardiente como un horno; y todos los soberbios, y todos los que hacen maldad, serán estopa; y aquel día que vendrá, los abrasará, ha dicho Jehová de los ejércitos, el cual no les dejará ni raíz ni rama.  
+Mas á vosotros los que teméis mi nombre, nacerá el Sol de justicia, y en sus alas <span class='add'>traerá</span> salud: y saldréis, y saltaréis como becerros de la manada.  
+Y hollaréis á los malos, los cuales serán ceniza bajo las plantas de vuestros pies, en el día que yo hago, ha dicho Jehová de los ejércitos.  
+Acordaos de la ley de Moisés mi siervo, al cual encargué en Horeb ordenanzas y leyes para todo Israel.  
+ He aquí, yo os envío á Elías el profeta, antes que venga el día de Jehová grande y terrible.  
+El convertirá el corazón de los padres á los hijos, y el corazón de los hijos á los padres: no sea que yo venga, y con destrucción hiera la tierra.  
 LIBRO de la generación de Jesucristo, hijo de David, hijo de Abraham.
 Abraham engendró á Isaac: é Isaac engendró á Jacob: y Jacob engendró á Judas y á sus hermanos:
 Y Judas engendró de Thamar á Phares y á Zara: y Phares engendró á Esrom: y Esrom engendró á Aram:

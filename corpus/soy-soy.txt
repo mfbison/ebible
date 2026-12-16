@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yeesu Kirisi yɛ Tɑfiti kɛyɑsɛ lɛ, Tɑfiti pɔ́ɔn kɔ Apirɑhɑm kɛyɑsɛ. Upikpurɛ ɑnyiri yɛ nnyɛ́:
 Apirɑhɑm yɛɛ Isɑɑki mɑri, Isɑɑki pɔ́ɔ Yɑkupu mɑru, Yɑkupu pɔ́ɔ Yutɑ nɛ upimɑrɛcɔ mɑ́rɛi,
 Yutɑ pɔ́ɔ Perɛsi nɛ Serɑ mɑru. Piuni yɛɛ Tɑmɑɑ. Perɛsi pɔ́ɔ Hɛsirɔɔ mɑru, Hɛsirɔɔ pɔ́ɔ Arɑm mɑru,
@@ -27692,6 +27826,7 @@ Pisoi mpí kɑní nɛ ń kɑ ɑ́pi kurɔ́yómɛyɑ́hɑɑlee-i líkɑ cɑ
 In tɛ úyu Temetiriisi nɛ upikɛicɔ yɛ unyinɛ nɛ nsímɛ́ mɑ́, sitúhɑɑnɛyɑɑ yɛ welɛ, pitúhɑɑnɛ pin kɔ we. Pi yɛ́ fe ɑpi kei kɛtɑhɑi u séi ɑpí nɛ pi túhɑɑnɛ.
 Nɔn kɔ pɛɛ ń-ye ncɔ m mɑ́, tɔ́ hɑ riyɔ́ɔpipoo-i mmɛ̃ símisi yɑrɛ kɑi m pisɛ.
 Insɑ́ lɛ̃, lɛlɛɛ nɛni kɛyɑɑ nkɛ́ nní ń wɑ yɛ́ tíyɛsɛ ɑrí n we yɑrɛ pitencɔkɔi. Ári yɛ́ ńkɑ yɛ̃ tɔkɛ́ símisi likɛ́ nɛ n nyísɛ rɛ tɔ ɑlɑri mɑ́lɛ tɔkɛ́ nní n cɑ́pinɛlɛ̃.
+Tinɔ́ɔ tɛ̃ kuú mɑ uú nɛ pisoi kpiisɛ.   
 Kɛ ńcɔkɔi nn Efɛɛsi-i rińfɑ, Pɔɔli uu Yeesu pipirɛtiki cɑ́pinɛ uu ikɑri pi kpɑ́sɛ, uu pɛɛ yisi uu Mɑsetuwɑɑni kɛtẽ-mɛ̃ tɔ́mpɔ.
 Kuu n tuipɔ, u nɛ kei pikɔ́ ɑpi yɔ́i uú nɛ ikɑri pi kpɑ́sɛ, uu kɔ Kirɛɛsi kɛtẽ-mɛ̃ tɔ́mpɔ.
 Uu kei tonɛ iwɑ́rɛ itɑɑni. Kɑi n tu rɛ ukɛ́ kúninɔi lõ ukɛ́ Sirii kɛtẽ-mɛ̃ hɑ kuu kṍ tɛ Pisuifi yɛ kómɛinɛlɛ rɛ pikɛ́ u kpu. Uu rɛ u yɛ́ mɛsɛ Mɑsetuwɑɑni-mɛ̃ pɛɛsɛ.
@@ -29122,6 +29257,7 @@ Lɛ̃ nnyɑ kɑ́m nní nɔ́kɛnɛ́kúrí ń we, kɑm tɛ kɛ́ mɛncirɛ 
 Kɛtumɛ kɑi lɛ̃ wɑ, pimɑ́rɛcɔ! Likɛ́ nɔ́ n lɑ́ɑ́rú nɔn nɛ pipele ŋmɔ́ɔ́púlɛ̃. Ani ikɑri n kpɑriisɛnɛ nɔn kɔ rinɔ́ɔ risɛ mɑ́. Ani nɛ nɔ́rinɛ́pɔ́ɔ n we. Uléécɑɑ yɛɛ ńlɑ m mɑ́ uu yɛ ɑkíŋ niŋukusɛ ukɛ́ nɔ́kɛnɛ́mɛɛ n we.
 Ani nɔ́mɛnɛ́cɔpɛcirɛ ripirɑnɛ ɑni mɛmɑ́rɛcɔ yɑ́hɑɑnɛ. Uléécɑɑ pikɔ́ nnɛ́í yɛ nɔ́ yɑ́ɑ́si.
 Upíimɑ Yeesu Kirisi ukɛ́ ípɛɛlɛ́ɛ nɔ́ nyísɛ. Uléécɑɑ ukɛ́ ńlɑ nɔ́ nyísɛ. Nfɑ́ɑsɔnɛ nkɛ́ kɔ nɔ́nnɛ́nɛ́í kɛ́mɛɛ́ n we nkɛ́ nɔ́ ripɛ́nɛsɛ.
+
 Nɛ̃́ Yeesu utumɛ Pɔɔli nɛ pinɛ́mɑ́rɛcɔ Kirisi pikɔ́ nnɛ́í pɛɛ nté ń we, tɔ́ɔ Kirisi pikɔ́ pɛɛ Kɑlɑsii sitẽ kɛcɑ́ɑ́ Uléécɑɑ icɑ́pinɛ-i ń we rítɛlɛ́ ntí wɔ́lu. Ái pisoi pinyinɛ pɛɛ nɛ́ tummɛ, ɑ́i kɔ unyinɛ kɑm titiki ɑḿ nɛ Yeesu utumɛ pɑnsɛ. Yeesu Kirisi yɛɛ n kpu, Sɑ́ɑ Uléécɑɑ uu u yukusɛ nɛ Sɑ́ɑ Uléécɑɑ uyɛ̃ pɛɛ nɛ́ tummɛ.
 <range>
 Urɔ́sɑ́ɑ Uléécɑɑ nɛ Upíimɑ Yeesu Kirisi pikɛ́ nɛ kɛfɑ nɔ́ fénnɛ ɑpi kɔ nkíŋniŋɛ nɔ́ hɛ.

@@ -926,6 +926,7 @@ Ga ŋayi Djaykuptja waŋana bitjarra, “Nhepiŋga guḻk‐guḻkthurranydja nh
 
 
 
+
 Yo, marrtjinana walala yukurrana‐a‐a yana liŋgu ga galki gandarrŋurana, bala walala ŋunhili nhinanana.
 <range>
 Yo, ŋunhiliyinydja gandarrŋuranydja ŋayi Djaykupthu yänguŋala dhäwu'mirrinha walalanha bala wäwa'mirriŋuwala nhanukalaŋuwala Yetjuwala yäkuwala,
@@ -1741,6 +1742,10 @@ Bala buŋgawanydja wäthurruna maṉḏakuna, Mawtjitjkuna ga Yärunguna. Marrtj
 Bala Mawtjitjtja waŋana buku‐wakmaraŋala bitjarra, “Yä‐ä‐äw! Dhuwalinydja yaka dhunupa ŋanapurruŋgu. Ŋanapurru yurru dhawaṯthun gänaŋulilinydja; ŋunhala warray märr‐barrku ŋanapurru yurru buku‐ŋal'yun ŋanapurruŋgalayŋuwunydja Waŋarrwu Garraywu.”
 <range>
 “Gatjuy marrtjiyana walala, ga buku‐ŋal'yurrana, yurru märr‐galki yulŋunydja, yaka barrkulilinydja marrtjiya. Ga waŋiya nhuma yurru Garraynha, ŋayi yurru wurruḻuḻny'tja djaw'yunna, winya'yunmaramana ŋanapurruŋgala,” bitjarra buŋgawanydja waŋana.
+Bala Mawtjitjtja waŋana buŋgawawala. “Manymak. Ŋarra yurru marrtji gonha'yun nhuna. Ŋarra yurru ŋäŋ'thun Garraynha, ga ŋayinydja yurru wurruḻuḻny'tja dhuwali yarrkmaramana. Ga yakana nhe djambinydja yurru, ga bothiyanydja waŋiya biyapulnydja.”   </div><div class='p'> 
+Bala Mawtjitjthunydja bay'‐way gonha'yurruna buŋgawanhanydja, bala yana bukukurru waŋana Garraywalanydja.   
+Bala Garrayyunydja yuwalkthi djämana‐wala yana, yarrkthunmaraŋalana wurruḻuḻ'nhanydja ŋulaŋuru buŋgawawalanydja ga miṯtjiwala yolŋu'‐yulŋuwala; yakana ŋula waŋgany meṉguŋala.   </div><div class='p'> 
+Bala ŋayinydja buŋgawanydja biyapul marrtjina djambi, rom‐ḏälkunhaminayi, wuṉḏaŋarrkunhaminayi ŋanyapinyay ŋayi; yakana ŋayi yolŋu'‐yulŋunhanydja djuy'yurruna.   
 Garrayyu djuy'yurruna Mawtjitjnha buŋgawawala biyapul, bala ŋayi marrtjinana withiyara buŋgawanhana, ga waŋana nhanukala bitjarra, “Garraynydja waŋa yukurra bitjan, ‘Djuy'yurrana ŋarraku miṯtjinhanydja, walala yurru buku‐ŋal'yun ŋarrakuna.
 Ŋuli nhe yurru yakanydja djuy'yun walalanha, mukthun yukurra ḏirrwiḏirrwi‐mulka,
 ŋarranydja yurru djuy'yun rerrina wäyinguna, ŋayi yurru nhipala wäyindja walala, buliki ga yarraman' ga duŋ'ki rirrikthunmirrina, bala yurru murrmurryunna.
@@ -2076,6 +2081,7 @@ Yaka nhuma yurru djäma ŋula nhä waŋarrkumanydja nhumalaŋguway nhuma; yana b
 Nhuma yurru yana munatha'na ŋal'‐ŋalmaramanydja djäma barŋdja, bala batharrana wäyin ŋunhimalayi ŋarrakuway waŋganygu buku‐ŋal'yurranydja yana. Ga ŋunhi nhuma yurru waŋgany‐manapanmirri waŋganylilinydja ḻukanharawu ŋuriki wäyingunydja rrambaŋi waŋganyŋuranydja, ga wiripunydja nhuma yurru ŋuliŋuruyi wetj bathan barŋlili, buku‐ŋal'yun manapan ŋarraku ŋuriŋiyinydjayi wetjthu wekanharayu. Yo, ŋarrapi yurru wäŋanydja ḻakarama marrtji bala, märr yurru nhuma marrtji bala buku‐ḻuŋ'marama ŋunhilimi wäŋaŋura malaŋumi ŋarrakunydja buku‐ŋal'yunarawu; yaka nhuma yurru wäyinnha mundhurr‐wekama ŋarraku birrka'mirriŋuranydja wäŋaŋura. Ga ŋunhi nhuma yurru waŋgany‐manapanmirri ŋunhiliyi dharrpalŋuranydja wäŋaŋura buku‐ŋal'yunarawu ŋarrakunydja, ŋarranydja yurru nhumalanha withiyanna ŋunhimalayinydja, bala goŋmirriyamana ŋarra yurru nhumalanha.
 “‘Ga ŋunhi nhuma yurru djäma barŋ malanha ŋal'‐ŋalmarama guṉḏanydja, yaka ŋunhiyi guḻk‐guḻkthurranydja marrtjiya guṉḏanha dhapirrkkuŋanydja, buyuwuyukuŋanydja ŋula nhäyunydja, liŋgu ŋunhiyinydja dharrpalnydja wäŋa yurru yäraŋuthirri yana ŋuriŋiyi nhokalay goŋbuy djämawuy.
 Ga yaka yurru nhuma yukurra ŋal'‐ŋalyun ŋuliwitjandhiyi garrwarkurru barŋgurrunydja.’”
+
 
 
 
@@ -2794,6 +2800,13 @@ Bala ŋayi yurru ŋuriŋiyi ḏalkarra'mirriyu guḻk‐guḻkthunna marrtji ŋa
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
 
 
 
@@ -4233,6 +4246,21 @@ Bala ŋayi Garrayyunydja yänguŋalana gurthana, bala nhäranhamaraŋalana ŋunh
 
 
 
+Bala wiripuŋuyunydja waluyu walala yukurrana ŋunhiyi <a href="#FN10" class="notemark">†<span class="popup">Israel</span></a>Yitjuralpuyŋunydja bukmak yana morrumurru'na gupa‐waŋanana yukurrana maṉḏanha <a href="#FN11" class="notemark">‡<span class="popup">Moses</span></a>Mawtjitjnha ga <a href="#FN12" class="notemark">§<span class="popup">Aaron</span></a>Yärunnha, waŋana yukurrana bitjarra, “Nhuma maṉḏa dhiyaŋu maṉḏathu bumara ŋunha Garraywunydja yolŋu'‐yulŋunha.”   
+Bala walala ḻuŋ'thurrunana marrtjina ŋunhimalayinayi waŋganylilina, märr yurru walala yukurra maṉḏanha yarrkmaramana Mawtjitjnha ga Yärunnha ŋunhili. Bala walala bilyu'‐bilyurrunanydja, ga nhäŋala waŋupini ŋunhi ŋayi yukurrana ŋäkirrmaraŋala buṉbunha ŋunhiyi Garraywu, yurru be‐wala dhika djarraṯawun'tja, liŋgu ŋunhiyinydja ŋayipina wal'ŋu Garraynha maḻŋ'maranhamina ŋunhilimi waŋupini'ŋuranydja.   
+Bala maṉḏa ŋunhi Mawtjitjtja ga Yärundja marrtjina lili, bala dhärranana yukurrana ŋunhiliyi buṉbuŋura dhurrwaraŋura.   
+
+
+Bala ŋayi Mawtjitjthu waŋana Yärunnhana, “Waḏutja, waḏutja Yärun! Märraŋa nhe yurru banikin, ga wapmaraŋa gurthanydja ḻirrwiny'tja ŋuliŋuru dhaliyarra'ŋurunydja, bala djalkthurrana buŋgan bäw'nha ŋunhimalayi ḻirrwi'lilinydja. Waḏutja waṉḏiya, ga ḏarrtjalkkuŋana marrtjiya ŋunhi yolŋu'‐yulŋunhanydja dhiyaŋuyinayi romdhu. Liŋgu Garraynydja ŋunha ŋaramurryina wirrkina; liŋguna ŋunhi yolŋu'‐yulŋunydja murrmurryunna marrtji rerriyuna.”   </div><div class='p'> 
+Ga dhunupa ŋayinydja Yärundja waṉḏinana, ga märraŋala ŋunhiyi banikin'nha gurthamirrina ga buŋgan bäw' ŋunhi, bala ŋayi waṉḏinanydja dhika ṉapuŋga'kurruna nhinana bala ŋurikala yolŋu'‐yulŋuwalanydja. Ŋayi nhäŋala, ŋunhi walala marrtjina murrmurryurrunana, burruḻ'yurrunana marrtjina rakunymirrina munatha'lilina. Ga dhunupana ŋayi ŋunhi djalkthurrunanydja ŋunhiyi buŋgan bäwny'tja ḻirrwi'lilina gurthalilina, bala ŋayi ŋunhiyi buŋgan bäwny'tja gaŋgathinana marrtjina nhanŋu Godkuna. Yo, bitjarrayinydja ŋayi ŋunhi djäma ḏarrtjalkkuŋalana marrtjina ŋunhinha yolŋu'‐yulŋunhana.   
+Bala ŋayi yukurrana ŋunhi Yärundja dhärranana ŋunhili ṉapuŋga'na; waŋgany gali'ŋuranydja rakunymirri marrtjina ŋorra'‐ŋurrana, ga wiripuŋuranydja gali'ŋura ga walŋamirri yolŋu walala marrtjina dhärrana, ga ŋayinydja marrtjina ŋunhi buŋgan bäwny'tja ŋawulul' gaŋgathina ŋuliŋuru banikin'ŋurunydja, ŋunhi ŋayi marrtjina garrwarkuŋala. Bala ŋunhinydja rerrinydja gulyurrunana mukthurrunana, yakana biyapulnydja marrtjina yolŋu walala murrmurryurruna.   
+Yurru ŋula nhämunha'na miṯtji dhaŋaŋnha bäymana rakunydhina yolŋunydja walala, murrmurryurrunanydja.   
+Bala ŋayi balayi Yärundja roŋiyina ŋunhiwalayi buṉbulili, Mawtjitjpa ḏo'yurruna, liŋgu ŋunhiyi rerrinydja gulyurrunana, warrpam'nha ḏaḏawyurrunana.   
+
+
+
+
+
 
 
 
@@ -4577,6 +4605,7 @@ Ga biyapul ŋayi Garray waŋana Mawtjitjkala bitjarranydja, “Dhipuŋurunydja�
 Bala ŋayi yurru Djatjuwayunydja ŋäŋ'thun guŋga'yunarawu nhanŋuway ŋayi ḏalkarra'mirrinhana, bala ŋayi yurru ŋuriŋiyi ḏalkarra'mirriyunydja yolŋuyu maḻŋ'marama marrtji Garraywuna djäl, nhäku ŋayi Garray ḏukṯuk walalaŋgu djämawu, bala ŋayi yurru ŋuriŋiyi ḏalkarra'mirriyunydja ḻakaramana Djatjuwawalanydja ga ŋurikala yolŋu'‐yulŋuwala, bala walala yurru malthunna yana dhärukku ŋurikinydja ḏalkarra'mirriwunydja.”
 Bala ŋayi Mawtjitjthunydja märraŋalana yana dhäruktja, nhaltjarra ŋayi Garrayyu ḻakaraŋala yukurrana nhanukala. Märraŋalana ŋayi ŋunhiyi Djatjuwanhanydja, bala nherrarana ŋanya maŋutjimara ŋurikala ḏalkarra'mirriwala ga bukmakkalana.
 Goŋ‐ŋal'yurrunanydja ŋayi Mawtjitj ŋunhi Djatjuwawala muḻkurrlilinydja, bala ŋayi waŋanana ŋuriki yolŋu'‐yulŋuwunydja bitjarrana, “Dhuwalana gay yolŋu yurru nhumalaŋgu ŋurruŋunydja dhurrwaraŋuru ŋuliŋurunydja ŋunhi ŋarra yurru rakunydhirri. Nhumanydja yurru malthun dhiyakunayi yolŋuwunydja yuwalkkuma yana.”
+
 
 
 
@@ -5271,6 +5300,7 @@ Yaka dhuŋgur'yurra mundhurr Godku birrka'mirriŋuranydja; nhuma yurru wekamanyd
 “Yo, nhuma yurru mukthun yana marrtjinydja ga gulŋiyirri ŋunhimalayi wäŋalili, ga ŋayinydja yurru nhumalaŋgu Waŋarrnydja Garraynydja marrtji galki yana nhumalaŋgala, bitjan ŋayi yurru bumana marrtji ŋunhiyinydjayi yolŋu'‐yulŋunha ŋunhi walala yukurra nhina ŋunhili wäŋaŋura, märr yurru ŋunhiyinydjayi wäŋa nhumalaŋguwaynha yana nhinanharawu.
 Yurru yaka walalaŋgalaŋuwu romgunydja malthurra ŋurikiyi mulku'‐mulkuruwalaŋunydja, ga yaka walalaŋgalaŋuwu waŋarrwu marŋgithiya yukirriya. Yaka walalanha waŋiya dhä‐wirrka'yurra biyakanydja, ‘Nhaltjan dhika nhuma ŋuli buku‐ŋal'yun yukurra nhumalaŋgalaŋuwunydja waŋarrwu?’ Yaka biyakayinydja dhä‐wirrka'yurra, märr yurru nhumalanha yaka gaṯmaramanydja ŋuriŋi walalaŋgalay romdhunydja.
 Ŋunhiyinydja rom walalaŋgunydja yätjnha gal'ŋu yanana, yakana yana nhuma yurru buku‐ŋal'yun Garraywu bitjandja bitjan ŋunhi walala yukurra buku‐ŋal'yun walalaŋgalaŋuwu waŋarrwu. Liŋgu Garraynydja ŋayipinydja yukurra nyinyaŋdhun ŋurikiyinydjayi ŋunhi walala ŋuli yukurra djäma walalaŋgalay buŋgulkurru, bitjan märr‐ŋal'yun walalaŋgalaŋuwu waŋarrwu. Wiripunydja walala ŋuli mundhurr‐wekama walalaŋguway yumurrku'nha, bitjan bathan gurthalili mundhurr walalaŋgalaŋuwu waŋarrwu.
+Gurrum'thurra biyaka nhumalaŋguway nhuma yulŋunydja. Yaka biyakayi bukulili ŋal'maraŋa ŋunhiwalayi ŋula nhä rom ŋunhi ŋayi gurrunhara Garrayyu ŋayipi, ga yaka ŋula waŋgany meṉguŋanydja yana.   
 “Wiripunydja mak ŋuli nhumalanha yolŋuyu waŋa bitjan, ‘Way, mäkiri'‐witjurra ŋarraku ŋe'. Ŋarranydja djawarrkmirri dhuwala, dhäwu'‐gänharamirri ŋulaŋuru Godkuŋu. Ŋarra marŋgi mayali'wu bukaway'wunydja, ga djäma ŋarra yurru biyapul wal'ŋu ganydjarr‐ḏumurru bathala rom. Yuwalk ŋarra yukurra dhuwala ḻakaramanydja. Go ŋilimurru buku‐ŋal'yunna dhiyaku wiripuŋuwuna waŋarrwu, ŋunhi ŋanapurru yaka marŋgi ŋäthili.’ Bitjanna ŋayi yurru wiripunydja ŋunhiyi be djawarrkmirrinydja yolŋu waŋa.
 <range>
 Yaka yana ŋuriki mäkiri'‐witjurranydja bothinyaramirriwunydja djawarrkmirriwu, ga yaka märr‐nherraṉmiya märr‐yuwalkthiya ŋurikalaynydjayi ŋunhi ŋayi yurru bukaway'wuy mayali' ḻakarama. Liŋgu ŋuliwitjandhinydjayi dhärukkurru ŋayi yurru Garrayyunydja gatjarr'yun ŋunhiyi nhumalanha, yana maḻŋ'marama bitjan nhumalanha, mak nhuma yukurra märryu‐ḏapmarama gal'ŋu nhumalaŋguway waŋarrnha Garraynha bukmakthu yana nhokalay ŋayaŋuyu wal'ŋu, mak bäyŋu.
@@ -5515,6 +5545,7 @@ Yo, ŋuli nhe yurru maḻŋ'marama wäyinnha ŋäṉḏi'mirriŋunha, ŋunhi ŋa
 
 
 
+
 Yo, dhäyka yurru yaka wekanhamirri ŋanyapinyay ŋayi birrka'mirriwala ḏarramuwala ŋunhili ŋula buŋgulmirriŋuranydja, ga ḏarramuyu yurru yaka marramba' warkthun yukurra ŋunhili buŋgulmirriŋura. Wirrki ŋayi ŋuli Godtja yukurra nyinyaŋdhun ŋurikiyinydja romgu.
 
 
@@ -5678,6 +5709,7 @@ Bala nhuma yurru djämanydja yukurra dhiyakuyina malaŋuwu miriŋuwuna, walalana
 Yakana nhuma yurru nhina yukurra mäwaya'ŋura, ga bäyŋuna nhumalaŋguwaynydja yurru yukurra wäŋa djingaryun. Bitjanna liŋgu nhuma yurru yukurra nhina galŋa‐yätjthirrina dhaŋgaḏirryunna nhäyu malaŋuyu romdhu.
 <range>
 Bitjanna liŋgu walu ŋupan ga munha ŋupan nhuma yukurra yurru barrarirrinydja nhina nhäku malaŋuwu, bitjan nhuma yurru marrmarryunmirrina barrariyunydja, ga ŋayaŋunydja yurru nhumalaŋgu ḏuŋ'ḏuŋdhunna wilwilyunna barrariyunydja ŋunhi nhe yurru ŋula nhä nhämanydja.”
+
 
 
 
@@ -7839,6 +7871,7 @@ Yuwalkthi walala Djol ga ŋunhi ḏarramuwurru marrtjinana ḻarruŋala yukurran
 <range>
 Yurru be yol bunana nhanŋu Djolwu, ga ḻakaraŋala bitjarra, “Go, waḏutja roŋiyiya. Ŋunha Bilitjiyapuyŋunydja marrtji yukurra lilina ya', walala yurru djaw'yun nhumalaŋgu wäŋana.”
 Bala yana gatjpaḻ'yurrunana ŋayi Djolnydja, gonha'yurrunana Daypitnha, bitjarra bala ŋayi bilyurruna marililina Bilitjiyawuywuna marimirri marrtjina, ga yakana ŋayi biyapul ḻarruŋala Daypitkunydja.
+Bala yana Daypitthunydja wäŋa ŋunhiyinydja gonha'yurruna, bala marrtjina wiripuŋulilina wäŋalili nhäyikayuna gam' <a href="#FN5" class="notemark">*<span class="popup">Engedi</span></a>Yingadililina wäŋalili, ga ŋunhalanydja ŋayi nhinanana yukurrana ga djuḻuḻ'yurruna yana yukurrana mathirraŋurana nhinana.   
 Djolnydja roŋiyinana marrtjina ŋulaŋuruna nyäṉ'thunaraŋuruna mariŋuruna bunharaŋuru Bilitjiyapuyŋuwalana, wäŋalilina marrtjina lilina, bala ŋunhalanydja ŋula yolthu ḻakaraŋala nhanbala bitjarra, “Daypittja ŋunha ya' nhina yukurra nhäyika ŋanhdharkŋura wäŋaŋura galki Yingadi, ŋunhayi walala nhinanydja yukurra.”
 Bala yana ŋayi Djolyunydja malanydja garr'yurruna ŋunhi nhanŋuway miriŋunhanydja, bala yana marrtjinana‐wala walala, dhaŋaŋnha bäymana dhika guḻku'na miriŋunydja marrtjina nhanbala malthurruna ḻarruŋala Daypitkuna.
 Ŋayi Daypittja ga wiripu‐guḻku' ḏarramuwurru ŋunhili walala yukurrana gärri'‐garrina mathirraŋura waŋganyŋura. Ŋayi Djolnydja ga nhanŋu mala marrtjina yukurrana walalanydja‐a‐a, ḻäy warray djuḻk‐gay ŋunhiyi mathirra, yurru ŋayi Djolnydja marrtjina, bala yana bilyurruna bitjarra ya' gatjpaḻ'yurrunana bala gulŋiyina ŋunhimalayina liŋgu yana mathirralili ŋunhi Daypit yukurrana djuḻuḻ'yurruna. Ga nhinananydja ŋayi ŋunhimala bäyma dhurrwaralili mathirralili, ga walala Daypitkunydja mala ḏarramuwurru ga ŋunhala bala djinawa' wal'ŋu dhuḏiŋura mathirraŋura.
@@ -8718,6 +8751,7 @@ Ga ŋayinydja Daypittja dhika Batjipawuna nyeyaḻ nhinana yukurrana, ga biyapul
 
 
 
+
 Daypittja liŋguna worruŋuyinana, galki ŋayi yurru rumbal‐winya'yunna, ga bitjanana liŋgu ŋayi ŋuli ŋorranha nhinanha bala'palaŋurana.
 <range>
 <range>
@@ -8865,6 +8899,20 @@ Garraynydja waŋanana Djalamangala, “Ŋuli nhe yurru dhäruk märrama ŋarranh
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+Yuwalkthi Godthu Djalamannha ḻiya‐djambatjkuŋalana wirrkina dhika, märr ŋayi yurru wirrkina wal'ŋu marŋgithirri djinawa'wuywunydja wal'ŋu ŋuriki dharrpalwunydja malanyŋuwu.   
+Guḻku' yukurrana ḻiya‐gaḏamanmirrinydja yolŋu'‐yulŋu nhinana ŋulinyaramirriyunydja waluyu, yurru Djalamannha ŋayipina wal'ŋu wirrkinydja‐wala gaḏaman, djuḻkmaramanydja yukurra ŋunhiyi walalanha bukmaknha.   
+
+
+
+
 
 
 
@@ -9851,6 +9899,7 @@ Giŋ Wayatjayayunydja nhäŋalana dhika ŋanya ŋunhi galkinyarana, ga ŋayinydj
 Bala ŋuliŋurunydja walala yolŋu'‐yulŋunydja dhawaṯthurruna marrtjinana, bala ḏaw'yurruna marrtjina ŋunhi wäŋa buṉbuna wanhami walala yukurrana buku‐ŋal'yurruna Bälwu waŋarrwu, bala ḏaw'ḏawmaraŋalanydja warrpam'nha. Bukmaktja yolŋu walala wirrkina dhika galŋa‐djulŋithinana, ga wäŋanydja ŋunhiyinydja ḻatju'na dhika marimiriwnha, liŋgu ŋunhi buŋgawa yätjtja gal'ŋu miyalktja rakunydhinana.
 <range>
 <range>
+
 
 
 
@@ -12019,6 +12068,23 @@ Walala Bapilunbuyŋuyunydja bukmaknha nhänydja malanha djaw'‐djawyurruna ŋul
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yo, Gunhu'wu Djuw mala yolŋu walala yukurrana nhinana weyinnha dhikana, ŋula nhämunha'na dhuŋgarra, ŋunhili wäŋaŋura yäkuŋura Bapilundja, bala ŋayi Godthu nherrara yuṯanhana buŋgawanha yolŋunha ŋurruŋukuŋala ŋurikiyinydja wäŋawu, märr yurru ŋuliwitjandhina buŋgawawala yolŋuwala, ŋayi yurru djämanydja yukurra ŋunhiyi bili dhukarr ŋunhi ŋayi dhä‐ŋäthili ḻakaraŋala djawarrkmirriwala yolŋuwala yäkuwala Djiramayawala. Yo, ŋayi Garrayyu wekaŋala guyaŋinyarawuy ŋurikalayi ŋurruŋuwala buŋgawawala, bala ŋayi nherrarana yuṯana rom. Yo, wukirrinydja ŋayi djorra'lilina ŋunhiyi dhäruktja, bala djuy'yurruna birrka'mirrililina wäŋalili ŋuriki yolŋu'‐yulŋuwuna ŋunhi walala yukurra nhina ŋunhili nhanukala wäŋaŋura.
 Ga dhuwalana ŋunhi dhäruktja ŋayi djuy'yurruna gam'. “Dhuwalanydja gay dhäruk ŋarrakuŋu Djärutjkuŋu yäkuwuŋu, ŋunhi ŋarra buŋgawa ŋurruŋu dhiyaku Bapilunbuyŋuwu wäŋawu. Ŋayipi Gunhu' Waŋarryu Godthu djiwarr'wuyyu ŋuriŋi wal'ŋu, ŋayi nherrara ŋarranha dhipalayinydjayi ŋurruŋukuŋala. Ŋayi ḻakaraŋalanydja ŋarrakala bitjarra ŋunhi ŋarra yurru dhuḻ'yun biyapul wäŋanha buṉbunha ŋunhi nhanŋu ŋunhala Djurutjalam.
 Ŋuli nhuma yurru Djuw bäpurru' ḏukṯukthirri roŋiyinyarawunydja, yana nhuma yurru roŋiyirrina balayi, ga yanana walala dhuḻ'yurrana biyapul yuṯakuŋa ŋunhiyi buṉbunha Garraywunydja, Yitjuralwalaŋuwu ŋuriki waŋarrwu, ŋurikina Godku ŋunhi nhuma ŋuli buku‐ŋal'yun yukurra ŋunhalayi Djurutjalam wäŋaŋura.
@@ -12386,6 +12452,13 @@ Ga walala ŋunhi miriŋuyunydja ŋuriŋi ŋäkula ŋunhi ŋanapurrunydja marŋgi
 Yo, munha‐ŋupana ga walu‐ŋupana wiripu‐guḻkuny'tja yolŋu walala ŋuli dhärranha marrtjinya, djäka yukurranha, mel'ŋu walala miriŋuwu, ga wiripu‐guḻku'yunydja yolŋu'‐yulŋuyu ŋuli djäma marrtjinya bala. Yurru girri'‐ŋamathinyayi walala ŋuli yukurranha miriŋuwunydja; waŋganydhunydja goŋdhu walala ŋuli djäma yukurranha, ga wiripuŋuyunydja ḏälkunha ŋuli gara ga mandjawak. Ga ŋayinydja ŋunhi yolŋu yiḏakimirrinydja, galki ŋayi yukurrana ŋarrakala yana nhinananydja, girri'‐ŋamathina dharraykunharawuna ŋuriki yolŋu'‐yulŋuwuna.
 <range>
 
+Liŋgu ŋarra waŋananydja ŋurikala yolŋu'‐yulŋuwalanydja bitjarra, “Dhuwala ŋilimurru yukurra barrku'‐barrkuwatj djämanydja yana.   
+Ga ŋuli nhuma yurru ŋäma rirrakay yiḏaki ḻoḻthunaranydja, bala galkithiyana marrtjiya giṯthurrana ŋarrakalana lili, liŋgu ŋilimurruŋgunydja God dhuwala warray, galki warray ŋayi ŋilimurruŋgala, ŋayi yurru baḏuwaḏuyun ŋunhiyi miriŋunhanydja.”   </div><div class='p'> 
+Bitjarrana liŋgu ŋanapurru djämanydja yukurrana beŋuru liŋgu goḏarr'ŋuru, ga yanana liŋgu‐u‐u ga walu‐gulŋiyinya ŋuli. Wiripu‐guḻku'yu ŋuli dhuḻ'yuna buṉbu ŋunhiyi ḻoḻu, ga wiripu‐guḻkuny'tja ŋuli dhärranha marrtjinya garamirri, gunganhamirriyanha ŋuli djämamirrinha walalanha.   </div><div class='p'> 
+Yo, ŋulinyaramirriyunydjayi waluyu ŋarra waŋana ḻakaraŋalanydja yolŋu'‐yulŋuwa bitjarrayi, “Nhuma yurru mukthun yana nhinanydja yukurra dhiyalaŋumi djinawa' yana wäŋaŋura ḻoḻuŋura munhakunydja, märr yurru ŋilimurru gunganhamirriyama dhuwala wäŋanydja munhaku ga walupuy.”   
+Ga bitjana liŋgu ŋarra ga ŋarraku guŋga'yunaramirri mala, yaka ŋanapurru ŋuli yupmaranha girri' ŋorranharawu, ŋanapurru ŋuli yana ŋorranhanydja bira'yuna yukurranha goŋ‐garamirri yana walala, girri'‐ŋamathinya bunharawuna ŋuriki miriŋuwuna.   
+
+
 
 
 
@@ -12550,6 +12623,7 @@ Yaka ŋanapurrunydja mulkana nhuŋunydja rom, ga yaka ŋanapurru mäkiri'‐witj
 “Garray, nhenydja ŋanapurrunha goŋmirriyaŋala warray dhika wal'ŋu, ga nhinanydja ŋanapurru yukurra ŋamathaŋala dhika wal'ŋu ŋunhili wäŋaŋura ŋunhi nhe wekaŋala ŋanapurruŋgu, yurru mukthun yana, yaka ŋanapurru gonha'yurrunanydja ŋunhi yätjtja malanha, ga yaka ŋanapurru yuwalkkuŋalanydja djäma.
 Bala dhuwalana gay' dhiyaŋunydja‐wala ŋanapurru djämamirri ŋula yolkuna yana, dhiyalanydja gay' wäŋaŋura, ŋunhi nhe ŋanapurruŋgu wekaŋala dhuwala wäŋa.
 Ŋunhana ya' wiripuna ŋurruŋu walala buŋgawamirri ŋanapurruŋgunydja, ga walalana yukurra ŋunha ŋathanydja ḻuka, ŋamakurruny'tja ŋatha gal'ŋu ŋunhi yukurra gurarrthirri dhiyala wäŋaŋura, liŋgu ŋanapurrunydja dhuwurr‐waḏatjtjurruna witjarr'yurrunana. Ga dhuwalana nhina ŋanapurru yukurra galŋa‐yätjthirrina, warwumirriyirrina dhikana, liŋgu walala yukurra bitjanna liŋgu ŋayaŋu‐yätjkumanydja ŋanapurrunha, ga manaŋirri walala yukurra bitjandhi bili ŋanapurruŋgu wäyin malanha dhika nhä.” Ga bitjarrayina walala ŋunhi yukurrana yolŋu'‐yulŋunydja bukumirriyaŋala Godkala.
+
 
 
 
@@ -12923,6 +12997,14 @@ Ga bitjarra yana liŋgu Godthu wekaŋalanydja nhanŋu ŋulinyara yana liŋgu mi�
 <range>
 Yo, Djawup nhinananydja yukurrana weyinŋumirrina dhikana wal'ŋu yana, yana liŋgu‐u‐u ga nhäŋala ŋayi yana nhanŋuway ŋayi gutharra'mirriŋunha walalanha ga walalaŋgu djamarrkuḻi'nha, yurruna ŋayi rakunydhinanydja maŋutji‐marŋgina.
 <range>
+
+
+
+
+
+
+
+
 
 
 
@@ -17722,6 +17804,8 @@ Garraynydja yukurra wirrkina ŋayaŋu‐ŋamathirri nhanukalayŋuwu yolŋu'‐yu
 
 
 
+
+
 Yo, Godthu wekaŋala dhäwu' yolŋu'‐yulŋuwu wäŋalili Djudalili yirralkalili ga Djurutjalamlili ŋulinyaramirriyu ḏaykun'thunydja ŋunhi ŋayi Yutjaya yäku buŋgawa yukurrana nhinana, yurru ŋayi ŋunhi warraŋulkuŋalanydja maḻŋ'maraŋalanydja dhäwu'nha ŋunhiyi ŋurikalana djawarrkmirriwala yäkuwala Yitjayawalana, gäthu'mirriŋunydja ŋayi Yämutjku. Yo, ŋayi ŋuli Yitjayayu yukurranha ḻakaranha Godku dhäwu' ŋuliŋuru liŋgu ŋunhi giŋ yukurrana nhinana Yutjaya yäku, yana liŋgu‐u‐u ga Yitjakayawala wapthurruna.
 Bitjarra ŋayi Garray waŋananydja gam'. Mäkiri'‐witjurra walala munatha' ga djiwarr' wäŋa. Ŋarranydja yukurrana djäka ḻatju'kuŋala warray ŋarrakalaŋuwu yumurrku'wu, ŋuthanmaraŋala warray walalanha yukurrana ŋamathaŋala, yurru walalanydja ŋunhi ŋapa‐wekaŋala warray ŋarrakunydja.
 Yo, yolŋu‐waṯaŋuwunydja walalanydja marŋgi bulikiny'tja ga yarraman'tja, yurru Yitjuralnydja miṯtji dhuŋamirrina walala, yakana walala marŋgi, ŋunhi walalanydja yolŋu ŋarrakuway walala yana. Yaka walala djäl ŋarraku.
@@ -17905,6 +17989,7 @@ Walalanha yukurrana monyguŋalanydja ṉiṉ'ṉiṉmaraŋala ŋonuŋdhuna gänh
 ga yuwalk yana nhe yurru baḏuwaḏuyundja ŋunhiyi miriŋunhanydja ŋuriŋiyi gurthayuna, warrpam'thunna yana buwayakkumana yurru.
 Liŋgu yothu' warray dhawal‐wuyaŋina ŋanapurruŋgunydja guŋga'yunarawu, liŋguna ŋunhi nhe wekaŋalanydja ŋanapurruŋgu ŋunhiyina ḏarramunhana, ga ŋayina yurru ŋurruŋu buŋgawanydja ŋanapurruŋgu. Ŋayinydja yurru ŋunhi yäkunydja guḻku', balanyara bitjan “Manymak Guŋga'yunaramirri”, ga wiripunydja ŋayi yäku “Ḻiya‐djambatj gal'ŋu Marŋgikunharamirri,” ga “Ganydjarr‐ḏumurru God Waŋarr,” ga “Walŋa‐ḏikṯik Gunhu' God,” ga wiripunydja yäku “Ŋurruŋuna wal'ŋu Romgu Ŋayaŋu‐yal'yunaramirriwuna,” balanyarayi ŋayinydja ŋunhiyinydja yolŋu.
 Ga romdja nhanŋu yurru mirithirrina ŋuthan wal'ŋu bena‐wala, birrŋ'thunna yukurra yurru, ga yolŋunydja walala nhanŋu yukurra yurru nhina ŋunhilina ŋayaŋu‐yal'yunaramirriŋurana gupaḏalnhawala‐yana; nhinanydja ŋayi yukurra yurru buŋgawana wal'ŋu ŋayi, dharapulŋura ŋunhilina buŋgawawala Daypitkalana, ga gämanydja ŋayi yukurra yurru yolŋu'‐yulŋunhanydja dhunupa'kurruna yana dhukarrkurrunydja. Bitjan liŋgu ŋayi yurru djämanydja nhä ŋunhi dhunupa wal'ŋu, liŋgu dhiyakuyi ŋayi God Waŋarrnydja ḏukṯuk yuwalktja gal'ŋu, ga yuwalk yana yurru maḻŋ'thundja bitjandhiyi Garraywuŋu Godkuŋu yana djämawuynydja.
+
 
 
 
@@ -18964,6 +19049,7 @@ Garray, nhenydja ŋanapurruŋgu bäpa'mirriŋu. Ŋanapurrunydja dhuwala balanyar
 Garray, yakana ŋanapurruŋgu mukthurranydja‐wala ŋaramurrthiya; yaka guyaŋiya biyaka liŋgu ŋanapurruŋgu yätj malanha. Nhäŋa ŋanapurrunhanydja mel‐wuyunaramirriyu, liŋgu ŋanapurrunydja dhuwala nhuŋuway yolŋu walala.
 Garray, ŋunha nhuŋu ŋunhi dharrpalnydja wal'ŋu wäŋa liŋguna ḏaw'‐ḏawyurrunana buḻwaŋ'maranharana, ŋorra yukurra yolŋumiriwnha yana.
 Ŋanapurruŋgu bäpa'mirriŋunydja walala ŋuli yukurranha buku‐ŋal'yuna ŋunhiliyi ḻatju'ŋura wal'ŋu nhokalay Buṉbuŋura, ga ŋunhayi wäŋanydja Buṉbunydja liŋguwuynha dhuŋgur'yunarana ŋurikiŋi gurthawuŋuna nhäranharana, ga liŋguna nhä malanha ḻatju'mirrinydja dhikanydja nhäranana warrpam'nha buwayakthinana.
+Buku‐djulŋi Garray, nhätha nhe yurru ŋanapurrunha guŋga'yundja? Nhaltjan nhe yurru yulŋunydja? . . . mukthun yana nhina yukurra dhäruk mukthun? Mukthun nhe yurru ŋanapurrunha dhä‐ḏir'yun gupaḏalkuma?   
 Ga ŋayi Garraynydja buku‐wakmaraŋala waŋana bitjarra, “Ŋarranydja dhuwala dhärrana ŋarra yukurrana galkurruna nhumalaŋgu bukumirriyanharawuywuna, ga nhenydja yaka warray marrtjina ga bukumirriyaŋalanydja ŋarrakala. Ŋarranydja dhuwala gay', dhärra ŋarra yukurra baṉarra'ŋura, ga nhenydja yaka warray marrtjina ga ḻarruŋalanydja ŋarraku. Ŋarra waŋana ŋunha miṯtjinha bäpurru'nha yolŋunha walalanha ‘Dhuwala ŋarra,’ bitjarra, yurru walalanydja yaka warray ŋula bukumirriyaŋala guŋga'yunarawunydja ŋarrakala.
 Bitjan liŋgu ŋarranydja yukurra dhärra baṉdja‐ḻakarama dhuwala, ŋaḏupthun nhumalaŋgu ŋurikinydja walalaŋgu ŋunhi nhuma ŋayaŋu‐nhumalaŋgalayŋumirri nhuma, galkun ŋarra yukurra yulŋunydja nhumalaŋgu ŋunhi ŋänharamiriwwunydja yolŋu'‐yulŋuwu. Ŋarranydja bini ŋunhi gumurr‐ŋamathinya nhumalanha märranhanydja, yurru nhuma yukurra djäma nhumalaŋgiyingala nhuma djälyu wal'ŋu bitjan liŋgu.
 Bala ŋarranydja nhumalaŋgu ŋaramurryinana wirrkina, liŋgu bitjan warray liŋgu nhumanydja yukurra djäma ŋula nhä warray yätj warray rom malanha; bitjan liŋgu nhuma yukurra buku‐ŋal'yundja wiripuŋuwunydja waŋarrwu maḏayin'ku ga ŋula nhäku, ga dhuŋgur'yun marrtji ŋula nhä buŋgan bäw' malanha ŋuriki be nhäku waŋarrwu.
@@ -19267,6 +19353,7 @@ Liŋgu guḻku'na mirithirrina yurru raku'‐rakunydhirrinydja yolŋunydja walal
 <range>
 Ga biyapul ŋayi Garrayyu dhäruk wekaŋala ŋarrakala bitjarra, “Nhuma ḻiya‐djambatjmirri wal'ŋu ḏarramuwurru, yaka märr‐winya'yurra nhokalaŋu nhe be ḻiya‐djambatjkunydja wal'ŋu guyaŋinyarawuywu, ga nhuma wuṉḏaŋarrmirri ḏälmirri ḏarramuwurru, yaka märr‐winya'yurra be ŋuriŋi nhokalay nhe ganydjarryunydja, ga nhuma ḻukunydjamirri yolŋu walala, yaka biyakayi nhumanydja märr‐winya'yurra nhumalaŋgalay be rrupiyayu malaŋuyu.
 Dhiyaku waŋganygu nhuma yurru märr‐winya'yundja ŋurr'yundja, ŋunhi nhe yurru yuwalk gal'ŋu marŋgiyirri ŋarraku, ga dharaŋan ŋunhi ŋarranydja ŋuli djäma ŋamakurru' warray ga rom‐waŋgany warray, ga ŋarraku märr‐ŋamathinyaranydja bitjanna bili yurru, djambimiriwnha, liŋgu ŋuriŋiyinydjayi romdhu malaŋuyu ŋarranhanydja ŋuli ŋayaŋu‐djulŋikuma warray.” Ga bitjarrana ŋayi Garray waŋananydja.
+
 
 
 
@@ -21006,6 +21093,11 @@ Ga biyapul ŋayi Garray waŋana bitjarra, “Ŋäka nhuma Yitjuralpuyŋu yolŋu'
 Yo, bukmak nhuma Yitjural yolŋu walala yurru yukurra nhina dhiyalanydja wäŋaŋura, ŋunhi ŋarra dhawu'‐nherrara nhumalaŋgalaŋuwala märi'muwala ŋäthili wal'ŋu, bala nhuma yurru marŋgiyirrina ŋarraku, ŋunhi ŋarrapi waŋgany Garraynydja wal'ŋu nhumalaŋgunydja.
 Yo, nhuma yurru guyaŋirrina nhä malanha yätjtja ŋunhi, ŋunhi nhuma yukurrana djäma ŋäthili, ŋunhi nhuma baḏuwaḏuyurruna nhumalaŋguway walŋa nhumalaŋgalay ŋuriŋi romdhu. Bala nhuma yurru gorana yulŋunydja ŋuriŋiyi, bala ŋuyulkthirrina yurru ŋurikiyinydja malaŋuwu romgu, ŋunhi nhe yukurrana djäma ŋäthili wal'ŋu.
 Yo, ŋarra bini baḏuwaḏuyuna muka nhumalanha yulŋunydja; nhuma bini murrmurryunaŋga buku‐ruŋinyamaranharawuyyunydja ŋurikiyyi nhumalaŋgalaŋuwuy yätjpuynydja djämawuy; yurru yana ŋarra walŋakumana yurru nhumalanha yulŋunydja, märr yurru nhuma marŋgiyirri, ŋunhi ŋarrapi yuwalkŋunydja wal'ŋu Garray God. Bala nhuma yurru buku‐ŋal'yunna ŋarrakalaŋuwu yäkuwunydja, waŋganygu yana.”
+Ga biyapul ŋayi Garray waŋana ŋarrakala bitjarra,   
+
+
+Ga bukmakthuna yurru ŋunhiyi yolŋuyu walalay nhämanydja, bala marŋgiyirrina, liŋgu ŋunhiyi gurtha dhuŋgur'yunaranydja ŋarrakuŋuwaynha yana, ga yakana yurru ŋula yolthu ŋultjikumanydja ŋunhiyi.’ ” Bitjarra ŋayi Garray waŋananydja.   </div><div class='p'> 
+Ga ŋarranydja waŋana buku‐ruŋinyamaraŋala bitjarra, “Garray, bitjanna liŋgu ŋunha yolŋunydja walala waŋa yukurra bitjanna, ‘Nhäku warray ŋayi yukurra bitjan liŋgu waŋa goḏu‐mayali'mirrinydja dhäruk, ga yakanydja warraŋulkuma?’ bitjanna walalanydja yurru yukurra waŋa.”   
 
 
 
@@ -21941,6 +22033,9 @@ Ga dhunupana rirrakaynydja waŋana nhanukala djiwarr'ŋurunydja bitjarrana, “W
 Walala yurru ŋupanna nhuna gukumana, ga nhinanydja nhe yurru ŋunhana ya' warraŋulnha, bitjanna bitjan wäyin, yana liŋgu ga nyilŋ'maranhamirri nhe yurru nhunapinyay nhe wal'ŋu, ga waŋa bitjan, ‘Yuwalk muka dhuwalanydja wäŋa munathany'tja nhanŋuway Godku yana, ga ŋayipi waŋgany ŋunha ŋurruŋunydja wal'ŋu, bathalanydja. Ŋayipi ŋuli yana djarr'yundja ŋula yolkala ŋayi yurru ŋunhiyi goŋlili wekama dhuwala wäŋa.’”
 Ga Dhunupana ŋayinydja ŋunhiyi buŋgawanydja muḻkurrnydja nhanŋu waṉḏinana bawa'mirriyinana, ga yakana biyapulnydja ŋayi nhinana yukurrana yolŋu'‐yulŋuwala miṯtjiŋura, yana walala ŋanya ŋuparana dhawaṯmaraŋalana, ga nhinananydja ŋayi yukurrana warraŋulnha ŋunhana, bitjarrana bitjan wäyin, ḻukana marrtjina mulmuna ŋathanydja. Yo, yukurranhanydja ŋayi ŋuli marrtjinya warraŋulnha yana, ga wakuluŋgul'yu ŋuriŋi ŋuli monygunhana ŋanya, djurrukkunhana ŋanya ŋuli rumbal. Ga marwattja nhanŋu ŋunhi ŋutharana marrtjina bena dhika ŋanya, weyindhinana ŋuthara, bitjarrana bitjan ḏamala bulka', ga goŋbuynydja ŋunhi dharirr nhanŋu weyindhinana ŋuthara, bitjarrana bitjan wäyin dharirr.
 Yo, 7 dhuŋgarra djuḻkthurruna, bala waŋganymirrinydja ŋayi ŋuriŋiyi buŋgawayu dhupuŋala bala djiwarr'lilina, bala nhanŋu muḻkurrnydja marrtjina yarrkthurruna ralkthurrunana balayi roŋiyinayi, bala ŋayi ŋamathaŋalayi guyaŋina. Bala dhunupana ŋayi wokthurrunana Garraynhanydja Godnha djiwarrwuy'nhanydja, märr‐ŋal'yurruna märrliliyaŋalana manapara, waŋana bitjarrana, “Garray, nhe dhuwala buŋgawa warrpam'kunydja, buku‐ḻiw'marama yana, ga nhepi yurru nhina ŋurruŋunydja yukurra gupaḏalkuma yana.
+Ŋanapurrunydja dhuwala dhiyalaŋumi munatha'ŋuranydja yumurrku' warray, muṉguy warray,  </div><div class='q2'>ga nhenydja be warray‐wala, bathala warray gal'ŋu ŋanya.  </div><div class='q'>Ŋunha djiwarr'wuy yolŋu walala ga ŋanapurru dhiyalaŋumi dhiyakuy munatha'wuy yolŋu walala nhokala warrpam' ŋanapurru goŋŋuranydja;  </div><div class='q2'>nhe ŋanapurruŋgunydja buŋgawa bukmakku yana.  </div><div class='q'>Djämanydja nhe yurru bukmak nhepi nhäku nhe ḏukṯuk,  </div><div class='q2'>ga yakana yurru nhuna ŋula yolthu gulmaramanydja ḏaḏawmaramanydja.”   </div><div class='p'> 
+Yo, buŋgawa ŋunhiyi dhawar'maraŋalanydja waŋana marrtjina bitjarrayina, “Yo, ŋarraku muḻkurrnydja balayi ḻatju'yinayi yarrkthurrunayi, ga dhuwalana ŋarra biyapul balayi buŋgawayi nhina yukurra, ga biyapul ŋarraku yolŋunydja walala märr‐ŋal'yun yukurra.   
+Yurru dhiyaŋunydja‐wala ŋarranydja yukurra wokthun nhanŋuwaynha Godkuna yana, yakana ŋarra yurru märr‐ŋal'yun ŋarrakuwaynydja; nhanŋuwaynha yana ŋarra yurru märr‐ŋal'yundja yukurra. Ŋayinydja ŋuli bitjan warray liŋgu djäma rom‐waŋganydhirri warray yana, ga dharraḏakumanydja ŋayi ŋuli yindikunharamirri ŋanyapinyay ŋayi.” Ga bitjarra ŋayi ŋunhi buŋgawa waŋananydja.   
 Yo, ga dhäŋuru ŋuliŋurunydja ŋunhi buŋgawa Nipukanitja yäku rakunydhinana, ga ŋayina gäthu'mirriŋuna nhanŋu Biltjatana yäku buŋgawa yukurrana nhinana ŋurikiyinydjayi wäŋawu, dharapulŋura nhanukalanydja. Waŋganymirrinydja waluyu ŋayi ŋuriŋiyi Biltjatayu garr'yurruna marrtjina ŋaḻapaḻmirrinhana wal'ŋu dharrpalmirrinhana ŋunhi yolŋu'‐yulŋunha, ḻuŋ'maranhaminana walala marrtjina ŋunhimalayinayi ŋurikala buŋgawawalana wäŋalili ŋathawuna ḻukanharawu ŋoynha ŋanya.
 Ḻukananydja walala yukurrana ŋunhilinydjayi ŋänitji'na, bitjarrana liŋguna ḻukanana yukurrana leŋuna, bala ŋayi ŋuriŋiyi buŋgawayunydja guyaŋinana ŋunhi nhanukala bäpa'mirriŋuyu djaw'yurruna dhapirrk ŋanya dhika wal'ŋu banikin malanha beŋuru Godkala Buṉbuŋuru Djurutjalamŋuru.
 Bala ŋayi yänguŋalana ŋurikiyi banikin'kunydja, märr yurru walala yukurra ŋuriŋiyinydjayi banikin'thu ḻuka wurrkthun ŋänitji'na. Yo, ŋunhiyinydjayi banikin ganaŋ'maranhara nhanŋuway Godku gal'ŋu dhulŋuŋu, ga ŋuriŋinydjayi banikin'thu walala yukurrana ḻukanana ŋänitji'na, buku‐ŋal'yurrunana yukurrana manapara ŋurikina be nhäkuna walalaŋgalayŋuwuna waŋarrwu malaŋuwu.
@@ -21971,6 +22066,7 @@ Bala ŋayi Dänyulyunydja marrtjina nhäŋalana ŋunhi dhäruktja, bala waŋanan
 <range>
 Ga dhunupana ŋayi ŋuriŋi buŋgawayunydja dhaṯthurrunana marrtjina Dänyulnhanydja dhapirrkmirriyuna girri'yu ŋanyana dhikana, bala ŋayi nherraranydja ŋanya biyapulnha ŋayi dharrpal yolŋu ŋurikiyinayi wäŋawu.
 Ga ŋuriŋi liŋgu yana munhaku miriŋunydja marrtjina beŋuru Mediyaŋurunydja nyäṉ'thurrunana, bala bumarana yana murrkay'kuŋalana buŋgawanha ŋunhi Biltjatanhanydja.
+Ga buŋgawa ŋurukuy Mediyawuynydja <a href="#FN8" class="notemark">§<span class="popup">Darius</span></a>Dariyatjtja yäku, ŋayina marrtjina ga wapthurruna nhanukalaynydja dharapullili Biltjatawalanydja, ga dhäŋuru ŋuliŋuruyinydjayi ŋayina buŋgawa Dariyatjnha ŋurikiyinydjayi wäŋawu.   
 Bala ŋayi buŋgawa ŋunhi Dariyatjtja yäku waŋana bitjarrana, “Ŋarranydja yurru djarr'yun ŋurru'‐ŋurruŋunha yolŋu'‐yulŋunha, walala yurru yukurra djäka dhiyaku wäŋawu,
 ga ŋayi Dänyul ŋurruŋunydja yurru gal'ŋu ŋuruku wiripu‐guḻku'wunydja ŋurru'‐ŋurruŋuwu, liŋgu ŋayi ŋunha ḻiya‐djambatjtja yolŋu, ga djämanydja ŋayi yukurra mirithirri gal'ŋu yana ŋamathama. Bukmak dhuwala wäŋanydja yurru nhanukala Dänyulwala goŋŋura warrpam'.”
 <range>
@@ -22170,6 +22266,8 @@ Ga dhäŋuru ŋuliŋuruyi ŋuriŋi Yutjiyawala miyalkthu märraŋala wiripunhana
 Yurru yuwalktja ŋarra yurru mel‐wuyundja ŋurukuna Djudapuyŋuwuna miṯtjiwu yolŋu'‐yulŋuwu. Ŋarranydja dhuwala Waŋarr ŋarra Garray walalaŋgu, ga yuwalk yana ŋarra yurru ŋarrapi walŋakumanydja Djudanha; yakana ŋarra yurru walalanha walŋakuma mandjawakthunydja wo garayunydja, ŋula nhäyu dhiyakuy munatha'wuyyunydja ganydjarryu.” Bitjarra ŋayi Garraynydja waŋana.
 Ga dhurrwaraŋuru ŋuliŋuruyi ga biyapul ŋayi yothu'mirriyina Gomanydja, miyalktja nhanŋu, ga biyapul wiripu ḏarramu yothu dhawal‐wuyaŋina.
 Ga biyapul ŋayi waŋana Garray nhanukala Yutjiyawala bitjarra, “Nhe yurru yäku‐nherraṉdja ŋanya dhuwali yothunhanydja Lowamina; ŋunhiyi mayaliny'tja yukurra ḻakarama dhiyaŋuyi, ‘Yakana ŋarrakunydja yolŋu'‐yulŋu,’ ga balakurru‐witjandhinydjayi yäkukurru walala yurru yolŋu'‐yulŋu marŋgiyirrina wal'ŋu, ŋunhi Yitjuralnydja yakana ŋarraku yana yolŋu walala, ga yakana ŋarranydja biyapulnydja God Yitjuralwunydja miṯtjiwu.”
+Yo, dhiyaŋunydja‐wala ŋayi yukurra Garray God waŋa Yitjuralnhanydja miṯtjinha bitjanna, “Nhumanydja dhuwala yakana ŋarraku yolŋu'‐yulŋu,” bitjan. Yurru yuwalktja walala yurru miṯtji‐mäypayirri wal'ŋu, ŋula nhämunha'na yurru miṯtji nhina yukurra ŋunhi bothurrumiriwnha wal'ŋu, ga yalalaŋumirriyunydja walala yurru bilyunna roŋiyirriyi nhanukala Godkala, bala ŋayi yurru waŋanydja walalanha bitjanna, “Nhumanydja dhuwala ŋarrakuwaynha walala yumurrku', ŋunhi ŋarranydja ŋarrapi waŋgany walŋa‐ḏikṯiktja Waŋarr.”   
+Liŋgu yalalaŋumirriyunydja ŋunhiyi märrma' miṯtji Djuda ga Yitjural yurru dhambay‐manapanmirriyi biyapul waŋgany‐manapanmirri, bala walala yurru djarr'yundja waŋganynhana ŋurruŋunhanydja walalaŋguway, ga nhinanydja walala yurru yukurra goŋmirriyirrina dhikana wal'ŋu ŋunhili walalaŋgalay wäŋaŋuranydja, waŋganynha yana miṯtjinydja. Yo, Godthu yurru nhanŋuwaynydja yolŋu'‐yulŋunha gämana lili roŋinyamaramana, ga biyapul ŋayi yurru djalkiri‐yulkuma walalanha yulŋunydja ŋunhimalayi walalaŋgalay wäŋalili. Ga nhäna yurru ŋayi ŋunhiyi walunydja? . . . mirithirrina dhikana wal'ŋu, wakinnha ŋanyana ŋiniya? . . . ŋulinyaramirriyunydjayi.   
 “Yo, ŋulinyaramirriyuyi nhuma yurru yäku‐ḻakaramanydja ŋunhiyi nhumalaŋgu wäwa'mirriŋunha Yitjuralnhanydja walalanha bitjanna ‘Godkuna nhanŋuwaynha yolŋu'‐yulŋu yana’, ga wiripunydja yäku yurru ‘Goŋmirriyanhara Garraywuŋuna.’”
 Yo, dhuwalanydja gay' ḻakarama yukurra Yutjiyayu nhanukalaŋuwuy ŋayi miyalkkalaŋuwuy, yurru yuwalktja dhuwalayi ḻakaramanydja yukurra mayali'na ŋayi ŋunhiyi Yitjuralnhana miṯtjinha, nhaltjarra walala gonha'yurruna Garraynha, bala wekanhamina walalanhawuy walala wiripuŋuwalana waŋarrwala. Ga bitjarra ŋayi Yutjiya waŋananydja gam'. “Way, nhuma yumurrku' ŋarraku, waŋiyana nhumalaŋguway ŋäṉḏi'mirriŋunhanydja, biyaka raypirri'yurrana gal'ŋu, liŋgu yakana ŋayi yurru biyapulnydja ŋarraku dhäyka, ga ŋarranydja yurru yakana nhanŋu dhuway'mirriŋunydja biyapul. Ḻakaraŋa nhumalaŋgalaŋuwa ŋäṉḏi'mirriŋuwanydja, ŋayi yurru gananna ŋunhiyi nhänydja malanha, marrambany'tja ŋunhi rom.
 Ga ŋuli ŋayi yurru yaka ḏaḏawyun ŋuliŋuruyi romŋuru, ŋunhi ŋayi ŋuli wekanhamirri ŋanyapinyay ŋayi ŋuriki wiripuŋuwu ḏarramuwu, bala ŋarranydja yurru yana burrul'maramana nhanŋu girriny'tja, bukmak ŋunhi ŋayi yukurra nhä ŋayathama, bitjan ŋayinydja yurru warraŋulnha, ŋula nhämiriwnha, ga goramirrina; bitjan ŋayi yurru barka'yirrina yulŋunydja, ga räwakthirrina baṉḏanydhirrina, bitjan räwak ŋunhi wäŋa baṉḏany, ga rakunydhirrinydja ŋayi yurru ŋuriŋi ŋanhdharkthinyarayuna.
@@ -22336,6 +22434,7 @@ Yo, ŋarra ŋaramurryirri yukurra yulŋunydja liŋgu ŋuriŋi nhumalaŋgala yät
 
 
 
+
 Yo, Garray Godtja yukurra waŋa bitjan, “Ŋarranydja dhuwala Waŋarr God nhumalaŋgu, ŋunhi ŋarra gäŋala nhumalanha beŋuru dhawaṯmaraŋala garrpiṉminyaraŋuru romŋuru Yetjipŋuru. Ŋarrapi yana waŋgany nhumalaŋgu Godtja; yakana ŋula wiripuŋuyunydja waŋarryu walŋakuma ŋuli yolŋu'‐yulŋunha.
 Ŋarrapi yana nhumalanha ŋurru‐warryurrunanydja marrtjina, gäŋalanydja lili ŋuliwitjarra ŋanhdharkkurrunydja ŋamathaŋala yana wal'ŋu. Ŋarra maranhu‐wekaŋala nhumalanha ŋamakurru'yu yana ŋathayunydja; nhuma ḻukananydja marrtjina, bala maranhuyinana, märr‐ḏaw'yurrunana yana ŋuriŋiyinydjayi ŋathayu. Bala nhumanydja ŋurr'yurruna warray, be‐e‐e warray, bathala‐ḻakaranhamina warray nhumalanhawuy nhuma, bala meṉguŋalana ŋarranhanydja.
 <range>
@@ -22348,6 +22447,7 @@ Yo, liŋgu ŋarra wekaŋala buŋgawanhanydja nhumalaŋgu, liŋgu ŋarra ŋaramur
 Yitjuralnydja ŋunha bitjan be nhäna dhuŋana, bawala'mirrina miṯtji, bitjanna bitjan yothu yukurra mukthun nhina ŋunha ŋäṉḏi'mirriŋuwala guḻunŋura, ga rakunydhirri ŋayi yurru ŋunhala liŋgu yana guḻunŋura ŋäṉḏi'mirriŋuwala, liŋgu yakana ŋayi yurru ŋunhi dhawal‐wuyaŋirrinydja. Yo, nhuma bini ŋunhi gonha'yuna muka nhumalaŋguway ŋunhi yätjtja malanha dhuwurr, märr bini ŋarranydja nhumalanha walŋakunha dhawaṯmaranha walŋamirrinha.
 Bala nhaltjanna ŋarranydja yurru dhika? . . . dhawaṯmaramana ŋunhi Yitjuralnhanydja miṯtjinha ŋuliŋuru rakunyŋurunydja romŋuru? . . . bala walŋakumana? Yä‐ä‐äw yaka warray. Go marrtjiyana lili rakunydja, bala buŋana walalanha rerriyunydja dhika nhäyuna; yakana yurru ŋarra nhämanydja ga mel‐wuyun Yitjuralwunydja. Yitjuralnydja yurru rakunydhirrina yana, liŋgu walala yurru yakana nyamir'yun yätjtja walalaŋguway ga gonha'yun.
 “Yo, Yitjuralnydja gurarrthina bena miṯtji waḻatjthinana dhikana wal'ŋu, yurru balanyarana walala ŋunhi yulŋunydja bitjan gulwaṉi mulmu. Bala dhunupana ŋarranydja yurru yana djuy'yunna gorrmurnha ŋanyana dhika wata, märr yurru ŋayi ŋunhi bo'yunna‐wala yana, baṉḏa'‐baṉḏanygumana yurru ŋunhiyi gapunydja. Yo, gapunydja yurru ŋunhi baṉḏanydhirrina ganbarkthirrina, ga wäŋa yurru ŋunhiyi räwakthirrina dhikana wal'ŋu.
+Yo, ŋunha <a href="#FN3" class="notemark">‡<span class="popup">Samaria</span></a>Djamariyanydja wäŋa yurru buwayakthirrina dhika warrpam'thunna, dhawar'yunna yurru; ŋunhiyi wäŋa yukurra yurru djingaryun yolŋumiriwnha dhikana wal'ŋu, liŋgu ŋayi ŋarraku ŋunhiyi wäŋa bitjarra ŋuyulkthina, ŋapa‐wekaŋala ŋarrakunydja. Yo, yolŋunydja walala yurru ŋurikiyyi wäŋawuy murrmurryun marrtji ŋuriŋi bunharaminyarayuna yana; ŋuriŋi miriŋuyu yurru marrtji bumana yo‐yuthunhanydja yolŋunha walalanha, ga bitjandhi liŋgu yothu'mirrinhanydja ŋunhi yolŋu'‐yulŋunha.” Bitjarra ŋayi Garray waŋananydja yukurrana.   
 Yo, nhuma Yitjuralpuyŋu yolŋu'‐yulŋu, bilyurrana walala lili Garraywalana nhumalaŋgalaŋuwala Godkalana, liŋgu nhumalaŋgala ŋuriŋi yätjthunydja djämayu bitjarra nhumalanha galkinyamaraŋalana, gaṯmaraŋalana yana.
 Bilyurrana lili, marrtjiya roŋiyiyana Garraywalana galkithiyana, ga waŋiya nhanukala biyakana, “Garray, buwayakkuŋana, biḏiwiḏitjkuŋana ŋanapurruŋgu yätjtja malanha dhuwurr. Märraŋana biyakana galkikuŋana wal'ŋu ŋanapurrunha nhokalaynha nhe, bala ŋanapurrunydja yurru nhuŋu wokthunna yukurra ŋanapurruŋgala dhiyaŋu dhärukthunydja yurru, bitjan ŋanapurru yurru ŋunhinydja mundhurr‐wekamana nhuŋu yukurra.
 Ŋuruŋu Yatjiriyawuyyunydja wäŋayu yakana ŋanapurrunha yurru walŋakuma, ga yakana yurru ŋanapurru walŋakunharamirri be ŋanapurruŋgalay ganydjarryu. Yaka yana biyapul ŋanapurru yurru waŋarr‐ḻakarama ŋula nhä ŋunhi djämawuy goŋbuy, ŋunhi ŋanapurru yukurrana djäma dhiyaŋu ŋanapurruŋgalay goŋdhu. Garray, ŋanapurrunydja dhuwalanydja yolŋu'‐yulŋu balanyarana bitjan bäpamiriwnha walala; nhepi yana waŋganydhu yukurra gämanydja ŋanapurrunha mel‐wuyunaramirriyunydja dhikanydja wal'ŋu.”
@@ -22405,11 +22505,32 @@ Ga ŋathanydja yurru ŋuthan mirithirrina wal'ŋu guḻku'yirrina miṯtji‐mä
 Yo, ŋäthilinydja ŋunhinydja ŋuriŋi ḏetjthu walalay ḻukana marrtjina mirithirri guḻku' ŋatha malanha dhawar'maraŋala, ga ŋulinyaramirriyunydjayi waluyu nhuma yukurrana nhinana dhäparkmirrina dhikana. Bala dhiyaŋunydja‐wala ŋarra yurru wekama roŋinyamaramayi balayi nhumalaŋgu bukmaknha yana nhä malanha ŋunhi yukurrana winya'yurruna ŋulinyaramirriyu, liŋgu ŋunhiyinydjayi ḏetjtja malanha ŋarrakuŋu djuy'yunara, märr yurru nhuma marŋgiyirri, bala roŋiyirrina lili bilyun ŋarrakalana.
 Yo, ŋatha‐guḻku'mirriyirrina nhuma yurru yulŋunydja; ḻukana nhuma yurru yukurra, yana liŋgu ga märr‐ḏaw'yun yurru, bala nhuma yurru wokthunna wal'ŋu Garraywalaŋuwu yäkuwunydja, liŋgu ŋayinydja ŋunhi djäma mirithirrina dhikana dhapirrknha wal'ŋu nhumalaŋgunydja. Ga yakana biyapulnydja yurru ŋarrakunydja yolŋu walala goramirriyirri.
 “Ga nhumanydja Yitjural yurru marŋgiyirrina ŋarraku, ŋunhi ŋarranydja ŋarrapi yana Garray nhumalaŋgunydja waŋgany yana, ga dhuwala ŋarra yulŋunydja nhumalaŋgala ṉapuŋga'. Yakana biyapulnydja yurru ŋarrakunydja yolŋu walala goramirriyirri.” Ga bitjarra ŋayi Garray waŋananydja.
+Garraynydja waŋa yukurra bitjan gam'.  </div><div class='q'>“Yalalaŋumirriyunydja ŋarra yurru rarryunna wal'ŋu djululu'yunna ŋarrakuwaynydja ŋarra walŋa birrka'mirriwalana yana yolŋu'‐yulŋuwalanydja.  </div><div class='q'>Nhokala gäthu'mirriŋuyu ḏarramuyu ga dhäykayu yurru ḻakaramana yukurra ŋarrakuŋu dhäruk dhunupana yana;  </div><div class='q2'>ŋuriŋi yawirriny'thunydja yolŋu'‐yulŋuyu yurru nhäma mali mel‐yurthinyara,  </div><div class='q2'>ga worruŋuyunydja yurru bukaway'kurruna maḻŋ'marama ŋarranha.   </div><div class='q'> 
+Yo, ŋulinyaramirriyunydjayi ŋarra yurru yukurra rarryunna yana wal'ŋu ŋarrakuway Walŋanydja, ŋurikalayina walalaŋgala ŋarrakalaŋuwala djämamirriwalana, ḏarramuwala ga dhäykawala.   </div><div class='q'> 
+Ŋarranydja yurru djäma biyapulnha yukurra ganydjarr bathalana wal'ŋu;  </div><div class='q2'>nhuma yurru yukurra nhäma ŋunha djiwarr'lilinydja ga dhipala bäymalili munatha'lilinydja biyapulnha ganydjarr,  </div><div class='q2'>ṉirryunaramirrina yurru maḻŋ'thun yukurra, balanyarana bitjan gulaŋnha ga gurthana ga ŋawulul' ṉoluŋdhirri yurru marrtji gaŋgathirri.”   </div><div class='q'> 
+Ga walunydja yurru warumukthirrina ŋunha gärakŋuranydja,  </div><div class='q2'>ga ŋaḻindi yurru miku'yirrina gulaŋdhirrina.  </div><div class='q'>Yo, dhuwala wäŋanydja munatha' ga djiwarr' yurru wiripuŋuyirrina,  </div><div class='q2'>yurruna ŋayi yurru Garraywunydja ŋunhi dharrpalnydja walu buna,  </div><div class='q2'>ŋunhiyinydja ŋunhi ŋayipina yurru Garraynha maḻŋ'thun rumbalnha.   </div><div class='q'> 
+Bala ŋulinyaramirriyunydjayi yurru Garrayyu Godthunydja walŋakuma birrka'mirrinhana,  
 Ga biyapul ŋayi Garray waŋana bitjarra, “Yo, ŋuriŋi bili waluyu dhä‐yawar'yunarayunydja, ŋarra yurru goŋmirriyamana dhikana wal'ŋu Djudanhanydja miṯtjinha ga Djurutjalam wäŋanha; yakana biyapulnydja walala yurru nhina yukurra ŋula yolkuŋu garrpiṉarawuy walala.
 Ŋarranydja yurru gämana walalanha marrtji bukmaknhana miṯtjinha ga miṯtjinha, gämanydja yurru ŋunhiwalayinayi wäŋalili ḻaparra'lilina dhikana, yäkulilinydja ŋunhi Dhä‐ḏir'yunaramirrililina Wäŋalilinydja, ga ŋunhalayina ŋarra yurru bumanydja dhawar'maramana yana yurru warrpam'thunna walalanha, liŋgu djäma walala yukurrana dhuwurr dhika yätj gal'ŋu yana ŋarrakalaŋuwu yolŋu'‐yulŋuwu. Yo, ŋarrakunydja yolŋunha walalanha walala yukurrana barrkuwatjkuŋalana bena‐wala mulkurulilina wäŋalili, ga barrku'‐barrkuwatjkuŋalana walala yukurrana ŋarrakunydja wäŋa dhuwala Yitjuralnydja.
 Ga bitjarrayi liŋgu walala yukurrana djämayi dhalithaliny'tja, yolthu yurru ŋunhiyi märrama ŋarraku yolŋu'‐yulŋunha, ga bitjarrayi liŋgu walala yukurrana buku‐yuḻkthunmina wekaŋala djamarrkuḻi'nha, ḏarramuwurrunha ga dhäykawurrunha, yana märranharawu ŋunhiyinydja ŋurikiyi nhäku walala yukurra djäl‐ḏumurruyirri ŋuli.
 “Yo, nhuma be nhä nyalmiri wäŋa yätj malanha, Däya ga Djäytan yäku! Nhä dhika ŋarra djäma yätjkuŋalanydja nhumalaŋgu? Nhumanydja yukurra guyaŋirri yanapi nhuma yurru ŋarraku buku‐ruŋinyamarama? Ŋuli nhe yurru yätj wekama ŋarrakunydja, ŋarranydja yurru waḏutja yana buku‐ruŋinyamarama ŋunhiyinydja yätj nhuŋunydja, ga nhepina yurru ŋunhi ŋuriŋiyi baḏuwaḏuyunmirrinydja yätjthunydja, ŋuriŋinydjayi ŋunhi nhe bini ŋarranha bunha.
 Yo, nhumanydja ŋunhi djaw'yurruna ŋarrakuwaynha dhulŋuŋuna nhä malanha, mel‐wiḏi'mirrina girri', bala rarr'yurruna nhumalaŋgalaynha ŋunhina dhuyulilina buṉbulili wäŋalili, ŋunhi nhuma ŋuli buku‐ŋal'yun yukurra wiripuŋuwu waŋarrwu ŋunhiliyi wäŋaŋura.
+
+
+Yo, ŋarrakalanydja yolŋuyu walalay yurru Djudawuyŋuyunydja djaw'‐djawyunna nhumalaŋgu djamarrkuḻi'nhana, bala wekama yurru ŋunhana mulkuruwalana goŋlili, ga nhinanydja walala yurru yukurra bena‐wala barrkuna birr wäŋaŋura.” Ga bitjarra ŋayi Garray waŋananydja.   </div><div class='p'> 
+“Yo, ḻakaraŋa ŋuripa yolŋu'‐yulŋuwanydja bukmakpana miṯtjiwa biyakana,  </div><div class='q'>‘Girri'‐ŋamathiyana walala mariwuna nyäṉ'thunarawuna.  </div><div class='q2'>Bira'yurrana nhumanydja yolŋu'‐yulŋu ŋunhi gumurr‐ḏälmirrinydja,  </div><div class='q2'>garr'yurra marrtjiya waŋgany‐manaparrana yolŋu'‐yulŋunhanydja, nhuma yurru marrtjinydja waŋganynha yana miṯtjinydja marililinydja.   </div><div class='q'> 
+Yakana yana marrtjiya biyaka munatha'‐yaw'yurra, ga ŋathanydja marrtjiya dholkuŋa ḻämu‐nherrala ḻayḻaymaranhamiyanydja,  </div><div class='q2'>yana biyakana djämanydja mandjawaknha ga garana malanha.  </div><div class='q'>Ga ŋayinydja yurru ŋunhi yalŋginy'tja yolŋu dhärra,  </div><div class='q2'>bala waŋana ŋayi yurru ḻakaranhamirri bitjanmirri,  </div><div class='q2'>“Ŋarranydja dhuwala ḏäl warray wal'ŋu, ganydjarr‐ḏumurru warray ŋuriŋi Garraywala ganydjarryu,”  </div><div class='q2'>bala marrtjina yurru ŋayi marililina.’   </div><div class='p'> 
+“Go, marrtjiyana lili waḏutjana nhuma bäpurru' miṯtji ga miṯtji ḻiw'marama, waŋgany‐manapanmiyana marrtjiya yurrum'thurrana ŋunha‐walana ya', ḻaparra'lilina wäŋalilinydja, dhulmu‐waṉarra'lilina.”  </div><div class='p'>Garray, djuy'yurrana lili dharawukkuŋana nhuŋuway miriŋunhanydja ḏälmirrinha yana gumurr‐wuṉḏaŋarrmirrinha baḏuwaḏuyunarawunydja walalaŋgu ŋuriki miṯtjiwu malaŋuwu.   </div><div class='p'> 
+“Yo, nhumanydja yurru bäpurruny'tja birrka'mirrina biyaka girri'‐ŋamathiyana marrtjiya nhumalanhay nhuma, ga marrtjiyana ŋunhimalayinayi dhulmu‐waṉarra'lilina wäŋalili Dhä‐ḏir'yunarawuylilina yäkulili, liŋgu ŋunhalayinydjayi ŋarrapinydja yurru Garray God nhinana yukurra, bala ŋarra yurru mala‐yarr'yunna bukmaknhana yana yolŋu'‐yulŋunha bäpurru'nhanydja buku‐ḻiw'marama.   
+Yo, ŋunhayinydjayi mala yolŋu'‐yulŋu yätjmirrina yanana gal'ŋu miṯtji. Gatjuy gulkthurrana walalanha, biyakana bitjan ŋuli ḏarramuyu gulkthun marrtji balwur ŋatha; binydjitjkuŋana marrtjiya biyakana, bitjan borumnha ŋuli ŋunhiyi binydjitjkuma ŋuriki weyika'wu ḻarryunmaranharawu. Yo, biyakayina walalanha ŋunhinydja djuḏul'yurrana yukirriya, yana liŋgu ga gulaŋ walalaŋgu yurru ŋunhi waṉḏirri ŋurruthirri.   </div><div class='p'> 
+“Yo, biyapulnha ga biyapulnha, miṯtji ga miṯtji ga miṯtji ŋunhanydja galkunna yukurra ŋuriki mala‐yarr'yunarawuna marrtjinyarawu. Liŋgu Garraywunydja Walu dhuwala galkina yanana, galkina ŋayi yurru mala‐yarr'yunna yolŋu'‐yulŋunhanydja, bala baḏuwaḏuyunna yurru buma dhuwurr‐yätjmirrinhanydja yanana.   
+Yo, ŋulinyaramirriyunydjayi waluyu dhuwala wäŋanydja yurru buku‐munha'yirrina, yakana yurru biyapulnydja walu ga ŋaḻindi ga ganyu' yukurra wekama djarraṯawun' dhiyaku munatha'wunydja wäŋawu.” Ga bitjarra ŋayi Garray waŋananydja.   </div><div class='s'>Godthunydja yurru goŋmirriyamana yolŋu'‐yulŋunha nhanŋuwaynydja gupaḏalnha‐wala </div> <div class='s2'>3:16–21 (God will bless his people forever) </div> <div class='q'> 
+Yo, Garraynydja yurru marrtjina lili ŋulaŋurunydja <a href="#FN6" class="notemark">†<span class="popup">Zion</span></a>Djäyanŋurunydja wäŋaŋuru,  </div><div class='q2'>yatjun yurru rirrakayyu bathalayuna marrtjinydja lili.  </div><div class='q'>Ŋulaŋuru <a href="#FN7" class="notemark">‡<span class="popup">Jerusalem</span></a>Djurutjalamŋurunydja ŋayi yurru gawaw'yunna yatjunna,  </div><div class='q2'>ga djiwarrny'tja yurru ga dhuwala munatha' marrmarryunna warrpam'nha ŋuriŋiyi rirrakayyunydja.  </div><div class='q'>Yurru Garrayyu nhanŋuwaynydja yurru yolŋu'‐yulŋunha <a href="#FN8" class="notemark">§<span class="popup">Israel</span></a>Yitjuralnhanydja gunganhamirriyama warray,  </div><div class='q2'>walala yukurra yurru nhina walŋamirrina nhanukalana wal'ŋu djäkaŋura.   </div><div class='p'> 
+“Bala nhumanydja yurru Yitjural marŋgiyirrina ŋarraku, ŋunhi ŋarrapi Garray Waŋarrnydja nhumalaŋgu. Yo, ŋarra yurru nhinana ŋunhiliyi Djäyandja ŋarrakalaynydja ŋarra dharrpalŋura wal'ŋu bukuŋura, ga ŋunhayi Djurutjalamdja yurru wäŋa dharrpalnha wal'ŋu djingaryun yukurra, ganaŋ'thunarana yana wal'ŋu nhanŋuwaynha Garraywuna, yakana biyapul yurru mulkurunydja yolŋu ŋuliwitjandhinydja marrtji.   
+Ga ŋulinyaramirriyunydjayi ŋunhiliyinydjayi buku'‐wukuŋura dharpa yurru ŋuthan biyapulnha dhaŋaŋdhirri, borummirriyirrina dhikana wal'ŋu, ga mirithirri guḻku'yirrina yurru wäyin malanha bulikiny'tja, liŋgu wäŋa yurru ŋunhi biyapul walŋathirri, walŋa yukurra djingaryun, mulmu‐guḻku'mirrina dhikana yurru, ga maya'‐mayaŋdja yurru gapunydja mirithirrina guḻku' waṉḏirri yukurra. Ga ŋulaŋurunydja Buṉbuŋuru Garraywalanydja gapu yukurra waṉḏirrina yurru riyalana yana. Yo, waṉḏirrinydja yukurra ŋayi yurru ŋunhi riyalanydja, bala baḻaka'yunna riya'‐riyalayirrina ŋuliwitjan ŋanhdharkkurrunydja räwakkurrunydja wäŋakurru.   </div><div class='p'> 
+“Yo, ŋunhayi wäŋa <a href="#FN9" class="notemark">*<span class="popup">Egypt</span></a>Yetjiptja yurru baṉḏanydhirrina dhikana räwakthirrina wal'ŋu, ga <a href="#FN10" class="notemark">†<span class="popup">Edom</span></a>Yedamdja wäŋa yurru ga wiraŋnha yukurra djingaryun yolŋumiriwnha, liŋgu ŋurikiynydjayi wäŋawuyyu yolŋuyu walalay yukurrana bumara yolŋu'‐yulŋunha <a href="#FN11" class="notemark">‡<span class="popup">Judah</span></a>Djudawuynhanydja walalanha, ŋunhi walala ŋuli ŋuriŋiyi walalay Djudapuyŋuyu yaka yukurranha bunha wiripuŋunha yolŋu'‐yulŋunha.   
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Yurru walala ŋunhi djämamirrinydja walala yaka djälthina nhanŋu ŋurrkanhara
 Bala walalanydja ŋuriŋi yolŋu'‐yulŋuyunydja guyaŋinana, walala yurru ŋanya ŋurrkama gapulilina. Bala walala ŋäŋ'thurruna Garraynhana, ŋunhi Djawunawuna waŋarrnha, ga bitjarra walala waŋana ŋäŋ'thurrunanydja gam'. “Garray, yaka ŋanapurruŋgu dhä‐yarryanydja ŋi', dhiyakalayinydja yolŋuwala, ŋunhi ŋanapurru ŋanya yurru ŋurrkamanydja rakunygumanydja. Dhuwalanydja ŋunhi yaka ŋanapurruŋgalanydja djälyu; nhokalaynha yana guyaŋinyarayunydja dhuwalayi maḻŋ'thurruna.” Ga bitjarra walala yukurrana bukumirriyaŋalanydja Garraynha.
 Bala walala ŋunhi ḻaw'maraŋalana Djawunanhanydja, bala ŋurrkaŋalana gapulilina dhunupana. Ga dhunupana ŋunhi wata ga gapu ḏaḏawyurrunana, warrpam'nha mukthurrunana dhika wapurarryinana.
 Bala walala nhäŋalana ŋunhimalayinydja ŋuriŋi yolŋu'‐yulŋuyunydja, bala walala mirithinana bitjarra barrarinanydja wal'ŋu nhanŋu Garraywu. Bala walala buku‐wekaŋalanydja mundhurrnha bathara wäyinnha nhanŋu Garraywu, bala waŋananydja dhawu'mirriyaŋalana, walala yurru nhanŋuna buku‐ŋal'yun yukurra.
+Ga ŋunhiliyinydja, ŋunhi walala ŋanya ŋurrkaŋala, ŋayinydja nhanŋu Garrayyunydja ŋäthilimirriyaŋala bathala wal'ŋu burirritj guya, bala ŋanya wurkthurrunana ŋunhi ḏarramunhanydja ŋuriŋi guyayunydja, wurk bitjarrayi. Bala ŋayi Djawuna ŋorranana marrtjina ŋunhiliyinydjayi djinawany'tja guyawalanydja, yurru walŋa yana, yaka rakuny, yana liŋgu‐u‐u ga ḻurrkun' munha djuḻkthurruna.   
 Ga ŋunhili djinawany'tja guyawala guḻunŋura Djawuna bukumirriyaŋala Garraywala nhanukalayŋuwala waŋarrwala, ga bitjarrana ŋayi yukurrana bukumirriyaŋalanydja gam'.
 “Garray, ŋarranydja ŋayaŋu‐yätjtjina wirrkina, bala ŋarra yatjurruna nhokalana, ga nhenydja ŋäkula ŋarranha. Ŋarra bini gärrinya rakunydhinyamirrililina wäŋalili, ga nhenydja ŋarranha guŋga'yurruna, bala walŋakuŋala warray beŋuru rakunyŋurunydja.
 Garray, ŋurrkaŋalanydja nhe ŋarranha gapulilinydja, ŋarra marrtjina bala dhuryurrunana, ŋunhana wal'ŋu ŋoylilina gapulili. Ŋuriŋi gapuyunydja gäŋalana yukurrana, wäkwakmaraŋalana ŋarranha bala ga lili, ga ŋuriŋi ḏowuyu ŋarranha buku‐ḻumbakmaraŋala yukurrana.
@@ -22715,6 +22837,7 @@ Yo, Garraynydja waŋa yukurra bitjan, “Nhumanydja mak ŋuli guyaŋirri yanapi 
 Dhiyaŋunydja‐wala nhuma yukurra djäma be nhäthu marrŋgitjkala girri'yu, ga yolŋuyu walalay yurru ḻakarama be ŋathil'yun ŋuriŋi ŋula yolkala ganydjarryu; walalanydja ŋuli ŋunhi guyaŋirri yanapi walala yurru nhina walŋa yukurra ŋuriŋiyi be ganydjarryu, yurru ŋarranydja ŋunhi gulkthunna yurru romnha yana, warrpam'thunna yurru dhawar'maramana.
 Ga bitjandhi liŋgu ŋarra yurru baḏuwaḏuyundhi be nhumalaŋgu waŋarrnhanydja, goŋbuynhanydja ŋunhi djämawuynha, ga maḏayin'nhanydja malaŋunha be nhänhanydja, yakana biyapulnydja nhuma yurru yukurra buku‐ŋal'yun ŋurikiyinydja malanyŋuwu ŋunhi nhuma ŋuli djäma nhumalaŋgalay goŋdhu.
 Ŋarranydja yurru yana dhulŋurr'yunna nhumalaŋgu ŋunhiyi dharrpalnhanydja dharpanha, ŋunhi ŋayi yukurra yurru djingaryun dharrpalŋura be wal'ŋu wäŋaŋura, ŋunhi nhuma ŋuli buŋgul djäma yukurra be nhäku wiripuŋuwu waŋarrwu, ga bitjandhi liŋgu ŋarra yurru baḏuwaḏuyundhi nhumalaŋgu wäŋanhanydja warrpam'thun yana.
+Yo, ŋarrapina yana yurru baḏuwaḏuyundja warrpam'thunna, bitjan ŋarra yurru buku‐ruŋinyamaramana buma ŋunhinhanydja yolŋu'‐yulŋunha miṯtjinha ga bäpurru'nha ŋunhi walala yaka dhäruk märraŋala ŋarranha, liŋgu ŋarranydja mirithinana ŋaramurryinana gal'ŋu, ŋarranydja yukurra nyinyaŋdhun ŋurikiyinydjayi romgu dhäruk‐märranhamiriwwunydja walalaŋgu.” Bitjarra ŋayi Garrayyu ḻakaraŋalanydja.   
 Yo, mäkiri'‐witjurra walala dhiyaku dhärukkunydja ŋunhi yukurra ḻakarama ŋayi Garrayyu Yitjuralnha. Dhärriyana walala biyakana Garraywala gumurrŋuranydja dhä‐wirrka'yunarawuna, ga ŋuruŋunydja gay' bukuyunydja wäŋayunydja ŋämana yurru nhuna dhäruktja.
 Mäkiri'‐witjurra ŋäka nhuma buku'‐wuku wäŋa malanha. Godthu ŋayipi nhumalanha ŋunhi dhuḏi‐nherraranydja be ŋäthili gal'ŋu, ga dhiyaŋunydja‐wala ŋayi Garraynydja waŋanhamirrina nhuma yurru Yitjural, waŋana ŋayi yurru yana yulŋunydja Yitjuralwalanydja, ḻakaramana Yitjuralnha ŋurikiy ŋunhi nhaltjarra walala djäma yätjkuŋala yukurrana, ŋunhi walala dhuwurr‐yätjkuŋala Godnha.
 Yo, ŋayi Garraynydja waŋa yukurra bitjanna, “Ŋarraku nhuma yolŋu walala, nhaltjarra ŋarra dhika nhumalanha djämanydja yukurrana? . . . yätjkuŋala? . . . wo ŋamathaŋala? Nhä dhika ŋarra yulŋunydja? . . . yätj? Nhäkuna nhuma yukurra märr‐yawaryundja yana ŋarrakalanydja romdhu ga dhuwurryu? Ma' biyaka mäkiri'‐witjurrana ŋarraku, ga buku‐ruŋinyamaraŋana ŋarraku lili dhäruktja.
@@ -22751,6 +22874,7 @@ Yo, ŋunhiyi miriŋunydja walala yurru galyunmirrina dhikana yukurra bitjanna mu
 Garray, nhenydja ŋunhi nhepi waŋgany ḻatjuny'tja dhikanydja ŋanyanydja Waŋarr God, yakana ŋula wiripunydja waŋarr balanyarayi ŋamakurru' bitjan nhe. Nhe ŋuli baḏuwaḏuyun yätj malanha dhuwurr nhokalaŋumirriwalanydja yolŋu'‐yulŋuwala. Yo, nhe yurru bäy‐ḻakaramanydja dhuwurr‐yätjpuy ŋurikina walalaŋgu ŋunhi ḻurrkun'kuna, ŋunhi walala yurru yukurra walŋamirri nhina ŋulinyaramirriyuyi marimirrikurru wäŋakurru. Yakana nhe yurru ŋaramurryirri ŋanapurruŋgalanydja gupaḏalkuma wal'ŋu, liŋgu yuwalktja nhe djäl ŋanapurruŋgu, ŋunhi ŋanapurru yurru nhina galki wal'ŋu yana nhokala.
 Nhenydja yurru bilyun, ga nhäma ŋanapurrunha ŋuriŋi mel‐wuyunaramirriyu nhokalaynydja nhe, yana nhe yurru muŋdhu'‐muŋdhunna ŋanapurruŋgu yätjtja malanha nhokalay nhe djalkiriyuna, ga djalkthunna ŋunhana‐wala bena moṉuklilina, dhulmulilina wal'ŋu.
 Garray, dhuwalanydja gay' walu nhe yurru goŋmirriyamana guŋga'yunna ŋanapurrunha, ŋunhinydja yarraṯaŋuru Yipurayimgalanydja walalanha, bitjan yana liŋgu bitjarra nhe dhawu'mirriyaŋala ŋanapurruŋgalaŋuwala märi'muwala be baman' ŋäthili, ga bitjanna liŋgu gupaḏalnha‐wala yana ŋanapurru yurru nhinanydja yukurra nhokala nyeyaḻŋuranydja, bitjanna liŋguna yurru‐wala. Ga liŋguna, dhawar'yunna yukurra dhuwala dhäwu Maykawuŋunydja.
+
 
 
 
@@ -23074,6 +23198,10 @@ Yakana yukirriya malthurra nhumalaŋgalaŋuwunydja märi'muwu walalaŋgalaŋuwu 
 
 
 
+
+
+
+
 Yo, biyaka goŋmirriyiyana ŋayaŋu‐djulŋithiyana wal'ŋu wirrkina, nhuma yolŋu walala ŋunhi nhuma Djäyanbuy wäŋawuy bukuwuy; miyamala manikaynydja goŋmirriyiya wal'ŋu, ŋayaŋu‐yiŋgathiyana yanana nhuma yolŋu walala Djurutjalambuynydja. Nhäŋana ya', nhumalaŋgu buŋgawanydja marrtjina yukurra lili nhumalaŋgala; ŋayinydja ŋunhi Walŋakunharamirri, ga liŋguna ŋayi djuḻkmaraŋalana miriŋunhanydja ŋunhinydja. Yurru ŋayinydja dharraḏa yolŋu, yaka ŋayi ŋuli garrwar‐ḻakaranhamirri ŋanyapinyay ŋayi be, ŋayi yukurra marrtjinydja lili, gorruma marrtji ŋunhilimi yutjuwaḻa'wala yarraman'kalanydja, yuṯaŋura gal'ŋu, ga yaka ŋayi marrtjina ŋuriŋi be ḏälyunydja wal'ŋu yarraman'thu.
 Yo, ŋayi Garraynydja waŋana bitjarra, “Yakana yurru biyapulnydja mulkurunydja yolŋu miṯtji marrtji, ga bunharamirri yukurra nhumalaŋgalanydja, ŋunhi nhuma ŋarraku yolŋu walala Yitjural bäpurru'; yakana biyapulnydja nhumanydja yurru bunharamirri yukurra ŋula yolkala, yanana nhuma yurru ḏaw'‐ḏawyunna yukurra ŋunhi bunharaminyarawuynydja girri' malanha. Liŋgu ŋayinydja yurru nhumalaŋgala buŋgawayunydja ŋurruŋuyunydja ŋuriŋiyi nherraṉ ŋayaŋuwurrkurrum'thinyaramirrina rom; bukmaknha yurru bäpurruny'tja nhina yukurra ŋayaŋu‐yal'yunna, wurrkurrum'nha yanana marimiriwnha nhämiriwnha nhanukalaynha goŋŋura, liŋgu ŋayinydja yurru ŋunhi ŋurruŋu buŋgawana wal'ŋu bukmakkuna yanana ŋuriki Yitjuralwunydja wäŋawu, beŋuru waŋganyŋuru gali'ŋuru ga ŋunhana bala gali'lili wapthun, ga ŋuliŋuruyinydjayi yurru romdja nhanŋu baḻaka'yun monyguma bena‐wala, barrkuna wäŋa monyguma yurru. Ga ŋayipina yana waŋganynha yurru buŋgawanydja bukmakku wäŋawu buku‐ḻiw'marama.”
 Yo, ŋayi Garray waŋana bitjarra gam', “Yitjural, nhumanydja dhuwala ŋarrakuway yana wal'ŋu dhulŋuŋu; ŋilimurrunydja dhuwala waŋganynha yana dhambay‐manapanarana, liŋgu ŋuriŋinayi dhawu'‐nherraṉarayu ŋunhi yukurra dhärra wuṉḏaŋarrnha ŋanyana dhika wal'ŋu, liŋgu ŋuriŋi gulaŋ‐waṉḏinyarayu. Dhiyaŋunydja‐wala nhuma yolŋunydja walala nhina yukurra garrpiṉarawuynha baṉḏanyŋurana wäŋaŋuranydja gapumiriwŋurana, yurru ŋarranydja nhumalanha yurru dhawaṯmarama beŋuruyi, dhayaḻakumana wal'ŋu.
@@ -23211,6 +23339,12 @@ Yo, ŋayi Garrayyunydja ḻakaraŋalana yukurrana walalanhanydja bitjarrana gam'
 
 
 
+Yo, Garraynydja Godtja yukurra waŋa bitjan gam'. “Ŋäka dhuwala dhäruk. Galki yurru ŋunhi ḻanydjat‐ḏumurrunydja wal'ŋu yolŋu ga dhuwurr‐yätjnhanydja ŋunhinydja baḏuwaḏuyunna warrpam'thunna, nhärana yurru‐wala warrpam'nha gurthayuna ŋuriŋina. Yo, yolŋuyu ŋuli barrkuwatjkuma ŋathanha ŋuliŋuru dhukun'ŋurunydja, ga dhuŋgur'yunna ŋayi yurru ŋunhi dhukun'nhanydja gurthayuna, ga bitjandhina ŋarra yurru ŋunhi yolŋu'‐yulŋunha ḻanydjat‐ḏilkurrunhanydja, ŋunhi ŋayi ŋuli garrwar‐ḻakaranhamirri ŋanyapinyay ŋayi, ga ŋunhinha walalanha ŋunhi walala ŋuli djäma yätj wal'ŋu dhuwurr, yana ŋarra yurru warrpam'thunna baḏuwaḏuyundja walalanha dhawar'maramana, ga yakana yurru ŋula waŋganydja nhina yukurra walŋa.   </div><div class='p'> 
+“Ga ŋurikalayinydjayi walalaŋgala ŋunhi walala ŋuli dhäruk-märrama ŋarranha, ga rom‐wiyaṉiyirri ŋarraku yäkuwu, ŋarrakunydja yurru ŋayaŋu‐dhunupayinyarayunydja ŋunhi walalanha baḏarraŋ'kumana walŋakumana, bitjanna bitjan ŋuli walu gaŋgathirri, bala bathanna ŋayi yurru, walŋa‐wekamana ŋuriŋiyi goŋdhuna. Bala nhe yurru nhinanydja yukurra walŋana yanana ŋarrakalana ŋuriŋina walŋayu, ga dhawaṯthundja nhuma yurru yänana‐wala, wapthu'‐wapthunna dhikana goŋmirriyirrina galŋa‐djulŋithirrina, bitjanna bitjan wäyin buliki yuṯa ŋuli wapthu'‐wapthun yukurra galŋa‐djulŋithirrina, ŋunhi ŋayi yurru dhawaṯthundja‐wala yänana ŋuliŋuruyi ḻoḻuŋurunydja.   
+Yo, ŋulinyaramirriyunydjayi ŋunhi ŋarra yurru djäma dhawar'marama bukmak nhä malanha ŋunhi ŋarra dhawu'mirriyaŋala, nhumanydja yurru muŋdhu'‐muŋdhunna ŋunhi marrtji dhuwurr‐yätjmirrinhanydja wal'ŋu, bitjanna bitjan yolŋuyu ŋuli dhukun'nha ŋunhi muŋdhu'‐muŋdhun nhanukalay ŋayi djalkiriyu.   </div><div class='p'> 
+“Guyaŋiya ŋunhi romnha ŋunhi ŋarra wekaŋala ŋarrakalaŋuwala djämamirriwala <a href="#FN1" class="notemark">*<span class="popup">Moses</span></a>Mawtjitjkala ŋunhala ŋunhi bukuŋura <a href="#FN2" class="notemark">†<span class="popup">Sinai</span></a>Djäniya yäkuŋura. Dhäruktja märraŋa ŋunhiyi, ŋunhi ŋarra wekaŋala nhanukala bukmakku yana ŋarrakalaŋuwu yolŋu'‐yulŋuwu <a href="#FN3" class="notemark">‡<span class="popup">Israel</span></a>Yitjuralpuyŋuwunydja, ga biyaka marrtjiyanydja yukirriya ŋuriŋi bili yana romdhunydja.   </div><div class='p'> 
+“Yuwalk yana ŋarra yurru djuy'yundja nhumalaŋgu djawarrkmirrinha yolŋunha <a href="#FN4" class="notemark">§<span class="popup">Elijah</span></a>Yelatjanha yäkunha, ŋayi yurru marrtji ŋäthilinydja, ga yurruna ŋunhiyinydja walu Garraywunydja yurru buna, ŋunhiyinydja ŋunhi ŋayi yurru Godthu warrpam'thunna baḏuwaḏuyun yana yätjnhanydja ŋunhi, ŋuriŋina nhanukalay ŋayi bathalayuna wal'ŋu ganydjarryu.   
+Yo, ŋuriŋiyi djawarrkmirriyunydja yurru bilmarama ŋayaŋuna ŋunhinha bäpa'mirriŋunhana walalanha, märr yurru walala yuwalkkuma yana märryu‐ḏapmaramanydja walalaŋguway walala yumurrku'nhanydja. Ga bitjandhi liŋgu ŋayi yurru bilmaramayi ŋayaŋu ŋunhinydja walalaŋguway yumurrku'nhanydja, märr yurru walala yuwalkkuma yana märryu‐ḏapmarama märr‐ŋamathirrinydja wal'ŋu walalaŋgalaŋuwu ŋäṉḏi'mirriŋuwunydja walalaŋgu ga bäpa'mirriŋuwunydja. Ŋuli walala yurru yolŋu'‐yulŋu yakanydja bilyun ga nhina waŋganyŋuranydja, ŋuriŋi bili ŋarrakalanydja romdhu, bala dhuwalanydja wäŋa yurru baḏuwaḏuyunna yanana, warrpam'thunna yurru, ŋulinyaramirriyunydjayi waluyu ŋunhi ŋarra yurru marrtji lili.” Ga bitjarra ŋayi Garray waŋananydja.  
 Dhuwalanydja dhäwu' Garraywalaŋuwuy Djesu-Christkalaŋuwuy, ŋurikalaŋuwuy ŋunhi ŋayi dhiyala dhawal-wuyaŋinanydja yolŋu yana, ŋulaŋuru liŋgu yarraṯaŋuru Giŋ-Daypitkala, ŋunhi ŋayinydja Daypittja dhawal-wuyaŋina dhipuŋuru Yipurayimgala yarraṯaŋuru.
 Yo, ŋunhi Yipurayimdja bäpa'mirriŋu Yitjakku-na, ga Yitjaktja bäpa'mirriŋu Djaykupku, ga Djaykuptja bäpa'mirriŋu Djudawu ga nhanukalaŋuwu gutha'mirriŋuwuna walalaŋgu,
 ga Djudanydja bäpa'mirriŋu Beratjku ga Djärawu, ŋunhi maṉḏaku ŋäṉḏi'mirriŋunydja Dayma, ga Beratjtja bäpa'mirriŋu Yitjurungu, ga Yitjurundja bäpa'mirriŋu Rämgu,
@@ -27692,6 +27826,7 @@ Nhäku nhuma dhuwalayi yolŋunhanydja maṉḏanha gäŋala lili dhipala? Yaka w
 “Yo, ŋuli ŋayi ŋuriŋiyi yolŋuyu wakalŋumirriyu buṉbu-djämamirriyu Dimitiriyunydja, ga nhanukala djämamirriyu walalay guyaŋirri yukurra ŋula yolnha yolŋunha, ŋunhi ŋayi djäma yätjkuŋala, walala bini ŋunhiyinhana yolŋunha gänhanydja bala ŋurikala dhä-wirrka'yunaramirriwalanydja yolŋuwala. Ŋunhalayi dhä-wirrka'yunamirriŋuranydja buṉbuŋura, walala ŋuli dhä-wirrka'yun bitjanna liŋguna munhamandhirri yukurra. Nhuma bini gänhanydja ŋunhimalayina dhuwalayinha maṉḏanha, märr ŋunhalayina walala yurru yukurra dhunupakumanydja ḻakarama nhaltjarra maṉḏa yukurrana djäma yätjkuŋala.
 Ga ŋuli nhuma ŋula wiripuŋuwunydja romgu ḏukṯuk, nhumanydja yurru marrtji ŋunhimalana wäŋalili, ŋunhi ŋilimurru ŋuli yukurra ḻuŋ'maranhamirri waŋanhaminyarawu, ŋunhimalayina wäŋalili.
 Yo, ŋunhi walala yurru ŋuriŋiyi Rawumbuyŋuyunydja ŋurru'-ŋurruŋuyunydja yolŋuyu walalay ŋäma mari dhiyakuyyinydja, ŋunhi nhaltjarra gäthura, walalanydja mak yurru guyaŋirri ŋilimurrunhana Yipatjatjpuyŋunhana yolŋu'-yulŋunha yanapi ŋilimurruna mari djämamirri walala. Ŋunhi ŋilimurrunha walala yurru ŋula dhä-wirrka'yundja, bala nhaltjanna ŋilimurru yurru ḻakaramanydja walalambala? Liŋgu yakana yukurra ŋorra ŋula ŋurru ŋurikiyinydja mariwu; nhuma yukurrana marinydja ŋurru-ŋamaŋamayurruna ŋurrumiriwŋurana yana dhuwala.”
+Dhiyaŋuyi dhärukthunydja ŋayi ŋunhi dhäruk-mukthunmaraŋalana yolŋu'-yulŋunhanydja ŋunhiyi, bala ŋayi walalanha djuy'yurrunana wäŋalilinydja yänana yukurrana.   
 Yo, ŋunhi marinydja ḏaḏawyurruna, bala ŋayi Bolyunydja ḻuŋ'maraŋalana yolŋu'-yulŋunhana marrtjina ŋunhiyi Garraywalaŋumirrinhana walalanha, bala ŋayi waŋana yukurrana dhärukthunydja walalanha ŋuriŋina marrparaŋ'kunhamirriyuna dhikana wal'ŋu. Ga dhäŋuru ŋuliŋuruyina ŋayi gonha'yurrunanydja ŋunhiyi wäŋanydja, bala marrtjina Matjataniyalilina makarrlili wäŋalili.
 Yo, marrtjinanydja ŋayi yukurrana ŋuliwitjarrayina bala, ga-ga-ga-gaaa wäŋakurrunydja liw'maraŋala, wäŋalili ga wäŋalili bitjarrana bala, ḻakaraŋala yolŋu'-yulŋuwana marrtjina, bitjarra ganydjarrmirriyaŋalana walalanha guḻku'yuna dhikana dhärukthu malaŋuyu. Marrtjinanydja ŋayi bala-a-a yukurrana-a-a, yana liŋgu ga bunana ŋayi Guriknha wäŋaŋura,
 ga ŋunhalayi ŋayi nhinananydja ḻurrkun' ŋaḻindi. Ŋuliŋurunydja ŋayi bini marrtjinya roŋiyinya Djiriyalili wäŋalili mitjiyayu buḏapthuna, ga yana ŋayi ŋäkula yolŋu'-yulŋunha ŋunhi walalanydja yukurrana Djuwstja yolŋu walala ŋayan'-dharrana warray nhanŋu mulkanharawuna, bala ŋayi roŋiyinanydja marrtjina wiripukurruna gali'kurrunydja, ŋuliwitjarrana Matjataniyakurruna bala.
@@ -29122,6 +29257,7 @@ Dhiyakuyina märrwu ŋarra yukurra wukirri dhuwala djorrany'tja nhumalaŋgu ŋä
 Liŋguna dhuwala gutha walala, ŋarra yurru dhawar'maramana. Ŋarra ḏukṯuktja nhumalaŋgu, nhuma yurru ŋayaŋu-djulŋithirri nhina. Dhunupakuŋana marrtjiya nhumalanhay nhuma miṯtjinydja, ga mäkiri'-witjurra ŋarraku dhärukkunydja ŋunhi ŋarra wukirri dhipala djorra'lili marrparaŋ'kuŋala nhumalanha. Ŋunhi nhuma yurru nhina yukurra waŋganydja ŋayaŋu, ga waŋganydja ḻiya, bala ŋayinydja yurru Gunhuny'tja Godtja nhumalaŋgala bitjanna liŋguna, ŋunhiyinydjayi ŋunhi ŋayi God märr-ŋamathinyaramirri waŋarr. Nhanŋunydja yurru yolŋu walala nhina waŋganyŋurana, ŋayaŋu-yal'yunna yana marimiriwnha nhämiriwnha.
 Ŋunhi nhuma yurru Garraywalaŋumirri yolŋu walala waŋgany-manapanmirrinydja ḻuŋ'thun, nhuma yurru dhangi'yunmiya märr-ŋamathiya nhumalaŋguway nhuma bala-lili'yunmiya, liŋgu ŋunhayinydja nhuma gutha'manydjina, gurruṯu'mirrina Garraywalanydja. Bukmakthu Garraywalaŋumirriyunydja yolŋuyu walalay djuy'yurruna nhumalaŋgu märr-ŋamathinyaranydja.
 Ŋarra bukumirriyamanydja yukurra nhumalaŋgu, märr yurru nhuma nhina yukurra märr-ŋamathiyaraŋura dhika wal'ŋu dhambay-manapanmirri Garraywala Djesu-Christkala, Godkala yana märryu-ḏapmaranhamirriŋura, waŋganyŋurana ŋurikalayina Walŋamirriwalana Birrimbirrwala. Yo, ga liŋguna.
+
 Yo, dhuwalanydja djorra' ŋarrakuŋu Bolwuŋu, ŋunhi ŋarra bo'puyŋu yolŋu, yurru yaka ŋarranha ŋula yolthu yolŋuyunydja djuy'yurruna dhiyakuyi dhäwu'wu ḻakaranharawu; ŋayipi Djesuyu ŋarraku dhuwalayi djämanydja wekaŋala, Djesu-Christthu ŋayipi, ga Godthu Bäpayu, ŋuriŋi ŋunhi ŋayi walŋakuŋala ŋanya Garraynha beŋuru gaŋgathinyamirriyaŋala rakunyŋuru.
 Ga ŋarrapi ga wiripu-guḻku'yu Garraywalaŋumirriyu walalay ŋunhi yolŋu'-yulŋuyu ŋunhi walala dhiyalaŋumi ŋarrakala, ŋanapurru yukurra djuy'yundja märr-ŋamathinyara nhumalaŋgu Godkalaŋumirriwu yolŋu'-yulŋuwu, ŋunhi nhuma yukurra nhina ŋurruk ga ŋurruk dhiyali Galatjiyanydja wäŋaŋura makarrŋura.
 Ŋarra ŋäŋ'thun yukurra bukumirriyama nhumalaŋgu yulŋunydja, märr yurru Godthu Bäpayu ga Garrayyu Djesu-Christthu gäma yukurra nhumalanha galkikuma yana nhanukalay ŋayi märr-ŋamathinyarayu, märr yurru nhumanydja nhina yukurra ŋayaŋu-yal'yunara waŋgany-manapanmirri Djesu-Christkala,

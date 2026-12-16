@@ -926,7 +926,7 @@ ULabhani wathi njalo kuJakhobe, “Nansi inqwaba le, njalo nansi insika engiyimi
 Inqwaba le ingufakazi, kanye lensika le ingufakazi wokuthi kangisoze ngiyidlule inqwaba le ngize kwelakho icele ngizekonela lokuthi lawe kawuyikudlula kule inqwaba lensika uze kwelami icele uzengonela.
 Sengathi uNkulunkulu ka-Abhrahama, loNkulunkulu kaNahori, uNkulunkulu kayise wabo angahlulela phakathi kwethu.” Ngakho uJakhobe wenza isifungo ebizweni likaMesatshwa kayise u-Isaka.
 Wenza umhlatshelo khonapho elizweni lamaqaqa wanxusa izihlobo zakhe ekudleni. Sebedlile, balala khonapho.
-
+Ekuseni kakhulu ngosuku olulandelayo uLabhani wanga abazukulu bakhe lamadodakazi akhe wababusisa. Wasefulathela wabuyela ekhaya.   
 UJakhobe laye wahamba ngeyakhe indlela, wasehlangabezwa yizingilosi zikaNkulunkulu.
 Wathi ezibona uJakhobe wathi, “Leli libandla likaNkulunkulu!” Indawo leyo waseyibiza ngokuthi yiMahanayimi.
 UJakhobe wathuma izithunywa ukuba zihambe phambili kwakhe kumnewabo u-Esawu elizweni laseSeyiri, ilizwe lika-Edomi.
@@ -1742,10 +1742,10 @@ UFaro wabiza uMosi lo-Aroni. Wathi kubo, “Hambani liyehlabela uNkulunkulu wenu
 UMosi waphendula wathi, “Lokho akulunganga. Imihlatshelo yethu esinikela ngayo kuThixo uNkulunkulu wethu iyanengeka ebantwini beGibhithe. Singanikela ngeminikelo abayizondayo kambe kabayikusitshaya ngamatshe na?
 Kumele sithathe uhambo lwezizinsuku ezintathu siye enkangala siyemhlabela khonale uThixo uNkulunkulu wethu njengokusilaya kwakhe.”
 UFaro wathi, “Ngizalivumela lihambe liyenikela imihlatshelo kuThixo uNkulunkulu wenu enkangala, kodwa lingayi khatshana. Khathesi ngikhulekelani.”
-
-
-
-
+UMosi waphendula wathi, “Ngizakuthi ngisanda kusuka ngikhuleke <span class='nd'>kuThixo</span>, njalo kusasa umtshitshi wempukane uzasuka kuFaro, ezikhulwini zakhe lebantwini bakhe. Kodwa uFaro kangasikhohlisi futhi asuke angasavumeli abantu ukuba bahambe bayenikela imihlatshelo <span class='nd'>kuThixo</span>.”   </div><div class='p'> 
+Emva kwalokho uMosi wasuka kuFaro wasekhuleka <span class='nd'>kuThixo</span>.   
+<span class='nd'>UThixo</span> wenza lokho okwakucelwe nguMosi, umtshitshi wempukane wanyamalala kuFaro lezikhulu zakhe labantu bakhe, akwaze kwasala leyodwa.   
+Kodwa langalesosikhathi uFaro wenza inhliziyo yakhe yaba lukhuni kazabavumela abako-Israyeli ukuba bahambe.   
 UThixo wasesithi kuMosi, “Yana kuFaro uthi kuye, ‘Nanku okutshiwo nguThixo, uNkulunkulu wamaHebheru, ukuthi, “Yekela abantu bami bahambe, ukuze bayengikhonza.”
 Ungabalela ukuthi bahambe ube ulokhu ubabambile
 uThixo uzakwehlisela isifo esibi ezifuyweni zakho emadlelweni, amabhiza enu, obabhemi, amakamela, inkomo, izimvu lembuzi.
@@ -2148,7 +2148,7 @@ ngoba ijazi lelo yilo lodwa embesa ngalo ubunqunu bakhe. Kambe kuyini okunye aba
 Lingahlambazi uNkulunkulu kumbe lithuke umbusi wabantu bakini.
 Lingagodli iminikelo eziphaleni zenu loba ezimbizeni zewayini lenu. Kumele lilethe kimi amadodana enu angamazibulo.
 Yenzani njalo ngenkomo lezimvu zenu. Yekelani zihlale labonina okwensuku eziyisikhombisa kodwa linginike zona ngosuku lwesificaminwembili.
-
+Lizakuba ngabantu bami abangcwele. Ngakho lingaze ladla inyama yenyamazana eyabe idatshudatshulwe yizilo zeganga; iphoseleni izinja.”   
 “Ungahambi ukhuluma izindaba zamanga. Ungahlanganyeli lomuntu omubi ngoba ngufakazi olomona.
 Ungenzi okubi ulandela inengi labantu. Nxa ufakaza emthethwandaba, ungaphenduleli iqiniso ngokuvumelana labanengi,
 njalo ungazweli umuntu ecaleni ngoba engumyanga.
@@ -2884,13 +2884,13 @@ UThixo wakhuluma njalo kuMosi wathi,
 Kulungise ngamafutha emganwini wensimbi oyingubhe; kulethe kuhlanganiswe kuhle, ubususethula umnikelo wamabele wenziwe incezwana ube liphunga elimnandi kuThixo.
 Indodana egcotshelwe ukuthatha isikhundla sika-Aroni njengomphristi yiyo ezalungisa lokho. Kuyisabelo sikaThixo sansukuzonke, njalo kufanele kutshiswe ngokupheleleyo.
 Yonke iminikelo yamabele yomphristi izatshiswa iphele; akumelanga idliwe.”
-
-
-
-
-
-
-
+<span class='nd'>UThixo</span> wathi kuMosi,   
+“Tshono lokhu ku-Aroni lamadodana akhe: ‘Le yimithetho yomnikelo wesono: Umnikelo wesono kufanele uhlatshwe phambi <span class='nd'>kukaThixo</span> endaweni lapho umnikelo wokutshiswa ohlatshelwa khona. Ungcwele kakhulu.   
+Umphristi owunikelayo uzawudla; kumele udlelwe endaweni engcwele egumeni lethente lokuhlangana.   
+Konke okuthinta inyama leyo kuyakuba ngcwele.   
+Imbiza yebumba okuphekwe ngayo inyama kumele ibulawe; kodwa nxa iphekwe ngembiza yethusi, imbiza kufanele iphalwe ihlanjululwe ngamanzi.   
+Wonke owesilisa emulini yomphristi uzawudla, ungcwele kakhulu.   
+Kodwa loba yiwuphi umnikelo wesono okulethwa igazi lawo ethenteni lokuhlangana ukwenza ukubuyisana eNdaweni eNgcwele kawungadliwa kumele utshiswe.’ ”   
 “ ‘Le yimithetho ephathelene lomnikelo wecala, oyiwo ongcwele kakhulu.
 Umnikelo wecala kufanele uhlatshelwe endaweni lapho umnikelo wokutshiswa ohlatshelwa khona, njalo igazi lawo kufanele lichelwe emaceleni wonke e-alithare.
 Wonke amahwahwa awo azanikelwa: umsila ononileyo kanye ledanga elembesa ezangaphakathi,
@@ -4241,21 +4241,21 @@ wavuleka wabaginya bona, kanye labantwababo lamadoda wonke ayekhokhelwa nguKhora
 Batshona engcwabeni bephila, lakho konke okwakungokwabo; umhlabathi wabambokotha, kwaba yikutshabalala kwabo, basuswa kwabakibo.
 Besizwa ukukhala kwabo, bonke abako-Israyeli ababelapho babaleka, beklabalala besithi, “Umhlaba uzasiginya lathi!”
 Kwavela umlilo kuThixo watshaya waqothula amadoda angamakhulu amabili alamatshumi amahlanu (250) ayenikela ngempepha.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<span class='nd'>UThixo</span> wathi kuMosi,   
+“Tshela u-Eliyazari indodana ka-Aroni, umphristi, ukuthi athathe indengezi azikhiphe emlotheni achithele amalahle endaweni ekhatshana, ngoba indengezi lezi zingcwele,   
+indengezi zamadoda onileyo aze alahlekelwa yimpilo yawo. Khanda lezondengezi ukuze zendlaleke e-alithareni, ngoba zethulwa phambi <span class='nd'>kukaThixo</span> zaba ngezingcwele. Azibe yisibonakaliso kwabako-Israyeli.”   </div><div class='p'> 
+Ngakho u-Eliyazari umphristi wabutha indengezi zethusi ezazilethwe yilabo abatshayo, walungisa ukuba zikhandwe zendlalwe e-alithareni,   
+njengokulaywa kukaMosi <span class='nd'>nguThixo</span>. Lokhu kwakuzakhumbuza abako-Israyeli ukuthi kakho ovunyelwayo ukutshisa impepha phambi <span class='nd'>kukaThixo</span> ngaphandle kuka-Aroni lesizukulwane sakhe, funa abe njengoKhora labalandeli bakhe.   </div><div class='p'> 
+Ngosuku olulandelayo abako-Israyeli bonke bakhonona basola uMosi lo-Aroni. Bathi, “Selibulele abantu <span class='nd'>bakaThixo</span>.”   </div><div class='p'> 
+Kodwa kwathi ibandla selibuthene bephikisa uMosi lo-Aroni njalo sebekhangele ethenteni lokuhlangana, masinyane iyezi lalisibekela kwavela inkazimulo <span class='nd'>kaThixo</span>.   
+Ngakho uMosi lo-Aroni baya phambi kwethente lokuhlangana,   
+<span class='nd'>uThixo</span> wasesithi kuMosi,   
+“Suka kulelibandla ukuze ngibatshabalalise.” Ngakho bawa phansi ngobuso.   </div><div class='p'> 
+Kusenjalo uMosi wathi ku-Aroni, “Thatha udengezi lwakho uthele impepha kulo, ndawonye lomlilo ovela e-alithareni, uphange uye ebandleni ukuze ubenzele indlela yokubuyisana. Ulaka <span class='nd'>lukaThixo</span> lubonakele; isifo sesiqalisile.”   
+U-Aroni wenza okwakutshiwo nguMosi, waphanga wangena phakathi kwebandla. Isifo sesivele sesiqalisile ebantwini, kodwa u-Aroni wanikela impepha wabenzela indlela yokubuyisana.   
+Wema phakathi kwabaphilayo lasebefile, isifo saphela.   
+Kodwa kwasekufe abantu abazinkulungwane ezilitshumi lane lamakhulu ayisikhombisa (14,700) bebulawa yisifo, phezu kwalabo ababefe ngenxa kaKhora.   
+Ngemva kwalokho u-Aroni wabuyela kuMosi esangweni lethente lokuhlangana, njengoba isifo sasesiphelile.   
 UThixo wathi kuMosi,
 “Tshela abako-Israyeli ukuthi bakuphe intonga ezilitshumi lambili, kuphume ibenye kumkhokheli munye ngamunye wesizwana sabokhokho bakhe. Bhala ibizo lendoda ngayinye entongeni yayo.
 Entongeni kaLevi uzabhala ibizo lika-Aroni, ngoba kumele kube lentonga eyodwa emele inhloko inye ngayinye yesizwana sabokhokho bayo.
@@ -4675,7 +4675,7 @@ Nikelani umnikelo owenziwe ngomlilo kube liphunga elimnandi kuThixo, umnikelo wo
 Ndawonye lenkunzi, inqama kanye lamazinyane ezimvu, linikele iminikelo yakho yamabele kanye leminikelo yakho yokunathwayo kusiya ngenani elimisiweyo.
 Akube lempongo eyodwa ukuba ibe ngumnikelo wesono, phezu komnikelo wokutshiswa wansuku zonke ndawonye lomnikelo wakho wamabele kanye lomnikelo wakho wokunathwayo.
 Ukwengezelela kulokho elinikela ngakho ngesifungo loba iminikelo yenu yokuzithandela, nikelani lokhu kuThixo emikhosini yenu emisiweyo: iminikelo yenu yokutshiswa, iminikelo yamabele, iminikelo yokunathwayo kanye leminikelo yobudlelwano.’ ”
-
+UMosi watshela abako-Israyeli konke lokho <span class='nd'>uThixo</span> ayemlaye ngakho.   
 UMosi wathi kwabazinhloko zezizwana zabako-Israyeli: “Nanku ukulaya kukaThixo:
 Nxa indoda isenza isifungo kuThixo loba isenza isifungo iziphe icala ngokuthembisa, akumelanga yephule isithembiso sayo kodwa kumele igcwalise ngokwenza konke ekutshiloyo.
 Nxa intombazana elokhu isezandleni zabazali bayo isenza isifungo kuThixo loba iziphe icala ngokuthembisa
@@ -5300,7 +5300,7 @@ Linanzelele lilandele iziqondiso zonke engilinika zona, ukuze kulihambele kuhle 
 UThixo uNkulunkulu wenu uzazichitha phambi kwenu zonke izizwe okufanele lizihlasele libe selizemuka okungokwazo. Kodwa nxa selizinqobile lazichitha selihlezi elizweni lazo,
 njalo nxa sezichithiwe phambi kwenu, liqaphele lingahugeki ngokubuza ngabonkulunkulu bazo lisithi, ‘Kanti zona lezizizwe zibakhonza njani onkulunkulu bazo? Lathi sizakwenza okufananayo.’
 Lingabokhonza uThixo uNkulunkulu wenu ngendlela abakhonza ngayo, ngoba ekukhonzeni kwabo onkulunkulu babo, benza konke okunengisayo okungasoze kwamukeleke kuThixo. Baya baze batshise amadodana lamadodakazi abo emlilweni bethi bayanikela kubonkulunkulu babo.
-
+Nanzelelani ukuthi lenza lokho engililaya ngakho, lingengezeleli loba liphungule kulokho.”   
 “Nxa umphrofethi, loba umuntu oboniswa ngamaphupho, angavela phakathi kwenu abesebika imilingo loba isimanga,
 kuthi leyomilingo loba lesosimanga ayabe ekhulume ngaso, kubonakale kusenzakala, abesesithi, ‘Asilandeleni abanye onkulunkulu’ (onkulunkulu elingabaziyo) ‘njalo asibakhonzeni,’
 lingalaleli amazwi alowo mphrofethi loba umuntu wamaphupho. UThixo uNkulunkulu wenu uzabe elilinga efuna ukubona kumbe liyamthanda yini ngezinhliziyo zenu kanye langemiphefumulo yenu yonke.
@@ -5529,7 +5529,7 @@ Lingenzi lutho entombini; kayenzanga sono esingabangela ukuthi ife. Lindaba iyaf
 ngoba indoda ifumene inkazana egangeni, loba intombi le ekhombileyo ibihlabe umkhosi, bekungelamuntu wokuyilamulela.
 Nxa kungenzeka ukuthi indoda ihlangane lentombi engakakhombi ibe isiyidlwengula njalo kwazakale.
 Indoda leyo izahlawula uyise wentombi amashekeli esiliva angamatshumi amahlanu. Kumele iyithathe ibe ngumfazi wayo ngoba isiyingcolisile. Akumelanga iyale ukuphila kwayo konke.
-
+Akumelanga ukuthi umuntu athathe umkayise; angahlazisi umbheda kayise.”   
 “Loba ngubani olimele amaphambili, kungaba ngokuthenwa kumbe ukugxotshwa kavunyelwa ukungena ebandleni likaThixo.
 Loba ngubani ozelwe ngobufebe loba izizukulwane zakhe kuze kube ngesetshumi, kavunyelwa ukungena ebandleni likaThixo.
 Kakho umʼAmoni loba owaseMowabi loba isizukulwane sakhe kuze kufike esizukulwaneni setshumi ozavunyelwa ukungena embuthanweni kaThixo.
@@ -5739,7 +5739,7 @@ Impendulo izakuba yikuthi: ‘Kungenxa yokuthi abantu badela isivumelwano sikaTh
 Badukile bakhonza abanye onkulunkulu babakhothamela, onkulunkulu abangazange babazi, onkulunkulu angazange abaphe bona.
 Ngalokho ulaka lukaThixo lwavutha phezu kwalelilizwe, waze wehlisela phezu kwalo zonke iziqalekiso ezilotshwe kule incwadi.
 UThixo wabasiphula elizweni labo ngentukuthelo enkulu langolaka olukhulu wabalahlela kwelinye ilizwe, njengoba kunjalo lakhathesi.’
-
+Okufihlakeleyo <span class='nd'>ngokukaThixo</span> uNkulunkulu wethu, kodwa izinto ezambuliweyo zingezethu kanye labantwabethu kuze kube nininini, ukuze silandele wonke amazwi alo umlayo.”   
 “Kuzakuthi zonke lezizibusiso lalezi ziqalekiso engilimisele zona sezehlele phezu kwenu beselizigcina ezinhliziyweni zenu kuyo yonke indawo lapho uThixo uNkulunkulu wenu azalihlakazela khona phakathi kwezizwe,
 lalapho lina labantwabenu selibuyela kuThixo uNkulunkulu wenu limlalela ngenhliziyo yenu yonke langomphefumulo wenu wonke kusiya njengokulilaya kwami lamuhla,
 kulapho uThixo uNkulunkulu wenu ezabuyisela ukuphumelela kwenu abe lozwelo kini njalo alibuthe yena lapho alihlakazela khona ezizweni.
@@ -7871,7 +7871,7 @@ USawuli labantu bakhe baqalisa ukudinga, njalo kwathi uDavida esetsheliwe ngakho
 USawuli wayehamba ngakwelinye icele lentaba, uDavida labantu bakhe bengakwelinye icele bephangisa ukuba babalekele uSawuli. Kwathi uSawuli lamabutho akhe sebezamfica uDavida labantu bakhe ukuba babathumbe,
 kwafika isithunywa kuSawuli, sisithi, “Woza ngokuphangisa! AmaFilistiya ahlasela ilizwe.”
 Lapho-ke uSawuli wayekela ukulandela uDavida wasesiyakulwa lamaFilistiya. Yikho-nje indawo le beyibiza ngokuthi Sela Hamalekhothi.
-
+UDavida wahamba esuka lapho wayahlala ezinqabeni zase-Eni-Gedi.   
 Kwathi uSawuli esebuyile ekuxotsheni amaFilistiya watshelwa ukuthi, “UDavida useNkangala yase-Eni-Gedi.”
 Ngakho uSawuli wathatha abantu abazinkulungwane ezintantu abakhethwa ko-Israyeli waphuma ukuyadinga uDavida labantu bakhe eduze kwamadwala amaGogo.
 Wafika ezibayeni zezimvu endleleni; kwakulobhalu khonapho, yikho uSawuli wasengena phakathi ukuba aye ngaphandle. UDavida labantu bakhe babekhatshana emuva phakathi kobhalu.
@@ -8544,7 +8544,7 @@ Inkosi yasibuza isithi, “Ijaha u-Abhisalomu usindile na?” U-Ahimazi waphendu
 Inkosi yasisithi, “Buyela eceleni ume khona.” Ngakho wabuyela eceleni wama khona.
 Lapho-ke umKhushi wafika wathi, “Mhlekazi wami, nkosi, zwana izindaba ezinhle! UThixo lamhla usekukhulule kubo bonke abakuhlamukelayo.”
 Inkosi yambuza yathi, “Ijaha u-Abhisalomu usindile na?” UmKhushi waphendula wathi, “Sengathi izitha zomhlekazi inkosi yami labo bonke abayihlamukelayo ukuba bayilimaze bangaba njengejaha leliyana.”
-
+Inkosi yadabuka kakhulu. Yakhwela yaya ekamelweni elingaphezu kwesango yakhala. Yahamba ikhala isithi, “Oh, ndodana yami Abhisalomu! Ndodana yami, ndodana yami Abhisalomu! Aluba kufe mina esikhundleni sakho, Oh Abhisalomu, ndodana yami, ndodana yami!”   
 UJowabi watshelwa kwathiwa, “Inkosi iyakhala ililela u-Abhisalomu.”
 Njalo kulolonke ibutho ukunqoba kwamhlalokho kwaguqulelwa ekulileni, ngoba ngalolosuku amabutho ezwa kuthiwa, “Inkosi ilusizi ngendodana yayo.”
 Ngalolosuku abantu bangena benyenya edolobheni njengabantu abalenhloni bengena benyenya lapho bebaleka empini.
@@ -8899,20 +8899,20 @@ uJehoshafathi indodana kaPharuya, ko-Isakhari;
 uShimeyi indodana ka-Ela koBhenjamini;
 uGebheri indodana ka-Uri eGiliyadi (elizweni likaSihoni inkosi yama-Amori kanye lelizwe lika-Ogi inkosi yeBhashani). Kwakunguye kuphela umbusi wesiqinti.
 Abantu bakoJuda labako-Israyeli babebanengi okwesihlabathi solwandle; babesidla, benatha njalo babejabula.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+USolomoni wabusa kulolonke kusukela ezweni leMifula kusiya kwelamaFilistiya, kuze kube semingceleni yeGibhithe. Wonke amazwe la ayethela njalo abuswa nguSolomoni okwempilo yakhe yonke.   </div><div class='p'> 
+Okwakufanele kudliwe esigodlweni sikaSolomoni nsuku zonke kwakubalisa ifulawa elicolekileyo elilingana amakhora angamatshumi amathathu lempuphu elingana amakhora angamatshumi ayisithupha,   
+inkabi ezinonisiweyo ezilitshumi lenkomo ezingamatshumi amabili ezivela emadlelweni, izimvu lembuzi ezilikhulu ngaphandle kwempala lemiziki lempunzi lengalukhuni ezinonisiweyo.   
+Ngoba yena wabusa phezu kwemibuso entshonalanga koMfula, kusukela eThiphisa kusiya eGaza, njalo kwakulokuthula kuzozonke lezo zindawo.   
+Ngesikhathi sokubusa kukaSolomoni kuze kufike ekufeni kwakhe elakoJuda lako-Israyeli, kusukela kuDani kusiya kuBherishebha, abantu babehlezi bevikelekile, kungulowo lalowo emthunzini wesihlahla sakhe sevini loba esomkhiwa.   </div><div class='p'> 
+USolomoni wayelezibaya zamabhiza enqola zakhe zokulwa eziyinkulungwane ezine, njalo wayelamabhiza azinkulungwane ezilitshumi lambili.   </div><div class='p'> 
+Izikhulu zesiqinti, sinye ngasinye ngenyanga yaso, kwakumele zizophisane ukulethela iNkosi uSolomoni ukudla lemfanelo yakhe lababezokwethekelela esikhosini. Izikhulu lezi zazinanzelela kakhulu ukuthi akukho lokukodwa okusilelayo esikhosini.   
+Izikhulu zaziletha njalo isabelo sazo sengqoloyi lotshani bamabhiza ezinqola zempi lamanye amabhiza.   </div><div class='s'>Ukuhlakanipha KukaSolomoni </div> <div class='p'> 
+UNkulunkulu wanika uSolomoni ukuhlakanipha lombono womzwangedwa, lokuqedisisa okujule njengetshebetshebe lolwandle.   
+Ulwazi lukaSolomoni lwalujule ukwedlula olwezazi zonke zaseMpumalanga, njalo lujule ukwedlula ulwazi lonke lwaseGibhithe.   
+Wayehlakaniphe ukwedlula wonke amadoda, kubalwa kanye lo-Ethani umʼEzira, ehlakaniphe ukwedlula uHemani, loKhalikholi loDada, amadodana kaMaholi. Njalo udumo lwakhe lwazwakala ezizweni zonke ezazakhelene laye.   
+Wabumba izaga ezizinkulungwane ezintathu kanti njalo izingoma zakhe zaba yinkulungwane eyodwa lezinhlanu.   
+Wachasisa wahaya izihlahla, kusukela isihlahla somsedari waseLebhanoni lomhisophi okhula emidulini. Wafundisa njalo langezinyamazana lezinyoni, langezinanakazana lenhlanzi.   
+Amadoda ayequbuka evela emhlabeni wonke ukuthi azozizwela ukukhalipha kwengqondo kaSolomoni, wonke lamadoda amanye evela khonapho lamanye evela ezizweni, eza ukuzakuzwa lokhukuhlakanipha.   
 Kwathi uHiramu inkosi yaseThire esizwa ukuthi uSolomoni ugcotshwe ukuba abe yinkosi athathe isihlalo sikayise, wathumela amanxusa akhe kuSolomoni njengoba wayevele ezwanana loDavida.
 Yena uSolomoni waphendula uHiramu wathi:
 “Wena uyakwazi ukuthi ubaba uDavida kenelisanga ukwakhela iBizo likaThixo uNkulunkulu wakhe ithempeli ngenxa yezimpi ayezilwa inxa zonke, uThixo waze wamnqobela izitha zakhe.
@@ -9899,7 +9899,7 @@ UJehoyada wasesenza isivumelwano phakathi kukaThixo lenkosi kanye labantu ukuthi
 Abantu bonke belizwe baya ethempelini likaBhali bafika balidilizela phansi. Babhidliza ama-alithare lezithombe kwaba yizicucu, babulala uMathani umphristi kaBhali phambi kwama-alithare. Ngakho uJehoyada umphristi wasebeka abalindi ethempelini likaThixo.
 Wathatha abalawuli bamakhulu, amaKharithi, abalindi labantu bonke belizwe, sebendawonye behla lenkosi ethempelini likaThixo baya layo esigodlweni, bengenela esangweni labalindi. Inkosi yasithatha indawo yayo esihlalweni sobukhosi,
 abantu bonke belizwe baba lokujabula okukhulu. Kwaba lokuthula emzini, ngoba u-Athaliya wayesebulewe ngenkemba esigodlweni.
-
+UJowashi waqalisa ukubusa eleminyaka eyisikhombisa.   
 Ngomnyaka wesikhombisa kaJehu, uJowashi waba yinkosi, njalo wabusa eJerusalema okweminyaka engamatshumi amane. Ibizo likanina kunguZibiya; yena wayevela eBherishebha.
 UJowashi wenza ukulunga phambi kukaThixo ngayo yonke leyominyaka elaywa nguJehoyada umphristi.
 Kodwa indawo eziphakemeyo zokukhonzela azidilizwanga, ngakho abantu baqhubeka benikela imihlatshelo yabo khona, njalo betshisa impepha khona.
@@ -10586,21 +10586,21 @@ Abosendo lukaMerari, indlu ngendlu, baphiwa imizi elitshumi lambili esizwaneni s
 Ngakho yiyo imizi lamadlelo ayo eyaphiwa abaLevi ngama-Israyeli.
 Esizwaneni sakoJuda, lesakoSimiyoni loBhenjamini baphiwa imizi esike yaqanjwa.
 Amanye amaKhohathi aphiwa imizi elizweni lesizwana sika-Efrayimi.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Elizweni lamaqaqa lika-Efrayimi baphiwa iShekhemu (umuzi wokuphephela) leGezeri,   
+leJokhimeyamu, leBhethi-Horoni,   
+le-Ayijaloni leGathi-Rimoni, kanye lamadlelo akhona.   </div><div class='li'> 
+Engxenyeni yesizwana sikaManase abako-Israyeli, banika insalela yamaKhohathi, i-Aneri leBhileyamu kanye lamadlelo akhona.   </div><div class='b'> &#160; </div> <div class='li4'> 
+AmaGeshoni azuza lezindawo:  </div><div class='li'>Kwabosendo lwengxenye yesizwana sikaManase bazuza iGolani eBhashani kanye le-Ashitharothi, ndawonye lamadlelo akhona;   </div><div class='li'> 
+esizwaneni sika-Isakhari bazuza iKhedeshi, leDabherathi,   
+leRamothi le-Anema lamadlelo akhona;   </div><div class='li'> 
+esizwaneni sika-Asheri bazuza iMashali, le-Abhidoni,   
+leHukhokhi leRehobhi, kanye lamadlelo akhona;   </div><div class='li'> 
+esizwaneni sikaNafithali bazuza iKhedeshi eGalile, leHamoni, leKhiriyathayimi kanye lamadlelo akhona.   </div><div class='b'> &#160; </div> <div class='li4'> 
+AmaMerari (insalela yabaLevi) aphiwa kanje:  </div><div class='li'>esizwaneni sikaZebhuluni azuza iJokhiniyamu, iKhatha, iRimoni leThabhori, kanye lamadlelo akhona;   </div><div class='li'> 
+esizwaneni sikaRubheni ngaphetsheya kweJodani ngempumalanga yeJerikho azuza iBhezeri enkangala, leJahazi,   
+leKhedemothi kanye leMefahathi lamadlelo akhona;   </div><div class='li'> 
+lasesizwaneni sikaGadi azuza iRamothi eGiliyadi, leMahanayimi,   
+leHeshibhoni, leJazeri, kanye lamadlelo akhona.   
 Amadodana ka-Isakhari yila: nguThola, loPhuwa, loJashubi loShimroni, bonke babebane.
 Amadodana kaThola yila: ngu-Uzi, loRefaya, loJeriyeli, loJahamali, lo-Ibhisamu loSamuyeli, bonke bezinhloko zezindlu zabo. Ngezinsuku uDavida esabusa, abosendo lukaThola abangamadoda aselindele impi ngoluhlu lokuzalana kwabo, babengamadoda ayezinkulungwane ezingamatshumi amabili lambili lamakhulu ayisithupha (22,600).
 Indodana ka-Uzi kungu: Izrahiya. Amadodana ka-Izrahiya yila: nguMikhayeli, lo-Obhadaya, loJoweli lo-Ishiya. Ngobuhlanu babo babezinduna.
@@ -11296,7 +11296,7 @@ unina wayo wayedabuka koDani loyise evela eThire. Wafundela ukusebenza igolide l
 Ngakho inkosi yami kayithumele izinceku zayo ingqoloyi lebhali lamafutha e-oliva kanye lewayini njengokuthembisa kwayo.
 Thina sizagamula zonke izigodo zeLebhanoni ozifunayo, sizenze iminyaba ezandenda olwandle igelezele eJopha. Wena uyihlangabeze uyithwalele eJerusalema.”
 USolomoni wasebala bonke abezizweni ababeko-Israyeli, ngemva kokubalwa okwakwenziwe nguyise uDavida; kwatholakala kuyikuthi babezinkulungwane ezilikhulu elilamatshumi amahlanu lantathu, lamakhulu ayisithupha (153,600).
-
+Wasesithi abazinkulungwane ezingamatshumi ayisikhombisa (70,000) ababengabokuthwala, kuthi abazinkulungwane ezingamatshumi ayisificaminwembili (80,000) babengabokubaza amatshe emaqaqeni, abazinkulungwane ezintathu lamakhulu ayisithupha (3,600) babengabokukhangela abasebenzayo.   
 USolomoni waseqalisa ukwakha ithempeli likaThixo eJerusalema eNtabeni yaseMoriya, lapho uThixo wayeke waziveza khona phambi kukayise uDavida. Kwakusesizeni sokubhulela amabele sika-Onani umJebusi, indawo eyayilungiselelwe nguDavida.
 Waqalisa ukwakha ngosuku lwesibili lwenyanga yesibili ngomnyaka wesine wokubusa kwakhe.
 Isisekelo sesakhiwo sethempeli likaNkulunkulu esasimiswe nguSolomoni sasizingalo ezingamatshumi ayisithupha ubude baso njalo sibanzi okwezingalo ezingamatshumi amabili (kuyisilinganiso sezingalo zakudala).
@@ -11558,7 +11558,7 @@ U-Asa wasekhuleka kuThixo uNkulunkulu wakhe wathi: “Thixo, kakho omunye onjeng
 UThixo wawatshaya wawabhuqa amaKhushi phambi kuka-Asa labakoJuda. AmaKhushi abaleka,
 kodwa u-Asa lamabutho akhe waxotshana lawo waze wayawafikisa eGerari. Kwafa amaKhushi amanengi okokuthi kasazange azame ukuqoqana kutsha; abhuqwa phambi kukaThixo laphambi kwamabutho akhe. Amadoda akoJuda atshuquluza impango enengi kakhulu.
 Atshabalalisa yonke imizi yaseGerari, ngoba ukuthukuthela kukaThixo kwakuphezu kwayo. Atshuquluza yonke imizi ngoba impango yayinengi kuyo.
-
+Ahlasela izihonqo zabelusi njalo abutha imihlambi yezimvu, imbuzi kanye lamakamela. Asebuyela eJerusalema.   
 Umoya kaNkulunkulu wehlela phezu kuka-Azariya indodana ka-Odedi.
 Waphuma ukuba ayehlangabezana lo-Asa wasesithi kuye, “Lalela kimi, Asa labo bonke abakoJuda labakoBhenjamini. UThixo ulawe nxa wena ukuye. Nxa umfuna, uzamthola, kodwa nxa umlahla uzakulahla.
 Okwesikhathi eside abako-Israyeli babengelaye uNkulunkulu weqiniso, bengelaye umphristi wokufundisa njalo bengelawo umthetho.
@@ -12451,12 +12451,12 @@ Ngemva kokuba sengiwuhlolisisile wonke umumo, ngasukuma ngathi ezikhulwini, lezi
 Kwathi izitha zethu sezizwile ukuthi sasesilazi icebo lazo lokuthi uNkulunkulu wayeselifubisile, sonke sabuyela kuwo umduli, ngulowo kowakhe umsebenzi.
 Kusukela ngalelolanga, ingxenye yamadoda engangilawo yenza umsebenzi, enye ingxenye yahloma ngemikhonto, lamahawu, lemitshoko lamabhatshi ensimbi. Izinduna zazimisa ngemva kwabo bonke abantu bakoJuda
 ababesakha umduli. Labo ababethwala izinto zokwakha babesenza umsebenzi ngesandla esisodwa ngesinye umuntu ephethe isikhali,
-
-
-
-
-
-
+njalo ngulowo lalowo umakhi wayehlome inkemba ilengiswe eceleni kwakhe nxa esebenza. Kodwa indoda yokutshaya icilongo yahlala ikimi.   </div><div class='p'> 
+Ngasengisithi ezikhulwini, lezinduna lakubantu bonke jikelele, “Umsebenzi ubanzi usabalele, njalo sehlukene kakhulu omunye komunye kulandela umduli.   
+Lingezwa ingabe kungaphi okukhala khona icilongo, phuthumani khona lize kithi. UNkulunkulu wethu uzasilwela!”   </div><div class='p'> 
+Yikho sawuqhuba umsebenzi ingxenye yamadoda ihlomile ngemikhonto, kusukela emathathakusa kuze kuphume izinkanyezi.   
+Ngasonaleso isikhathi ngabuye ngathi ebantwini, “Akuthi yonke indoda kanye lomsizi wayo balale ngaphakathi kweJerusalema ebusuku, ukuze babengabalindi bethu ebusuku, babe ngabasebenzi emini.”   
+Mina labafowethu, lamadoda ayelami, labalindi ababelami kasizange sihlubule izigqoko zethu; ngulowo waphatha isikhali sakhe loba engena emanzini.   
 Ngalesosikhathi amadoda labomkabo baxokozela kakhulu besola abazalwane babo bamaJuda.
 Abanye babesithi, “Thina lamadodana lamadodakazi ethu sibanengi kakhulu; ukuthi sidle ukuze siphile kumele sizuze amabele.”
 Abanye babesithi, “Sesibambisa ngamasimu ethu, langezivini zethu kanye lemizi yethu ukuzuza amabele ngesikhathi sendlala.”
@@ -12567,7 +12567,7 @@ labobabhemi abazinkulungwane eziyisithupha lamakhulu ayisikhombisa lamatshumi am
 Ezinye inhloko zezimuli zancedisa emsebenzini. Umbusi wanikela esikhwameni esikhulu, amadrakhima egolide ayinkulungwane (1,000), imiganu engamatshumi amahlanu (50) lezigqoko zabaphristi ezingamakhulu amahlanu lamatshumi amathathu (530).
 Abanye abazinhloko zezimuli baphosela esikhwameni amadrakhima egolide azinkulungwane ezingamatshumi amabili (20,000) lamamina esiliva azinkulungwane ezimbili lamakhulu amabili (2,200).
 Sekukonke okwaphiwa ngabantu bonke kwaba ngamadrakhima egolide azinkulungwane ezingamatshumi amabili (20,000), amamina esiliva azinkulungwane ezimbili (2,000) lezigqoko zabaphristi ezingamatshumi ayisithupha lasikhombisa (67).
-
+Abaphristi, labaLevi, labalindimasango, labahlabeleli, lezinceku zethempelini, kanye labanye abantu lo-Israyeli wonke, bahlala emadolobheni akibo.   
 Kwathi sekuyinyanga yesikhombisa abako-Israyeli basebehlezi emadolobheni akibo. Bonke abantu babuthana ngangqondo yinye egcekeni elaliphambi kweSango laManzi. Bacela u-Ezra umbhali ukuthi alethe iNcwadi yoMthetho kaMosi, uThixo ayelaye ngawo ama-Israyeli.
 Yikho kwathi ngelanga lokuqala lenyanga yesikhombisa u-Ezra umphristi wawuletha uMthetho phambi komhlangano, owawugcwele amadoda labafazi labo bonke ababelokuzwisisa.
 Wafunda kakhulu kusukela ekuphumeni kwelanga kwaze kwaba semini enkulu ekhangele egcekeni leSango laManzi phambi kwamadoda, labafazi labanye ababelokuzwisisa. Bonke abantu balalelisisa ukuzwa iNcwadi yoMthetho.
@@ -12623,7 +12623,7 @@ Amakhosi ethu, abakhokheli bethu, abaphristi bethu labobaba abawulandelanga umth
 Loba babesembusweni wabo, bekholisa ukulunga kwakho kubo elizweni elibanzi elivundileyo lelo owabapha lona, kabakukhonzanga futhi kabaguqukanga ezindleleni zabo ezimbi.
 Kodwa ake ubone, siyizigqili lamuhla, izigqili elizweni owalipha okhokho bethu ukuthi badle izithelo zalo lezinye izinto ezinhle eziphuma kulo.
 Ngenxa yezono zethu, isivuno salo esinengi siya emakhosini osuwabeke phezu kwethu. Abusa phezu kwemizimba yethu laphezu kwezinkomo zethu njengokuthanda kwawo. Siphakathi kosizi olumangalisayo.”
-
+“Ngenxa yakho konke lokhu, sesisenza isivumelwano esibophayo, sisibhala phansi, njalo abakhokheli bethu, abaLevi labaphristi bethu bafaka uphawu lwabo kuso.”   
 Labo abafaka uphawu lwabo yilaba: Umbusi: uNehemiya indodana kaHakhaliya. LoZedekhiya,
 loSeraya, lo-Azariya, loJeremiya,
 loPhashuri, lo-Amariya, loMalikhija,
@@ -13998,14 +13998,14 @@ Amavinqo enyama yakhe abambene nki; aqine nko kawehlukaniseki.
 Isifuba sakhe silukhuni njengelitshe, siqine njengengaphansi kwembokodo.
 Uthi nxa ephakama kwesabe amaqhawe ngokwawo; atshede ebalekela ukubhula komsila wakhe.
 Inkemba leyo emfikelayo kayenzi lutho, kumbe umkhonto, loba umtshoko loba isijula.
-
-
-
-
-
-
-
-
+Insimbi uyithatha njengotshani  </div><div class='q2'>lethusi kungathi luluthi olubolileyo.   </div><div class='q'> 
+Imitshoko kayimenzi abaleke;  </div><div class='q2'>lamatshe esavutha anjengomule kuye.   </div><div class='q'> 
+Induku kuye ingumuca wotshani;  </div><div class='q2'>uyahleka esizwa ukukhenceza komdikadika.   </div><div class='q'> 
+Ingaphansi yomzimba wakhe injengendengezi ezibukhali,  </div><div class='q2'>itshiya umzila odakeni kungathi yisileyi esizunguzekayo.   </div><div class='q'> 
+Udunga inziki zamanzi ayabuke njengembiza enkulu ibila,  </div><div class='q2'>aluvube ulwandle njengembiza yamagcobo.   </div><div class='q'> 
+Ngemva kwakhe utshiya umzila okhazimulayo;  </div><div class='q2'>umuntu angazathi ulwandle luloboya obumhlophe.   </div><div class='q'> 
+Kakukho emhlabeni okulingana laye,  </div><div class='q2'>isidalwa esingesabiyo.   </div><div class='q'> 
+Ubakhangelela phansi bonke abathi bazithembile;  
 UJobe wasemphendula uThixo wathi:
 “Ngiyazi ukuthi ungazenza zonke izinto; kalikho icebo lakho elingavinjwa.
 Ubuzile wathi, ‘Ngubani lo ovala iseluleko sami engelalwazi na?’ Ngeqiniso ngikhulumile ngezinto ebengingazizwisisi, izinto ezimangalisayo engingeke ngizazi.
@@ -17567,7 +17567,7 @@ Lobu labo yibubi obudanisayo: Njengokufika kwakhe, umuntu uzabuyela enjalo, ngak
 Zonke insuku zakhe udlela emnyameni, ekhathazekile, ehluphekile, ezondile.
 Ngasengibona ukuthi kuhle kuqondile ukuthi umuntu adle njalo anathe, njalo azuze ukusuthiseka ekutshikatshikeni kwakhe ngomsebenzi ngaphansi kwelanga ngalezonsuku ezilutshwane ezokuphila uNkulunkulu asamuphe zona ngoba lesi yisabelo sakhe.
 Kunjalo futhi ukuthi nxa uNkulunkulu esipha umuntu inotho lempahla, amvumele ukuthi akholise ngazo, emukele isabelo sakhe athokoze emsebenzini wakhe, lesi yisipho sikaNkulunkulu.
-
+Kahlali ekhumbula ngezinsuku zempilo yakhe ngoba uNkulunkulu umenza ahlale ngenjabulo enhliziyweni.   
 Sengibone obunye ububi ngaphansi kwelanga engibona ukuthi bunzima kakhulu ebantwini:
 UNkulunkulu upha umuntu inotho lempahla lodumo ukuze angasileli lutho oluloyiswa yinhliziyo yakhe, kodwa uNkulunkulu kamniki amandla okuthi azikholise lezozinto, zikholiswa ngowemzini. Lokhu kuyize, ububi obudanisayo.
 Umuntu angaba labantwana abalikhulu aphile okweminyaka eminengi; ikanti loba angaze aphile kanganani kodwa nxa engeke akholise inotho yakhe njalo angangcwatshwa ngendlela eqondileyo, ngithi umphunzo ungcono kulaye.
@@ -17777,7 +17777,7 @@ kodwa ijuba lami, opheleleyo wami, wehlukene, nguye yedwa kunina, uyintandokazi 
 Ngubani lo oqhamuka njengokusa, omuhle njengenyanga, okhazimula njengelanga, olobukhosi njengezinkanyezi ziludwendwe?
 Ngehlela esivandeni esilezithelo ezilenkelo ngisiyabona amahlumela esigodini, ngisiyabona ingabe amavini ayesenunkula yini langabe amaphomegranathi ayeseqhakazile na.
 Ngisalibele nje isifiso sami sangibeka ezinqoleni zobukhosi ezabantu bakithi.
-
+Phenduka, phenduka, wena mShulamithi;  
 Zinhle kakhulu inyawo zakho emanyathelweni, awu ndodakazi yenkosana! Amathebe mahle anjengamatshe aligugu, ingathi abunjwa kuhle yingcitshi.
 Inkaba yakho yindingilizana yesiphathelo esihle esihlala sigcwele iwayini elixutshiweyo. Ukhalo lwakho luyinqunjana yengqoloyi ezingelezwe yizimbali.
 Amabele akho anjengamazinyane amabili, njengamaphahla empala.
@@ -18002,7 +18002,7 @@ Ngakho iNkosi kayiyikuthokoza ngezinsizwa zabo, izintandane labafelokazi kayiyik
 Ngeqiniso ububi butshisa njengomlilo, budla ukhula lameva, buthungela izixuku zehlathi zivuthe amalangabi izikhatha zentuthu ziqonga zisiya phezulu.
 Ngolaka lukaThixo uSomandla ilizwe lizatshiswa, abantu bazakuba zinkuni zomlilo, kakho ozaphephisa umfowabo.
 Bazaqeda kwesokudla kodwa babe belokhu belambile; bazakudla kwesokhohlo, kodwa bangasuthi. Omunye lomunye uzakudla abantwabakhe:
-
+UManase uzakudla u-Efrayimi, u-Efrayimi adle uManase;  
 Maye kulabo abenza imithetho emibi, lakulabo ababhala izimiso ezincindezelayo,
 ukuba kwamukwe abayanga amalungelo abo lokugodla okufaneleyo kwabantu bami abancindezelweyo; bazingela abafelokazi baqhwage izintandane.
 Lizakwenzani ngosuku lokuthonisiswa lapho incithakalo isiza ivela khatshana? Lizabalekela kubani ukuba lithole usizo na? Lizayitshiya ngaphi inotho yenu?
@@ -19049,7 +19049,7 @@ Ikanti wena Thixo unguBaba wethu. Thina silibumba, wena ungumbumbi; sonke singum
 Ungathukutheli wedlulise, awu Thixo; izono zethu ungazikhumbuli kokuphela. Awu, ake usikhangele, siyakhuleka, ngoba sonke singabantu bakho.
 Amadolobho akho angcwele aseyinkangala; leZiyoni isiyinkangala, iJerusalema isiyincithakalo.
 Ithempeli lethu elingcwele njalo elikhazimulayo lapho okhokho ababekudumisela khona, litshiswe ngomlilo, njalo konke okwakuligugu kithi sekungamanxiwa.
-
+Emva kwakho konke lokhu <span class='nd'>Thixo</span>, uzazithinta na?  
 “Ngaziveza kulabo abangangicelanga; ngafunyanwa yilabo abangangidinganga. Isizwe esingakhulekanga kimi ngathi kuso, ‘Ngilapha, ngilapha.’
 Ilanga lonke ngelula izandla zami ebantwini abayiziqholo, abahamba ngezindlela ezingalunganga belandela iminakano yabo,
 abantu abahlezi bengicunula bengikhangele, benikela imihlatshelo emasimini, betshisa impepha phezu kwezitina;
@@ -19354,7 +19354,7 @@ Tshono uthi, uThixo uthi, “ ‘izidumbu zabafileyo zizalala njengezibi egang
 UThixo uthi: “Ohlakaniphileyo kangazincomi ngokuhlakanipha kwakhe, loba indoda elamandla izincome ngamandla ayo, loba indoda enothileyo izincome ngenotho yayo,
 kodwa lowo ozincomayo, kazincome ngokuthi uyaqedisisa njalo uyangazi, ukuthi mina nginguThixo, osebenzisa umusa, imfanelo lokulunga emhlabeni, ngoba lezizinto ziyangithokozisa,” kutsho uThixo.
 UThixo uthi, “Insuku ziyeza, lapho engizabajezisa khona bonke abasoke enyameni kuphela,
-
+iGibhithe, loJuda, lo-Edomi, lo-Amoni loMowabi labo bonke abahlala enkangala ezindaweni ezikhatshana. Ngoba izizwe zonke lezi kazisokanga, njalo lendlu yonke ka-Israyeli kayisokanga enhliziyweni.”   
 Zwana okutshiwo nguThixo kuwe, wena ndlu ka-Israyeli.
 UThixo uthi: “Lingazifundi izindlela zezizwe kumbe ukwethuswa yizibonakaliso zasemkhathini, lanxa nje izizwe zisethuswa yizo.
 Ngoba imikhuba yabantu iyize, bagamula isihlahla ehlathini, ingcwethi isibaze ngetshizela yayo.
@@ -21093,11 +21093,11 @@ Ngizalamukela njengempepha elephunga elimnandi lapho sengilikhupha ezizweni njal
 Lizakwazi ukuthi mina nginguThixo lapho sengilingenisa elizweni lako-Israyeli, ilizwe engafunga ngesandla esiphakanyisiweyo ukuthi ngizalipha okhokho benu.
 Khonapho-ke lizakhumbula ukuziphatha kwenu lazozonke izenzo elizingcolise ngazo, njalo lizazenyanya ngenxa yobubi bonke elibenzileyo.
 Lizakwazi ukuthi mina nginguThixo lapho sengilijezisa ngenxa yebizo lami kodwa kungayisikho mayelana lezindlela zenu ezimbi kanye lezenzo zenu ezixhwalileyo, lina ndlu ka-Israyeli, kutsho uThixo Wobukhosi.’ ”
-
-
-
-
-
+Ilizwi <span class='nd'>likaThixo</span> lafika kimi lisithi:   
+“Ndodana yomuntu, khangela ngaseningizimu; tshumayela okubi ngeningizimu uphrofithe okubi ngelizwe laseningizimu.   
+Tshono ehlathini laseningizimu uthi: ‘Zwana ilizwi <span class='nd'>likaThixo</span>. Nanku okutshiwo <span class='nd'>nguThixo</span> Wobukhosi: Sekuseduze ukuthi ngilithungele ngomlilo njalo uzaziqeda zonke izihlahla zenu, ezimanzi lezomileyo. Ilangabi elivuthayo kaliyikucitshwa, njalo ubuso bonke kusukela eningizimu kusiya enyakatho buzatshiswa yiwo.   
+Umuntu wonke uzabona ukuthi mina <span class='nd'>Thixo</span> yimi engiwuthungeleyo; kawuyikucitsha.’ ”   </div><div class='p'> 
+Ngasengisithi, “Awu <span class='nd'>Thixo</span> Wobukhosi! Bathi kimi, ‘Kakhulumi imifanekiso kuphela nje na?’ ”   
 Ilizwi likaThixo lafika kimi lisithi:
 “Ndodana yomuntu, khangelisa ubuso bakho eJerusalema utshumayele okubi ngendawo engcwele. Phrofetha okubi ngelizwe lako-Israyeli
 uthi kulo: ‘Nanku okutshiwo nguThixo Wobukhosi: Ngixabane lani. Ngizahwatsha inkemba yami emxhakeni wayo ngisuse kuwe abalungileyo lababi.
@@ -22033,9 +22033,9 @@ Kwathi amazwi la elokhu esesemlonyeni wakhe kwehla ilizwi livela ezulwini lathi,
 Uzaxotshwa ebantwini uyehlala lezinyamazana zeganga; uzakudla utshani njengezinkomo. Kuzadlula iminyaka eyisikhombisa uze uvume ukuthi oPhezukonke uyabusa phezu kwemibuso yabantu ayiphe ingqe ngubani ngokuthanda kwakhe.”
 Masinyane nje okwakutshiwo ngoNebhukhadineza kwagcwaliseka. Waxotshwa ebantwini wadla utshani njengezinkomo. Umzimba wakhe wagxanxwa ngamazolo aphezulu, inwele zakhe zakhula njengezinsiba zengqungqulu, kwathi inzipho zakhe zaba njengenkumba zenyoni.
 Ekupheleni kwalesosikhathi, mina, Nebhukhadineza, ngaphakamisela amehlo ami ezulwini, ingqondo yami yabuya. Ngasengimdumisa oPhezukonke; ngambabaza, ngambonga yena ohlezi kuze kube phakade. Ubukhosi bakhe buyibukhosi baphakade; umbuso wakhe umi kulesi lakulesiyana isizukulwane.
-
-
-
+Imihlobo yonke yabantu bomhlaba   </div><div class='qm2'>ibonakala ingesilutho.  </div><div class='qm'>Wenza njengokuthanda kwakhe  </div><div class='qm2'>ezidalweni zasezulwini  </div><div class='qm2'>lasebantwini abasemhlabeni.  </div><div class='qm'>Kakho ongasivimbela isandla sakhe  </div><div class='qm2'>loba athi kuye: “Kanti wenzani na?”  </div><div class='pm'> 
+Ngasonalesosikhathi ingqondo yami yabuya, udumo lwami lenkazimulo yami kwabuyiswa kimi ukusekela ubukhosi bombuso wami. Abeluleki bami lezikhulu zami bangidinga bangibuyisela esihlalweni sami sobukhosi, ngase ngisiba mkhulu kulakuqala.   
+Ngakho-ke mina, Nebhukhadineza, ngiyayidumisa njalo ngiyayibabaza, ngiyiphakamise iNkosi yezulu, ngoba konke ekwenzayo kuqondile futhi lezindlela zayo zonke zilungile. Njalo bonke abazigqajayo iyabathobisa.   
 Inkosi uBhelishazari wenzela izikhulu zakhe ezizinkulungwane idili elikhulu, wanatha lazo iwayini.
 Kwathi uBhelishazari enatha iwayini lakhe walaya ukuthi kulethwe izitsha zegolide lezesiliva ezazithethwe nguyise uNebhukhadineza ethempelini eJerusalema, efuna ukuthi inkosi, lezikhulu zayo, labafazi bayo kanye labafazi bayo beceleni banathele kuzo.
 Yikho baziletha izitsha zegolide ezazithethwe ethempelini likaNkulunkulu eJerusalema, kwasekusithi inkosi lezikhulu zayo kanye labafazi bayo beceleni banathela kuzo.
@@ -22066,7 +22066,7 @@ Thekheli: Usulinganisiwe esikalini wafunyanwa ulula.
 Pharisini: Umbuso wakho usuhlukaniswe phakathi, wabelwa amaMede lamaPhezhiya.”
 Kwathi ngomlayo kaBhelishazari uDanyeli wagqokiswa eziyibubende, wagqiziswa iketane legolide entanyeni yakhe, kwamenyezelwa ukuthi usengumbusi wesikhundla sobuthathu elizweni.
 Ngabona lobobusuku uBhelishazari, inkosi yamaBhabhiloni wabulawa,
-
+kwathi uDariyu umuMede wabuthatha ubukhosi eleminyaka engamatshumi ayisithupha lambili.   
 UDariyu wathanda ukubeka ababusi bezigaba abalikhulu lamatshumi amabili (120) ukuba babuse kulolonke ilizwe,
 wabeka omongameli abathathu phezu kwabo, omunye wabo enguDanyeli. Ababusi bezigaba babesethula kubo konke ukuze inkosi ingalahlekelwa lutho.
 UDanyeli waba yisilomo, wedlula abanye omongameli lababusi bezigaba ngokwenza kwakhe, inkosi yaze yafisa ukumbeka phezu kwelizwe lonke.
@@ -22266,8 +22266,8 @@ UGomeri wathatha isisu futhi, wazala indodakazi. UThixo wasesithi, “Muphe ibiz
 Kodwa ngizakuba lothando endlini kaJuda, njalo ngizabakhulula, kungayisikho ngedandili, inkemba kumbe impi, loba ngamabhiza langabagadi bamabhiza, kodwa ngoThixo uNkulunkulu wabo.”
 UGomeri eselumule uLo-Ruhama ebeleni, waba lenye indodana.
 UThixo wasesithi, “Muphe ibizo lokuthi nguLo-Ami, ngoba lina kalisibo bantu bami, lami kangisuye uNkulunkulu wenu.
-
-
+Kodwa abako-Israyeli bazakuba njengetshebetshebe ekhunjini lolwandle elingeke lilinganiswe kumbe libalwe. Endaweni lapho okwakuthiwe khona kubo, ‘Kalisibo bantu bami,’ bazabizwa ngokuthi, ‘bantwana bakaNkulunkulu ophilayo.’   
+Abantu bakoJuda labantu bako-Israyeli bazamanyana, njalo bazakhetha umkhokheli oyedwa baphume elizweni, ngoba luzakuba lukhulu usuku lukaJezerili.”   
 “Tshono kubafowenu uthi, ‘Bantu bami,’ ngabodadewenu uthi, ‘Bathandekayo bami.’ ”
 “Mkhuze unyoko, mkhuze, ngoba engasuye mkami, lami kangisuye mkakhe. Kasuse ukukhangeleka kobufebe ebusweni bakhe kanye lokungathembeki phakathi kwamabele akhe.
 Funa ngimhlubule abe nqunu, ngimenze abeze njengamhla ezalwa; ngizamenza abe njengenkangala, ngimenze abe yilizwe elomileyo ngimbulale ngokomela amanzi.
@@ -22416,7 +22416,7 @@ Ngingakukhalela kanjani, Efrayimi? Ngingakunikela kanjani, Israyeli? Ngingakupha
 Kangiyikwenza okwentukuthelo yami eyesabekayo, kumbe ngiphenduke ngimqothule u-Efrayimi. Ngoba nginguNkulunkulu, hatshi umuntu, oNgcwele phakathi kwenu. Kangiyikuza ngolaka.
 Bazamlandela uThixo; uzabhonga njengesilwane. Lapho esebhonga, abantwana bakhe bazakuza beqhaqhazela bevela entshonalanga.
 Bazakuza bevela eGibhithe beqhaqhazela njengezinyoni bevela e-Asiriya bephaphazela njengamajuba. Ngizabahlalisa emakhaya abo,” kutsho uThixo.
-
+“U-Efrayimi usengizingeleze ngamanga,  
 U-Efrayimi udla umoya; uxotshana lomoya wasempumalanga ilanga lonke andise amanga lodlakela. Wenza isivumelwano le-Asiriya, athumele amafutha e-oliva eGibhithe.
 Kulecala uThixo azalethesa uJuda; uzajezisa uJakhobe mayelana lezindlela zakhe aphindisele kuye mayelana lezenzo zakhe.
 Esiswini wabamba isithende sikamfowabo; eseyindoda wabindana loNkulunkulu.
@@ -22447,7 +22447,7 @@ Icala lika-Efrayimi ligciniwe, izono zakhe zigcinwe emibhalweni.
 Ufikelwa yibuhlungu obunjengowesifazane ehelelwa, kodwa ungumntwana ongelalwazi; lapho isikhathi sifika, kabuyi ekuvulekeni kwesizalo.
 Ngizabahlenga emandleni engcwaba; ngizabasindisa ekufeni. Zingaphi, we kufa izifo zakho? Kungaphi, we ngcwaba, ukuchitha kwakho? Kangiyikuba lesihawu,
 lanxa ekhula phakathi kwabafowabo. Umoya wasempumalanga ovela kuThixo uzafika, uphephetha uvela enkangala; intwasa yakhe izakwehluleka, lemithombo yakhe itshe. Indlu yakhe yokugcinela izaphangwa yonke ingcebo yayo.
-
+Abantu baseSamariya kuzamela balithwale icala labo,  
 Buyela, we Israyeli, kuThixo uNkulunkulu wakho. Izono zakho yizo ezikuwisileyo!
 Thatha amazwi ubuyele kuThixo. Uthi kuye, “Sithethelele zonke izono zethu njalo usamukele ngomusa ukuba sinikele isithelo sezindebe zethu.
 I-Asiriya ayingeke isikhulule; kasiyikugada amabhiza empi. Kasisoze siphinde sithi, ‘Onkulunkulu bethu’ kulokho okwenziwa yizandla zethu, ngoba abazintandane bathola isihawu kuwe.”
@@ -22505,32 +22505,32 @@ Iziza zizagcwala amabele; izikhamelo zizaphuphuma iwayini lamafutha.
 “Ngizalihlawula okwaleyo minyaka lokho okwadliwa zintethe, lesikhonyane lobuyane, ezinye izintethe kanye lemitshitshi yezintethe, ibutho lami elikhulu engalithumela kini.
 Lizakuba lokudla okunengi lize lisuthe, njalo lizadumisa ibizo likaThixo uNkulunkulu wenu, olenzele izimangaliso; abantu bami kabayikuphinda bayangeke futhi.
 Ngakho lizakwazi ukuthi ngiko-Israyeli, lokuthi mina nginguThixo uNkulunkulu wenu, kanye lokuthi kakho omunye; abantu bami kabayikuphinda bayangeke futhi.”
-
-
-
-
-
+“Emva kwalokho,  </div><div class='q2'>ngizathululela uMoya wami kubo bonke abantu.  </div><div class='q'>Amadodana lamadodakazi enu azaphrofitha,  </div><div class='q2'>izinsizwa zenu zizabona imibono,  </div><div class='q2'>lamaxhegu enu azaphupha amaphupho.   </div><div class='q'> 
+Lasezincekwini zami, ezesilisa lezesifazane,  </div><div class='q2'>ngizawuthulula uMoya wami ngalezonsuku.   </div><div class='q'> 
+Ngizabonakalisa izimangaliso emazulwini  </div><div class='q2'>lasemhlabeni,  </div><div class='q2'>igazi lomlilo lezikhatha zentuthu.   </div><div class='q'> 
+Ilanga lizaphendulwa libe yibumnyama  </div><div class='q2'>lenyanga ibeligazi  </div><div class='q2'>phambi kokuba kufike  </div><div class='q2'>usuku olukhulu <span class='nd'>lukaThixo</span>, olwesabekayo.   </div><div class='q'> 
+Njalo wonke obiza  
 “Ngalezonsuku langalesosikhathi, lapho sengibuyisela inotho kaJuda leJerusalema,
 ngizaqoqa izizwe zonke ngizehlisele eSigodini sikaJehoshafathi. Lapho-ke ngizazahlulela mayelana lelifa lami, abantu bami u-Israyeli ngoba zahlakazela abantu bami phakathi kwezizwe, zabelana ilizwe lami.
 Zenza inkatho ngabantu bami, zathenga izifebe ngabafana; zathengisa amankazana ngewayini ukuze zinathe.
 Manje-ke lisolani ngami, wena Thire loSidoni lani lonke zifunda zaseFilistiya? Liyangiphindisela ngolutho engilwenzileyo na? Nxa lingiphindisela, ngizaphanga ngibuyisele elakwenzayo phezu kwamakhanda enu ngokuphangisa.
 Ngoba lathatha isiliva sami legolide lami lathwalela lenotho yami eligugu emathempelini enu.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Lathengisa abantu bakoJuda laseJerusalema kumaGrikhi, ukuze libase khatshana lelizwe labo.   </div><div class='p'> 
+Khangelani, ngizabavusa ezindaweni elabathengisa kuzo, njalo ngizabuyisela phezu kwamakhanda enu lokho elakwenzayo.   
+Ngizathengisa amadodana enu lamadodakazi enu ebantwini bakoJuda, njalo labo bazawathengisa kumaSabhini, isizwe esikhatshana.” <span class='nd'>UThixo</span> usekhulumile.   </div><div class='q'> 
+Memezelani lokhu ezizweni lithi:  </div><div class='q2'>Lungiselani impi!  </div><div class='q'>Vusani amabutho!  </div><div class='q2'>Wonke amadoda empi kasondele ahlasele.   </div><div class='q'> 
+Khandani amakhuba enu abe zinkemba  </div><div class='q2'>lemihedla yenu yokuthena izihlahla ibe yimikhonto.  </div><div class='q'>Obuthakathaka kathi,  </div><div class='q2'>“Ngiqinile!”   </div><div class='q'> 
+Wozani ngokuphangisa, lonke lina zizwe zasezinhlangothini zonke,  </div><div class='q2'>libuthane khonapho.  </div><div class='b'> &#160; </div> <div class='q'>Yehlisa amabutho akho, Oh <span class='nd'>Thixo!</span>   </div><div class='b'> &#160; </div> <div class='q'> 
+“Izizwe kazivuswe;  </div><div class='q2'>kaziye eSigodini sikaJehoshafathi  </div><div class='q'>ngoba ngizahlala khona  </div><div class='q2'>ukwehlulela izizwe zonke zasezinhlangothini zonke.   </div><div class='q'> 
+Hehethani ngesikela  </div><div class='q2'>ngoba okuvunwayo sekuvuthiwe.  </div><div class='q'>Wozani, gxobani amavini,  </div><div class='q2'>ngoba isikhamelo sewayini sesigcwele  </div><div class='q2'>lezimbizakazi seziphuphuma,  </div><div class='q'>bukhulu kangaka ububi bazo!   </div><div class='b'> &#160; </div> <div class='q'> 
+Amaxuku, amaxuku  </div><div class='q2'>esigodini sesinqumo!  </div><div class='q'>Ngoba usuku <span class='nd'>lukaThixo</span> luseduze  </div><div class='q2'>esigodini sezinqumo.   </div><div class='q'> 
+Ilanga lenyanga kuzakuba mnyama,  </div><div class='q2'>lezinkanyezi zingabe zisakhanya.   </div><div class='q'> 
+<span class='nd'>UThixo</span> uzavungama eseZiyoni  </div><div class='q2'>aphinde akhwaze eseJerusalema;  </div><div class='q2'>umhlaba lomkhathi kuzagedezela.  </div><div class='q'>Kodwa <span class='nd'>uThixo</span> uzakuba yisiphephelo sabantu bakhe,  </div><div class='q2'>inqaba yabantu bako-Israyeli.”   </div><div class='s'>Izibusiso Zabantu BakaNkulunkulu </div> <div class='q'> 
+“Ngakho lizakwazi ukuthi mina, <span class='nd'>uThixo</span> uNkulunkulu wenu,  </div><div class='q2'>ngihlala eZiyoni, intaba yami engcwele.  </div><div class='q'>IJerusalema izakuba ngcwele;  </div><div class='q2'>kayiyikuphinda ihlaselwe ngabezizweni futhi.   </div><div class='b'> &#160; </div> <div class='q'> 
+Ngalolosuku izintaba zizagobhoza iwayini elitsha,  </div><div class='q2'>lamaqaqa ageleze uchago;  </div><div class='q2'>zonke indonga zakoJuda zizageleza amanzi.  </div><div class='q'>Umthombo uzantuntuza endlini <span class='nd'>kaThixo</span>  </div><div class='q2'>uthambise isigodi saseShithima.   </div><div class='q'> 
+Kodwa iGibhithe izachithakala,  </div><div class='q2'>i-Edomi ibe yinkangala elugwadule,  </div><div class='q'>ngenxa yodlakela olwenziwa ebantwini bakoJuda  </div><div class='q2'>lapho bachitha khona igazi elingelacala elizweni labo.   </div><div class='q'> 
+KoJuda kuzahlalwa khona kuze kube nininini  </div><div class='q2'>laseJerusalema kuzahlala izizukulwane zonke.   </div><div class='q'> 
+Umlandu wabo wegazi, engingakaxoli ngawo,  
 
 
 
@@ -22735,7 +22735,7 @@ Kodwa amadoda azama ngamandla ukugwedlela emuva emhlabathini. Kodwa behluleka ng
 Khonapho basebekhala kuThixo bathi, “Oh, Thixo, ungasiyekeli sife ngoba sibulele indoda le. Ungasibeki umlandu wokubulala umuntu ongelacala, ngoba wena, Oh Thixo, wenzile njengokufisa kwakho.”
 Basebethatha uJona bamphosela olwandle, ulwandle lwase luthula ukugubhaza.
 Lokhu kwenza amadoda lawo amesabe kakhulu uThixo, asesenza umhlatshelo kuThixo enza izifungo kuye.
-
+Kodwa <span class='nd'>uThixo</span> waletha inhlanzi enkulukazi yamginya uJona, uJona wahlala phakathi kwenhlanzi insuku ezintathu lobusuku obuthathu.   
 Ephakathi kwenhlanzi uJona wakhuleka kuThixo uNkulunkulu wakhe.
 Wathi: “Ekuhluphekeni kwami ngambiza uThixo, wangiphendula. Ngisekujuleni kwengcwaba ngacela uncedo, wena wakulalela ukukhala kwami.
 Wangiphosela ezinzikini, phakathi emathunjini enlwandle, amagagasi agubhazela emaceleni wonke; wonke amagagasi akho lezimpophoma zawo kwangisibekela.
@@ -22837,7 +22837,7 @@ Ngizachitha amadolobho elizwe lenu ngibhidlize lezinqaba zenu zonke.
 Ngizachitha ubuthakathi benu njalo kalisayikukhunkula futhi.
 Ngizachitha izithombe zenu ezabazwayo lamatshe enu okukhonza phakathi kwenu; kalisayi kuwukhothamela futhi umsebenzi wezandla zenu.
 Ngizasiphula phakathi kwenu izinsika zenu zika-Ashera, ngidilize lamadolobho enu.
-
+Ngizaphindisela ngentukuthelo  
 Lalelani okutshiwo nguThixo ukuthi: “Sukumani lilandise indaba yenu phambi kwezintaba; amaqaqa kawezwe lokho elikutshoyo.
 Zwanini, lina zintaba, icala elethulwa nguThixo; lalelani lina zisekelo zomhlaba ezingulaphakade. Ngoba kulecala uThixo alibeka ebantwini bakhe, wethesa u-Israyeli icala.
 Bantu bami, ngenzeni kini na? Ngilihluphe ngani na? Ngiphendulani.
@@ -22888,7 +22888,7 @@ Wena Nineve, kuwe sekufike lowo oceba okubi ngoThixo, eluleke okubi.
 Nanku okutshiwo nguThixo: “Lanxa belababambene labo njalo bebanengi, bazaqothulwa banyamalale. Lanxa ngikuhluphile, wena Juda, kangisayikukuhlupha futhi.
 Khathesi ngizakwephula ijogwe labo elisentanyeni yakho, ngiqamule lamaketane akho.”
 UThixo usekhuphe ilizwi ngawe Nineve elithi, “Kawuyikuba lezizukulwane ezibizwa ngebizo lakho. Ngizachitha izifanekiso ezibaziweyo lezithombe ezibunjiweyo ezisethempelini labonkulunkulu bakho. Ngizalungisa ingcwaba lakho, ngoba ungcolile.”
-
+Khangela ezintabeni le,  
 Umhlaseli uyasondela kuwe, Nineve. Vikela inqaba, linda umgwaqo, zilungiselele, qoqa wonke amandla akho!
 UThixo uzabuyisela ubuhle bukaJakhobe njengobuhle buka-Israyeli, lanxa abachithi bebaqothule batshabalalisa lezivini zabo.
 Amahawu amabutho akhe abomvu, amabutho agqoke okubomvu gebhu. Insimbi ezinqoleni zempi iyaphazima ngosuku ezilungiselwe ngalo; imikhonto yesihlahla sephayini iyazunguzwa.
@@ -23086,10 +23086,10 @@ Kwasekusithi ingilosi eyayikhuluma lami yathi, “Memezela leli ilizwi: Nanku ak
 kodwa ngizondile ngalezozizwe ezihlezi zanaba zaziba. Ngangithukuthele kancane kodwa zawengezelela lowo monakalo.’
 Ngakho-ke nanku okutshiwo nguThixo: ‘Ngizabuya eJerusalema ngilomusa, khonapho indlu yami izakwakhiwa kutsha. Intambo yesilinganiso izakwelulwa eJerusalema,’ kutsho uThixo uSomandla.
 Memezela njalo uthi: Nanku akutshoyo uThixo uSomandla, uthi: ‘Amadolobho ami azaphinda njalo aphuphume ngenotho, njalo uThixo uzaphinda ayiduduze iZiyoni, ayikhethe iJerusalema.’ ”
-
-
-
-
+Ngase ngiphakamisa amehlo ami, phambi kwami kwakulempondo ezine!   
+Ngabuza ingilosi leyo eyayikhuluma lami, ngathi, “Kuyini lokhu?”  </div><div class='p'>Yaphendula yathi, “Lezi yizo impondo ezachitha uJuda, lo-Israyeli leJerusalema.”   </div><div class='p'> 
+<span class='nd'>UThixo</span> wasengitshengisa abakhandi abane.   
+Ngabuza ngathi, “Laba bazekwenzani na?”  
 Ngaphakamisa amehlo, phambi kwami kwakulomuntu ophethe intambo yokulinganisa!
 Ngabuza ngathi, “Uya ngaphi na?” Wangiphendula wathi, “Ngiyalinganisa iJerusalema, ukubona ukuthi ibanzi njalo inde kanganani.”
 Ingilosi leyo eyayikhuluma lami yasisuka, kweza enye ingilosi iyihlangabeza
@@ -23339,12 +23339,12 @@ Njalo lizawubona umahluko phakathi kwabalungileyo lababi, phakathi kwalabo abamk
 
 
 
-
-
-
-
-
-
+“Ngeqiniso luyeza usuku; luzavutha njengesithando somlilo. Zonke iziqholo njalo zonke izixhwali zizakuba ngamabibi, njalo lolosuku oluzayo luzabathungela ngomlilo,” kutsho <span class='nd'>uThixo</span> uSomandla. “Kakuyikusala mpande loba gatsha kubo.   
+Kodwa lina elilesabayo ibizo lami, ilanga lokulunga lizaphuma lilokusiliswa emaphikweni alo. Njalo lizaphuma liqolotshe njengamathole evulelwe esibayeni sawo.   
+Lapho-ke lizabanyathezela phansi ababi; bazakuba ngumlotha ngaphansi kwezinyawo zenu ngosuku lolo engizazenza ngalo lezizinto,” kutsho <span class='nd'>uThixo</span> uSomandla.   </div><div class='p'> 
+“Khumbulani umthetho wenceku yami uMosi, izimiso kanye lemithetho engamupha yona eHorebhi ingeyawo wonke ama-Israyeli.   </div><div class='p'> 
+Khangelani, ngizalithumela umphrofethi u-Elija lungakafiki lolosuku olukhulu olwesabekayo <span class='nd'>lukaThixo</span>.   
+Uzaguqulela inhliziyo zaboyise ebantwaneni babo, lezinhliziyo zabantwana ziguqukele kuboyise; kungenjalo ngizakuza ngilitshaye ilizwe ngesiqalekiso.”   
 Umbhalo wosendo lukaJesu Khristu indodana kaDavida, indodana ka-Abhrahama:
 U-Abhrahama wayenguyise ka-Isaka, u-Isaka uyise kaJakhobe, uJakhobe uyise kaJuda labafowabo,
 uJuda uyise kaPherezi loZera, unina owayenguThamari, uPherezi uyise kaHezironi, uHezironi uyise kaRamu,
@@ -27826,7 +27826,7 @@ Selilethe amadoda la lapha, kodwa wona engagqekezanga emathempelini kumbe athuka
 Ngakho nxa uDemetriyasi lalabo akhanda labo belensolo loba ngobani, imithethwandaba ivuliwe, njalo labahluleli bakhona. Bangamangala.
 Nxa kukhona njalo okunye elifuna ukukutsho, kakuyethoniswa ngomthetho enkundleni.
 Njengoba kunje nje sisengozini yokubekwa icala lokuvusa isiyaluyalu ngenxa yezehlakalo zalamuhla. Kungenzeka lokho sizakwehluleka ukuchaza imbangela yalesisiphithiphithi, ngoba ngempela kungekho sizatho.”
-
+Eqeda kukhuluma lokhu, wawuchitha umhlangano.   
 Kwathi umsindo usuphelile uPhawuli wabiza abafundi, wathi esebaqinisile wabavalelisa waqonda eMasedoniya.
 Wahamba wadabula kulowomango, ekhuluma amazwi amanengi okukhuthaza abantu, wacina esefike eGrisi
 lapho ahlala khona okwezinyanga ezintathu. AmaJuda abumba icebo ngaye eselungele ukuwela aye e-Asiriya yikho wacabanga ukuthi abuyele ngendlela yaseMasedoniya.

@@ -926,6 +926,7 @@ Kpee sube teni kɑ kpee te ɑ ɡirɑ mi, nu kuɑ seedɑ nɛ kɑ wunɛn bɑɑ sɔ
 <range>
 Sɑ̀ n kuɑ mɛ, Gusunɔ, Aburɑhɑmu kɑ Nɑkorin Yinni, u koo sun siriɑ. Mɑ Yɑkɔbu u mɑɑ bɔ̃ruɑ kɑ Yinni Gusunɔn yĩsiru, wi, wi win tundo Isɑki u nɑsie.
 Sɑɑ yerɑ u yɑ̃kuru kuɑ ɡuuru wɔllu mi, mɑ u win tɔmbu mɛnnɑ bɑ di sɑnnu. Yen biru bɑ kpunɑ mi wɔ̃ku te.
+
 Ye n kuɑ buru buru yellu, Lɑbɑni u seewɑ u win bibu kɑ win debuminu nɔɔ kɑnɑ u bu bɔkɑsi, mɑ u ben bɑɑwure domɑru kuɑ. Yen biru u ɡɔsirɑ u wurɑ win yɛnuɔ.
 Yɑkɔbu u swɑɑ mɔ̀ u doonɔ, yerɑ Gusunɔn ɡɔrɑdobɑ bɑ kɑ nùn yinnɑ.
 Ye Yɑkɔbu u ɡɔrɑdo be wɑ, yerɑ u nɛɛ, Gusunɔn tɑbu kowobɑ beni. Mɑ u yɑm mi yĩsiru kɑ̃ Mɑhɑnɑimu. Yĩsi ten tubusiɑnɑ, sɑnsɑni yiru.
@@ -1741,6 +1742,10 @@ Mɑ Mɔwisi u nùn wisɑ u nɛɛ, wee, nɑ doonɔ wunɛn min di, n kɑ Yinni Gus
 Yerɑ Mɔwisi u yɑrɑ Eɡibiti sunɔn min di, u dɑ u Yinni Gusunɔ suuru kɑnɑ.
 Mɑ Yinni Gusunɔ u kuɑ nɡe mɛ Mɔwisi u nùn bikiɑ. Gbɑbu swɛ̃ɛ yi, yi tondɑ Eɡibiti sunɔ kɑ win bwɑ̃ɑbu kɑ win tɔmbun min di. Yi ǹ mɑɑ tie mi, bɑɑ tiɑ.
 Adɑmɑ kɑ mɛ kpuro, Eɡibiti sunɔn ɡɔ̃ru ɡɑ bɔbiɑ kpɑm mɑɑ, mɑ u yinɑ tɔn be, bu doonɑ.
+
+
+
+
 Yen biru kpɑm Yinni Gusunɔ u Mɔwisi sɔ̃ɔwɑ u nɛɛ, ɑ doo Eɡibiti sunɔn mi kpɑ ɑ nùn sɔ̃ ɑ nɛɛ, ɑmɛniwɑ nɛ Heberubɑn Yinni Wi u rɑ n wɑ̃ɑ nɑ ɡeruɑ. Nɑ nɛɛ, u de nɛn tɔmbu bu doonɑ bu mɑn sɑ̃.
 Adɑmɑ ù kun bu yɔ̃su, mɑ u yen yinɑ yinɑminu mɔ̀ kpɑm,
 wee, kon nɛn nɔm dɑmɡuu doke win dumi kɑ kɛtɛkunu kɑ yooyoosu kɑ kɛtɛbɑ kɑ yɑ̃ɑnu sɔɔ, win yɑɑ sɑbenu kpuro ɡesi ni bɑ kpɑrɑmɔ ɡberɔ. Adumɡbɛku bɑkɑ yɑ koo nu wɔri.
@@ -2143,6 +2148,7 @@ I ku rɑ mɑn kɔ̃sɑ ɡerusi, i ku rɑ mɑɑ bɛɛn wiruɡii bɔ̃re.
 Ì n bɛɛn dĩɑ ɡbiikinu ɡɑ̃ i ku de n tɛ i sere kɑ nɛɡinu nɑ. I ku mɑɑ tɛ i kɑ bɛɛn bii tɔn durɔ ɡbiikobu yɑkiɑ domi bɑ sɑ̃ɑwɑ nɛɡibu.
 Mɛyɑ i ko mɑɑ mɑn bɛɛn yɑɑ sɑbenun bii ɡbiikinu yiiyɑ nɛnɛm ɑdɑmɑ i ko de nu ɡinɑ bɔm nɔwɑ sɔ̃ɔ nɔɔbɑ yiru, nɔɔbɑ itɑse i sere kɑ mɑn nu yɑ̃kuru kuɑ.
 Bɛɛn tii mɑɑ, i ko n wɑ̃ɑwɑ nɛnɛm nɛn sɔ̃, i n dɛɛre. Yen sɔ̃, i ku yɑɑ ɡɑɑ tem ye ɡbeeku yɑɑ yɑ ɡo yɑ deri. I ye bɔ̃nu wɛ̃ɛyɔ domi bɑ ǹ ye sɑke.
+
 I ku lɑbɑɑri weesuɡiɑ kpɑrɑ. I ku mɑɑ tɔn kɔ̃so seedɑ weesuɡiɑ diiyɑ u kɑ yɑri.
 Bɛɛn ɡoo u ku rɑɑ tɔn dɑbinun ɡere swĩi u kɑ kɔ̃sɑ ko. Mɛyɑ u ku mɑɑ bu swĩi bɑ̀ n ɡem sĩiyɑmɔ siribu sɔɔ.
 I ku ɡoo siri kɑ wɔnwɔndu bɑɑ ù n sɑ̃ɑ bwɛ̃ɛbwɛ̃ɛ.
@@ -2878,6 +2884,13 @@ Tɔn tuko wi u koo yɑ̃ku yɑɑ ye bɑbɑ kpuro u koo ɡbiwɑ. Yɑ̃ku yɑɑ ye
 Bɑ̀ n tu sɑwɑ wekeru sɔɔ te bɑ kuɑ kɑ sɔndu, bɑ koo weke te kɔrɑwɑ. Ǹ n mɑɑ weke te bɑ kuɑ kɑ sii ɡɑndun nɑ, bɑ koo tu teɑwɑ sɑ̃ɑ sɑ̃ɑ kɑ nim.
 Yɑ̃ku kowo tɔn durɔ bɑɑwurewɑ u koo kpĩ u tu di domi tɑ sɑ̃ɑwɑ dĩɑ dɛɛrɑnu.
 Adɑmɑ bɑ ǹ koo torɑrun yɑ̃ku yɑɑ tem tèn yɛm bɑ kɑ duɑ sɑ̃ɑ yerɔ. Bɑ koo ye dɔ̃ɔ dokewɑ yu dɔ̃ɔ mwɑɑrɑ mɑm mɑm.
+
+
+
+
+
+
+
 Yinni Gusunɔ u Mɔwisi sɔ̃ɔwɑ u nɛɛ, yɑ̃ku te bɑ rɑ ko bu kɑ torɑru sɔmɛn woodɑ wee. Yɑ̃ku te, tɑ ko n sɑ̃ɑwɑ yɑ̃ku dɛɛrɑru.
 Mi bɑ rɑ yɑ̃ku dɔ̃ɔ mwɑɑrɑruɡirun yɑɑ sɑke, miyɑ bɑ koo mɑɑ ten yɑɑ sɑkɑ, kpɑ bu yɑɑ yen yɛm yɛ̃kɑ yɑ̃ku yerun nɔɔ bɔkɑɔ bu kɑ sikerenɑ.
 Yɑɑn mi bɑ koo kɑ Yinni Gusunɔ yɑ̃kuru kuɑ wee, yerɑ yen ɡum kpuro, kɑ yen siru kɑ bɔsɔ yɑ̃nun ɡum,
@@ -4228,6 +4241,21 @@ Mɑ tem mu nɔɔ bɑɑrɑ mu Kore kɑ win yɛnuɡibu kɑ ben ɑrumɑni kpuro mw�
 Mɑ bɑ duɑ ɡɔribun wɑ̃ɑ yerɔ wɑsiru, kɑ sere ben ye bɑ mɔ kpuro. Mɑ tem mɛ, mu bu wukiri. Nɡe mɛyɑ bɑ kɑ doonɑ Isirelibɑn suunu sɔɔn di.
 Isireli be bɑ wɑ̃ɑ mi, sɑnɑm mɛ bɑ tɔn ben wuri nuɑ, yerɑ bɑ duki yɑkikirɑ. Domi bɛrum bu mwɑ, tem mu ku rɑɑ ben tii mwɛ.
 Mɑ dɔ̃ɔ yɑrɑ yɑ nɑ, yɑ tɔmbu ɡoobu kɑ weerɑɑku (250) te di, te tɑ turɑre dɔ̃ɔ dokemɔ mi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yinni Gusunɔ u Mɔwisi sɔ̃ɔwɑ u nɛɛ,
 ɑ Eleɑsɑɑ, Aroni yɑ̃ku kowon bii sɔ̃ɔwɔ ɑ nɛɛ, u tɔmbu ɡoobu kɑ weerɑɑku ten dɔ̃ɔ ɡurɑtii yi wunɔ sɑɑ dɔ̃ɔn di. Domi yi sɑ̃ɑwɑ Yinni Gusunɔɡii. Adɑmɑ u yin dɔ̃ɔ yɛ̃ɛ ɡuro u kɑ dɑ u yɑri n tomɑ.
 Kpɑ u de bu dɔ̃ɔ ɡurɑtii yi so yi ko fɛrɛ fɛrɛ kpɑ bu kɑ yi yɑ̃ku yeru wukiri. Domi Yinni Gusunɔwɑ bɑ kɑ yi turɑre dɔ̃ɔ dokeɑ, kpɑ ye kpuro yɑ n sɑ̃ɑ yɑɑyɑtiɑ Isirelibɑn mi.
@@ -4647,6 +4675,7 @@ kpɑ i mɑn yɑ̃ku dɔ̃ɔ mwɑɑrɑruɡinu kuɑ ni nu koo mɑn nuburu dore, k�
 I ko i yɑ̃ku nin bɑɑtere kowɑ kɑ som kɑ tɑm nɡe mɛ bɑ yen woodɑ yi.
 Kpɑ i mɑɑ yɑ̃kuru ko kɑ boo kinɛru bu kɑ bɛɛ bɛɛn durum wɔkɑ, tɔ̃ɔ bɑɑteren yɑ̃ku dɔ̃ɔ mwɑɑrɑruɡiru kɑ ten som kɑ tɑm bɑɑsi.
 Yɑ̃ku nini kpurowɑ i ko i nɛ, Yinni Gusunɔ kuɑ tɔ̃ɔ bɑkɑ te sɔɔ, kɑ sere mɑɑ yɑ̃ku ni i rɑ ko bɑɑdommɑ. Niyɑ yɑ̃ku dɔ̃ɔ mwɑɑrɑruɡinu ni i rɑ ko kɑ som kɑ tɑm, kɑ siɑrɑbun yɑ̃kunu, kɑ kɛ̃nu, kɑ sere mɑɑ ni i rɑ ko nɔɔ mwɛɛrun sɔ̃.
+
 Yeniwɑ Mɔwisi u Isirelibɑ kpuro sɔ̃ɔwɑ nɡe mɛ Yinni Gusunɔ u nùn yiire.
 Mɔwisi u Isirelibɑn bwese kɛrin wiruɡibu sɔ̃ɔwɑ u nɛɛ, wee woodɑ ye Yinni Gusunɔ u wɛ̃.
 U nɛɛ, ɡoo ù n nɔɔ mwɛɛru kuɑ mɑ u koo nùn kɛ̃ru wɛ̃, ǹ kun mɛ ù n bɔ̃ruɑ u nɛɛ, u koo tii nɛnɛ ɡɑ̃ɑnu ɡɑnun sɔ̃, uǹ win ɡɑri yi kɔbiɑmɔ. U koo win nɔɔ mwɛɛ te yibiɑwɑ.
@@ -5271,6 +5300,7 @@ I sɔ̃ɔsi ni kpuro swɑɑ dɑkio, i nu mɛm nɔɔwɑ ni nɑ bɛɛ wɛ̃ mi, kp
 Gusunɔ bɛsɛn Yinni u koo bwese ni kpeerɑsiɑ ni i ko i ɡirɑ mi. Sɑnɑm mɛ i nu ɡirɑ i sinɑ nin temɔ,
 i n tii sɛ kpɑ i ku rɑ de nu bɛɛ yinɑ mwɑ i nin kookoosu sɑɑri. I ku rɑ kɑsu i ɡiɑ nɡe mɛ nu rɑ kɑ nin bũnu sɑ̃, kpɑ i ɡere i nɛɛ, i ko i kowɑ nɡe mɛ.
 I ku rɑ bu sɑɑri ì n Gusunɔ bɛsɛn Yinni sɑ̃ɑmɔ, domi bɑ̀ n sɑ̃ɑru mɔ̀, ɡɑ̃ɑ disiɡinɑ bɑ rɑ n mɔ̀ ni Gusunɔ u tusɑ. Bɑ rɑ mɑm ben bũnu yɑ̃ku dɔ̃ɔ mwɑɑrɑruɡinu kuewɑ kɑ ben bii tɔn durɔbu kɑ tɔn kurɔbu.
+
 I ko i woodɑ be kpuro mɛm nɔɔwɑwɑ be nɑ bɛɛ wɛ̃ mi. I ku rɑ ɡɑ̃ɑnu ɡɑnu sosi, i ku rɑ mɑɑ ɡɑ̃ɑnu ɡɑnu kɑwɑ be sɔɔ.
 Bɛɛn suunu sɔɔ, Gusunɔn sɔmɔ ɡoo ǹ kun mɛ yɑm wɑo ɡoo ù n bɛɛ mɑɑmɑɑkin ɡɑri sɔ̃ɔwɑ,
 mɑ ye yɛ̃ro u bɛɛ sɔ̃ɔwɑ mi, yɑ koorɑ, mɑ u bɛɛ sɔ̃ɔwɑ u nɛɛ, i dɑ i bũnu sɑ̃ ni i ǹ dɑɑ yɛ̃,
@@ -5499,6 +5529,7 @@ I ku wɔndiɑ wi ɡɑ̃ɑnu kuɑ. U ǹ torɑru ɡɑru kue te tɑ weenɛ bu kɑ 
 Domi u nùn deemɑwɑ yɑkɑsɔ. Mɑ bii wɔndiɑ wi, u wurɑ kuɑ ɑdɑmɑ ɡoo sɑri wi u koo nùn wɔrɑ.
 Durɔ ɡoo ù n mɑɑ bii wɔndiɑ ɡoo wɑ wi bɑ ǹ ɡinɑ durɔ kɑ̃, mɑ u nùn ɡɑbɑ u kɑ kpunɑ, mɑ bɑ bu mwɑ,
 durɔ wi, u koo bii wɔndiɑ win tundo sii ɡeesun ɡobi weerɑɑkuru wɛ̃wɑ kpɑ u bii wi suɑ kurɔ, domi u nùn bekuru doke. U ǹ mɑɑ kpɛ̃ u nùn yinɑ sere kɑ win wɑ̃ɑrun nɔrɔ.
+
 Durɔ ɡoo u ku rɑɑ mɑɑ win bɑɑbɑn kurɔ kĩɑ. Ù n kuɑ mɛ, u win bɑɑbɑ sekuru dokewɑ mi.
 Wìn tĩɑ bii bɑ kɔsukɑ ǹ kun mɛ wìn tɔn durɔru bɑ burɑ, u ǹ kpɛ̃ u kɑ Yinni Gusunɔn tɔmbu mɛnnɑ.
 Be bɑ ǹ weenɛ bu suɑnɑ mɑ bɑ kɑ suɑnɑ, ben bibu bɑ ǹ kpɛ̃ bu kɑ Yinni Gusunɔn tɔmbu mɛnnɑ sere kɑ ben bibun bibun bweserun nɔn wɔkurɔ.
@@ -5708,6 +5739,7 @@ Mɑ bɑ bũnu sɑ̃ɑru wɔri ni bɑ ǹ dɑɑ yɛ̃ ni Yinni Gusunɔ u bu yinɑ
 Yen sɔ̃nɑ u mɔru kuɑ u bu bɔ̃ri yi yi wɑ̃ɑ tire te sɔɔ sure.
 Mɑ u win tɔmbu ɡirɑ u yɑrɑ tem min di kɑ win dɑm bɑkɑm bɑ dɑ bɑ wɑ̃ɑ tem tukumɔ mi bɑ bu wɑɑmɔ ɡisɔ.
 Ye yɑ beruɑ, Yinni Gusunɔ turowɑ u ye yɛ̃. Adɑmɑ bɛsɛɡiɑ ye u sun sɔ̃ɔsi bɛsɛ kɑ bɛsɛn bibun bweseru kpɑ su win woodɑ ye mɛm nɔɔwɑ.
+
 Sɑnɑm mɛ bɔ̃ri kɑ domɑrun ɡɑri yi nɑ bɛɛ sɔ̃ɔwɑ kpuro yi bɛɛ deemɑ, mɑ Yinni Gusunɔ u bɛɛ ɡirɑ i dɑ i wɑ̃ɑ tem tukumɔ,
 mɑ i ɡɔ̃ru ɡɔsiɑ i wurɑmɑ win mi, mɑ i win ɡere mɛm nɔɔwɑ kɑ ɡɔ̃ru tiɑ bɛɛ kɑ bɛɛn bibu nɡe mɛ nɑ bɛɛ yiiremɔ ɡisɔ,
 sɑɑ ye sɔɔrɑ wi, Yinni Gusunɔ u koo bɛɛ wɔnwɔndu kuɑ kpɑ u kɑ bɛɛ wurɑmɑ mìn di u rɑɑ bɛɛ yɑrinɑsiɑ i yoru dimɔ.
@@ -7839,6 +7871,7 @@ Yen biruwɑ Sɔɔlu u seewɑ kɑ win tɔmbu u dɑ u Dɑfidi kɑsu. Yerɑ ɡɑbɑ
 Ye u turɑ mi, ɡuu ten bee tiɑ u bɛwe. Mɑ Dɑfidi u mɑɑ wɑ̃ɑ ten bee tiɑɔ kɑ wiɡibu. Adɑmɑ sɑɑ ye sɔɔ, Sɔɔlu kɑ wiɡibu bɑ Dɑfidi kɑ win tɔmbu kooro bure bɑ kpɑ. Yerɑ Dɑfidi u swɑɑ kɑsu u kɑ dukɑ yɑkurɑ.
 Yerɑ sɔmɔ ɡoo u nɑ yɛnun di u Sɔɔlu sɔ̃ɔwɑ u nɛɛ, ɑ de ɑ nɑ fuuku, Filisitibɑ wee, bɑ sun wɔrimɑ.
 Yerɑ Sɔɔlu u ɡɔsirɑmɑ u ɡinɑ Dɑfidi deri u dɑ Filisiti ben mi ɡiɑ. Yen sɔ̃nɑ bɑ yɑm mi sokɑ kpee te tɑ bu burɑnɑ.
+
 Dɑfidi u seewɑ berɑ min di mɑ u dɑ u kukuɑ Enɡɛdiɔ.
 Sɑɑ yè sɔɔ Sɔɔlu u Filisitibɑ nɑɑ swĩi u ɡɔsirɑmɑ, yerɑ bɑ nùn sɔ̃ɔwɑ bɑ nɛɛ, Dɑfidi u wɑ̃ɑ Enɡɛdin ɡbɑburɔ.
 Mɑ Sɔɔlu u tɔmbu nɔrɔbun subɑ itɑ (3.000) suɑ be bɑ sɑ̃ɑ tɑbu durɔbu Isirelibɑ sɔɔ, bu dɑ sere kpee bɑkɑnun berɑ ɡiɑ mi kpee bɛri yi rɑ n wɑ̃ɑ bu Dɑfidi kɑ win tɔmbu kɑsumɑ.
@@ -8511,6 +8544,7 @@ Mɑ sinɑ boko u bikiɑ u nɛɛ, Abusɑlɔmu bii ɑluwɑɑsi wi, u wɑ̃ɑ ɑlɑ
 Mɑ sinɑ boko u nùn sɔ̃ɔwɑ u nɛɛ, ɑ dɛsiro minin di ɑ yɔ̃rɑ ɡiɔ. Yerɑ Akimɑsi u dɛsirɑ u dɑ u yɔ̃rɑ mi.
 Sɑɑ yerɑ Kusiɡii wi, u mɑɑ tunumɑ sinɑ bokon mi, mɑ u nùn sɔ̃ɔwɑ u nɛɛ, nɛn yinni sinɑ boko, ɑ swɑɑ dɑkio ɑ lɑbɑɑri dorɑ nɔ. Gisɔ Yinni Gusunɔ u nun siriɑ u nun wɔrɑ be bɑ nun seesimɔ kpuron nɔmɑn di.
 Sinɑ boko u Kusiɡii wi bikiɑ u nɛɛ, Abusɑlɔmu, bii ɑluwɑɑsi wi, u wɑ̃ɑ ɑlɑfiɑ sɔɔ? Kusiɡii wi, u wisɑ u nɛɛ, nɡe mɛ n bii ɑluwɑɑsi wi kuɑ, Gusunɔ u de n wunɛn yibɛrɛbɑ kɑ be bɑ nun seesimɔ kpuro kuɑ mɛ.
+
 Mɑ ɡɑri yi, yi sinɑ boko wururɑ. Yerɑ u seewɑ u yɔɔwɑ ɡbɑ̃rɑrun ɡidɑmbisɑ wɔllɔ. Miyɑ u wɑ̃ɑ u sirenɛ u sumɔ u mɔ̀, nɛn bii Abusɑlɔmu, nɛn bii. Nɑ̀ n dɑɑ ɡu wunɛn ɑyerɔ, yɑ sɑnɔ bo. Nɛn bii Abusɑlɔmu, nɛn bii.
 Yerɑ bɑ dɑ bɑ Yoɑbu sɔ̃ɔwɑ bɑ nɛɛ, wee sinɑ boko u sumɔ u kpɑsɑ wɔri mɔ̀ Abusɑlɔmun sɔ̃.
 Dɔmɑ ten nɑsɑrɑ ye, yɑ ɡɔsirɑwɑ nuku sɑnkirɑnu Dɑfidin tɔmbu kpuron mi. Domi bɑ nuɑ mɑ u sumɔ win bii ɡɔɔn sɔ̃.
@@ -8865,6 +8899,20 @@ Yosɑfɑti, Pɑruɑkin bii, wiyɑ u mɑɑ Isɑkɑrin tem mɔ.
 Simɛi, Elɑn bii, wiyɑ u mɑɑ Bɛnyɑmɛɛn tem ɡiɑ mɔ.
 Geberi Hurin bii, wiyɑ u mɑɑ Gɑlɑdin tem ɡiɑ mɔ, mi Sihoni Amɔrebɑn sinɑ boko kɑ Oɡu Bɑsɑnin sinɑ boko bɑ rɑɑ bɑndu dii. Tɔmbu wɔkurɑ yiru ye bɑɑsi, Sɑlomɔɔ u mɑɑ tɔn turo ɡɔsɑ u n kɑ sɑ̃ɑ be kpuron ɡuro ɡuro.
 Sɑɑ ye sɔɔ, Yudɑbɑ kɑ Isirelibɑ bɑ dɑbi nɡe nim wɔ̃kun yɑni sɛɛri. Bɑ dimɔ, bɑ nɔrumɔ, bɑ nuku dobu mɔ̀.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Sinɑm be bɑ wɑ̃ɑ sɑɑ dɑɑ te bɑ mɔ̀ Efɑrɑtin di sere n kɑ ɡirɑri Filisitibɑn temɔ, n kɑ dɑ Eɡibitin dɑɑrɔ, Sɑlomɔɔwɑ u be kpuro mɔ win wɑ̃ɑru kpuro sɔɔ. Bɑ rɑ n kɑ nùn wɔ̃ɔ ɡobi nɑɑwɑmmɛ.
 Dĩɑ ni Sɑlomɔɔn yɛnuɡibu bɑ rɑ di sɔ̃ɔ teeru wee. Som mɛ mu ǹ ye, tɔnnu nɔɔbɑ nnɛ kɑ sere mɑɑ som buuru tɔnnu yɛndu yiru sɑri,
 kɑ kɛtɛ wɔkuru yi bɑ nɔɔrimɔ yɛnuɔ kɑ kɛtɛ yɛndu yi bɑ rɑ kpɑre, kɑ yɑ̃ɑnu wunɔbu (100) kɑ ɡbeeku yɛɛ ɡɛɛ nɡe nɛnnu kɑ ɡini kɑ sere mɑɑ ɡue yi yi ɡum mɔ.
@@ -9851,6 +9899,7 @@ Yen biru Yehoyɑdɑ u derɑ sinɑ boko Yoɑsi kɑ win tɔmbu Yudɑbɑ bɑ kɑ Yi
 Mɑ bɑ dɑ bũu wi bɑ mɔ̀ Bɑɑlin dirɔ, bɑ tu kɔsukɑ muku muku kɑ ten turɑnu kɑ ten bwɑ̃ɑrokunu. Mɑ bɑ Mɑtɑni ɡo wi u sɑ̃ɑ Bɑɑli yen yɑ̃ku kowo. Yen biruwɑ Yehoyɑdɑ yɑ̃ku kowo u tɔmbu yi yi bu kɑ Yinni Gusunɔn sɑ̃ɑ yeru kɔ̃su.
 Mɑ u derɑ tɑbu kowobun wiruɡii be, kɑ Kereti be, kɑ sinɑ bokon tiin kɔ̃so be, kɑ sere mɑɑ wuun tɔmbu kpuro, bɑ kɑ Yoɑsi yɑrɑ Yinni Gusunɔn sɑ̃ɑ yee ten min di, bɑ kɑ nùn dɑ sinɑ kpɑɑrɔ kɑ swɑɑ ye sinɑ bokon kɔ̃sobu bɑ rɑ kɑ du. Mɑ bɑ nùn swĩi sinɑ kitɑrɔ.
 Mɑ tɔn be kpuro bɑ nuku dobu mɔ̀. Bɑ wɑ̃ɑ bɔri yɛndu sɔɔ, domi bɑ Atɑli ɡo kɑ tɑkobi sinɑ kpɑɑrɔ.
+
 Yehun bɑndun wɔ̃ɔ nɔɔbɑ yiruse sɔɔrɑ Yoɑsi u bɑndu di Yerusɑlɛmuɔ. U mɔwɑ wɔ̃ɔ nɔɔbɑ yiru sɑɑ ye sɔɔ. Mɑ u kuɑ wɔ̃ɔ weeru bɑn te sɔɔ. Win mɛron yĩsirɑ Sibiɑ Beri Sebɑɡii.
 <range>
 Yoɑsi wi, u kuɑwɑ ye yɑ Yinni Gusunɔ wɛ̃re win wɑ̃ɑru sɔɔ. Yerɑ u yɑ̃ku kowo Yehoyɑdɑn sɔ̃ɔsiru wurɑ.
@@ -10537,6 +10586,21 @@ Wuu si bɑ wɑ Rubɛnin bwese kɛrɑn min di Yuudɛnin ɡuru ɡiɔ, Yerikon deed
 kɑ Kedemɔti kɑ yen kpɑrɑ yenu, kɑ sere Mɛfɑti kɑ yen kpɑrɑ yenu.
 Wuu si bɑ mɑɑ wɑ Gɑdin bwese kɛrɑn min di, siyɑ Rɑmɔti, Gɑlɑdin temɔ kɑ yen kpɑrɑ yenu, kɑ Mɑhɑnɑimu kɑ yen kpɑrɑ yenu,
 kɑ Hɛsiboni kɑ yen kpɑrɑ yenu, kɑ sere Yɑsɛɛ kɑ yen kpɑrɑ yenu.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Bibu nnɛwɑ Isɑkɑri u mɑrɑ. Berɑ Tolɑ, kɑ Puɑ, kɑ Yɑsubu, kɑ Simuroni.
 Tolɑn bibɑ Usi, kɑ Refɑyɑ, kɑ Yeriɛli kɑ Yɑmɑi, kɑ Yibisɑmu, kɑ sere Sɑmuɛli. Berɑ bɑ sɑ̃ɑ wiruɡibu ben yɛnusɔ, Tolɑn bwese kɛrɑ sɔɔ. Bɑ sɑ̃ɑwɑ wɔruɡɔbɑ ben wɑɑti ye sɔɔ. Dɑfidin wɑɑti sɔɔ, ben ɡeerɑ sɑ̃ɑwɑ nɔrɔbun subɑ yɛndɑ yiru kɑ tɔmbu nɑtɑ (22.600).
 Usin biiwɑ Yisirɑyɑ. Yisirɑyɑ kɑ win bibu bɑ sɑ̃ɑwɑ be wiruɡibu nɔɔbu. Win bii berɑ Mikɑɛli, kɑ Abudiɑsi, kɑ Yoɛli, kɑ Yisiyɑ.
@@ -11232,6 +11296,7 @@ Tɛ̃, wunɛ mɑɑ, ɑ sun ɑlikɑmɑ kɑ ɔɔsu kɑ ɡum kɑ tɑm mɛ mɔrisiɑ
 Bɛsɛ sɑ ko mɑɑ nun dɑ̃ɑ bɔɔriɑ nɡe mɛ̀n nɔɔ ɑ kĩ, kpɑ su ye mɔrisiɑmɑ kɑ ɡoo nimkusu sere Yɑfoɔ. Kpɑ wunɛɡibu bu mɑɑ nɑ bu kɑ ye dɑ Yerusɑlɛmuɔ.
 Sɑlomɔɔ u sɔbu ɡɑrɑ be bɑ wɑ̃ɑ Isirelibɑ sɔɔ. N deemɑ win tundo Dɑfidi u rɑɑ bu ɡɑrɑ. Sɔɔ ben ɡeerɑ kuɑwɑ tɔnu nɔrɔbun subɑ wunɑɑ weeru kɑ wɔkurɑ itɑ kɑ nɑtɑ (153.600).
 Mɑ u ben nɔrɔbun subɑ wɑtɑ kɑ wɔkuru (70.000) ɡɔsɑ bɑ n dɑ sɔmunu sue, kpɑ ben nɔrɔbun subɑ wɛnɛ (80.000) bɑ n dɑ kpenu dɑ̃ku ɡuunɔ. Ben nɔrɔbun subɑ itɑ kɑ nɑtɑ (3.600) ye yɑ tie, bɑ n dɑ sɔm kowo be bɑ tie nɔni doke.
+
 Sɑlomɔɔ u sɑ̃ɑ yee ten bɑnɑ toruɑ Yerusɑlɛmuɔ ɡuu te bɑ mɔ̀ Mɔriyɑn wɔllɔ mi bɑ win tundo Dɑfidi sɔ̃ɔsi. N deemɑ yɑm mi n dɑɑ sɑ̃ɑwɑ Ɔɔnɑni, Yebusin doo soo yeru.
 U sɑ̃ɑ yee ten bɑnɑ toruɑwɑ win bɑndun wɔ̃ɔ nnɛsen suru yirusen sɔ̃ɔ yiruse sɔɔ.
 Bɑ dii te yĩirɑwɑ kɑ yellun yĩirutiɑ ye bɑ rɑ kɑ ɡɑ̃ɑnu yĩire. Ten dɛ̃ɛbu bu sɑ̃ɑwɑ ɡɔm soonu wɑtɑ. Ten yɑsum mɑɑ sɑ̃ɑ ɡɔm soonu yɛndu.
@@ -11493,6 +11558,7 @@ Mɑ Yinni Gusunɔ u derɑ Asɑ kɑ Yudɑbɑ bɑ Etiopiɡibu kɑmiɑ, bɑ duki y�
 Mɑ Asɑ kɑ wiɡibu bɑ bu nɑɑ ɡirɑ sere Gerɑɔ. Mɑ Etiopiɡii be, bɑ wɔrukɑ bɑ ɡu. Domi Yinni Gusunɔ kɑ win tɑbu kowobɑ bɑ Etiopiɡii be kɑm koosiɑ. Yen dɔmɑ te, Yudɑbɑ bɑ yɑ̃nu ɡurɑwɑ too.
 Asɑ kɑ win tɔmbu bɑ wuu si su wɑ̃ɑ Gerɑɔ wɔri bɑ kɔsukɑ. Mɑ bɑ dukiɑ bɑkɑ ɡurɑ. Domi sin tɔmbɑ Yinni Gusunɔn bɛrum kuɑ bɑ nɑndɑ.
 Bɑ be bɑ yɑɑ sɑbenu kɔ̃sun kuu bekunuɡinu kɑsukɑ. Mɑ bɑ yɑ̃ɑnu kɑ yooyoosu mwɛɛrɑ dɑbi dɑbinu. Yen biru, bɑ ɡɔsirɑ bɑ wurɑ Yerusɑlɛmuɔ.
+
 Yinni Gusunɔ u derɑ win Hunde u Asɑriɑ, Odɛdin bii yɔɔwɑ.
 Mɑ u dɑ Asɑn wuswɑɑɔ u nùn sɔ̃ɔwɑ u nɛɛ, Asɑ, wunɛ kɑ Yudɑbɑ, kɑ Bɛnyɑmɛɛbɑ, i swɑɑ dɑkio i nɔ. Yinni Gusunɔ u wɑ̃ɑ kɑ bɛɛ, ì n kɑ nùn yɔ̃rɑ. Ì n nùn kɑsu, i ko i nùn wɑ. Adɑmɑ ì n nùn deri, u koo mɑɑ bɛɛ deri.
 N deemɑ sɑɑ ye sɔɔ, Isirelibɑ bɑ Yinni Gusunɔ deri. Bɑ ǹ yɑ̃ku kowobu mɔ be bɑ koo bu Yinni Gusunɔn woodɑbɑ sɔ̃ɔsi. Mɛyɑ bɑ ǹ mɑɑ Gusunɔn woodɑ ɡɑɑ mɔ.
@@ -12385,6 +12451,12 @@ Yen sɔ̃, ì n kɔbɑn swĩi nuɑ, i mɛnnɑmɑ nɛn mi berɑ ɡee i yen swĩi 
 Nɡe mɛyɑ sɑ kɑ sɔmbu te mɔ̀. Bɛsɛn sukum mu yɑɑsi nɛni sɑɑ bururun di sere kɑ wɔ̃kurɔ.
 Nɑ mɑɑ wure nɑ bu sɔ̃ɔwɑ nɑ nɛɛ, bɑɑwure u kpunɔ Yerusɑlɛmun nukurɔ kɑ win sɔm kowobu kpɑ su dom se wɔ̃kuru sɑ n yibɛrɛbɑ mɑrɑ. Kpɑ su sɔmburu ko sɔ̃ɔ sɔɔ.
 Mɑ nɛ Nɛɛmi kɑ nɛn mɛro bisibu kɑ nɛn sɔm kowobu kɑ nɛn kɔ̃sobu be bɑ mɑn swĩi, bɛsɛ kpuro sɑ ǹ bɛsɛn yɑ̃nu potirɑ. Mɑ bɑɑwure u win tɑbu yɑ̃nu kɑ win nim nɛni.
+
+
+
+
+
+
 Sɔ̃ɔ teeru, Yuubɑn tɔn durɔbu kɑ ben tɔn kurɔbu bɑ kɑ beɡibu ɡɑbu mɔru mɔ̀.
 Gɑbɑ ɡerumɔ bɑ mɔ̀, bɛsɛ kɑ bɛsɛn bibu, sɑ dɑbi. Yen sɔ̃, sɑ ɑlikɑmɑn bukɑtɑ mɔ ye sɑ ko di sɑ n kɑ wɑ̃ɑ.
 Gɑbɑ mɑɑ ɡerumɔ bɑ mɔ̀, sɑ bɛsɛn ɡbeɑ kɑ bɛsɛn resɛm ɡbɑɑnu kɑ mɑm bɛsɛn diɑ tɔrubɑ yiimɔ su kɑ ɑlikɑmɑ wɑ ɡɔ̃ɔrun sɑɑ.
@@ -12495,6 +12567,7 @@ Yɛnu yɛ̃robu dɑbinɑ bɑ kɛ̃nu kuɑ bɑnɑ yen sɔ̃. Wee ye tem mɛn kpɑ
 Yɛnu yɛ̃ro ben kɛ̃ɛ ni bɑ kuɑ nu sɑ̃ɑwɑ wurɑn ɡobi nɔrɔbun subɑ yɛndu (20.000) kɑ sii ɡeesu kilo nɔrɔbu kɑ wunɔbu (1.100).
 Tɔn be bɑ tie bɑ mɑɑ wurɑn ɡobi nɔrɔbun subɑ yɛndu (20.000) wɛ̃ kɑ sii ɡeesu kilo nɔrɔbu (1.000) kɑ sere yɑ̃ku kowobun tɑkobɑ wɑtɑ kɑ nɔɔbɑ yiru.
 Yɑ̃ku kowobu kɑ Lefibɑ kɑ ɡbɑ̃rɑ kɔnnɔ kɔ̃sobu kɑ wom kowobu kɑ Nɛtinibɑ kɑ sere Isireli be bɑ tie ben bɑɑwure u wurɑwɑ win wuuɔ. Wɔ̃ɔn suru nɔɔbɑ yirusen tɔ̃ɔ ɡbiikiru sɔɔ, Isirelibɑ kpuro bɑ wɑ̃ɑ ben wusɔ.
+
 Suru nɔɔbɑ yirusen tɔ̃ɔ ɡbiikii te sɔɔ, yerɑ Isirelibɑ kpuro bɑ nɔɔ tiɑ kuɑ bɑ mɛnnɑ Yerusɑlɛmuɔ ɡbɑ̃rɑrun kɔnnɔwɔ ɡe bɑ sokumɔ Nim kɔnnɔ. Mɑ bɑ Ɛsidɑrɑsi wi u sɑ̃ɑ woodɑ yɛ̃ro kɑnɑ u kɑ tireru nɑ mi bɑ woodɑ yoruɑ ye Yinni Gusunɔ u Mɔwisi wɛ̃ be, Isirelibɑn sɔ̃. Mɑ Ɛsidɑrɑsi u kɑ tire te nɑ tɔn ben wuswɑɑɔ tɔn kurɔbu kɑ tɔn durɔbu kɑ bibu be bɑ koo kpĩ bu tubu ye bɑ ɡerumɔ ɡesi.
 <range>
 Mɑ u bu tire te ɡɑriɑmmɛ sɑɑ bururun di sere kɑ sɔ̃ɔ wii wɔllɔ bɑtumɑ ye yɑ wɑ̃ɑ kɔnnɔwɔ ɡe bɑ sokumɔ Nim kɔnnɔ. Mɑ be kpuro bɑ nùn swɑɑ dɑki.
@@ -12550,6 +12623,7 @@ Bɛsɛn sinɑmbu kɑ ben sinɑ ɑsɑkpɔbu kɑ bɛsɛn yɑ̃ku kowobu kɑ bɛsɛ
 Bɑ ǹ nun sɑ̃wɑ. Bɑ ǹ mɑɑ ben dɑɑ kɔ̃sɑ deri, bɑɑ mɛ ɑ bu tem bɑkɑm wɛ̃ mɛ mu ɡeɑ sɑ̃ɑ, bɑ kuɑ mɛn sinɑmbu. Mɑ ɑ bu nɔɔri bɑ wɑ̃ɑ doo nɔɔru sɔɔ.
 Yen sɔ̃, bɛsɛ wee sɑ yoru dimɔ ɡisɔ tem mɛ ɑ bu wɛ̃ sɔɔ bu kɑ mɛn dĩɑ ɡeenu di.
 Dĩɑ ɡee ni, nu kuɑ sinɑm be bɑ sun yoru diisiɑmɔɡinu. Bɑ sun mɔ bɛsɛ kɑ bɛsɛn yɑɑ sɑbenu. Bɑ kɑ sun mɔ̀ nɡe mɛ bɑ kĩ bɛsɛn durum sɔ̃. Mɑ sɑ wɑ̃ɑ nuku sɑnkirɑ bɑkɑnu sɔɔ.
+
 Yenibɑ kpuron sɔ̃nɑ bɛsɛ Isirelibɑ sɑ nɔɔ mwɛɛru kuɑ sɑ yoruɑ. Bɛsɛn wiruɡibu kɑ Lefibɑ kɑ yɑ̃ku kowobu bɑ bɛsɛn nɔɔ mwɛɛ ten tireru nɔmɑ dokewɑ.
 Be bɑ tire te nɔmɑ doke, berɑ bɛsɛn kpɑro Nɛɛmi, Hɑkɑliɑn bii,
 kɑ Sedesiɑsi kɑ Serɑyɑ kɑ Asɑriɑ kɑ Yeremi
@@ -13924,6 +13998,14 @@ Gɑ rɑ de nim wɔ̃kun nim mu n bweebweenu mɔ̀ nɡe weke tèn nim bɑ swɛ̃,
 Mi ɡɑ sɑrɑ kpuro ɡen yirɑ yɑ rɑ sɔ̃ɔsirewɑ. Domi nim mu rɑ burisinɛwɑ mu ɡɔsiɑ nɡe seri kpiki.
 Hɑnduniɑ yeni sɔɔ, ɡɑ̃ɑnu sɑri ni nu sɑ̃ɑ ɡen yinni. Gɑ ku rɑ n ɡɑ̃ɑnun bɛrum mɔ.
 Gɑ rɑ yɛɛ kpuro tɑɑrewɑ bɑɑ yì n kpɑ̃. Gɑ sɑ̃ɑwɑ yɛɛ ɡɔbi kpuron sunɔ.
+
+
+
+
+
+
+
+
 Yoobu u Yinni Gusunɔ wisɑ u nɛɛ,
 nɑ yɛ̃ mɑ kɑɑ kpĩ ɑ kpuro ko. Gɑ̃ɑnu kun kpɛ̃ nu wunɛn himbɑ ɡɔsiɑ.
 A ɡeruɑ ɑ nɛɛ, nɑ derɑ tɔmbu bɑ ǹ wunɛn himbɑ tubumɔ kɑ nɛn wiirɑ ɡɑri. Nɑ wurɑ. Nɑ ɡɑri ɡeruɑ yi nɑ ǹ yɛ̃. Gɑri yi, yi mɑn kpɑ̃ɑru kere.
@@ -17485,6 +17567,7 @@ Yen biru, u rɑ diwɑ yɑm wɔ̃kuru sɔɔ kpɑ u n wɑ̃ɑ nuku sɑnkirɑnu kɑ
 Ye nɑ wɑ n burɑm bo kpuro tɔnun sɔ̃ yerɑ, u di u nɔ kpɑ u nuku dobu ko win sɔmburun ɑre sɔɔ win wɑ̃ɑrun tɔ̃ru sɔɔ te Gusunɔ u nùn burɑ. Domi yerɑ u mɔ mi.
 Gusunɔ ù n tɔnu dukiɑ wɛ̃, mɑ u derɑ u ye dendimɔ, mɑ u nuku dobu mɔ̀ win sɔmburun ɑren sɔ̃, yeni yɑ sɑ̃ɑwɑ Gusunɔn kɛ̃ru.
 Adɑmɑ yɛ̃ro u ku rɑ yɑɑye mɑ win wɑ̃ɑru tɑ ǹ dɛ̃u yèn sɔ̃ Gusunɔ u nùn nuku dobu yibiɑ.
+
 Nɑ mɑɑ kɔ̃sɑ ɡɑɑ wɑ ye yɑ dɑbi hɑnduniɑ ye sɔɔ.
 Yerɑ ɡoo wi Gusunɔ u rɑ dukiɑ bɑkɑ kɑ bɛɛrɛ wɛ̃. U ku rɑ n ɡɑ̃ɑnu bie win wɑ̃ɑru sɔɔ. Adɑmɑ Gusunɔ ku rɑ de u ye dendi. Tɔn tukowɑ u rɑ ye dendi. Yeni yɑ tubum sɛ̃. Yɑ mɑɑ sɑ̃ɑ kɔ̃sɑ bɑkɑ.
 Mɛyɑ ɡoo u rɑ bibu wunɔbu (100) mɑ, kpɑ u tɛ u ko wɔ̃ɔ dɑbinu kpɑ doo nɔɔru tɑ kun nùn turɑ win wɑ̃ɑru sɔɔ, kpɑ u kun mɑɑ siki wɔru wɑ mi bɑ koo nùn sike. Nɑ ɡerumɔ mɑ bii wi bɑ mɑrɑ win suru kun yibɑ, u nùn nuku dobu kere.
@@ -17694,6 +17777,7 @@ Adɑmɑ nɛn kĩnɑsi wi, u ǹ bɑu mɔ, u sɑ̃ɑwɑ nɛnɛm be sɔɔ. U sɑ̃
 wɑrɑ u yɑrimɑm wee nɡe buruku sɔ̃ɔ. Wɑrɑ u wɑ̃ mɛ nɡe suru. Wɑrɑ u bɑllimɔ nɡe sɔ̃ɔ. U nɑnum mɔ nɡe tɑbu sĩɑ kɑ yen ɡidi bɔrɑ.
 Nɑ dɑ dɑ̃ɑ ɡbɑɑrɔ mi dɑ̃ɑ mɑrum wɑ̃ɑ, n kɑ wɑ yɑkɑsu sù n kpiɑ wɔwɑɔ, kpɑ n wɑ resɛm tɔ̃kɑ yɑ̀ n kpɑrɑ, kpɑ n mɑɑ wɑ dɑ̃ɑ te bɑ mɔ̀ ɡerenɑdi tɑ̀ n wɛ̃su sɑ̃ɑ.
 Nɑ ǹ kɑ bɑɑru nɛn bwɛ̃rɑ mɑn suɑ, yɑ mɑn doke nɛn tɔmbun tɑbu kɛkɛbɑn suunu sɔɔ yi dumi ɡɑwe.
+
 ɑ ɡɔsirɑmɑ, ɑ ɡɔsirɑmɑ, Sunɛmun bii, ɑ ɡɔsirɑmɑ su nun mɛɛri. Mbɑn sɔ̃nɑ i nɛ Sunɛmun bii mɛɛrɑ nɡe wi u yɑɑmɔ tɔn wuunu yirun bɑɑ sɔɔ.
 wɔndiɑ bɛɛrɛɡii, wunɛn nɑɑsu su wɑ̃ sɑlubɑtɑ sɔɔ. Wunɛn pɔrɑ yɑ wɑ̃wɑ nɡe sɑbɑ. Wi u ye kuɑ mɔmɔn tiiwɑ.
 Wunɛn bwĩirun ɡirɑ yerɑ sɑ̃ɑwɑ bwɛrɛrɛ nɡe nɔrɑn nɔɔ ye yɑ ku rɑ tɑm kpe. Wunɛn bɔsɔ ɡɑ swɛ̃ri nɡe ɑlikɑmɑ ye bɑ kɑ biibii sikerenɛ.
@@ -17918,6 +18002,7 @@ Domi nuku kɔ̃suru tɑ rɑ mɛniwɑ nɡe dɔ̃ɔ wi u rɑ yɑkɑsu kɑ sɑ̃ki 
 Gusunɔ, wɔllu kɑ tem Yinnin mɔrun sɔ̃, tem mɛ, mu dɔ̃ɔ mwɑɑrɑ, mɑ mɛn tɔmbɑ dɔ̃ɔ diirɑ. Goo kun win winsim lɑɑkɑri mɔ̀ u sere nùn somi.
 Bɑ dĩɑnu ɡurɑmɔ nɔm ɡeuɔ kɑ nɔm dwɑrɔ. Adɑmɑ kɑ mɛ, ɡoo kun debɑ. Mɑ ben bɑɑwure u win winsim wɑsin yɑɑ temmɔ.
 Mɑnɑsebɑ kɑ Efɑrɑimubɑ bɑ tɑbu wɔrinɑmɔ. Yen biru be kpuro bɑ mɛnnɑ bɑ Yudɑbɑ wɔri. Kɑ mɛ, Yinni Gusunɔn mɔru kun sure. U mɑɑ bu nɔmu doke, u sɛɛyɑsiɑmɔ.
+
 Bɔ̃rurobɑ be bɑ rɑ woodɑ yi ye yɑ ǹ sɑ̃ɑ dee dee. Kpɑ bu ye yore bu yi bu kɑ ben tɔmbu dɑm dɔre,
 bu kɑ yinɑ bu sɑ̃ɑrobu ben ɡem wɛ̃, kpɑ bu bwɛ̃ɛbwɛ̃ɛbu ɡem birɑ, bu ɡɔminibu kɑ ɡobekubɑn ɑrumɑni mwɑ yu ko beɡiɑ.
 Sɑnɑm mɛ Yinni Gusunɔ u koo bɛɛ sɛɛyɑsiɑ, mbɑ i ko i ko. Sɑnɑm mɛ kɑm kobu bu koo bɛɛ wɔri sɑɑ tontonden di, mbɑ i ko i ko. Weren miyɑ i ko i duki dɑ i kɑ fɑɑbɑ wɑ. Mɑ ɡiɑ i ko i bɛɛn ɑrumɑni bere.
@@ -18964,6 +19049,7 @@ Yinni Gusunɔ, ɑ ku mɔru ko too, ɑ kun mɑɑ bɛsɛn durum ye yɑɑye sere k�
 Wee wunɛn wuu si ɑ ɡɔsɑ su kuɑ bɑnsu. Yerusɑlɛmu yɑ wɔrukɑ.
 Bɛsɛn sɑ̃ɑ yee burɑ dɛɛrɑ te, mi bɛsɛn sikɑdobɑ bɑ rɑ rɑɑ nun sɑ̃, tɑ dɔ̃ɔ mwɑɑrɑ. Gɑ̃ɑ ɡee ni sɑ mɑɑ mɔ kpuro, nu kɑm kuɑ.
 Kɑɑ n yenibɑ kpuro mɛɛrɑwɑ ɑ n nɔɔ mɑɑri, kpɑ bɛsɛn nuki yi sɑnkirɑ n bɑndɑ?
+
 Yinni Gusunɔ u nɛɛ, nɑ sɔɔru kpeerewɑ n kɑ nɛn tɔmbun kɑnɑru mwɑ, ɑdɑmɑ bɑ ǹ mɑn ɡɑ̃ɑnu bikie. Nɑ sɔɔru sɑ̃ɑ n kɑ bu nɛn tii sɔ̃ɔsi, ɑdɑmɑ bɑ ǹ mɑn kɑsu. Mɑ nɑ nɛɛ, nɛ wee, bɑɑ mɛ bɑ ǹ mɑn sokɑ.
 Nɑ tɔn be bɑ rɑ n mɑn seesimɔ nɔmɑ ɡɑ̃ri sɑɑ kpuro. Tɔn be, swɑɑ kɔ̃sɑ sɔɔrɑ bɑ rɑ n sĩimɔ, kpɑ bɑ n ben tii tiin bwisikunu swĩi.
 Bɑ rɑ n nɛn mɔru seeyɑmɔwɑ kiri kiri. Domi bɑ rɑ n bũu yɑ̃kunu mɔ̀wɑ dɑ̃ɑ konɔ, bɑ n turɑre dɔ̃ɔ dokemɔ yɑ̃ku yenun wɔllɔ ni bɑ kuɑ kɑ biriki.
@@ -19268,6 +19354,7 @@ Yen sɔ̃, bwisiɡii u ku woo kɑnɑ win bwisin sɔ̃. Dɑmɡii u ku mɑɑ woo k
 Adɑmɑ wi u kĩ u woo kɑnɑ, u woo kɑnɔ yèn sɔ̃ u bwisi mɔ u kɑ mɑn tubu, mɑ u yɛ̃ mɑ nɛnɑ nɑ sɑ̃ɑ Yinni Gusunɔ. Nɑ sɑ̃ɑwɑ nɑɑnɛɡii wi u rɑ siri dee dee, kpɑ u de durom mu n wɑ̃ɑ tem sɔɔ. Tɔn benin bweserɑ bɑ rɑ mɑn wɛ̃re. Nɛ, Yinni Gusunɔwɑ nɑ yeni ɡeruɑ.
 Wee tɔ̃ru ɡɑrɑ sisi tè sɔɔ kon bu kɑm koosiɑ be bɑ bɑnɡo mɔ wɑsi sɔɔ mɑ bɑ ku rɑ nɛn ɑrukɑwɑni yibie.
 Beyɑ Eɡibitiɡibu, kɑ Yudɑbɑ, kɑ Edɔmubɑ, kɑ Amɔnibɑ, kɑ Mɔɑbubɑ, kɑ be bɑ rɑ ben wii bɑɑrun seri kɔni, kɑ sere be bɑ wɑ̃ɑ ɡbɑburɔ. Domi bwese tuku ni kpuro kɑ mɑm Isirelibɑn tii, bɑ sɑ̃ɑwɑ bɑnɡo sɑribɑ ben ɡɔ̃rusɔ.
+
 Bɛɛ Isirelibɑ, i swɑɑ dɑkio i nɔ ye Yinni Gusunɔ u bɛɛ sɔ̃ɔmɔ. U nɛɛ,
 i ku bwese tukunun yirɑ swĩi. I ku wururɑ wɔllun yĩre nin sɔ̃, ni bwese tukunu nù n wɑ, nu rɑ nɑnde.
 Domi bwese nin sɑ̃ɑru tɑ sɑ̃ɑwɑ kɑm dirum. Nu rɑ sewɑ nu dɑ dɑ̃ɑ sɔ̃ɔwɔ nu dɑ̃ɑ burɑ. Kpɑ dɑ̃ɑ dɑ̃ko u kɑ ye bwɑ̃ɑroku ko.
@@ -21006,6 +21093,11 @@ Nɑ̀ n bu yɑrɑ bwese tukunun suunu sɔɔn di mi bɑ rɑɑ yɑrinɛ mɑ nɑ bu
 Mɛyɑ ben tii bɑ koo ɡiɑ mɑ nɛnɑ nɑ sɑ̃ɑ Yinni Gusunɔ nɑ̀ n bu kpɑrɑ nɑ kɑ dɑ Isireliɔ mi nɑ ben bɑɑbɑbɑ nɔɔ mwɛɛru kuɑ.
 Bɑ koo bwisiku dɑɑ kɔ̃sɑ ye bɑ kuɑ yellu, yè sɔɔ bɑ tii disi doke kpɑ bu tii tusi kɔ̃sɑ ye bɑ kuɑn sɔ̃.
 Sɑɑ ye sɔɔ, bɑ koo ɡiɑ mɑ nɛnɑ nɑ sɑ̃ɑ Yinni Gusunɔ nɑ̀ n bu sɛɛyɑsiɑ nɛn yĩsirun bɛɛrɛn sɔ̃. N ǹ mɔ ben dɑɑ kɔ̃sɑ ye bɑ kuɑn sɔ̃. Nɛ, Yinni Gusunɔwɑ nɑ yeni ɡeruɑ.
+
+
+
+
+
 Yinni Gusunɔ u ɡeruɑ u nɛɛ,
 tɔnun bii, ɑ mɛɛrio sɔ̃ɔ yɛ̃sɑn nɔm dwɑrɔ, kpɑ ɑ bu ɡerusi be bɑ wɑ̃ɑ dɑ̃ɑ sɔ̃ɔ mi.
 A de bu nɛn ɡɑri swɑɑ dɑki yi kon ɡere dɑ̃ɑ sɔ̃ɔ ɡe ɡɑ wɑ̃ɑ sɔ̃ɔ yɛ̃sɑn nɔm dwɑru ɡiɑ mi. A nɛɛ, kon ɡu dɔ̃ɔ doke, kpɑ dɔ̃ɔ wi, u dɑ̃ɑ bekunu kɑ ɡbebunu mwɑ. Dɔ̃ɔ wi, kun ɡbimɔ. Tɔmbu kpurowɑ bɑ koo dɔ̃ɔ soorɑ sɑɑ sɔ̃ɔ yɛ̃sɑn nɔm dwɑrun di n kɑ dɑ nɔm ɡeuɔ.
@@ -21941,6 +22033,9 @@ Mɑ Nɛbukɑnɛsɑɑ u nɛɛ, ye sɑɑ ye, yɑ doonɑ, yerɑ nɑ nɔni seeyɑ w�
 Bɑɑ hɑnduniɑn tɔmbu kpuro bɑ̀ n mɛnnɑ, ben dɑm kun sɑ̃ɑ ɡɑ̃ɑnu win nɔni sɔɔ. U rɑ ko nɡe mɛ u kĩ win ɡɔrɑdobɑn suunu sɔɔ kɑ tɔmbun suunu sɔɔ. Goo sɑri wi u koo kpĩ u win nɔmu dɛbɑ ǹ kun mɛ u nùn sɔ̃ u nɛɛ, mbɑ u mɔ̀ mɛ.
 Sɑnɑm mɛ nɛn lɑɑkɑri yɑ wurɑmɑ, yerɑ bɑ mɑɑ mɑn nɛn bɛɛrɛ kɑ nɛn ɡirimɑ kɑ nɛn bɑndun yiiko kpuro wesiɑ. Nɛn bwisi kɛ̃ɔbu kɑ nɛn sinɑ ɑsɑkpɔbu kpuro bɑ nɑ nɛn mi bɑ mɑn nɛn bɑndu wesiɑ. Mɑ ten dɑm mu sosi mu kerɑ yellu.
 Tɛ̃, nɛ Nɛbukɑnɛsɑɑ, nɑ wɔllun sinɑ boko siɑrɑ kɑ bɛɛrɛ. Nɑ nùn wɔlle suɑ. Domi ye u mɔ̀ kpuro yɑ sɑ̃ɑwɑ ɡeɑ. Win swɛɛ kpuro yi sɑ̃ɑwɑ dee dee. U koo mɑm kpĩ u be bɑ tii suɑmɔ kɑwɑ.
+
+
+
 Nɛbukɑnɛsɑɑn biru, sinɑ boko Bɛɛsɑsɑɑ u bɑndu di. Yerɑ sɔ̃ɔ teeru u win sinɑ ɑsɑkpɔbu nɔrɔbu (1.000) dim sokɑ. Mɑ bɑ tɑm nɔrumɔ wi kɑ be sɑnnu.
 Ye tɑm mɛ, mu Bɛɛsɑsɑɑ nukɑ, yerɑ u ɡɔrɑ u nɛɛ, bu win nɔri wurɑɡii kɑ sii ɡeesuɡii yɑrɑmɑ yi win bɑɑbɑ Nɛbukɑnɛsɑɑ u ɡurɑmɑ sɑɑ Gusunɔn sɑ̃ɑ yerun di te tɑ wɑ̃ɑ Yerusɑlɛmuɔ. Kpɑ wi kɑ win sinɑ ɑsɑkpɔbu kɑ win kurɔbu kɑ win sinɑnibu bu kɑ yi tɑm nɔ.
 Yerɑ bɑ kɑ nɔri wurɑɡii yi nɑ, bɑ kɑ yi tɑm nɔrumɔ wi kɑ win tɔn be kpuro.
@@ -21971,6 +22066,7 @@ Bɑ yĩirɑ, yɑ ɡerumɔwɑ bɑ wunɛn bunum yĩirɑ bɑ deemɑ ɑ ǹ bunu.
 Bɑ bɔnu kuɑ, yɑ mɑɑ ɡerumɔwɑ bɑ wunɛn bɑndu bɔnu kuɑ. Mɑ bɑ tu Mɛdibɑ kɑ Pɛɛsibɑ wɛ̃.
 Yɑnde mi kɔ, Bɛɛsɑsɑɑ u nɛɛ, bu Dɑniɛli ɡurumusuru sebusio kpɑ bu nùn wurɑn sɑbɑ dokeɑ kpɑ bu kpɑrɑ mɑ u kuɑ tɔnu itɑse win bɑndu sɔɔ.
 Dɔmɑ ten wɔ̃kurɑ bɑ Bɛɛsɑsɑɑ Bɑbilonin sinɑ boko wi ɡo.
+
 Mɑ Dɑrusi wi u sɑ̃ɑ Mɛdin bweseru u bɑndu di. Sɑɑ ye, u mɔwɑ wɔ̃ɔ wɑtɑ kɑ yiru.
 Dɑrusi u tɔmbu wunɑɑ teeru ɡɔsɑ bɑ n sɑ̃ɑ win tem beri berikɑn wiruɡibu.
 Mɑ u tɔmbu itɑ ɡɔsɑ u bu kuɑ wiruɡii ben tɔnwerobu. Ben miyɑ wiruɡii be, bɑ ko n dɑ nɛ bu ben sɔmɑ tusiɑ. Kpɑ sunɔ u ku rɑɑ kɑ ɑsɑrɑ wɑ. Dɑniɛli u sɑ̃ɑwɑ tɔnwero ben turo.
@@ -22170,6 +22266,8 @@ Yenibɑn biru, Gomɛɛ u mɑɑ ɡurɑ suɑ mɑ u bii tɔn kurɔ mɑrɑ. Mɑ Yinn
 Adɑmɑ kon Yudɑbɑ wɔnwɔndu kuɑ, kpɑ nɛn tii n bu fɑɑbɑ ko nɛ wi nɑ sɑ̃ɑ Gusunɔ ben Yinni. Adɑmɑ n ǹ mɔ kon kɑ ben yibɛrɛbɑ tɑbu ko. Nɑ ǹ tɛndu dendimɔ ǹ kun mɛ tɑkobi ǹ kun mɛ dumi kɑ yin mɑɑsɔbu.
 Yenibɑn biru, Gomɛɛ u bii wi bom kɑrɑ. Mɑ u wure u ɡurɑ suɑ u bii tɔn durɔ mɑrɑ.
 Mɑ Yinni Gusunɔ u nɛɛ, ɑ nùn yĩsiru kɛ̃ɛyɔ Lo Ami. Yen tubusiɑnɑ n ǹ nɛn tɔmbu. Domi i ǹ mɑɑ sɑ̃ɑ nɛn tɔmbu, nɑ ǹ mɑɑ sɑ̃ɑ bɛɛn Yinni.
+
+
 Yinni Gusunɔ u Osee sɔ̃ɔwɑ u nɛɛ, sɑɑ yɑ sisi yè sɔɔ Isirelibɑ bɑ koo dɑbiɑ nɡe nim wɔ̃kun yɑni sɛɛri. Bɑ ǹ kpɛ̃ bu ben ɡeeru ɡɑri. Mi bɑ ku rɑ rɑɑ bu soku nɛn tɔmbu, miyɑ bɑ koo bu soku nɛ Gusunɔ, Yinni wɑson bibu.
 Yudɑbɑ kɑ Isirelibɑ bɑ koo mɛnnɑ sɑnnu kpɑ bu ɡoo ɡɔsi u n sɑ̃ɑ be kpuron sunɔ. Domi bɑ koo dɑbiɑ bu tɛriɑ tem mɛ kpuro sɔɔ. Yen dɔmɑ te, tɔ̃ɔ bɑkɑrɑ Yisirɛɛliɔ.
 Bɛɛ Yudɑbɑ kɑ Isirelibɑ, i sɔ̃ɔnɔ mɑ i sɑ̃ɑwɑ nɛn tɔn be nɑ kĩ.
@@ -22318,6 +22416,7 @@ Kɑ mɛ, bɛɛ Isirelibɑ, nɑ ǹ kpɛ̃ n bɛɛ deri, n bɛɛ tɔnu kɑndu ku�
 Nɑ ǹ mɑɑ bɛɛ kpeerɑsiɑmɔ kɑ nɛn mɔru bɑkɑ ye. Nɑ ǹ mɑɑ wee n bɛɛ kɑm koosiɑ. Domi nɑ sɑ̃ɑwɑ Gusunɔ n ǹ mɔ tɔnu. Nɑ sɑ̃ɑwɑ Dɛɛro bɛɛn suunu sɔɔ. Nɑ ǹ bɛɛ wɔrim wee kɑ mɔru.
 Bɛɛ nɛn bibu, i ko nɛ, Yinni Gusunɔ swĩi nɑ̀ n kukurɑ nɡe ɡbee sunɔ kpɑ i duki nɑ sɑɑ sɔ̃ɔ duu yerun di.
 I ko duki nɑ sɑɑ Eɡibitin di nɡe ɡunɔ mɔri kpɑ i nɑ sɑɑ Asirin di nɡe totobɛrɛnu, kpɑ n de i sinɑ bɛɛn yɛnusɔ. Nɛ, Yinni Gusunɔwɑ nɑ yeni ɡeruɑ.
+
 Isirelibɑ bɑ rɑ n mɑn weesu kuɑmmɛwɑ, kpɑ bɑ n mɑn nɔni wɔ̃kumɔ. Adɑmɑ Yudɑbɑ bɑ kɑ nɛ, Yinni Gusunɔ Dɛɛro sĩimɔ dee dee.
 Isirelibɑ bɑ Eɡibitiɡibu ɡum wɛ̃ɛmɔ. Mɑ bɑ kɑ Asiriɡibu ɑrukɑwɑni bɔkumɔ. Nɡe mɛyɑ bɑ kɑ kpɑɑsibu kɑsu be bɑ ǹ sɑ̃ɑ ɡɑ̃ɑnu. N sɑ̃ɑre bɑ woo nɑɑ ɡire. Bɑ ben weesu dɑbiɑsiɑmɔ tɔ̃ɔ bɑɑtere. Mɑ bɑ dɑɑ bɔɔbɔyɑ mɔ̀ bɑ dɔɔ.
 Nɛ, Yinni Gusunɔ nɑ Yudɑbɑ siribu sokumɔ. Kon be Yɑkɔbun bweseru wɔrimɑ ben dɑɑ kɔ̃sɑn sɔ̃. Kpɑ n bu ben kɔ̃sɑn ɑre kɔsiɑ.
@@ -22348,6 +22447,7 @@ Nɑ Isirelibɑn durum yoruɑ nɑ yii sere sɑɑ ɡɑɑ.
 Isirelin bweseru tɑ sɑ̃ɑwɑ nɡe bii wìn mɑrubun sɑɑ yɑ turɑ mɑ u kpɑsɑ wɔri mɔ̀, ɑdɑmɑ bii wi, u yinɑ u yɑrimɑ.
 Kon bu wunɑ sɑɑ ɡɔribun wɑ̃ɑ yerun dɑm di. Kpɑ n bu yɑkiɑ ɡɔɔn nɔmɑn di. Gɔɔ, ɑ nɑ kɑ wunɛn bɑrɑ te ɑ rɑ kɑ tɔnu ɡo. Gɔribun wɑ̃ɑ yeru, ɑ nɑ kɑ wunɛn kɑm kootiɑ. Domi nɑ ǹ mɑɑ ben wɔnwɔndu mɔ̀.
 Bɑɑ Isirelibɑ bɑ̀ n kuurɑ ɑmɔ, beɡibun suunu sɔɔ, yibɛrɛbɑ bɑ koo nɑ nɡe woo sum sɑɑ sɔ̃ɔ yɑri yerun di. Nɛ, Yinni Gusunɔ nɑ kon bu seeyɑmɑwɑ ɡbɑburun di, kpɑ bu dɔkɔbɑ ɡberɑsiɑ. Kpɑ bwii yi nim kpe. Gɑ̃ɑ ni nu ɡeɑ sɑ̃ɑ kpurowɑ bɑ koo ɡurɑ bu kɑ doonɑ.
+
 Nɑ kon de bu Sɑmɑri sɛɛyɑsiɑ yèn sɔ̃ yen tɔmbu bɑ nɛ Gusunɔ ben Yinni seesi. Bɑ koo bu ɡowɑ tɑbu sɔɔ kpɑ bu ben bii piiminu nɑm. Kpɑ bu ben kurɔ be bɑ ɡuri mɔn nukunu bɛsuku.
 Osee u Isirelibɑ sɔ̃ɔwɑ u nɛɛ, bu wurɑmɑ Gusunɔ ben Yinnin mi, domi bɑ wɔrumɑ ben torɑnun sɔ̃.
 Bu wurɑmɑ win mi bu kɑnɑ teni ko te tɑ nɛɛ, Yinni Gusunɔ, ɑ sun bɛsɛn torɑnu kpuro suuru kuo. Kpɑ ɑ sun mɛɛri kɑ nɔnu ɡeu. Ye sɑ ko kɑ nun yɑ̃kuru kuɑ, sɑ ko nun siɑrɑ.
@@ -22405,11 +22505,32 @@ Alikɑmɑn soo yerɑ kun mɑɑ ɡberɑmɔ. Olifin ɡum, kɑ resɛm tɑm kun mɑ�
 Kon bɛɛ wɔ̃ɔ si kɑ dĩɑ nin kɔsire wɛ̃, ni nɛn tɑbu kowobu, kɔkɔnu, kɑ ɡbɑɑnu, kɑ twee yi di wɔ̃ɔ si su doonɑ sɔɔ.
 Bɛɛ nɛn tɔmbu, i ko i di i debu. I ǹ sekuru wɑsi. Kpɑ i nɛ, Yinni Gusunɔ bɛɛrɛ wɛ̃, nɛ wi nɑ bɛɛ sɔm mɑɑmɑɑkiɡinu kuɑ.
 Sɑɑ ye sɔɔ, i ko i ɡiɑ mɑ nɑ wɑ̃ɑ bɛɛ Isirelibɑn suunu sɔɔ. Mɑ nɑ sɑ̃ɑ Gusunɔ bɛɛn Yinni. Nɛ bɑɑsi, Yinni ɡoo mɑɑ sɑri. Bɛɛ nɛn tɔmbu, i ǹ mɑɑ sekuru wɑsi.
+
+
+
+
+
 Yen biru kon nɛn Hunde doke tɔmbu kpuro sɔɔ. Bɛɛn bii tɔn durɔbu kɑ tɔn kurɔbu bɑ koo nɛn ɡɑri ɡere, kpɑ bɛɛn durɔ tɔkɔnu nu n dosusu mɔ̀, kpɑ bɛɛn ɑluwɑɑsibɑ bu kɑ̃sinu wɑ.
 Bɑɑ kɑ yobɔ, kon bu nɛn Hunde wɛ̃wɑ tɔ̃ɔ te.
 Yen tɔ̃ɔ te sɔɔ, kon mɑɑmɑɑkibɑ ko. Kon de yɛm kɑ dɔ̃ɔ kɑ wii bɑkɑsu sɔ̃ɔsirɑ wɔllɔ kɑ temɔ.
 Sɔ̃ɔ u koo yɑm tĩrɑ, kpɑ suru u swɛ̃rɑ nɡe yɛm, Yinni Gusunɔn tɔ̃ɔ nɑnumɡii te, tu sere tunumɑ.
 Adɑmɑ yen tɔ̃ɔ te, wi u Yinni Gusunɔ sokɑ, u koo fɑɑbɑ wɑ. Gɑbu bɑ koo kisirɑ nɔni swɑ̃ɑ ten di Siɔnin ɡuurɔ Yerusɑlɛmuɔ nɡe mɛ Yinni Gusunɔ u ɡeruɑ. Beyɑ be u sokɑ bɑ n kɑ wɑ̃ɑru mɔ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yinni Gusunɔ u nɛɛ, yen tɔ̃ɔ te, kon Yudɑbɑ kɑ ben wuu Yerusɑlɛmu wesiɑ nɡe yellu.
 Kpɑ n bwese tukunu kpuro mɛnnɑ n nu sure Yosɑfɑtin wɔwɑ sɔɔ. Miyɑ kon nu siri kɔ̃sɑ ye nu nɛn tɔmbu Isirelibɑ kuɑn sɔ̃. Domi nu bu yɑrinɑsiɑ tem kpuro sɔɔ. Mɑ nu ben tem bɔnu kuɑ.
 Nu nɛn tɔmbu bɔnu kuɑ kɑ tɛtɛ. Nu ben ɑluwɑɑsibɑ mwɛɛrɑ nu dɔrɑ nu kɑ wɑ nu kurɔ tɑnɔbu dwe. Mɑ nu wɔndiɑbɑ mwɛɛrɑ nu dɔrɑ nu kɑ tɑm nɔ.
@@ -22614,6 +22735,7 @@ Kɑ mɛ, ɡoo tɛmɔ be, bɑ seewɑ bɑ hɑniɑ mɔ̀ bu kɑ turi nim mɛn ɡoor
 Yerɑ bɑ Yinni Gusunɔ sokɑ bɑ nɛɛ, Yinni Gusunɔ, ɑ ku sun kpeerɑsiɑ tɔnu winin wɑ̃ɑrun sɔ̃. A ku sun wi u kun sun ɡɑ̃ɑnu kuen yɛm sɔbi. Domi ɑ rɑ kowɑ ye ɑ kĩ.
 Yerɑ bɑ Yonɑsi suɑ bɑ kpɛ̃ɛ nim wɔ̃ku ɡe sɔɔ. Sɑɑ yerɑ ɡɑ kpunɑ sɛ̃ɛ.
 Yerɑ tɔn be, bɑ Yinni Gusunɔ nɑsiɑ, bɑ nùn yɑ̃kuru kuɑ. Mɑ bɑ nɔɔ mwɛɛru kuɑ mɑ wiyɑ bɑ koo sɑ̃.
+
 Yinni Gusunɔ u derɑ swɑ̃ɑ bɑkɑ yɑ Yonɑsi mwɛ. Mɑ u kuɑ wɔ̃kuru itɑ kɑ sɔ̃ɔ sɔɔ itɑ swɑ̃ɑ yen nukurɔ.
 Swɑ̃ɑ yen nukurun diyɑ Yonɑsi u Gusunɔ win Yinni kɑnɑ.
 U nɛɛ, Yinni Gusunɔ, sɑnɑm mɛ nɑ wɑ̃ɑ nuku sɑnkirɑru sɔɔ, nɑ nun nɔɔɡiru sue, mɑ ɑ mɑn wisɑ. Sɑɑ ɡɔribun wɑ̃ɑ yerun di nɑ nun sokɑ. Mɑ ɑ nɛn nɔɔ nuɑ.
@@ -22715,6 +22837,7 @@ Kon bɛɛn dobo doboɡibu ɡo. I ǹ mɑɑ ben dobo dobo wɑsi bɛɛn suunu sɔ�
 Kon bwɑ̃ɑrokunu kɑ kpee ni i ɡirɑ kɔsuku. I ǹ mɑɑ nu sɑ̃ɑmɔ.
 Kon bũu wi bɑ mɔ̀ Asitɑɑten sɑ̃ɑ yerun dɑ̃nu wukiri. Kpɑ n bɛɛn wusu kɔsuku.
 Nɛn mɔru koo se, kpɑ n nɛn dɑm sɔ̃ɔsi bwese ni nu ǹ mɑn mɛm nɔɔwɑmmɛn mi.
+
 I swɑɑ dɑkio ye nɛ, Yinni Gusunɔ nɑ ɡeruɑ. Nɑ nɛɛ, Isirelibɑ, i seewo i kɑ tii yinɑ ɡuunu kɑ ɡunɡunun wuswɑɑɔ.
 Bɛɛ ɡuunu, i swɑɑ dɑkio. Bɛɛ tem kpɛɛkpɛɛku dɑmɡinu, nɛ, Yinni Gusunɔ nɑ nɛn tɔmbu tɑɑrɛ wɛ̃ɛmɔ. Nɑ kĩ n bu siribu soku.
 Bɛɛ Isirelibɑ, bɛɛ nɛn tɔmbu, kɔ̃sɑ mbɑ nɑ bɛɛ kuɑ. Mɑ sɔɔrɑ nɑ derɑ i wɑsirɑ. I mɑn wisio.
@@ -22765,6 +22888,7 @@ Ninifu, wunɛn min diyɑ ɡoo u yɑrɑ wi u Gusunɔ kɔ̃sɑ bwisikusimɔ, mɑ u
 Yinni Gusunɔ u Yudɑbɑ sɔ̃ɔwɑ u nɛɛ, bɑɑ bɛɛn yibɛrɛbɑ bɑ̀ n dɑbi ɑmɔ, mɑ bɑ dɑm mɔ ɑmɔ, kɑ mɛ, kon bu ɡowɑ mɑm mɑm. Nɑ bɛɛ sekuru doke. Nɑ ǹ mɑɑ wuremɔ n bɛɛ kuɑ nɡe mɛ.
 Kon ben yoo te bɑ bɛɛ diisiɑmɔ kpeerɑsiɑ. Kon ten yɔni kɑsuku.
 Bɛɛ Ninifuɡibu, wee ye nɛ, Yinni Gusunɔ nɑ ɡeruɑ bɛɛn sɔ̃. Nɑ nɛɛ, i ǹ bweseru wɑsi te tɑ koo bɛɛn yĩsiru sɔbe. Kon bɛɛn bwɑ̃ɑroku dɑ̃ɑɡinu kɑ sisuɡinu kpuro wunɑ bɛɛn bũu dirun di, kpɑ n bɛɛn sikɑ sɔɔru ko. Domi i ǹ sɑ̃ɑ ɡɑ̃ɑnu.
+
 Bɛɛ Yudɑbɑ, wee ɡoo u nɑ ɡuunu wɔllɔ u bɔri yɛndun lɑbɑɑri ɡeɑ kpɑrɑmɔ. Yen sɔ̃, i bɛɛn tɔ̃ɔ bɑkɑ ni i rɑ rɑɑ di Yinni Gusunɔn sɔ̃ dio. I bɛɛn nɔɔ mwɛɛnu yibio. Domi tɔn kɔ̃so wi, u ǹ mɑɑ wee bɛɛn suunu sɔɔ. Nɑ nùn kpeerɑsiɑwɑ mɑm mɑm.
 Bɛɛ Ninifuɡibu, kɑm koosio u bɛɛ wɔrim wee. Yen sɔ̃, i bɛɛn ɡbɑ̃rɑru mɑruo, kpɑ i bɛɛn swɛɛ kɔ̃su. I sɔɔru koowo, kpɑ i wɔruɡɔru sɔ̃ɔsi kɑ bɛɛn dɑm kpuro.
 Wee Yinni Gusunɔ u Yɑkɔbun bweseru, Isirelibɑ ben bɛɛrɛ wesiɑmɔ, be, be yibɛrɛbɑ bɑ wɔri bɑ ben yɑ̃nu ɡurɑ nɡe mɛ bɑ rɑ resɛm kɑ̃ɑsi yɑkiri.
@@ -22962,6 +23086,10 @@ Gɔrɑdo wi, u mɑɑ nùn sɔ̃ɔwɑ u nɛɛ, ɑ ɡeruo ɑ nɛɛ, ɑmɛniwɑ wi,
 Mɛyɑ u kɑ bwese ni nu tii sue mɔru mɔ̀. Yellu u rɑɑ kɑ nu mɔru kuɑ fiiko. Mɑ nu Yerusɑlɛmu kɔ̃sɑ kuɑ.
 Yen sɔ̃nɑ wi, Gusunɔ wɔllu kɑ tem Yinni u nɛɛ, u koo Yerusɑlɛmun wɔnwɔndu ko. Bɑ koo win sɑ̃ɑ yeru bɑni. Kpɑ bu Yerusɑlɛmun kpɛɛkpɛɛku yĩire.
 Win wusu su koo dukiɑ yibu. U koo mɑɑ Yerusɑlɛmu nukuru yɛmiɑsiɑ. Kpɑ u mɑɑ ye ɡɔsi win tiin sɔ̃. Wi, Gusunɔ, wɔllu kɑ tem Yinniwɑ u yeni ɡeruɑ.
+
+
+
+
 Sɑkɑri u nɔni seeyɑ mɑ u mɑɑ kɔbi nnɛ wɑ.
 Mɑ u ɡɔrɑdo wi u kɑ nùn ɡɑri mɔ̀ bikiɑ u nɛɛ, kɔbi yirɑ̀ mini. Mɑ u nùn wisɑ u nɛɛ, kɔbi yi yi Yudɑbɑ kɑ Isirelibɑ kɑ Yerusɑlɛmuɡibu yɑrinɑsiɑwɑ mi.
 Yen biru, Yinni Gusunɔ u mɑɑ nùn sekobu nnɛ sɔ̃ɔsi.
@@ -23211,6 +23339,12 @@ Tɔ̃ɔ te sɔɔ, te kon nɛn yiiko sɔ̃ɔsi, i ko i tɔn kɔ̃sobu tɑɑku. Do
 I de i nɛn sɔmɔ Mɔwisin yiirebu kɑ win woodɑbɑ mɛm nɔɔwɑ be nɑ nùn wɛ̃ bɛɛ Isirelibɑ kpuron sɔ̃ Horɛbun ɡuurɔ.
 Nɛ, Yinni Gusunɔn tɔ̃ɔ te, tɑ kpɑ̃, mɑ tɑ nɑnum mɔ. Adɑmɑ tu sere tunumɑ, kon bɛɛ nɛn sɔmɔ Eli ɡɔriɑmɑ.
 U koo de bɑɑbɑbɑ kɑ ben bibu bu dorɑ. Mɑ n kun mɛ, kon nɑ n bɛɛn tem kpeerɑsiɑ.
+
+
+
+
+
+
 Yesu Kirisin bweserun tɔ̃kɑ wee, wi u sɑ̃ɑ Dɑfidin sikɑdobu. Dɑfidi mɑɑ sɑ̃ɑ Aburɑhɑmun sikɑdobu.
 Aburɑhɑmu u Isɑki mɑrɑ, Isɑki u Yɑkɔbu mɑrɑ. Yɑkɔbu u Yudɑ mɑrɑ kɑ win mɑɑbu kɑ wɔnɔbu.
 Yudɑ kɑ Tɑmɑri bɑ Fɑrɛsi kɑ Sɑrɑ mɑrɑ. Fɑrɛsi u Esiromu mɑrɑ. Esiromu u Arɑmu mɑrɑ.
@@ -27692,6 +27826,7 @@ I kɑ durɔ beni nɑ mini bɑɑ mɛ bɑ ǹ ɡɑ̃ɑnu ɡbɛnɛ bɛsɛn bũun di
 Demɛtiru kɑ win sɔm kowobu bɑ̀ n ɡɑri ɡɛɛ mɔ kɑ ɡoo, sɑ siribun tɔ̃ru mɔ kɑ mɑɑ siri kowobu, i de bu ben ɡɑri ko mi.
 Ì n mɑɑ ɡɑri ɡɛɛ mɔ yi yi yini kere, i ko kpĩ i kɑ yi dɑ wuun wiruɡibun mi.
 Domi bɑ koo kpĩ bu sun tɑɑrɛ wɛ̃ ɡisɔn ɡɑri yinin sɔ̃ yèn sɔ̃ yi ǹ wiru kɑ nɑɑsu mɔ. Bɑ̀ n mɑɑ sun yin ɑsɑnsi bikiɑ, sɑ ǹ yɛ̃ ye sɑ ko ɡere.
+Ye u yeni ɡeruɑ u kpɑ, u bu yɑrinɑsiɑ.   
 Sɑnɑm mɛ bɑ wɔki ni kpɑ, Pɔlu u nɑɑnɛ dokeobu mɛnnɑ. Ye u bu dɑm kɑ̃, u bu nɔɔ kɑnɑ u doonɑ Mɑsedɔni ɡiɑ.
 Ye u bɔsu tem mɛ kpuro sɔɔ, u nɑɑnɛ dokeobu dɑm kɑ̃ ɡem ɡem, mɑ u turɑ Gɛrɛkibɑn temɔ
 u sinɑ mi suru itɑ. Sɑnɑm mɛ u kĩ u ɡoo nimkuu du u Siri dɑ, u deemɑ Yuubɑ nɔɔ tiɑ kuɑ bu kɑ nùn ɡo. Mɑ u ɡɔ̃ru doke u kpɑm kpe kɑ Mɑsedɔniɔ.
@@ -29122,6 +29257,7 @@ Yen sɔ̃nɑ nɑ bɛɛ yoruɑmmɛ mìn di nɑ tomɑ, kpɑ nɑ̀ n tunumɑ, n ku 
 Tɛ̃ nɛɡibu, i n nuku dobu mɔ. I kookɑri koowo i kɑ ko tɔn yebunu i n dɑm kɛ̃ɛnɑmɔ. I nɔɔ tiɑ koowo, i n wɑ̃ɑ ɑlɑfiɑ sɔɔ. Gusunɔ u ko n wɑ̃ɑ kɑ bɛɛ, wi, wi u sɑ̃ɑ kĩruɡii kɑ ɑlɑfiɑɡii.
 I tɔbirinɔ kɑ kĩru. Nɑɑnɛ dokeobu kpuro bɑ bɛɛ tɔburɑ.
 Yinni Yesu Kirisin durom kɑ Gusunɔn kĩru kɑ Hunde Dɛɛron mɛnnɑbu n kɑ bɛɛ kpuro wɑ̃ɑ.
+
 Bɛɛ Yesun yiɡbɛnuɡibu, bɛɛ be i wɑ̃ɑ Gɑlɑtin temɔ, nɛ kɑ bɛsɛɡibu kpuro be sɑ wɑ̃ɑ sɑnnu, sɑ bɛɛ tɔburɑ. Gusunɔ Bɑɑbɑ kɑ Yinni Yesu Kirisi bu bɛɛ durom kuɑ kpɑ bu bɛɛ ɑlɑfiɑ kɛ̃. Yesu Kirisi wi, u tii wɛ̃ bɛsɛn torɑnun sɔ̃ u kɑ sun wɔrɑ sɑɑ hɑnduniɑ kɔ̃sɑ yen nɔmɑn di, Gusunɔ bɛsɛn Bɑɑbɑn kĩru sɔɔ. Wiyɑ u yiiko mɔ sere kɑ bɑɑdommɑɔ. Ami. Nɛnɑ Pɔlu. Yesu Kirisiwɑ u mɑn sokɑ n kɑ ko win ɡɔro, wi kɑ Gusunɔ Bɑɑbɑ, wi u nùn seeyɑ ɡɔrin di. N ǹ mɔ tɔmbɑ bɑ mɑn sokɑ, nɛn sokurɑ kun nɛ sɑɑ tɔnu ɡoon min di.
 <range>
 <range>

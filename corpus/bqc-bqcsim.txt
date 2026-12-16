@@ -926,6 +926,7 @@ Tó n ĩadà ma nɛnↄɛↄwa ge tó n nↄ pãleↄ sɛ̀ lↄ, baa tó 
 Aↄ dɛ seela ũ kɛ́ másu a baa vĩ mà mↄma ń nↄ̀sɛ pãleoo, mɛ́ mpi ńsu ǹ a baa vĩ ǹ mↄa ń nↄ̀sɛ pãleoo.
 Ablahaũ ń Nakↄↄo ń n maeo Lua mɛ́ a yã́gↄ̃gↄ̃wɛ̃ɛ. Ɔ̃ Yakↄbu lɛgbɛ̃̀ ń Lua pↄ́ a mae Izaaki aà vĩa vĩ tↄ́o.
 À sa'ò gusĩsĩdeu we, ↄ̃ à a gbɛ̃́ↄ sìsi aa pↄble. Kɛ́ aa pↄblè, ↄ̃ aa ì we.
+
 Labã fɛ̀lɛ kↄↄkↄↄ, à lɛzà a tↄũnaↄwa ń a nɛ́ↄ, à samaa'ònɛ́, ↄ̃ à ɛ̀a tà a bɛ.
 Yakↄbu dàzɛu, ↄ̃ Lua malaikaↄ dàaàlɛ.
 Kɛ́ à ń é, à mɛ̀: Lua bòon kɛ. Ɔ̃ à tↄkpà gupiɛ Maanaiũ.
@@ -1741,6 +1742,10 @@ Mↄizi òɛ̀: Tó ma ta, má awakpaɛ̀, i ũsĩnaↄ kɛ̃ma zia ń n i
 Kɛ́ Mↄizi bↄ̀ Falaↄ̃ↄ kĩ́i, à awakpàɛ̀ Diiɛ.
 Dii aà wabikɛa mà, ↄ̃ ũsĩnaↄ kɛ̃̀ Falaↄ̃ↄwa ń a ìwaↄ ń a gbɛ̃́ↄ. I gↄ̃ gueio, baa mɛ̀ndo.
 Kási Falaↄ̃ↄ swã́ gì gbãa e tiaɛ, i ń gbáɛo.
+
+
+
+
 Dii ò Mↄiziɛ: Gɛ ǹ Falaↄ̃ↄ le, ní oɛ̀ Dii á Ɛbɛluↄ Lua mɛ̀, aà ma gbɛ̃́ↄ gbaɛ aa gɛ́ ma sísii.
 Tó à gì ń gbaɛi mɛ́ a ń kũa e tia,
 má ↄtↄ̃ aà pↄtuoↄwa bua. Má gagyã pãsĩ ká aà sↄ̃́ↄgu ń aà zàa'ĩnaↄ ń aà yiongoↄ ń aà zuↄ ń aà sãↄ ń aà bleↄ.
@@ -2143,6 +2148,7 @@ Ásu Lua tↄbɛ̃ɛsio. Ásu á bùsu gbãade kao.
 Ásu à á bua ge á lu pↄ́ káau pↄ́ i ma gba gↄↄ gágao. Àli á nɛgↄ̃ɛ sɛ̃́iaↄ kpaa.
 Àli á zu ge á sã nɛsana sɛ̃́iaↄ kpaa. Ali kɛ a dawa gↄↄ soplaɛ, a swaaↄ̃de íli kpáa.
 Àↄ dɛ ma gbɛ̃́ pↄ́ an kua ńdoaↄ ũ. Ásuli nↄ̀ↄ pↄ́ wài dɛ̀ soo. Àli kpá gbɛ̃ↄwa.
+
 Ásuli wàpe baokpao. Ásuli zɛ ń gbɛ̃vãio ɛgɛ seelade ũo.
 Ásuli tɛ́ bílazi yãvãikɛa musuo. Ásuli zɛ ń bílao yã́kpalɛ guu à bↄ yã́zɛde kpɛo.
 Tó taaside yã́ nao, ásuli zɛaànↄo.
@@ -2878,6 +2884,13 @@ Pↄ́ pↄ́ kã̀ sa'onↄↄpiwa yã'ì azĩaɛɛ. Tó a au fã̀ pↄk
 Wàli oo pↄ́ wà nↄ̀ↄpi fùukɛ̀u wíwi. Tó mↄgotɛ̃ ooɛ sↄ̃, wàli sao kàsaa kɛɛ̀, wi idawà.
 Sa'ona bui gↄ̃ɛↄ mɛ́ aali nↄ̀ↄpi só. Ìↄ dɛ Dii pↄ́ ũ a zɛ́i.
 Duun awakpabↄ pↄ́ wà gɛ̃̀ ń a auo kpaaũkpɛu wà duunakɛ̃̀omá Dii kúkĩiu, wasuli soo, wàli kátɛu à tɛ́kũ píi.
+
+
+
+
+
+
+
 Tàae fĩabobↄ yãdilɛaↄn kɛ: Aↄ dɛ Dii pↄ́ ũ a zɛ́i.
 Wàli a kòlokpa gu pↄ́ wì sa pↄ́ wì a pↄ́ kátɛu à tɛ́kũ pↄ́ kòlokpau, wi a au lɛ́ sa'okĩiwa wà liai.
 Wàli mↄ́ ń a nísio píi, a vlã́ nísi ń a sálanao
@@ -4228,6 +4241,21 @@ Tↄↄlɛ lɛ'ɛ̀lɛ à ń mↄmↄ ń ń bɛdeↄ ń Kole zĩkɛnaↄ n
 Aa tà miau bɛ̃́ɛ, tↄↄlɛ kũ̀aamá ń ń pↄ́ↄ píi, aa gɛ̃̀lɛ.
 Kɛ́ aa wiilɛ̀, Isaili pↄ́ liańziↄ bàalɛ̀ píi, asa aa mɛ̀: Tↄↄlɛ lɛ́ wá mↄmↄɛ fá!
 Ɔ̃ tɛ́ bↄ̀ Dii kĩ́i à gbɛ̃ↄn ↄ̀aa do ń blakwi pↄ́ aalɛ tulaletikatɛaↄ kàalɛ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Dii ò Mↄiziɛ à mɛ̀:
 O sa'ona Aalona nɛ́ Ɛleazaaɛ aà tɛ́sibↄↄ bↄlɛ tɛ́u, aà ń tɛ́ fãaa zã̀, asa ma pↄ́ↄnɛ.
 Aà gbɛ̃́ pↄ́ aa duunakɛ̀ aa gàgaↄ mↄgotɛ̃ tɛ́sibↄpiↄ poopoo pɛpɛɛpɛpɛɛ, i kúlɛkulɛ ma gbagbakĩiwa. Lá wà sↄ̃̀mazi ń tɛ́sibↄpiↄ, aa gↄ̃̀ ma pↄ́ ũɛ, iↄ dɛ seela ũ Isailiↄnɛ.
@@ -4647,6 +4675,7 @@ Àli sa pↄ́ a pↄ́ tɛ́kũa gĩ ì kɛmɛɛ na o màa ń gáaenao d
 <range>
 <range>
 Sa pↄ́ áliↄ oa á dikpɛↄ guun we, á lɛ́gbãdↄa pↄ́ↄ ń á gbaↄ ń sa pↄ́ wì a pↄ́ kátɛu à tɛ́kũↄ ń a pↄ́wɛntio ń a vɛ̃ɛo ń sáaukpasaↄ bàasi.
+
 Mↄizi yã́ pↄ́ Dii òɛ sɛ̀lɛ sìu Isailiↄnɛ píi.
 A ò Isaili bui dↄaanaↄnɛ à mɛ̀: Yã́ pↄ́ Dii òn kɛ:
 Tó gↄ̃ɛe lɛkɛ̀ Diiwa ge à lɛ́gbã dↄ̀wàn nò, asu bↄ a kpɛo. Lá à bↄ̀ aà lɛ́u, màa a kɛ píi.
@@ -5271,6 +5300,7 @@ Àↄ yã́ pↄ́ málɛ daɛ́piↄ kũa, íↄ zĩkɛwà. Àↄ yã�
 Dii á Lua a bui pↄ́ álɛ gɛ́ ń bùsu síimápiↄ midɛɛ́, í ń bùsu si à zↄ̃lɛu.
 À laaika! An kaalɛa gbɛa ásu zu bai guuo. Ásu ń diiↄ yãgbɛa à mɛ, kpelewa buipiↄ ì zↄble ń diiↄnɛ, wà kɛ màa sↄ̃o bá!
 Ásu kɛ Dii á Luaɛ màao, asa yãbɛ̃ɛ pↄ́ Dii zau píi ↄ̃ aaì kɛ ń diiↄnɛ, aaì sa pↄ́ wì a pↄ́ kátɛu à tɛ́kũ o ń ń nɛgↄ̃ɛↄ ń ń nɛnↄɛↄ lↄ se.
+
 Àↄ yã́ pↄ́ málɛ daɛ́ↄ kũa píi, íↄ zĩkɛwà. Ásu yãe kã́fĩ a guuo, mɛ́ ásu yãe bↄuo.
 Tó ãnabi ge nana'ona fɛ̀lɛ á guu à mɛ̀, á seela ge dabudabu kɛɛ́,
 tó seela ge dabudabu pↄ́ a òɛ́ kɛ̀, mɛ́ a òɛ́ à tɛ dii pↄ́ á dↄ̃ yãaoↄzi, íↄ zↄblenɛ́,
@@ -5499,6 +5529,7 @@ Ásu yãe kɛ wɛ̃́ndiapiɛo, asa i yã́ pↄ́ kà wà aà dɛ kɛo. Y
 asa à bↄ̀ wɛ̃́ndia gↄ̃depiwa sɛ̃uɛ. Baa kɛ́ nↄɛpi wiidↄ̀wà, gbɛ̃e ku we à aà suabao.
 Tó gↄ̃ɛ kpàaũ ń wɛ̃́ndia lɛ́so gↄ̃saideo, mɛ́ à kùsiwà à wùlɛaànↄ, tó wà bↄ̀má,
 gↄ̃ɛpi a ã́nusu ↄwatɛ̃ blakwi kpa aà maewaɛ, i aà sɛ nↄ ũ, kɛ́ à kùsiwà yã́i. A nↄɛpi yaa zɛ́ vĩo e à gɛ gaò.
+
 Gbɛ̃e su a mae nↄ sɛ à gɛ̃ a mae gɛ̃kĩio.
 Gbɛ̃́ pↄ́ a lɛ wia ge a gↄ̃ɛkɛbↄ zↄ̃ɛa zɛvĩ à gɛ̃ Dii gbɛ̃́ↄ kↄ̃kãaa guuo.
 Naaenɛ zɛvĩ aà gɛ̃ Dii gbɛ̃́ↄ kↄ̃kãaa guuo, baa bui pↄ́ nɛ́pi a kɛ e an buiwa.
@@ -5708,6 +5739,7 @@ Aa gɛ̀ zↄblè dii pãleↄnɛ, aa kùlɛ dii pↄ́ aa dↄ̃ yãaoↄn�
 Ɔ̃ Dii pↄkũmabↄ̀bↄ bùsupiwa, à láaipↄ kú láɛ bee guuↄ zĩ̀wà píi.
 À ń wó ń bùsuu à ↄzↄ̃̀ńzi e bùsu pãleu, lá aa ku tiaɛwa.
 Yã́ pↄ́ ulɛaↄ dɛ Dii wá Lua yã́ ũɛ. A pↄ́ pↄ́ à bↄ̀ò gupuau sↄ̃, wápiↄ ń wá nɛ́ↄ yã́ɛ gↄↄpii, kɛ́ wà e wàↄ zĩkɛwà.
+
 Tó ɛ̀fãai ń láai yã́ pↄ́ málɛ daɛ́ɛ beeↄ kɛ̀ɛ́ píi, tó á wɛ́ kɛ̃̀ bui pↄ́ Dii á Lua a á yá à á fãaa ń guuↄ guu,
 tó ápiↄ ń á nɛ́ↄ a ɛa zɛ̀ ń Dii á Luao, tó a aà yã́ pↄ́ málɛ dilɛɛ́ gbã mà píi ń nↄ̀sɛmɛndoo ń pↄeão,
 Dii á Lua a á wɛ̃nagwa, i ɛa á kãaa za bui pↄ́ a á fãaa ń guuↄ guu, i suánↄ á pá ziu.
@@ -7839,6 +7871,7 @@ Kɛ́ Saulu ń a gbɛ̃́ↄ lɛ́ mↄ́ kpálɛkɛiaàzi, à a baomà, �
 Sauluↄ bɛ gbɛ̀sĩsĩ kpɛle, Davidiↄ bɛ a kpɛla, aalɛ olo'olobo aalɛ bàalɛ Sauluɛ. Gↄↄ pↄ́ Saulu ń a gbɛ̃́ↄ lɛ́ lia Davidiↄzi aa ń kṹ,
 ↄ̃ gbɛ̃e mↄ̀ baokpà Sauluɛ à mɛ̀: Kɛ kpakpa, Filitɛ̃ↄ mↄ̀ lɛ́lɛi wá bùsuwa.
 Ɔ̃ Saulu zɛ̀ pɛ́lɛa Davidiziɛ, à gɛ̀ Filitɛ̃ↄ lei. A yã́i tò wì mɛ gupiɛ Kↄ̃kpaalɛgbɛ.
+
 Bee gbɛa Davidi bↄ̀ we à gɛ̀ zↄ̃̀lɛ sɛ̃gbãu, gu pↄ́ wì mɛ Ɛ̃ngɛdi.
 Kɛ́ Saulu sù ń Filitɛ̃ↄ yaao, wa òɛ̀ Davidi ku Ɛ̃ngɛdi gbáau.
 Ɔ̃ à Isaili zĩgↄ̃ↄ sɛ̀lɛ gbɛ̃ↄn ↄ̀aa gɛ̃o, à dàńnↄ zɛ́u kpálɛkɛi Davidiↄzi gu pↄ́ wì mɛ Tueↄ gbɛ̀sĩsĩ.
@@ -8511,6 +8544,7 @@ Aimaaza lɛzù kízi à mɛ̀: Aafia ku! Ɔ̃ à kùlɛ kíɛ, à mipɛ̀
 Kí mɛ̀: Zɛ la gĩa. Ɔ̃ à zɛ̀ we.
 Kɛ́ Etiopi buipi kà à mɛ̀: Ma dii kí, ma mↄnɛ ń baonaoɛ. Dii yãnakpàma gbã, à n bↄ gbɛ̃́ pↄ́ bↄ̀ n kpɛↄ ↄzĩ.
 Ɔ̃ kí aà là à mɛ̀: Ɛ̀waaso Abisaloũ ku aafiaa? Etiopi buipi wèwà à mɛ̀: Ma dii kí, Lua to n ibɛɛↄ ń gbɛ̃́ pↄ́ aa fɛ̀lɛ aalɛ ĩadamaↄ gↄ̃ lán ɛ̀waasopiwa.
+
 Sↄ̃ kɛ̃̀ kígu, à dɛ̀dɛ gɛ̃̀ kpɛ́ pↄ́ kú bↄlɛpi musuu, ↄ̃ à ↄ́ↄlↄ̀ we. Gↄↄ pↄ́ àlɛ dɛdɛ we à mɛ̀: Ma nɛ́ Abisaloũ! Ma nɛ́ Abisaloũ! Ma gaa n gɛ̃ɛ ũ sã̀ↄ yãa! Abisaloũ ma nɛ́! Ma nɛ́!
 Wa ò Yoabuɛ: Kí lɛ́ ↄ́ↄlↄ àlɛ wɛ̃nakɛ Abisaloũ yã́ musu.
 Gↄↄ bee zĩgↄ̃ↄ zĩblepↄnakɛa lì wɛ̃nakɛa ũ, asa aa mà wà mɛ̀, kí nↄ̀sɛ ↄ̃̀ↄkpà a nɛ́ yã́ musuɛ.
@@ -8865,6 +8899,20 @@ Palua nɛ́ Yosafa mɛ́ Isakaa buiↄ bùsu vĩ.
 Ɛla nɛ́ Simɛi mɛ́ Bɛ̃yãmɛɛ buiↄ bùsu vĩ.
 Uli nɛ́ Gɛbɛɛ mɛ́ Galada bùsu vĩ. Amↄleↄ kí Siↄ̃ ń Basana kí Oguo mɛ́ kú we yãa. Gɛbɛɛpi mɛ́ bùsupi dↄaana ũ ado.
 Yudaↄ ń Isailiↄ dasi lán ísialɛ ũfãawaɛ. Aaìↄ pↄble, aaìↄ imi, aaìↄ pↄnakɛ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Sɛa za Uflatai e Filitɛ̃ bùsuu ń Egipi bùsu lɛ́o, Salomↄↄ mɛ́ bùsupiↄ kía ũ píiɛ. Bùsupiↄ gbɛ̃́ↄ ìↄ falubↄɛ̀ e aà wɛ̃ni lɛ́uɛ.
 Salomↄↄ ua gↄↄ do blɛn kɛ: Pɛ̃ɛti koko ↄ̀aa do ń basↄoo, pↄ́wɛnti koko ↄ̀aa àaↄ̃.
 Zu pↄ́ wa gwà bɛ à mɛ̀kpa mɛ̀n kwi, kpàsa zu bao, sã basↄo ń banaↄ ń tueↄ ń buaↄ ń ko maaↄ lↄ.
@@ -9851,6 +9899,7 @@ Yoiada tò kí ń gbɛ̃́ↄ lɛdoũkɛ̀ ń Diio ḿpii, kɛ́ aa e wà�
 Ɔ̃ wà gɛ̀ Baali kpɛ́ gbòo, aa a gbagbakĩiↄ ń a tã́aↄ wìwi kɛ́lɛkɛlɛ, ↄ̃ aa Baali gbàgbana Matã dɛ̀ gbagbakĩipiↄ saɛ. Yoiadapi Dii kpɛ́ nà gudↄ̃anaↄnɛ ń ↄzĩ,
 ↄ̃ à zĩgↄ̃ badeↄ sɛ̀ ń dↄaiↄ ń gbɛ̃́ kĩniↄ píi, aa bↄ̀ Dii kpɛ́u ń kíapio, aa kibɛ bↄlɛ pↄ́ dↄaiↄ ì gɛ̃u zɛ́ sɛ̀. Kɛ́ aa kà kibɛ, ↄ̃ kípi zↄ̃̀lɛ gĩ́naa,
 ↄ̃ bùsupi gbɛ̃́pii pↄ kɛ̀na, mɛ́ wɛ̃́lɛ gↄ̃̀ yãkelesai. Lá wà Atalia dɛ̀ ń fɛ̃ndao kibɛn we.
+
 Yoasi kpalablè a wɛ̃̀ soplade guuɛ.
 À gↄ̃̀ kía ũ Yehu kpalablea wɛ̃̀ soplade guu, ↄ̃ à zↄ̃̀lɛ kpalau Yelusalɛũ wɛ̃̀ bla. Aà da tↄ́n Zibia, Bɛɛsɛba nↄɛɛ.
 Gↄↄ pↄ́ sa'onkia Yoiada lɛdà Yoasiwa, Yoasipi yã́ pↄ́ maa Diiɛ kɛ̀.
@@ -10537,6 +10586,21 @@ Aa Lubɛni bui pↄ́ kú Yuudɛ̃ baa bↄaa ń Yelikooↄ wɛ̃́lɛɛ bee�
 Kedemↄ ń Mɛfaao, ampii ń a dã́dãkɛkĩiↄ.
 Aa Gada bui wɛ̃́lɛɛ beeↄ è lↄ: Lamↄtu pↄ́ kú Galada bùsuu, Maanaiũ,
 Ɛsɛbↄ̃ ń Yazɛɛo, ampii ń a dã́dãkɛkĩiↄ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Isakaa nɛgↄ̃ɛↄ síiↄ̃ɛ: Tola, Pua, Yasubu ń Simɛlↄnio.
 Tola nɛgↄ̃ɛↄ tↄ́n kɛ: Uzi, Lefaia, Yeliɛ, Yamai, Ibisaũ ń Samuɛlio. Uabeleↄnɛ ḿpii. Davidi gↄↄ Tola bui gↄ̃sa pↄ́ wà ń tↄ́ dàlauↄ gbɛ̃ↄn ↄ̀aasↄsↄo lɛɛ bao ń plao ń ↄ̀aa àaↄ̃oɛ (22.600).
 Uzi mɛ́ Izilahia ì. Izilahia nɛgↄ̃ɛↄn Mikaila, Obadia, Yoɛli ń Isiao ũ. An gbɛ̃ↄn sↄo píiá uabeleↄnɛ.
@@ -11232,6 +11296,7 @@ Kí, mase ń naao ń nísio ń vɛ̃ɛ pↄ́ n a lɛgbɛ̃̀o kpã́sã 
 wí Libã bùsu lí zↄ̃zↄ̃nɛ lá ń yei lɛ́u, wí yeye wà gbɛ̃́ↄ zĩò ísiaa e Zope, ní taò Yelusalɛũ.
 Salomↄↄ bↄ̀mↄ pↄ́ kú Isaili bùsuuↄ nào píi, aà mae Davidi gbɛ̃́ↄ naoa bàasi. Aa kà gbɛ̃ↄn ↄ̀aasↄsↄo lɛɛ basoplakwi ń àaↄ̃o ń ↄ̀aa àaↄ̃o (153.600).
 À ń gbɛ̃eↄ dìlɛ gbɛ̀'ãnaↄ ũ gusĩsĩdeu gbɛ̃ↄn ↄ̀aasↄsↄo lɛɛ basiiↄ̃ (80.000), a sɛ̀sɛnaↄ sↄ̃ gbɛ̃ↄn ↄ̀aasↄsↄo lɛɛ bàaↄ̃kwi (70.000), an dↄaana pↄ́ aaↄ wɛ́tɛ zĩpiziↄ sↄ̃ gbɛ̃ↄn ↄ̀aasↄsↄo lɛɛ àaↄ̃ ń ↄ̀aa àaↄ̃oɛ (3.600).
+
 Ɔ̃ Salomↄↄ nà Dii kpɛ́ boawa Mↄlia gbɛ musu Yelusalɛũ, gu pↄ́ Dii bↄ̀ mↄ̀u a mae Davidiwau. Davidi mɛ́ Yebusi bui Alauna pↄ́wɛngbɛ̃zɛpi dìlɛ kpɛ́pi dↄkĩi ũ.
 À nà zĩpiwa a kpalablea wɛ̃̀ síiↄ̃de mↄ plaade gↄↄ plaade zĩ́ɛ.
 Ɛ̃ pↄ́ a bò Lua kpɛ́ pↄ́ ũ gbã̀a kà gã̀sĩsuu bàaↄ̃, a yàasa bao.
@@ -11493,6 +11558,7 @@ Kí Asa bↄ̀ gɛ̀ daiaàlɛ, ↄ̃ aa zĩ'ↄpòokↄ̃i Zefata guzulɛu 
 ↄ̃ Asa ń a zĩgↄ̃ↄ pɛ̀má e Gelaa. Aa Etiopipiↄ dɛ̀dɛ dasidasi, ↄ̃ an gbɛ̃́ pↄ́ gↄ̃̀ↄ i fↄ̃ fɛ̀lɛńnↄ lↄo, asa Dii ń a zĩgↄ̃ↄ ń tↄ̀ↄsↄmpaɛ. Ɔ̃ Yudaↄ ń pↄ́ↄ nàaa dúuduu.
 Aa lɛ̀lɛ wɛ̃́lɛ pↄ́ liaa Gelaaziↄwa, asa Dii tò vĩa wɛ̃́lɛpideↄ kũ̀, ↄ̃ Yudaↄ wɛ̃́lɛpiↄ pↄ́ↄ nàaa píi, asa wɛ̃́lɛpiↄ pↄ́ↄ dasi.
 Aa lɛ̀lɛ pↄdãnaↄ bòoↄwa lↄ, ↄ̃ aa ń sãↄ ń ń yiongoↄ nàaa tàò Yelusalɛũ.
+
 Lua Nisĩna dɛ̀dɛ Odede nɛ́ Azaliawa,
 ↄ̃ à bↄ̀ gɛ̀ dai Asalɛ a òɛ̀: Kí Asa ń Yudaↄ ń Bɛ̃yãmɛɛ buiↄ, à ma yãma ápii. Dii kúánↄ, tó a zɛaànↄ. Tó a aà kĩ́i wɛ̀ɛlɛ, á aà e. Tó a pãkpàaàzi sↄ̃, a pãkpaáziɛ.
 Isailiↄ ku Lua sĩande sai a gↄↄplakɛ̀, sa'on yãdanɛdeↄ kuo, ikoyãↄ kuo.
@@ -12385,6 +12451,12 @@ Gu pↄ́ á mà wàlɛ kuupɛu, à kãaawázi we, wá Lua i zĩkawɛ̃�
 Ɔ̃ wa ɛa na zĩwa, gbɛ̃eↄ sↄ̃na kũa za guluuluui e saanaↄ gɛ̀ bìlɛò.
 Zĩbeezĩ má ò gbɛ̃́ↄnɛ: Á baade lí i Yelusalɛũ la ń a ìwaↄ, kɛ́ aàli e gudↄ̃a gwã́, aàli zĩkɛ fãanɛ.
 Mapi ń ma dãunaↄ ń ma ìwaↄ ń gudↄ̃ana pↄ́ kumanↄↄ, wili wá pↄkasa bↄo, baade ìↄ a gↄ̃kɛbↄ kũa a ↄplaauɛ.
+
+
+
+
+
+
 Gↄↄ bee wá Yudaeↄ ń ń naↄ lɛ́ wiilɛ ń gbɛ̃́ↄwa maamaa.
 An gbɛ̃eↄ mɛ̀: Wápiↄ ń wá nɛ́ↄ, wá dasi. Wá ye pↄ́wɛnai wà pↄble, wí e wàↄ aafia.
 An gbɛ̃eↄ mɛ̀ lↄ: Nↄana ku, ↄ̃ wa wá buaↄ ń wá vɛ̃ɛbuↄ ń wá kpɛ́ↄ tↄ̀ↄma dìlɛ pↄ́wɛna yã́i.
@@ -12495,6 +12567,7 @@ An uabeleeↄ gbadàda zĩ yã́ musu. Bùsu dↄaana gbadà Lua kpɛ́ zi�
 Uabeleeↄ gbadàda Lua kpɛ́ zĩ kpagolo guu, vua kiloo baswaaↄ̃kwi (170) ń ã́nusuo tↄnu do ń kiloo ↄ̀aa doo.
 Gbɛ̃́ kĩniↄ gbadàda lↄ, vua kiloo baswaaↄ̃kwi (170) ń ã́nusuo tↄnu do ń kiloo basↄoo ń sa'on ulataoↄ mɛ̀n bàaↄ̃sↄo ń plao (67).
 Sa'onaↄ ń Levii buiↄ ń bĩ́ibↄlɛdↄ̃anaↄ ń lɛ̀sinaↄ ń gbɛ̃pãleeↄ ń Lua ua zĩkɛnaↄ ń Isaili kĩniↄ zↄ̃̀lɛzↄ̃lɛ ń wɛ̃́lɛↄ guu.
+
 Gbɛ̃́pii kã̀aa ń lɛdoũo gãaɛ pↄ́ kú Í Bↄlɛ saɛ, ↄ̃ wa ò yãdanɛde Ɛzalaɛ aà bↄ ń Mↄizi ikoyã pↄ́ Dii dìlɛ Isailiↄnɛ láo.
 Mↄ sopla gↄↄ sɛ̃́ia zĩ́ sa'ona Ɛzala bↄ̀ ń Mↄizi ikoyão bíla aɛ. Gↄ̃ɛↄ ń nↄɛↄ ń gbɛ̃́ pↄ́ aa fↄ̃ yãmaↄ píi kú we.
 À aɛdↄ̀ gãaɛ pↄ́ kú Í Bↄlɛpi saɛwa, ↄ̃ àlɛ lápi kyokɛ za kↄↄkↄↄ e ĩatɛ̃ minanguo gↄ̃ɛↄ ń nↄɛↄ ń gbɛ̃́ pↄ́ aa fↄ̃ maↄ wáa. Gbɛ̃́pii swãdↄ̀ Mↄizi ikoyã lápi kyokɛai.
@@ -12550,6 +12623,7 @@ Wá kíaↄ ń wá dↄaanaↄ ń wá sa'onaↄ ń wá deziↄ aai zĩk
 Baa gↄↄ pↄ́ aa ńzĩa vĩ, mɛ́ aa pↄmaa dasi pↄ́ n ń gbáↄ vĩ ń bùsu yàasa táaede pↄ́ ń kpàmáo, aai zↄblenɛo, aai mikɛ̃ ń yãvãiↄwao.
 Gwa! Zↄↄn wá ũ gbã. Bùsu pↄ́ ń kpà wá deziↄwa aa a libɛↄ ń a pↄmaaↄ ble, zↄↄn wá ũ a guu.
 Wá bugbɛ yàasaↄ gↄ̃̀ kí pↄ́ ń tò aa gbãablèwáↄ pↄ́ ũ wá duuna yã́i. Aaì kiblewá ń wá pↄtuoↄ lá aa yeiwa. Wá kú wɛ́tɛ̃a zↄ̃ↄ guu.
+
 Yã́ beeↄ yã́i píi wálɛ lɛdoũkɛnnↄ ń sĩanao, wálɛ kɛ̃́ lá guu. Wá dↄaanaↄ ń Levii buiↄ ń wá sa'onaↄ lɛ́ ń seela kɛwà.
 Gbɛ̃́ pↄ́ aa ń seela kɛ̀wàↄn kɛ: Bùsu gbãade Nɛɛmii Akalia nɛ́, Zedekia,
 Selaia, Azalia, Zelemii,
@@ -13924,6 +13998,14 @@ Ì í bilɛ títiu lán í piaoouwa, ì ísipi ya lán nísi ikpaawa.
 Í seena ìↄ tɛ aà kpɛɛ, ísipi ì ya aà kpɛ púuu.
 Aà sáa kú dṹnia guuo, ma pↄkɛaↄ guu ↄ̃mɛ vĩa vĩo.
 Ì pↄ́ pↄ́ aalɛ e wa kaↄ dilɛ pãɛ, ↄ̃mɛ nↄ̀ↄ tↄdeↄ kía ũ.
+
+
+
+
+
+
+
+
 Ɔ̃ Yobu ò Diiɛ à mɛ̀:
 Má dↄ̃ kɛ́ ńyↄ̃ fↄ̃ yã́pii kɛ, nili fu yã́ pↄ́ ńlɛ yáwao.
 N mɛ̀ démɛ lɛ́ zɛzↄ̃ ↄ̃nↄɛ dↄ̃saii? Sĩanaɛ, ma yã́ pↄ́ má a gbadↄ̃o ò, yãbↄnsaɛ pↄ́ dɛ ma dↄ̃ala.
@@ -17485,6 +17567,7 @@ Bee gbɛa à a gↄↄ mↄaokɛ̀ gusiau ń pↄyaa zↄ̃ↄo ń gyão ń
 Ɔ̃ má è a maa ń gbɛ̃nazĩnao aà pↄble, aà imi, aà zĩ pↄ́ a kɛ̀ ń taasio dṹniau a wɛ̃ni kpòona pↄ́ Lua aà gbà lɛ́u sáaukpa, asa aà luakpaman we.
 Bee gbɛa tó Lua gbɛ̃́ kà ↄdawa ń àizɛɛo, mɛ́ à aà gbà zɛ́ aà pↄnakɛò, aà zɛ ń a luakpamao, aà a zĩ sáaukpa. Lua mɛ́ aà gbà.
 Ìliↄ làasookɛ a wɛ̃ni gesenawa mↄ̀ↄmↄↄ lↄo, asa Lua mɛ́ yãmàwà ń pↄnao.
+
 Ma vãi è dṹnia guu lↄ, à tↄ̃̀ gbɛ̃nazĩnaↄwa.
 Lua gbɛ̃́ kà ↄdawa, à aà gbà àizɛɛ ń bɛɛɛo, a pↄ́ pↄ́ dɛ àↄ a ni vĩ píi vĩ, ↄ̃ Lua i to à pↄnakɛ̀òo, gbɛ̃pãle mɛ́ gↄ̃̀ vĩ. Beeá pãɛ, yãvãi pãsĩɛ.
 Tó gbɛ̃́ nɛ'ì mɛ̀n basↄo mɛ́ à zikũ̀ táotao, baa ń aà gɛ̃gɛ̃akɛo, tó i e pↄnakɛ̀ a guuo, tó à gà mɛ́ aà vĩa kpɛlaao, nɛ́ pↄ́ wa ì gɛ̀ sã̀ↄwà.
@@ -17694,6 +17777,7 @@ ãma ma felen sãasai adoaɛ, aà da nɛ́ mɛ̀ndonan we, aà da'iapi pↄ 
 Démɛ bↄ̀ lɛ́ mↄ́ kee lán gudↄawai? A kɛfɛũ lán mↄvuawa, a pípia lán ĩatɛ̃wa. Aà yã́ ì dimá lán zĩgↄ̃ pↄ́ dàlapoo kũaↄwa.
 Ma gɛ lí pↄ́ wì a wɛ́na só kaau, ma pila swa'ɛu pↄ́ↄ lá taa gwaiɛ. Ma gɛ gwai tó vɛ̃ɛↄ bↄlↄbↄ̀, tó gbɛafuↄ vukɛ̀.
 Mi dↄ̃ kɛ́ ma nisĩna ma sɛ gɛ̀manↄ ma kía deeↄ sↄ̃́goↄ guuo.
+
 Ɛa su, ɛa su Sulami nↄɛ! Ɛa su, ɛa su wà wɛfĩma! Bↄ́yãi á ye wɛfĩ Sulami nↄɛwa lán zã̀ lɛɛ pla ↄ̃gwaawai?
 Kía bui nↄɛ, n gbála maa n kyaleu, n gbala ú dɛ bũunnↄ, a dɛ lán gↄ̃ide ↄzĩwaɛ.
 Kɛɛona pↄ́ vɛ̃ɛli láa a guuo ku we, pↄ́wɛn zɛ pↄ́ sũmaavuↄ liaai ku we.
@@ -17918,6 +18002,7 @@ Yãvãi ì fɛlɛmá lán tɛ́wa, ì kũ lɛaa ń lɛsikaoowa, ì da d
 Dii Zĩgↄ̃de kpɛ̃nɛmuu a to bùsupi tɛ́sɛɛ, gbɛ̃nazĩnaↄ mɛ́ aaↄ dɛ tɛ́pi yàa ũ, gbɛ̃e a a dee wɛ̃nagwao.
 Wa pↄ́ li ↄplaai, nↄana a gi àↄ ń dɛɛ. Wa pↄble ↄzɛɛi, kási wa kão, baade a a gbɛ̃́dee sóso.
 Manase buiↄ kɛ Ɛflaiũ buiↄnɛ, Ɛflaiũ buiↄ kɛ Manase buiↄnɛ, ampii aai kɛ Yudaↄnɛ. Ń beeo píi aà pↄkũma a kpálɛo, aà ↄ aↄ looańlaɛ.
+
 Waiyoo gbɛ̃́ pↄ́ aaì yãfaasai ń gbɛ̃wɛtãao yãdilɛↄ.
 Aaì taasideↄ yãna símá, aaì ma gbɛ̃́ wɛ̃nadeↄ yã́ málɛnɛ́. Gyaa gbɛ̃andoↄ ì gↄ̃ ń pↄ́ mↄsↄaↄ ũ, aaì nɛtonɛ pↄ́ gwana vĩoↄ waa.
 Gↄↄ pↄ́ Dii mↄ̀ ĩadaiwá, wà bↄ̀ za zã̀zã wà mↄ̀ á músikɛi, á kɛ kpelewa ni? Dé kĩ́i á bàalɛ gɛ́u aà á misii? Mákĩi á á àizɛɛↄ toui?
@@ -18964,6 +19049,7 @@ Dii, n pↄ su pawázi à gɛ̃agɛ̃o, wá yãvãiↄ su àↄ dↄngu g�
 N wɛ̃́lɛↄ gↄ̃̀ gbáa ũ, baa Siↄna gↄ̃̀ gbáa ũ, Yelusalɛũ gↄ̃̀ guwaiwai ũ.
 N kpɛ́ gawide pↄ́ a kua adoa pↄ́ wá deziↄ n táasilɛ̀u tɛkũ̀, pↄ́ pↄ́ wá pↄ dↄwàↄ ↄ̃̀ↄkpà píi.
 Ńyↄ̃ↄ yã́ beeↄ gwa, ní gí yãe kɛia? Ńyↄ̃ↄ nílɛ kpɛ̃́, ní ↄtↄ̃ↄlɛwá à gɛ̃agɛ̃̀a?
+
 Ma sↄu mà mà wemá, ↄ̃ gbɛ̃e i ma gbɛao, má kɛ̀ wà ma e, ↄ̃ gbɛ̃e i ma kĩ́i wɛɛlɛo. Má ò bui pↄ́ lɛ́ ma sisioↄnɛ: Má kɛ́! Má kɛ́!
 Ma ↄ ìↄ dↄa bui swã́gbãadeↄzi, kási aa bɛ zɛ́ vãi guu tɛa ńzĩa pↄeãi.
 Bui pↄ́ ìↄ ma lɛ́wɛ gↄↄpiin ń ũ, aaìↄ sa'o swaluu, aaì tulaletikatɛa tàasoↄu.
@@ -19268,6 +19354,7 @@ Ma Dii ma mɛ̀: Ɔ̃nↄna su ĩ́anadã a ↄ̃nↄyã musuo, gↄ̃gbãa 
 Tó gbɛ̃́ ye ĩ́anadã, aà dã kɛ́ a wɛ́ kɛ̃̀ a ma dↄ̃ yã́i. A dↄ̃ kɛ́ má gbɛ̃kɛ vĩ, mi yãmaakɛ dṹniau a zɛ́waɛ, asa yã́ beeↄ mɛ́ ì kamagu. Ma Dii mamɛ má ò.
 Ma Dii ma mɛ̀ a gↄↄ a mↄ́ kɛ́ má ĩada gbɛ̃́ pↄ́ aa tↄ̃zↄ̃̀ↄwa,
 Egipiↄ ń Yudaↄ ń Ɛdↄũↄ ń Amↄniↄ ń Mↄabuↄ ń gbɛ̃́ pↄ́ aa ku guwaiwaiu aaì ń kã̀kãmↄ kɛ̃ɛlɛↄ. Asa buipiↄ ń Isailiↄ píi, gyafↄↄdeↄnɛ ń sↄ̃u.
+
 Isailiↄ, à yã́ pↄ́ Dii lɛ́ oɛ́ ma.
 À mɛ̀ ásu buipãleↄ ↄlɛsɛ à bílikɛ seela pↄ́ ì bↄ musuwao. Ásu to vĩa lí á kṹ láńwao.
 Asa buipãleↄ fɛlɛkaayãá yãpãɛ. Aaì lizↄ̃ sɛ̃u, ↄ̃ sia ì ã́nɛ́ ń kpásagↄ̃nao.
@@ -21006,6 +21093,11 @@ Tó ma á kãaa buiↄ guu, mɛ́ ma á bↄ́lɛ bùsu ń bùsu pↄ́ a
 Tó ma suánↄ Isaili bùsu pↄ́ ma a lɛgbɛ̃̀ á deziↄnɛ guu, á dↄ̃ sa kɛ́ mámɛmaa Dii.
 Wekĩi á yãkɛaↄ ń á dàa pↄ́ tò a gↄ̃ gbãlɛa i dↄágu, ↄ̃ á gbasa àↄ ye ázĩa gĩyãio vãi pↄ́ á kɛ̀ↄ yã́i.
 Tó ma yãkɛ̀ɛ́ ma tↄbↄa yã́i, i kɛ á yãvãikɛa ge á yã́ koleaↄ lɛ́u no, á Isailiↄ í dↄ̃ sa kɛ́ mámɛmaa Dii. Ma Dii Lua mámɛ má ò.
+
+
+
+
+
 Dii yã'òmɛɛ à mɛ̀:
 Gbɛ̃nazĩn nɛ́, wɛbiibii gɛↄmidↄkĩiwa ǹ yã'o'oɛ̀. Ãnabikɛkɛ Nɛgɛvɛ bùsu líkpɛpi yã́ musu,
 ní oɛ̀ aà ma yãma. Ma Dii Lua ma mɛ̀ má tɛsↄ̃wàɛ. Tɛ́pi a kũ a lí ísiↄ ń a lí giiↄwa píi. Wa e a tɛ́pi dɛo. Tɛ́pi a to gbɛ̃́pii oa siakũ za gɛↄmidↄkĩi oi e gugbãntoo oi.
@@ -21941,6 +22033,9 @@ Kɛ́ wɛ̃̀ soplapi pà, ma Nɛbukanɛza ma wɛsɛ̀ ma musu gwà, ↄ̃ ma 
 Gbɛ̃́ pↄ́ kú dṹnia guuↄ píi dɛɛ̀ pↄe ũo. Ì kɛ lá á yeiwa ń gbãade pↄ́ kú musuↄ ń gbɛ̃nazĩna pↄ́ kú tↄↄlɛↄ. Gbɛ̃e lí fↄ̃ kpàɛ̀o, gbɛ̃e lí fↄ̃ òɛ̀: Bↄ́ ńlɛ kɛ weio.
 Gↄↄ pↄ́ ma su ma laaiwa, ↄ̃ ma ɛa su ma kíakɛgawiu ń bɛɛɛo ń zↄ̃ↄkɛo. Ma ìwaↄ ń ma bùsu gbãadeↄ ma gbɛa, aa ma kpa kpalau, ↄ̃ ma iko dɛ̀ a káaua.
 Ma Nɛbukanɛza málɛ musu Kía sáaukpasa, málɛ aà kpɛla, málɛ aà tↄbↄ, asa aà yãkɛaↄ maa píiɛ, ìↄ yãkɛ a zɛ́wa. A fↄ̃ gbɛ̃́ pↄ́ ì azĩa sɛ lɛsĩ busa.
+
+
+
 Kí Balazaa a bùsu gbãadeↄ sìsi dikpɛ blɛwa gbɛ̃ↄn ↄ̀aa sↄo, ↄ̃ àlɛ vɛ̃ɛmińnↄ.
 Kɛ́ aà pↄ kɛ̀ ípiwa na, à mɛ̀ wà mↄ́ ń vua imibↄↄ ń ã́nusu imibↄ pↄ́ a dezi Nɛbukanɛza sɛ̀lɛ Lua kpɛ́u Yelusalɛũↄ, à imiò, aàpi ń a bùsu gbãadeↄ ń a naↄ ń a nↄ pↄ́ i mɛ́sɛdilɛnɛ́oↄ.
 Ɔ̃ wà mↄ̀ ń imibↄpiↄ, aalɛ imiò.
@@ -21971,6 +22066,7 @@ Tɛkɛli mɛ̀ wà n gbia lɛgwà kiloowa, wa è ni kiloo sɛo.
 Pɛɛsi mɛ̀ wà n kpala kpaalɛ Mɛdɛↄ ń Pɛɛsiↄnɛ.
 Balazaa yã'ò, ↄ̃ wà gomusu tɛ̃a ń vua yàbaao dà Daniɛliɛ, wà kpàwakɛ̀ wà mɛ̀, aà bùsu gbãadeↄ àaↄ̃den aà ũ.
 Gwãasĩn doũpi guu ↄ̃ wà Babiloni kí Balazaa dɛ̀.
+
 Mɛdɛ bui pↄ́ wì oɛ̀ Daliusi mɛ́ zↄ̃̀lɛ aà gbɛu a wɛ̃̀ bàaↄ̃ ń plaode guu.
 À kà Daliusigu à bùsu gbãadeↄ dilɛ gbɛ̃ↄn basoolo, ↄ̃ à ń dílɛdilɛ a bùsuu píi.
 À lɛdamadeↄ dìlɛ gbɛ̃ↄn àaↄ̃ an dↄaanaↄ ũ. Daniɛliá gbɛ̃ↄn àaↄ̃piↄ doɛ. Bùsu gbãadeↄ ì ń yã́ↄ sɛ́lɛ siu lɛdamadepiↄnɛ, kɛ́ aasu ásookɛ kíaɛo yã́i.
@@ -22170,6 +22266,8 @@ Gomɛɛ nↄsì lↄ, à nɛ'ì nↄɛ ũ, ↄ̃ Dii ò Ozeeɛ: Tↄ́kpaɛ
 Ãma má Yudaↄ wɛgwa, mí ń suaba. Ma Dii an Lua, mámɛ má ń suaba, i kɛ ń sáo ge ń fɛ̃ndao ge ń zĩo ge ń sↄ̃́ↄ ge ń sↄ̃deↄ no.
 Kɛ́ à Wɛ́gwaakuo kɛ̃̀ yↄ̃́wa, à nɛ'ì gↄ̃ɛ ũ lↄ.
 Dii mɛ̀: Tↄ́kpaɛ̀ Magbɛ̃ↄno, asa á dɛ ma gbɛ̃́ↄ ũo mɛ́ má dɛ á Lua ũo.
+
+
 Ń beeo Isailiↄ aaↄ dasi lán ísialɛ ũfãawaɛ, wa fↄ̃ ń lɛ́ dↄ̃o, wa fↄ̃ ń naoo. Gu pↄ́ má òunɛ́ ma gbɛ̃́ↄ no, we wa ń sísiu Lua bɛ̃́ɛ nɛ́ↄ.
 Yudaↄ ń Isailiↄ kãaa ń lɛdoũo, aai dↄaana mɛ̀ndona dilɛ ń pↄ́ ũ. Aa bↄlɛ bùsu ń bùsuo, asa Yezɛlɛɛ gↄↄpi aↄ zↄ̃ↄɛ.
 À o á gbɛ̃́ↄnɛ, gↄ̃ɛ ń nↄɛo, ma gbɛ̃́ↄn ń ũ, ma ń wɛgwà.
@@ -22318,6 +22416,7 @@ Ń beeo á Ɛflaiũ buiↄ, má fↄ̃ ↄkpaázio, á Isailiↄ, má f�
 Má ɛa Ɛflaiũ buiↄ ásookɛ lↄo, má pↄkũma pãsĩ bↄbↄmáo, asa Luan ma ũ, i kɛ gbɛ̃nazĩnan ma ũo. Lua pↄ́ a kua adoan ma ũ á guu, má mↄ́ á kaalɛio.
 Má pala lán nↄ̀ↄmusuwa, aai tɛmazi. Tó ma pala, ma nɛ́piↄ bↄ bɛ'aɛ oi, aai mↄ ma kĩ́i ń lualuao.
 Aa bↄ Egipi ń lualuao lán bãↄwa. Aa bↄ Asili bùsuu lán felenaↄwa, mí ń kálɛ ń bɛ. Ma Dii mámɛ má ò.
+
 Ɛflaiũ buiↄ yãlìamazi, Isailiↄ mↄafilikɛ̀kɛmɛɛ, Yudaↄ lɛ́ pãmɛɛ zɛ́a lↄ baa ma Náaide pↄ́ ma kua adoa.
 Ɛflaiũ buiↄ ì ĩ́ana mↄ́mↄ, aaìↄ kpálɛkɛ ĩ́ampuui, sã́sãyã ń yãpãsĩo ì kↄ̃́ ń guu. Aaì kↄ̃ yãma ń Asiliↄ, aaì gɛ́ Egipi ń nísio.
 Dii yãvĩ ń Yudaↄ, a Yakↄbu buiↄ dàa wínɛ́ ń musu, i fĩabonɛ́ ń yãkɛawa.
@@ -22348,6 +22447,7 @@ Ma kía kpàɛ́ ń pↄkũmao, ↄ̃ ma aà sìwá ń pↄfɛ̃o.
 Aa dɛ lán nɛ́ sↄũwa a igↄↄ, nↄwãwã mↄ̀, ↄ̃ nɛ́pi gì bↄi.
 Má ń bↄ bɛda gbãaue? Má ń sí gawae? Ga, n sɛwɛ kúmáɛ? Bɛda, n gbɛ̃kaalɛbↄ sↄ̃ bɛ? Má ń wɛgwao.
 Baa tó Ɛflaiũ buiↄ kↄ̃̀ ń gbɛ̃́ↄ guu, ĩ́an wãa a bↄ guwaiwaiu à sumáɛ. Nibↄna a giigaga, lↄ̀ↄ'i a ba, wa lɛ́lɛ ń làasiↄwaɛ, wi ń pↄ́ bɛɛɛdeↄ sɛ́lɛ.
+
 Samalideↄ tàae a wi ń musuɛ, asa aa bↄ̀ ń Lua kpɛɛ. Wa ń kwɛ́ ń fɛ̃ndaoɛ, wi ń nɛ́ↄ wíwi, wi ń nↄsindeeↄ puipui.
 Á Isailiↄ, à su Dii á Luawa, á yãvãiↄ mɛ́ tò a kpagua.
 À su Diiwa, í yãsiuɛ̀ à oɛ̀: Wá yãvãiↄ kɛ̃́wá, gbãakpawázi, wí n sáaukpa.
@@ -22405,11 +22505,32 @@ Pↄ́wɛna a nↄnↄaa a gbɛ̃zɛↄu, vɛ̃ɛ ń nísio kákĩiↄ pa y�
 Pↄ́ pↄ́ kwaↄ blè wɛ̃ ń wɛ̃o, sɛ̃sɛwɛkwaↄ ń kwasutɛ̃ↄ ń kwa búunaↄ ń kwa keleↄ, ma zĩgↄ̃ dasi pↄ́ ma gbaɛwápiↄ, má a fĩaboɛ́.
 Á pↄble lá á yeiwa à kã́, í ma Dii á Lua táasilɛ, asa ma yãbↄnsaɛkɛ̀ɛ́ɛ. Wí a ma gbɛ̃́ↄ kũ bau lↄo.
 Á Isailiↄ íↄ dↄ̃ sa kɛ́ ma Dii á Lua má kú á guu, mɛ́ dii pãle kuo. Wí a ma gbɛ̃́ↄ kũ bau lↄo.
+
+
+
+
+
 Gↄↄ bee gbɛa má a Nisĩna pisi bui píiɛ, á nɛgↄ̃ɛↄ ń á nɛnↄɛↄ i ãnabikɛkɛ, á maezↄ̃ↄↄ i yã́ↄ e iu, á ɛ̀waasoↄ i wɛ́pungu'e.
 Gↄↄbeezĩ má a Nisĩna pisimá, baa ma zↄ̀blenaↄ, gↄ̃ɛↄ ń nↄɛↄ.
 Má yãbↄnsaɛↄ kɛ musu ń zĩ́lɛo, au ń tɛ́o ń tɛluo aↄ ku.
 Ĩatɛ̃ a siakũ, mↄvua a tã lán auwa e Dii mↄgↄↄ zↄ̃ↄ pↄ́ a to vĩa ń kṹ àↄ ká.
 Dii sìsinaↄ bↄ píi, asa suabaa aↄ ku Yelusalɛũ Siↄna gbɛ̀sĩsĩ musu lá Dii òwaɛ. Gbɛ̃́ pↄ́ bↄ̀piↄ aaↄ dɛ gbɛ̃́ pↄ́ Dii ń sisiↄ ũɛ.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Gwa! Gↄↄ bee, zĩbeezĩ, tó ma Yelusalɛũdeↄ ń Yudaↄ píi dìlɛ ń pá ziu,
 má buiↄ kãaa píi mà pilańnↄ yã́kpalɛkɛguzulɛu. We má yã́kpalɛkɛuńnↄ ma gbɛ̃́ Isailiↄ ń ma bùsuo yã́ musu, asa aa ma gbɛ̃́ↄ fã̀aa dṹniau, aa ma bùsupi kpaalɛ̀kↄ̃ɛɛ.
 Aa tɛ́lɛpà aa ma gbɛ̃́ↄ kpaalɛ̀okↄ̃ɛ, aa ma nɛgↄ̃ɛↄ ń ma nɛnↄɛↄ yìa, aa káaluakà aa vɛ̃ɛmì ń a ↄ̃ao.
@@ -22614,6 +22735,7 @@ Aa nà góliawa kɛ́ aa e bua, ãma aai fↄ̃o, asa í wɛtã̀ ń ń z
 Ɔ̃ aa wiilɛ̀ Diiwa aa mɛ̀: N yã́ na Dii! Ńsu wá kaalɛ gbɛ̃́ɛ bee wɛ̃nibↄa yã́io. Dii, ńsu wá dilɛ tàaedeↄ ũ aà dɛa yã́ musuo, asa n n pↄeã dàwɛ̃ɛɛ.
 Aa Yonasi sɛ zù ísiau, ↄ̃ ípi pãsĩ kpàlɛ.
 Dii gbãa yã́ gbɛ̃́piↄ vĩakũ̀ maamaa, ↄ̃ aa sa'òwà aa lɛkɛ̀wà.
+
 Dii tò kpↄ̀ gbɛ̃̀nɛ mↄ̀ Yonasi mↄ̀, ↄ̃ à kɛ̀ kpↄpi gbɛɛu fãanɛ àaↄ̃ gwãasĩn àaↄ̃.
 Kua kpↄpi gbɛɛu Yonasi wabikɛ̀ Dii a Luawa à mɛ̀:
 Ma lɛzù Diizi ma yooyea guu, ↄ̃ a wèa, kua bɛda nↄnau ma wiilɛ̀, ↄ̃ à ma yãmà.
@@ -22715,6 +22837,7 @@ Má á gbɛ̃kↄↄlɛkɛnaↄ bãdɛ, pↄdamadeↄ aaↄ kú á guu lↄ
 Má tã́a pↄ́ á ã̀ↄ ɛ́'ɛ, má gbɛ pↄ́ á pɛ̀lɛↄ wíwi, á kúlɛ á pↄkɛapiↄnɛ lↄo.
 Má Asetaati líↄ wolɛwolɛ, mí á wɛ̃́lɛↄ yaa.
 Bui pↄ́ aai ma yãmaoↄ sↄ̃, má tↄsimá ń pↄkũmao ń kyã̀wãaoɛ.
+
 À swã́kpa yã́ pↄ́ Dii òi! À mɛ̀ mà fɛlɛ zɛ, mà bↄ ń yã́o gbɛ̀sĩsĩↄ wáa, mà to sĩ̀sĩↄ ma lↄↄ ma.
 Gbɛ̀sĩsĩↄ, à yã́ pↄ́ Dii lɛ́ bↄo ma! Dṹnia zĩ́na pↄ́ ìↄ ku gↄↄpiiↄ à swã́kpa! Asa Dii lɛ́ bↄbↄ ń a gbɛ̃́ↄɛ, a yãvĩ ń Isailiↄ.
 Ma gbɛ̃́ↄ, bↄ́ má kɛ̀ɛ́i? Bↄ́ má kɛ̀ a kpasamanↄi? À omɛɛ!
@@ -22765,6 +22888,7 @@ Niniva gbɛ̃e lɛ́ lɛ́ gia da gbɛ̃́ↄwa, àlɛ lɛkpaaĩ ń gbɛ̃́�
 Ma Dii ma mɛ̀: Baa tó an zĩgↄ̃ↄ mↄ̀ ń dasilɛu, wa ń kwɛ́ɛ, aai sãalɛ. Baa kɛ́ ma á swãgàga yãa, má gága lↄo.
 Má zuu pↄ́ aa dàɛ́ gboo, má mↄ pↄ́ aa kàwá kɛ̃́kɛ̃.
 Yã́ pↄ́ ma Dii má ò Niniva yã́ musun kɛ: N gbɛ̃e a gↄ̃ n tↄ́ aↄ kuwà lↄo. Má pↄ́ ãaↄ ń pↄ́ kásaa pↄ́ kú n tã́akpɛuↄ wíwi, mí mia'ɛ yↄ̃nɛ, asa wɛ̃́lɛ gian n ũ.
+
 Baonakpana gwa bɛ sĩ̀sĩ musu, àlɛ aafia kpàwakɛ. Yudaↄ, àli á dikpɛↄ kɛ, àli lɛ́ pↄ́ á kɛ̀ Diiwaↄ fĩaboɛ̀. Gbɛ̃kaalɛnapiↄ ɛa lɛ́lɛwá lↄo, wà ń mìdɛ ḿpii.
 Ninivadeↄ, wàlɛ mↄ́ lɛ́lɛiwá. À á bĩ́i dↄ̃́a, íↄ zɛ́ gwa! À tepɛ, í zɛ gíũgiũ!
 Dii a ɛa Yakↄbu buiↄ gawi kpámá, lá Isailipiↄ vĩ yãawaɛ. Asa gbɛ̃waanaↄ mↄ̀ ń bùsu wàaɛ, aa ń vɛ̃ɛbuↄ dɛ̀.
@@ -22962,6 +23086,10 @@ Ma mɛ̀: Baa, gbɛ̃́piↄ dɛa ni? Ɔ̃ gↄ̃ɛ pↄ́ kú gbɛ́liↄ zã
 a pↄ pà maamaa bui pↄ́ kálɛa dↄdↄaↄzi. A pↄ paa Isailiↄzi yãa yↄↄɛ, ↄ̃ buipãlepiↄ ĩadaamá kã̀fĩ.
 Ayãmɛto Dii mɛ̀ á ɛa su Yelusalɛũ wɛ̃nagwaawa. Wa ba yↄ̃ Yelusalɛũwa, wi a kpɛ́ dↄ we. Dii Zĩgↄ̃de mɛ́ ò.
 Malaikapi mɛ̀ mà ɛa yã́ɛ bee kpàwakɛ lↄ: Dii Zĩgↄ̃de mɛ̀ nama aↄ ku a wɛ̃́lɛↄ guuɛ. Dii a Siↄna wɛ̃nagwa, i ɛa Yelusalɛũ sɛ lↄ.
+
+
+
+
 Kɛ́ ma wɛzù ma gugwà, ma kↄ́ba è síiↄ̃.
 Ma malaika pↄ́ lɛ́ yã'omanↄ là: Beeↄ dɛa ni? A wèa à mɛ̀: Beeↄ dɛ kↄ́ba pↄ́ Isailiↄ ń Yelusalɛũdeↄ ń Yudaↄ píi fã̀aaↄ ũɛ.
 Ɔ̃ Dii sia gbɛ̃ↄn síiↄ̃ↄ ↄ̀lↄmɛɛ.
@@ -23211,6 +23339,12 @@ Ma Dii Zĩgↄ̃de ma mɛ̀: Gↄↄ pↄ́ ma bↄ ń yã́o, á ↄ̃zↄ�
 À to ikoyã pↄ́ má kpà ma zↄ̀blena Mↄiziwa Olebu àↄ dↄágu, yã́ pↄ́ má dìlɛ Isailiↄnɛ ń yã́ pↄ́ má dànɛ́o.
 À ma! Má ãnabi Ɛlia zĩwá e ma mↄgↄↄ zↄ̃ↄ pↄ́ a to vĩa ń kṹ àↄ ká.
 A to maeↄ lɛdoũkɛ ń ń nɛ́ↄ, mɛ́ nɛ́ↄ lɛdoũkɛ ń ń maeↄ, kɛ́ másu mↄ ↄlɛlɛ á bùsuɛo yã́i.
+
+
+
+
+
+
 Davidi ń Ablahaũo bui Yesu Kilisi yã́ pↄ́ kɛ̃a Luayãtaalaun kɛ:
 Ablahaũ Izaaki ì, Izaaki Yakↄbu ì, Yakↄbu Yuda ì ń a vĩ̀iↄ ń a dãunaↄ.
 Yuda Pɛlɛzi ń Zelao ì ń a na Tamaao, Pɛlɛzi Ɛzↄ̃nↄ ì, Ɛzↄ̃nↄ Alaũ ì.
@@ -27692,6 +27826,7 @@ A mↄ́ ń gbɛ̃́ɛↄ la, aai ↄkã wá tã́akpɛ pↄewao, aai wá t
 Ayãmɛto tó Demɛtiu ń a zĩkɛnaↄ yãvĩ ń gbɛ̃eo, yã́kpalɛkɛgↄↄↄ kú ń yãkɛkɛnaↄ. Aa gɛ́ kↄ̃ gbɛa we.
 Tó á yãpãle vĩ lↄ, wa gↄ̃́gↄ̃ɛ́ kↄ̃kãaa pↄ́ gbãadeↄ gbɛ̀a guu.
 Asa wa fↄ̃ wá tàae e zↄa pↄ́ kɛ̀ gbãɛ bee musu. Wá yã́zɛde e o zↄapi musuo, asa a gbá vĩo.
+Yã́ bee oa gbɛa ↄ̃ à gbɛ̃́ↄ gbàɛ.   
 Kɛ́ zↄa làa, Pↄlu Yesudeↄ kã̀aa à ń gba sↄ̃, à lɛzàmá, ↄ̃ à gɛ̀ Masedoni.
 Kɛ́ àlɛ pã bùsupia, à gbɛ̃́ↄ gbà sↄ̃ ń yã́ↄ dasi, ↄ̃ à gɛ̀ kàò Gɛlɛsi,
 ↄ̃ à mↄ àaↄ̃ kɛ̀ we. Kɛ́ àlɛ gɛ́ gɛ̃i gó'ilɛnau à ta Sili bùsuu, a mà Yudaↄ lɛkpàaĩazi, ↄ̃ à zɛ̀ò à ɛa tá ń Masedonio.
@@ -29122,6 +29257,7 @@ Ma yã́ beeↄ kɛ̃̀ɛ́, kɛ́ tó ma mↄ, másu wɛbiiwá mà iko p�
 Tòo gbɛ̃́ↄ, à gↄ̃̀ zia bàasi. À dɛ̃ɛka á yã́ e àↄ bↄlɛia wásawasa. À ma lɛdama ma. À lɛdoũkɛ àↄ na ń kↄ̃o, Lua yenzide aafiade iↄ kúánↄ.
 À fↄkpakↄ̃wa ń Lua gbɛ̃́ↄ lɛ́pɛakↄ̃wao. Lua gbɛ̃́ↄ fↄkpàwá ḿpii.
 Dii Yesu Kilisi gbɛ̃kɛkɛɛ́, Lua iↄ yeázi, aà Nisĩna iↄ gbɛ̃́kpaaánↄ ápii.
+
 Ma Lua zĩna Pↄlu ń ma Yesude dee pↄ́ wá sãnuↄ píi wámɛ wa láɛ bee kɛ̃̀ Yesude pↄ́ aa ku Galati bùsuuↄnɛ. Ma zĩnakɛ i bↄ gbɛ̃nazĩna kĩ́io, gbɛ̃nazĩna mɛ́ i a lɛdↄɛkɛo, Yesu Kilisi ń Mae Lua pↄ́ aà bↄ̀ gauo mɛ́ ma zĩ.
 <range>
 Lua wá Mae ń Dii Yesu Kilisio gbɛ̃kɛkɛɛ́, aai á gba aafia.

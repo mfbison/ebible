@@ -23211,6 +23211,140 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Dimii nyɑɑnzei Jesu Kirisi ŋɑ wee. Jesu Kirisii í jɛ tɔkui Dɑvidi, nɔ Dɑvidi mɔ wɑ jɛ tɔkui Aburɑhɑmu.
 Aburɑhɑmui í bí Izɑɑki, Izɑɑki mɔi í bí Zɑkɔbu. Zɑkɔbu mɔi í bí Zudɑ do iɡbɑ̃ɛ do ifɔɛ ŋɑ.
 Zudɑ do Tɑmɑɑ ɑboɛ ɑŋɑ mɔi ɑ̀ bí Fɑrɛsi do Zɑrɑ. Fɑrɛsi mɔ í bí Esiromu. Esiromu mɔ í bí Arɑmu.
@@ -27692,6 +27826,7 @@ Inɛ ŋɑ iyi ì nɑɑò wɑ nsɛi ŋɑu ihɛ̃ ŋɑ ɑ kù ce ilei mii ndii ile
 Nɑ nŋu, bii Demɛtiusi do ɡbɛdɛ ŋɑ iyi ɑ̀ wɑ bi tɛɛ ŋɑu ɑ̀ nɛ ide ɡɔ do inɛ ɡɔi ɑ̀ jilɛ ɑjɔ ŋɑ iyi ɑ̀ yɑ ce kiiti do woo ce kiiti ŋɑ, i jɔ̀ ŋɑ ɑ ce ide nŋɑ bɛ.
 Nɔ bii ì nɛ ide ɡɔ si ɑntɑɛ mɑ́ ŋɑ, ɑɑ yɔkɔ i wũɑɛ bi inɛ nɡboi woo ce kiiti ŋɑ.
 Aɑ yɔkɔ ɑ yɛ tɑɑle nwɑ ɑ ni ɑwɑi ɑ̀ dede ijɑ si idei nnyiu ihɛ̃ domi kù nɛ yɑɑse. Bɛi ɑ̀ bee wɑ yɑɑsei ideu ɑ kɑɑ kɑ bɑ iyi ɑɑ kɑ fɔ mɔm.
+Iyi í fɔ bɛɛbɛ í tɑ̃ ŋɔi í jɔ̀ zɑmɑɑu í fɑnɡɑɑ.   
 Iyi hoyɑ hoyɑu í leekĩ ŋɔi Pɔlu í tɔtɔɔ inɛ ŋɑ iyi ɑ̀ wɑɑ too kpɑ̃ɑi Jesu ŋɑu í mu nŋɑ ɡbuɡbɑ̃ nɔ í tɔɔ ŋɑ sukudɔ̃ í bɛi í nɛ ilɛi Mɑsedɔni.
 Í dɑbii si ilɛu fei í muɑ inɛ ŋɑ iyi ɑ̀ wɑɑ too kpɑ̃ɑi Jesu ŋɑ ɡbuɡbɑ̃ ntɔ ntɔ, í bɛi í to ilɛi Gɛrɛsi
 í ce bɛ cukpɑ mɛɛtɑ. Wɑɑti iyi wɑ bi ɑkɔi inyi ku lɔ ku bɔ ilɛi Siri ŋɔi í ɡbɔ iyi Zuifu ŋɑ ɑ̀ wɑɑ dɛ nŋu ku kpɑ. Nɑ nŋu, í dɑsi idɔ nŋu ku too do ikpɑ Mɑsedɔni mɑ́.
@@ -29122,6 +29257,7 @@ Nɑ ŋɔi í ce ǹ kɔ nŋɛ mii ŋɑu ihɛ̃ hɑi wɑɑti iyi ǹ wɑ n jĩò
 Iyi í ɡbe nsɛi, iŋɛ inɛm ŋɑ, i jɔ̀ i nɛ inɔ didɔ̃ ŋɑ, i ce kookɑɑi i jɛò inɛ ŋɑ iyi ɑ̀ kɔ̃, i yɑ mɑɑ muɑ njɛ ɡbuɡbɑ̃ ŋɑ. I ce ɑnu ɑkɑ̃ ŋɑ, i wɛɛò lɑɑkɑi ku sũ ŋɑ. Ilɑɑɔ̃ ku wɛɛ do iŋɛ, nŋu iyi í bi wɑ nɔ wɑ mu nwɑ lɑɑkɑi ku sũ.
 I ce njɛ fɔɔ do kubi jiidɑ ŋɑ. Woo dɑsi nɑɑnɛ ŋɑu fei ɑ̀ wɑɑ ce ŋɛ fɔɔ.
 Didɔ̃i Lɑfɛ̃ɛ Jesu Kirisi, do kubii Ilɑɑɔ̃, do ɑnu ɑkɑ̃i Hundei Ilɑɑɔ̃ ku wɛɛ do iŋɛ fei.
+
 Amu Pɔlu woo bɛu, ɑmui ǹ kɔ nŋɛ tiɑu ihɛ̃ wɑ. Kù jɛ ɑmɑnɛi í kpem ǹ jɛò woo bɛ, kù nɔ kù jɛ inɛ ɡɔi í bɛm. Jesu Kirisii í kpem, nŋu do Ilɑɑɔ̃ Bɑɑbɑ iyi í jũu hɑi si bɑlɛ.
 Amu do kpɑɑsi woo dɑsi nɑɑnɛ ŋɑ iyi ɑ̀ wɑ ihɛ̃ fei ɑ̀ ce iɡbɛi inɛi Jesu ŋɑ iyi ɑ̀ wɑ ilɛi Gɑlɑti fɔɔ.
 Ilɑɑɔ̃ Bɑɑbɑ do Lɑfɛ̃ɛ Jesu Kirisi ɑ mu nŋɛ didɔ̃ do lɑɑkɑi ku sũ.

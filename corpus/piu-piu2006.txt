@@ -926,6 +926,7 @@ Tjikupalu kuliṉu yara, palumpa watjirra tjuṯangku watjaṉutjangka. Yalatjiy
 <range>
 <range>
 <range>
+
 Tjikupanyangarri yankula ngururrpa munga maṉkurrpa ngarrirra, paluru waarrkana maṉkurrpa watjara wantirriyaṉu, palumpa kaaka Yitjuwunya watjantjaku. Waarrkana maṉkurrpaya maa tjarrparra maḻaku parrpaṯu yanu Tjikupala watjalkitja. “Yitjuwunyangarri ngalya yananyi pikaku tjilirratjarra tjuṯa, yantaṯa puupala.” Tjikupanyangarri kulira nguḻurringu. Palunyatjanu Tjikupalu tjapiṉu, Katutjanya, “Katutja, nyuntuṉin watjaṉu ngayuku ngurrakutu maḻaku yankunytjaku. Yiltaṉin ngampuṯu yaṉṯayaṉṯalku? Ngayuluṉanta nguḻulu tjapiṉi, ngayuku kaakalu pungkupayingka. Panyapaṉin yirriṯi watjaṉu, nyuntulanyatjun yaṉṯayaṉṯantjaku, ngayuku walytja ngaṉṯitja tjuṯa nyinanytjaku ngurra Kayinanala, palya. Kanalalanyatju mirri pungkupayingka, maama tjuṯa anta pipirri tjuṯa!” Mungangkaya ngarrirra Tjikupalu pakara nanikuta tjuṯa kapuṯura wantingu, tuu yantaṯan tuuntiyi, Yitjuwuku wantirriyalkitjalu. Paluru palumpa waarrkana tjuṯa yaḻṯirra watjaṉu, “Nanikuta ngaanpanyaya kati yurrunpa!, ngayuluṉa ngaangka nyinanyingka. Yitjuwulu nyurranya nyakula yalatjilu tjapilku, ‘Nanikuta ngaan tjuṯa nganaku? Yaalytjikutunyurra katinyi?’ Yalatjiluya watjala! ‘Ngaa tjuṯa yinytjanulunta yiyaṉu, nyuntupa waarrkanalu, Tjikupalu. Paluru maḻawana ngalya yananyi.’” Palunyatjanu Tjikupalu waarrkana kutjupa tjuṯanya yaḻṯirra watjaṉu, “Nanikuta tjuṯaya katingu. Ngaṉṯiwanaluya tjiipi tjuṯa kati!, tuu yantaṯan tuuntiyi. Ngayuluṉa nyinanyi. Yitjuwulu nyurranya nyakula yalatjilu tjapilku, ‘Tjiipi ngaan tjuṯa nganaku? Yaalytjikutunyurra katinyi?’ Yalatjiluya watjala!, ‘Ngaa tjuṯa yinytjanulunta yiyaṉu, nyuntupa waarrkanalu, Tjikupalu. Paluru maḻawana ngalya yananyi.’” Palulanguru piyuku paluru wantirriyaṉu kamula wiima tjaatiyipala anta puluka pipitiyipala, tuungkiyi tjaatiyipala. Tjikupalu kulira wantirriyaṉura, “Yitjuwulu kuka tjuṯa nyakula tjingurutju kalyparriku, yirriṯiṉa ngayulu ngunytjilyinutjangka.”
 <range>
 <range>
@@ -1741,6 +1742,10 @@ Mayutju Katutjalu Muutjanya yalatji watjaṉu, “Karrukutu Piirunya paltjilkitj
 <range>
 <range>
 <range>
+
+
+
+
 Mayutju Katutjalu Muutjanya watjaṉu, “Yitjipinya ngurraraku mayutju tiṉakutu yankula yalatji tjakultjurra! ‘Yipuru wangkapayi tjuṯaku mayutju tiṉalulinyatju watjaṉu yalatji, “Ngayuku walytja tjuṯa tjananya wantirriyala kanyilwiyangku!, yankulaya ngayunya waḻkuntjaku. Nyuntu kulilwiyangku kutu kanyiṉingka, ngayuluṉa tjananya nyurrangarrimpa kuka tjuṯaṉa pungkula wiyalku. Pika tiṉatjarraya ngarala wiyarriku, naanytja tjuṯa, tuungkiyi tjuṯa, kamula, puluka, tjiipikamu nanikuta tjuṯaṯarra. Yalatji tjuṯaya yiluku, kanya kuka kutjupa tjuṯa Yitjurilaku ngaṉṯitja tjuṯaku ngulytju tjanampa kana ngarala waṉiku, yilunytjawiya. Yalatji watjara mungawinkiṉa nyurrampa pungku.” ’” Muutjalukamu Yiranalupula Yitjipiku mayutju tiṉakutu yankula panyapa tjakultjunu. Tjiṉṯu kutjupangka Yitjipinya ngurrara tjuṯaku tjanampa kuka yilurra wiyarringu, kanya Yipuru wangkapayiku tjanampa kana kutu ngarala waṉingi, yiluwiya. Piirulu tjananya militjitjingku kanyiṉingi, Yitjurilaku ngaṉṯitja tjuṯa.
 <range>
 <range>
@@ -2067,6 +2072,7 @@ Katutjalu yalatji watjaṉu, “Ngayuluṉa nyurrangarrimpa mayutju tiṉa nyina
 <range>
 <range>
 <range>
+
 
 
 
@@ -2826,6 +2832,13 @@ Nintingku palyalpayi tjuṯa tjananya Muutjalu nuuwimilara yaḻṯingu. Waarrka
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
 
 
 
@@ -4228,6 +4241,21 @@ Palunyatjanuya yaṉangu tjuṯangku palunya tjuṯaku ngurra wantirra yankula w
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Mayutju Katutjalu Muutjanya watjaṉu, “Yaṉangu tjuṯaya walytjararranpa tuwalpala nyinarra waṉinyi. Walytjararranpa Ruupinaku ngaṉṯitja tjuṯa nyinanyi, mayutju tiṉa tjanampa. Walytjararranpa kutjupa Tjuutaku ngaṉṯitja tjuṯaku nyinanyi mayutju tiṉa kutjupa. Yalatjiya mayutju tuwalpala nyinanyi walytjararranpa tuwalpalakuṉu. Tjana watiya katiyankupayi, kaḻi nguwanpa. Nyuntu mayutju palunya tjuṯangka tjananya watjala!, tjanaya watiya palunya ngalya katirra nyuntunya yungkunytjaku. Mayutju kutjungkunta watiya yunganyingka, mantjira nyuntu watiya palula yini wakala!, mayutju palunya. Mayutju kutjupangkunta watiya yunganyingka, nyuntu mantjira watiya palula yini wakala!, mayutju palunya. Yalatji watiya tuwalpalangka mayutju yini tuwalpala wakala! Wakara watiya palunya tjuṯa katirra tjaatji kalikingka tjarrparra pukutju palula yila paṉangka tjurra!, puḻi wirulypa kutjarratjarrangka, watiya kutju ngarrirra yukiritjarrarrinytjaku. Yukiritjarrarrinytja yininyurra nyakula nintingku kulilku, mayutju ngayuluṉa nyinatjunutja.” Palunyatjanu Muutjalu watiya tjuṯa tjanampa mantjira yini wakaṉingi, watiya kutjuṯu kutjuṯungka, Yiranakuṉu watiyangkaṯarra. Watiya walytjangka Muutjalu mantjira wakalwiyangku wantingu. Mayutju kutjupa tjuṯaku kutju tjanampa watiya tjuṯangka wakara katirra tjunu. Mungawinki Muutjalu yankula tjaatji kalikingka tjarrpangu, watiya palunya tjuṯa ngurrtjalkitja. Paluru nyangu watiya kutju yukiritjarrarrirra ngarringitja, mayi yuṉmitjarra. Nyakula yini Yirananyalpi nyangu. Watiya tuwalpala palunya mantjira katirra Muutjalu tjananya nintiṉu, yaṉangu tjuṯa tjungu ngaranytjala. Watiya mangarritjarra nyakulaya yini Yirananyatjarra mayutju lipinpala paluru watiya walytjangku walytjangkuyanku mantjira kanyira waṉingi. Mayutju Katutjalu Muutjanya yalatji watjaṉu, “Yiranaku watiya mantjira maḻaku katirra tjaatji kalikingka tjurra!, pukutju palula, kutu ngarrinytjaku. Puṯu kulilpayi tjuṯangku watiya palunya mangarritjarra nyakula kulintjaku, ngayunya panypurangkuwiyangku.” Muutjalu watiya palunya mantjira katirra pakutju palula tjunkula wantingu.
 <range>
 <range>
@@ -4845,6 +4873,7 @@ Mayutju Katutjalu Muutjanya watjaṉu, “Ngayuluṉa nyupalinya Yirananya ngurr
 
 
 
+
 Ngula Katutjalu Muutjanya yalatji watjaṉu, “Yitjurilaku walytja ngaṉṯitja tjuṯa tjananya yalatji watjala! Ngurra Kayinanalakutu yankula mirri pungkuyinkula tjananya nyurrangarri ngurra tjanampaṉu kanyilku. Kanyiranyurra tawunu tjikitjipala ngurrtjara watjantjaku, tawunu palula tjanala yaṉangu mirri pungkupayi tjalkaḻungkula kumpintjaku. Tawunu palunya tjuṯangka yaṉangu mirri pungkupayi tjuṯa tjalkaḻungkula kumpira kana nyinanytjaku, ngaparrtjingku tjananya pungkutjipingkamarra. Yaṉangu kutjupa kulintjawiyangku yiluntankula tawunu palulakutu tjalkaḻungkula kumpira nyinanytjaku, mirriku walytja tjuṯangkuya wanara ngaparrtjingku mirri pungkutjipingkamarra. Mirriku walytja tjuṯaya wiya tawunu palunya tjuṯangka tjarrpanytjaku, ngaparrtjingku mirri pungkukitja. “Tjinguru mirri pungkukitjangku kulintjawiyangku yaṉangu kutjupa punganyingka, yaṉangu pungutja paluru ngaṉṯi mirrirriku. Palunyatjanu wati paluru palunya pungkula tawunu palulakutu tjalkaḻungkula kana nyinanytjaku. Tjinguru wati kutjupangku nyakunytjawiyangku tjinguru kuḻaṯa palunya waṉirra watilpi kumpira ngarrinyingka wakara mirrintanku. Palunyatjanu wati paluru tawunu palulakutu nguḻulpi tjalkaḻungkula nyinarra kanarringkunytjaku. “Tawunu palula nyinanyingka, kuutawutjungkaya ngaratjunkula watjalku. Wangkarraya watjalku wati palunya wiya ngaparrtjingku mirri pungkunytjaku, wiyakutjura kuḻaṯa palunya kulilwiyangku waṉirra wakaṉutjangka. Yalatji watjaṉutjangka wati palunya nyinanytjaku ngurra palula, ngurra walytja palulakutu piyuku yankunytjawiya, mirriku walytja tjuṯangku paṯara pungkutjipingkamarra. Tuḻkuku mayutju tiṉa mirrirrinyingka kutju, pakara ngurra walytjakutu ngula piyuku yankunytjaku, nyinanytjakitja. “Tjinguru wati kutjupangku yaṉangu kutjupaku kuyarrirra mirri pungkula, paluru tjinguru tawunu palulakutu tjalkaḻungku, kana nyinanytjakitja. Palunyatjanu tawunu palula kuutawutjungkaya wangkarra watjalku, wati palunya ngaparrtjingku mirri pungkunytjaku. “Tjinguru yaṉangu kutjupangku rawa mulyarrara nyinarra ngankirrikutu yuṉṯulku, punkara mirrirrinytjaku. Palunyatjanu mirri palumpa walytja ilatjangku wanara ngaparrtjingku mirri pungkunytjaku. “Wati kutjupa mulyarrarrirra mirri punganyingka, ngurra paṉa palunya kuyarringku. Mirri pungkupayi palunya ngaparrtjingku mirri punganyingka, ngurra, paṉa kuyarrinytja palyarriku. Palyanyurra nyinanytjaku mulyarrarrirra yaṉangu kutjupa pungkunytjawiya. Ngurraṯarra kuyantjawiyangku kanyintjaku palyangku, ngayulu mayutju Katutjaluṉa nyurrangarrinya watjaṉingka.”
 <range>
 <range>
@@ -5163,6 +5192,9 @@ Yirriṯi Muutjalu Yitjurilaku ngaṉṯitja tjuṯa yalatji watjaṉu, “Mayut
 <range>
 <range>
 <range>
+
+
+
 
 
 
@@ -7839,6 +7871,7 @@ Tjuulalu Tapitanya aḻṯirra watjaṉu, “Nyuntu ngayuku ngurrangka waarrkarr
 <range>
 <range>
 <range>
+
 (18:6-30; 19:; 21:; 23:; 24:; 26:) Tjuulalungarriya kuḻaṯatjarra tjuṯa Pilitjiyanya ngurrara tjuṯa mirri pungutjatjanu Tjarutjalumakutu maḻaku anangi. Yitjurilaku walytja kungka ngaṉṯitja tjuṯangku tawunu tjuṯatjanulu tjakulpa kulira pukuḻarrirra wanaṉu tjananya waḻkuntjakitjangku. Tjilirratjarra tjuṯangka ilawana taanytjirrirra inkayinangi. Alatji tjana inkayinangi, “Tjuulalungarri tjananya tjilirratjarra tjawutjuna kutju iluntanangi, kanya Tapitalungarri tjananya tjilirratjarra tjawutjuna tjuṯa iluntanangi. Tapitanya palyalingku.” Alatjiya ngunytji watjaṉu Tapitanya puḻkapungkunyingka kulira, Tjuulalu Tapitaku kuyarringkula alatji kuliṉu, “Tapitakuya puntura yunyparringanyi. Tjinguru Tapitanyalpiya mayutju tiṉa nyinatjunku ngayunyaṉiya wantirra, aṉangu tjuṯangku.” Palunyatjanu Tjuulanya Tapitaku kutu kuyarringkupayira. Palunyatjanu Tjuulaku ngurrangka Tapitalu kiitawu nguwanpa wangkatjingalpayi, Tjuulanya ataṉmankukitjangku. Palunyangka Tjuulalu Tapitaku mirrpaṉtjungku manguḻṯa wakara iluntankukitjangku puṯaṉu. Tapitalu nyakula tjirrkaṉu. Piyuku Tjuulalu manguḻpa palunya mantjira Tapitanya wakalkitjangku puṯaṉu, piyuku tjirrkantjala. Palunyatjanu Tjuulalu Tapitanya ngurra kutjupakutu wantirriyaṉu. Wantirriyara tjuṯaku mayutju nyinatjunu tjawutjuna kutjuku, ngurra waṉma Tapitanya kutu nyinanytjaku. Tapitalu tjananya pika tjuṯakutu katipayi. Tapitaku waarrkana tjuṯangku tjananya pikangku pungkula nguḻutjingara wantirriyalpayi, kutjupa ngurrara tjuṯa. Mayutju palya nyinanytjala, aṉangu minga Tapitaku yunypa nyinangi, Yitjurilaku walytja ngaṉṯitja tjuṯa, kanya Tjuulanya unytjuwiya nyinangi kutu. Tjuulalu yurrunpa watjaṉu palumpa yuṉṯalpa yurruntitja Tapitaku ungkukitjangku miiṯararrapula nyinanytjaku, Kulayitjanya Tapitalu iluntanutjangka. Tapitaku ungkukitjangku ngunytji tjangkura wati kutjupalpi ungu. Palunyatjanu Tjuulaku yuṉṯalpa kutjupa ini Maakulanya Tapitaku yunytjura nyinangi. Palunyatjanu Tjuulalu Tapitanyaya Pilitjiyanya ngurrara tjuṯangku iluntankunytjaku kuliṉu. Kulira waarrkanangka watjaṉu Tapitangka ankula alatji tjakultjunkunytjaku, “Nyuntu ngayuku waputju nyinaku yuṉṯalpa Maakulanyaṉanta unganyingka. Nyuntu Pilitjiyanya ngurrara antaṯa kutju mirri wakara ilytjanpa kuntara ngalya katinytjaku. Ngalya katirraṉin ungkunyangka uṉṯalpaṉanta ungku.” Tjuulalu kuliṉu, “Tapitalu kutjungku tjananya mirri punganyingka, Pilitjiyanya ngurrara tjuṯangkuya ngururrtjura ngaparrtjingku mirri pungkunytjaku.” Tjuulaku wangka uṉṯalpa ungkukitjalu watjantja waarrkanalu tjakultjunanyingka, Tapitalu kulira yunyparringu. Palunyatjanu Tapitalu tjananya palumpa kuḻaṯatjarra tjuṯa katingu Pilitjiyanya ngurrara tjuṯa pikangku pungkunytjaku. Paluru tjana tuu antaṯa tjuṯa tjananya wakara iluntara ilytjanpa kuntara mantjiṉangi. Ilytjanpa palunya tjuṯa ngalya katirra Tjuulala kurungka kaantamilara ungu. Palunyangka Tapitanya piyuku uti nyakula puṯu kuliṉu. Yalatji palurulpi kuliṉingi, “Katutjalukampa Tapitanya yaṉṯayaṉṯara kanaṉingi.” Palulanguru Tjuulalulpi palumpa uṉṯalpa Maakulanya Tapitanya ungu. Tjuulalu tjananya watjaṉu palumpa waarrkana tjuṯangka, Tjaanatjangkaṯarra, Tapitanya mirri pungkukitjangku. Tjaanatjalu Tjuulanya marrkuṉu wantinytjaku, palunyangka Tjuulanyara yaḻṯururrirra pungkuwiyangku wantikitjangku watjaṉu. Tapitanya piyuku yankula Tjuulaku waaḻangka waarrkarriyankupayi. Mamu panyapangku Tjuulanya nguḻutjingaṉingka, Tapitalu ataṉmankukitjangku mutjika wangkatjingaṉingi. Panyapa Tjuulalu marangku manguḻpa kanyira Tapitanya aṉangu yuti wakalkitjangku puṯaṉu. Tapitanya nguḻu tjirrkara pakara tjalkaḻungu. Tjuulalu piyuku aṉangu uti wakalpayingkamarra, Tapitanyaṯarraya palumpa waarrkanaṯarra tjuṯa tjalkaḻungu tawunu Naapakutu. Ngurra ngaa palula tjaatji ngarangi. Tjaatjiku mayutju tiṉangku ini Yayimalikalu kanyilpayi. Tapitalu Yayimalikangka ngatjiṉu mangarriku, kanya Yayimalikalu watjaṉu, “Mangarri ngayukuṉu walytjawiyaṉa kanyiṉi. Mangarri tjaati kutju ngarrinyi tjaatjingka ngarripayi. Luwu alatji ngaranyingka, miiṯangkanyurra kuwarri ngarrinytjawiyalu palya ngalkunytjaku.” Tapitalu watjaṉu, “Wiyalatju kuwarri miiṯawana ngarringi.” Palunyatjanu Yayimalikalu palumpa ngurrangka tjarrparra puriiti tjaati tjaatjingka tjunkula wantinytjatjanu mantjirara Tapitaku yungu. Tapitanya maralpa nguḻu ngalyankula tjaatji palulakutu yanu, Tjuulalamarra. Paluru Yayimalikanya tjapiṉu, “Kuḻaṯa, tjuuḻan kanyiṉi?” Yayimalikalu Kulayitjaku tjuuḻa waṯawara tjaatjingka ngaratjunkula wantingutja mantjira Tapitaku yungu. Palunyatjanu Tapitanyaṯarraya tawunu Kaatjakutu ankula nyinangi. Tapitanya ngunytji rama nguwanpa nyinangi, Pilitjiyanya ngurrara tjuṯangku mirri pungkupayingkamarra. Palunyatjanu Tapitaṯarraya tawunu Kaatja wantirra ankula kuḻpingka nyinangi. Palumpa kaaka tjuṯaya Tjuulakuṯarra nguḻurrirra Tapitakutu tjungurringu. Tjuṯarringkulaya nyinangi. Palunyatjanuya manta Muwapakutu ankula nyinayinu. Palunyatjanuya tawunu Kiilakutu ankula tjananya pikalu pungu, Pilitjiyanya ngurrara tjuṯa. Alatji tjananya pikangku pungkulaya wantirriyara Kiilanya ngurrara tjuṯa kanaṉu. Palunyatjanu Tapitanyaṯarraya Kiilangka nyinangi. Palunyangka Tjuulalu palumpa tjilirratjarra tjuṯa aḻṯingu, Tapitanyaṯarra tjananya wanaraya pungkukitjangku. Tjuulanyaṯarraya ngalya yananyingka, Tapitalungarriya tjakulpa kulira kurranyu anu puḻi murrpuwana nyinakitja. Palunyatjanu Tjuulaluṯarra tjanampa puṯu ngurriraya maḻaku anu ngurrakutu. Alatji Tjuulalungarriya Tapitanyaṯarra mirri pungkukitjangku tjuṯangara wanalpayi. Tjuulaluṯarra tjananya pungkukitjangkuya wanarankula ngururrpa ngarripayi, puliinangka ngururrpa, yurilta. Kutjarrangara Tapitalu Tjuulanya urilta, kuḻpingkaṯarra ngarriyananyingka wantingu, mirri pungkuwiyalu. Katutjalu mayutju nyinatjunkunytja kulira wantipayi mirri pungkuwiyangku. Tjuulalamarraya Tapitanyangarriya ngurra kutjupawana nyinayinangi.
 <range>
 <range>
@@ -8595,6 +8628,7 @@ Katja wiimapaṯu palunya wiyarringutjangka, Patjipanya yurrukulira yulangu. Pal
 
 
 
+
 (13:1-21; 13:23-29,37-39; 14:21-24; 15:1-15; 16:15-23; 18:1,2,14-15,33; 21:15-22) Tapitaku katja Yamananya palumpa nyarrumpaku, kungka Tamaku yunytjurringkulara nyinangi. Yaḻṯikitjangku puṯu kulira pikatjarra nguwanparringu. Palumpa paapangka Tapitangkara tjapiṉu, palumpa nyarrumpa Tamalu ngalya yankula Yamanaku mangarri kutjara yungkunytjaku. Palunyatjanu Tamalura palumpa kaaka Yamanaku mangarri kutjara piitakutu katirra yungu. Yamanalu palumpa nyarrumpa maḻanypa tjapiṉu, tjungu ngarrikitjangku. Tamalu nguḻurrirra wiya watjaṉu. Palunyatjanu Yamanalu witira ngarritjunkula kanyiṉu. Kanyira mirrpaṉarrirra payira wantirriyaṉu. Wati kutjupaku nyinakitjangku puṯu kulira yularra yanu, kaaka kutjupangka tjakultjunkukitja, Yapatjalumala. Tjakultjunkunytja kulira Yapatjalumanya palumpa kaakaku Yamanaku mirrpaṉpa, pika nyinangi. Yiiya kutjarrarrirra Yapatjalumalu Tapitanya tjapiṉu, tjunguya Tapitaku katja tjuṯa kutjungkarrirra ngalkula pukuḻarrinytjaku. Tapitalu wiya watjaṉingka Yapatjalumalu kutu tjapiṉu kaaka Yamananya kutju yankula tjungungku ngalkula pukuḻarrinytjaku. Tapitalulpi watjaṉu katjararranpa Yamananyaṯarraya palya yankunytjaku. Yankulaya tjungungku ngalkula pulakina tjikira Yamananya rarrirarrirrinytjala, Yapatjalumaku waarrkana tjuṯangkuya mirri pungu, nyarrumpa Tamalara kuya palyaṉutjangka. Yapatjalumalu tjananya tjingapungutjangkaya mirri pungu. Yapatjalumaku maḻanypa kutjupa tjuṯa pakara nguḻurrirra tuungkiyi tjuṯangka kaḻparra ngurra Tjarutjalumakutu maḻakuya yanu. Yamananyaya mirri pungkunytjaku yalatji tjananya tjingapungkula Yapatjalumanya ngurra waṉmakutu ankula nyinangi. Tapitanya yuḻṯurrirra tjuḻurrmankula rawa yulangi. Tjuwapanya nyinangu tjilirratjarra tjuṯaku mayutju. Paluru Tapitanya tjapiṉu, yankula Yapatjalumanya aḻṯirra ngalya katinytjaku. Tapitalu yuwa watjaṉu. Palunyatjanu Yapatjalumanya maḻaku ngalya yankula Tjarutjalumangkalpi nyinanytjala Tapitalu Tjuwapanya watjaṉu, “Yapatjalumanya ngurra kutjupangka nyinanytjaku, ngayukuṉungka wiya. Ngayulu wiya yunytjurringanyi palunya nyakunytjaku.” Yapatjalumanya kutu nyinangu Tapitanya nyakunytjawiya. Yiiya kutjarra paluru ngurra kutjupangka nyinangi. Palunyatjanu Tapitanya Yapatjalumaku kalyparringu. Yiiya puupala Tjarutjalumangka nyinarra Yapatjalumalu kuliṉu mayutju tiṉa nyinakitjangku, aṉangu tjuṯaku. Paluru tjananya yaḻṯirra tjingapungkupayi mayutju nyinatjunkukitjangku, Tapitanya panypurangkula. Kutjupa tjuṯaya Tjarutjalumakutu ngalya yankunytjala, Yapatjalumanya tjanala tjungurrirra tjingapungkupayi mayutju nyinatjunkukitjangku. Yalatji yaṉangu tjuṯalingkura ngulytjurringu. Palunyatjanu yulparirra yankula nyinangi tawunu Yipuranangka. Yipuranangkaya Yapatjalumanyaṯarra waarrkana yantaṯa kutjarra tjungu nyinangi. Tawunu kutjupa tjuṯakutu Yapatjalumalu waarrkana tjuṯa wantirriyaṉu, yara yalatji tjananya tjakultjunkunytjaku, “Yapatjalumanyalpilampa mayutju tiṉa kuwarri nyinaku.” Tapitaluṯarraya Tjarutjalumangka nyinarra kuliṉu, Yapatjalumakuya mayutju tiṉa aṉangu tjuṯa yunyparringutjatjanungka. Palunyatjanungka Tapitalu tjananya palumpa waarrkana tjuṯangka watjaṉu, tjunguya pakara tjalkaḻungkukitjangku. Tapitalu palumpa miita tjuṯaṯarra Tjarutjalumangka wantirra anu. Paluru miiṯa kutjupa tjuṯa tjananya wantikatingu ngurra yaṉṯayaṉṯara kanyintjaku. Yapatjalumanyaṯarraya palumpa waarrkana tjuṯa Tjarutjalumakutu ngalya ankula Tapitaku ngurrangka nyinangi. Yapatjalumaku waarrkana Yatjiyupalalu Yapatjalumanya alatji tjingapungu, “Tapitaku miiṯa tjuṯangka nyuntulpi tjananya ngarri!, ngaangka wantikatinytja tjuṯawana.” Palunyatjanu Yapatjalumalu tjananya kanyiṉu, palumpa paapaku miiṯa tjuṯa, Tapitanya mirrpaṉpara nyinanytjaku. Palunyatjanu Yapatjalumalu tjananya Yitjurilaku walytja tjuṯa tjilirratjarra tjuṯa yaḻṯingu tjungurrinytjaku. Tjungurrirraya Tapitanyaṯarra pungkukitja anu. Palunyatjanu Tapitalu tjananya palumpa tjilirratjarra tjuṯa wantirriyaṉu, Yapatjalumanyaṯarra pikangku pungkunytjaku. Watjaṉu tjananya wantirriyalkitjangku, “Yapatjalumanya wiyanyurra mirri pungkunytjaku, witira kutjuya ngalya kati!” Tapitaku waarrkana tjuṯangku tjananya ngalya ankula pungkula nguḻutjingara wantirriyaṉu. Yapatjalumanya tjalkaḻungkukitja watiyangka yunnguwana miyulatjarra tjalkaḻungu. Palunyatjanu watiyangku mangka witira waralytjunkula kanyiṉingi. Waarrkana kutjupangku nyakula Tjuwapangka tjakultjunu. Tjuwapalu Tapitaku wangka kulira wantirra yankula waralyngarayananyingka kultu wakaṉu. Paluru yalatji wakaṉutjangka Tapitalu kulira yulangi. Tapitanyaṯarraya maḻaku ankula Tjarutjalumangka mayutju tiṉa nyinangi. Ngula Pilitjiyanya ngurrara tjuṯaya tjilirratjarra pikaku tjungurringu. Palunyatjanu tjananya Tapitaluṯarra palumpa tjilirratjarra tjuṯangkuya, pikangku pungkula nguḻutjingara wantirriyaṉu.
 <range>
 <range>
@@ -8865,6 +8899,20 @@ Waaḻa kutjungka kungka kutjarra nyinangu. Ngurra palulakutu wati tjuṯaya ank
 
 
 (4:20-34; 10:1-13) Tjalamunaku waarrkana tjuṯalingku nyinangu. Waarrkana kutjupa tuwalpala tjananya Tjalamunalu mayutju tjuṯa nyinatjunu, ngurra kutjupa kutjupangkaya nyinanytjaku. Mayikamu kuka tjananya yaṉangu tjuṯangka mantjira katipayi, mayutju Tjalamunaku, ngurra Tjarutjalumalakutu. Tjalamunalu tjananya tjukarurru kanyiṉingitjangka, Yitjurilaku walytja ngaṉṯitja tjuṯa yunypa nyinarra waṉingi mayikukamu kukaku puṯu kulintjawiya. Tjalamunaku waarrkana mingaya nyinarra waṉingi. Kutjupa ngurrara tjuṯaṯarra tjanampa Tjalamunanya mayutju tiṉa nyinangi, karru Yupurititjalakutu maa nyinarra waṉinytja tjuṯaku, Pilitjiyanya ngurrara tjuṯakuṯarra, paṉa Yitjipilakutu maa nyinarra waṉinytja tjuṯakuṯarra. Tjuṯangkuya mayutju Tjalamunaku mani yulytjaṯarra ngurrtjara yungkula nyinapayi. Palunyatjanu Tjalamunanya manikamu yulytja tiṉatjarra nyinangi, mayikamu kuka tiṉatjarra. Ninti tiṉangku piipangka yara wakalpayi, tuḻku tjuṯa nintilkitjangku, warrantjakuya. Yukiri yuwankarraku Tjalamunanya nintilingku nyinapayi. Kuka paṉangka nyinanytja tjuṯaku, tjuḻpu tjuṯaku, kuka yuru ngurrara tjuṯaku, yuwankarraku Tjalamunanya ninti nyinapayi. Kutjupa kutjupa ngurrara tjuṯangku Tjalamunanya nintilingku nyinanytjala tjakulpa kulira ngalyankula yunypangku kulilpayi. Tjiipanya ngurrara tjuṯaku mayutju tiṉa kungka nyinapayi. Paluru tjakulpa kulira ngalyanu Tjarutjalumalakutu Tjalamunanya nyakula kulilkitja. Tjalamunangka ngarala wangka marrka puntu kulintjatjanungku tjapiṉu. Tjalamunalu wangka palunya tjuṯa kulira tjukarurrungku nintiṉingi. Kungka Tjiipanya ngurrarangku kulira yunyparringu. Waaḻa tiṉa Tjalamunaku ngurra ngarangu palumpa mani puntu ngarripayi. Puḻi kuulta tiṉa, puḻi tjiilpa tiṉa ngarripayi. Palumpa mayi tiṉa ngarringi, palumpa yulytja tiṉaṯarra. Yalatji kungka paluru nyakula yunyparringu Tjalamunala alatji watjaṉu, “Nyuntu ninti tiṉangku tjananya tjukarurru watjara kanyiṉi. Iltaya nyuntupa walytja tjuṯa nyuntupa waarrkana tjuṯaṯarra yunypaya palya nyinanyi. Ilta nyuntupa mayutju tiṉangku Katutjalunta yunypa nyinarra mayutju tiṉa nyinatjunu, Yitjurilaku walytja ngaṉṯitja tjuṯaku.” Kungka mayutju paluru Tjalamunanya inytjanungku yungu, puḻi kuulta, puḻi tiilyka tjuṯa, ngurutja tjuṯa. Tjalamunalu ngaparrtjilu yulytja tiṉara yungu, kungka paluru tjapiṉingitjangka. Kungka paluru, palumpa waarrkana tjuṯangkuṯarra yulytja tjuṯa kamula tjuṯangka yuṯitjunkula ngurra walytjakutu maḻaku katingu.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tjalamunalu tjananya waarrkana maṉkurrpa iyaṉu tawunu Taayalakutu. Palunya ngurrara tjuṯaku mayutju yini Yaramanya nyinangi. Tjalamunalu tjananya iyaṉu mayutju palula yalatji tjakultjunkunytjaku, “Ngayuku paapa Tapitanya yunytjurringu mayutju Katutjaku tjaatji tiṉa palyalkitja. Yalatjikun ninti nyinanyi. Tapitalu tjananya tjilirratjarra tjuṯa tjuṯangara pikakutu katipayi. Rawangkuya pikangku pungkupayi, kutjupa tjuṯa. Kuwarriya ngurra kutjupa ngurrara tjuṯangkuya wiya pikangkulanyatjuya pungkukitja unytjurringanyi. Pikawiyalatju nyinanyi. Mayutju Katutjalu tjananya kuwarri pikawiyaku marrkuṉu. Palunyatjanuṉa unytjurringanyi Katutjaku tjaatji tiṉa palyalkitja. Nyuntupa waarrkana tjuṯa tjananya wantirriyala!, ngurra Lipananalakutu, watiya tiimpa luutuya atura ngalya katinytjaku, Tjarutjalumalakutu. Tjungungkuya ngayuku waarrkana tjuṯangku watiya tiimpa atura ngalya katimalpa. Nyuntupa waarrkana tjuṯa ngayuluṉa tjananya wayitjimaningka payimilalku. Watjalaṉi! Wayitjimani yaalytjirri ngayulu tjananya yungku?” Yaramalu yara palunya kulira yunyparringu. Palunyatjanu Tjalamunaku waarrkana tjuṯangku Yaramaku waarrkana tjuṯangkuṯarra tjananya watiya tiimpa atura luutu ngalya katipayi, Tjarutjalumakutu tjaatji palyalkitjangku. Tjalamunaku waarrkana kutjupa tjuṯangkuya puḻi walutjanu kilytjukatingutja ngalya katipayi, tjaatji tiṉa palyalkitjangku.
 <range>
 <range>
@@ -9851,6 +9899,7 @@ Yilatjalu mani an yulytja palunya mantjintjawiyangku wantirriyaṉutjangka, palu
 <range>
 <range>
 <range>
+
 (8:1—17:41) Yurrunpa Yitjurilaku walytja ngaṉṯitja tjuṯaku mayutju tiṉa Yiyapanya nyinarra wiyarringu. Palumpa katja Yiyatjayanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Tjurumanya tjanampa mayutju tiṉa nyinarra wiyarringu. Palunyatjanu Tjiyuwayatjanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Tjiyuwatjanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Tjiripuma kutjupa tjanampa mayutju tiṉa nyinarra wiyarringu. Palunyatjanu Tjakarriyatjanya tjanampa mayutju tiṉa nyinarra wiyarringu. Palunyatjanu Tjalumanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Minayimanya tjanampa mayutju tiṉa nyinarra wiyarringu. Palunyatjanu Pikayayanya tjanampa mayutju tiṉa nyinarra wiyarringu. Palunyatjanu Pikanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Wutjiyanya mayutju tiṉa nyinangi, Yitjurilaku walytja ngaṉṯitja tjuṯaku. Wutjiyanya mayutju tiṉa nyinanyingka Yatjiriyanya ngurrara tjuṯangku tjananya yalinytjarranguru ngalya yankula pikangku pungkula maḻaku katingu. Paluru tjana yalinytjarra katirra nyinatjunu Yitjurilaku walytja ngaṉṯitja tjuṯa waarrkana tjuṯa nyinanytjaku. Ngurra palula mayutju tiṉangku pikaṯingku kanyiṉingi. Palunyangka yurrunpa Tjuutaku walytja ngaṉṯitja tjuṯaku mayutju tiṉa Tjiyutjapatanya Tjarutjalumangka nyinarra wiyarringu. Palunyatjanu palumpa katja Tjiyuramanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Yiyatjayanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu kungka Yatjalayanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Tjuwatjanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Yamatjayanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Yatjayanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Tjuutjamanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Yiyatjanya mayutju tiṉa tjanampa nyinarra wiyarringu. Palunyatjanu Yitjikayanya mayutju tiṉa tjanampa Tjuutaku walytja ngaṉṯitja tjuṯaku nyinangi. Paluru mayutju tiṉa nyinanyingka, Yatjiriyanya ngurrara tjuṯangku tjananya Tjamiriyanya ngurrara tjuṯa yalinytjarra katingu, Yitjurilaku walytja ngaṉṯitja tjuṯa.
 <range>
 <range>
@@ -10254,6 +10303,23 @@ Uḻa Tjutjayanya yiiya yiitpala nyinarra mayutju tiṉaya nyinatjunu. Tjutjayan
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12495,17 +12561,6 @@ Papilunanya ngurrara tjuṯaku mayutju Tjaratjanya nyinangi. Mayutju Katutjalu p
 
 
 
-(8:1-10; 9:1-3; 10:10-39) Palunyatjanu Tjuwu tjuṯaya Tjarutjalumangka tjungurringu, ila ngurrara tjuṯaṯarra. Wati Yitjaranyaya tjapiṉu Katutjaku wangka piipa mantjira ngalya katirra riitarrinytjaku. Piipa mantjira aaḻi tiipula nguwanpangka kaḻparra ngarala tjanampa riitarringkula kaḻaḻarringu. Riitarrinytjala yaṉangu yuwankarrangkuya, wati tjuṯangku, kungka tjuṯangku pipirri tjuṯangkuṯarra yarrkangku kuliṉangi. Yitjaralu Yipuru wangka riitarrinytjala kutjupa tjuṯangku tjanampa taaṉamilalpayi Yaramayika wangkaya, tjukarurrungku kulintjaku. Wangka Yaramayikakuya ngaṉṯitja tjuṯa nintirringu ngurra Papilunangka nyinarra. Katutjaku wangka yutiya kulira yulangi, wiyawana nyinangutja. Palunyangka mayutju tjuṯangku tjananya marrkuṉu, “Yulawiyaya ngarama!, kuwarrila yunyparringkula Katutjanya waḻkuntjaku. Yuḻṯa tiṉa ngaatjanya ngaranyi.” Palulanguru tjiṉṯu kutjupangkaya yaṉangu tjuṯangku Katutjanya tjakultjunu, kuya palyaraya nyinangutja. Katutjaku tjukarurru nyinakitjaya tjananya piipangka yini tjunu. Yuwankarraya wangkangu Katutjaku wangkawanaya tjukarurru nyinanytjaku. Katutjaku wangka palunya Muutjalu piipangka yirriṯi wakaṉu.
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-
 
 
 
@@ -12516,6 +12571,25 @@ Papilunanya ngurrara tjuṯaku mayutju Tjaratjanya nyinangi. Mayutju Katutjalu p
 (8:1-10; 9:1-3; 10:10-39) Palunyatjanu Tjuwu tjuṯaya Tjarutjalumangka tjungurringu, ila ngurrara tjuṯaṯarra. Wati Yitjaranyaya tjapiṉu Katutjaku wangka piipa mantjira ngalya katirra riitarrinytjaku. Piipa mantjira aaḻi tiipula nguwanpangka kaḻparra ngarala tjanampa riitarringkula kaḻaḻarringu. Riitarrinytjala yaṉangu yuwankarrangkuya, wati tjuṯangku, kungka tjuṯangku pipirri tjuṯangkuṯarra yarrkangku kuliṉangi. Yitjaralu Yipuru wangka riitarrinytjala kutjupa tjuṯangku tjanampa taaṉamilalpayi Yaramayika wangkaya, tjukarurrungku kulintjaku. Wangka Yaramayikakuya ngaṉṯitja tjuṯa nintirringu ngurra Papilunangka nyinarra. Katutjaku wangka yutiya kulira yulangi, wiyawana nyinangutja. Palunyangka mayutju tjuṯangku tjananya marrkuṉu, “Yulawiyaya ngarama!, kuwarrila yunyparringkula Katutjanya waḻkuntjaku. Yuḻṯa tiṉa ngaatjanya ngaranyi.” Palulanguru tjiṉṯu kutjupangkaya yaṉangu tjuṯangku Katutjanya tjakultjunu, kuya palyaraya nyinangutja. Katutjaku tjukarurru nyinakitjaya tjananya piipangka yini tjunu. Yuwankarraya wangkangu Katutjaku wangkawanaya tjukarurru nyinanytjaku. Katutjaku wangka palunya Muutjalu piipangka yirriṯi wakaṉu.
 <range>
 <range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+
+
+
+
+
+
+
+
+(8:1-10; 9:1-3; 10:10-39) Palunyatjanu Tjuwu tjuṯaya Tjarutjalumangka tjungurringu, ila ngurrara tjuṯaṯarra. Wati Yitjaranyaya tjapiṉu Katutjaku wangka piipa mantjira ngalya katirra riitarrinytjaku. Piipa mantjira aaḻi tiipula nguwanpangka kaḻparra ngarala tjanampa riitarringkula kaḻaḻarringu. Riitarrinytjala yaṉangu yuwankarrangkuya, wati tjuṯangku, kungka tjuṯangku pipirri tjuṯangkuṯarra yarrkangku kuliṉangi. Yitjaralu Yipuru wangka riitarrinytjala kutjupa tjuṯangku tjanampa taaṉamilalpayi Yaramayika wangkaya, tjukarurrungku kulintjaku. Wangka Yaramayikakuya ngaṉṯitja tjuṯa nintirringu ngurra Papilunangka nyinarra. Katutjaku wangka yutiya kulira yulangi, wiyawana nyinangutja. Palunyangka mayutju tjuṯangku tjananya marrkuṉu, “Yulawiyaya ngarama!, kuwarrila yunyparringkula Katutjanya waḻkuntjaku. Yuḻṯa tiṉa ngaatjanya ngaranyi.” Palulanguru tjiṉṯu kutjupangkaya yaṉangu tjuṯangku Katutjanya tjakultjunu, kuya palyaraya nyinangutja. Katutjaku tjukarurru nyinakitjaya tjananya piipangka yini tjunu. Yuwankarraya wangkangu Katutjaku wangkawanaya tjukarurru nyinanytjaku. Katutjaku wangka palunya Muutjalu piipangka yirriṯi wakaṉu.
+<range>
+<range>
+
 
 
 
@@ -13326,6 +13400,14 @@ Wati Tjuupanya pikatjarra nyinarra watjilpa nyinangi, wangkanytjawiya. Rawa yala
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
 
 
 
@@ -17722,6 +17804,8 @@ Papilunanya ngurrara tjuṯangku tjananya Tjarutjalumanya ngurrara tjuṯa tjung
 
 
 
+
+
 (1:; 6:) Tjuutaku walytja ngaṉṯitja tjuṯaku mayutju tjuṯa yalatji nyinangi, Yatjanya, Tjuutjamanya, Yiiyatjanya, Yitjikayanya. Mayutju palunya tjuṯaya nyinanytjala, Yaatjayalu tjananya Katutjaku wangka watjalpayingku marrkulpayi Katutjaku tjukarurru nyinanytjaku. Yaatjayalu tjananya yalatji watjaṉu, “Mayutju tiṉa Yitjikayanya mirrirrinytjala tjukurrpa nguwanpaṉa nyangu. Mayutju Katutjanyaṉa tjaatji tiṉangka mantarra palyatjarra nyangu, mayutjuku tjiiyingka nyinanytjala. Katutjala katu ngarangiya yilkari ngurrara tjirripala. Paluru tjana nyaḻpi tjuṯatjarra ngarangi, tjikitjipalatjarra. Ilkari ngurrarangku tjakultjunu ilkari ngurrara kutjupanya, ‘Mayutju Katutjanya tjukarurru nyinapayi, palyalampa mayutju tiṉa, maṯupurra. Katutjalu paawu puntutjarrangku tjukarurru palyalpayi ngurra tjuṯawanangku.’” Palunyatjanu Yaatjayalu panyapa nyakula Katutjanya watjaṉu, “Kuunyingkuṉa kuya kutu palyalpayi.” Palunyatjanu ilkari ngurrara kutjungku waru pirilyi nguwanpa mantjira yankula Yaatjayala tjaangka tjunu. Tjunkula Yaatjayalakutu watjaṉu, “Pirilyitjarrangkuṉanta tjaangka pampuntjala nyuntupa kuya Katutjalu waṉingu.” Palunyatjanu Katutjalu ilkari ngurrara kutjupa tjuṯangka wangkangu yalatji, “Ngananyala wantirriyalku nganampa waarrka palyantjaku? Ngananyalampa waarrkarriku?” Palunyatjanu Yaatjayalu watjaṉu, “Ngaatjaṉa ngaranyi. Ngayunyaṉiya wantirriyala!” Palunyatjanu Katutjalu watjaṉu Yaatjayanya, “Yankula tjananya yaṉangu tjuṯangka yalatji tjakultjurra!, ‘Yiltanyurra wangka kulilku. Kuliranyurra wantiku. Yiltanyurra kurungku nyaku Katutjalu palyaṉutja. Nyakulanyurra wantiku.’” (1:3; 1:18; 3:16; 5:) Tjuutaku walytja ngaṉṯitja tjuṯa Katutjaku tjukarurruwiya nyinanytjala, Yaatjayalu tjananya yalatji langangkatjunu, “Ngayuku pipirri nguwanpa ngayulu nyurrangarrinya yaṉṯayaṉṯara kanyilpayi, kanyanyurra yunytjuwiya nyinanyi. Puluka tjuṯangku mayutju walytjaku kulira ngaranyi. Tuungkiyiṯarra mayutju walytjaku kulira ngaranyi, kanya nyurrangarri ngayunya kulira wantinyi. Yitjurilaku walytja ngaṉṯitja tjuṯa nyurrangarri ngayunya mayutju tiṉa kulira wantinyi. “Kutjupa tjuṯangkunyurra waaḻa tjuṯa payimilara kanyiṉi, kanya kutjupa tjuṯa waaḻawiya nyinanyi. Ngurra paṉa tjuṯanyurra payimilara kanyiṉi, kanya kutjupa tjuṯa ngurrawiya nyinanyi. Yalatji payimilara waaḻa tjuṯa an yulytja tiṉatjarra nyinakitjanyurra yunytjurringanyi, mayutju tiṉa tjuṯa nguwanpa. Waarrkana tjuṯaṯarranyurra kanyiṉi liitjipaka tjuṯangku. Wiyawananyurra nyinanyi, yaṉangu kutjupaku wiya nyurrangarri yaḻṯururringanyi. Palunyatjanu ngayuluṉa nyurrangarrinya panitjimilalku. “Kutjupa tjuṯanyurra pulakinaku kutju yunytjurrirra nyinapayi. Yunytjurringkulanyurra tjikira nyinapayi. Tilayitikutu pakara pulakinaku tjikilkitjangku kuliranyurra yankupayi. Mungangkanyurra kutu tjikira pikarringkupayi. Palunyatjanu ngayulu nyurrangarrinya panitjimilalku ngayuku Katutjaku kulintjawiya, pulakinaku kutju kulilpayi. “Pulitjimana tjuṯangku mayutju kutjupa tjuṯangkuṯarraya yaṉangu maralpa tjuṯaku tjukarurrungku palyantjawiyangku wantipayi, yaṉangu kutjupangku yarrkangku tjingapungkula mani yungkunytjala. Mayutju paluru tjana tjukarurru palyantjawiyangku wantipayi tjananya, manitjirratjangku. Mayutju kutjupa tjuṯaṯarra paluru tjana nguwanpa wiyawana nyinangi.” Yalatji Yaatjayalu tjananya marrkuṉu. “Kungka kutjupa tjuṯangkuya mantarraku kutju kulira nyinapayi. Kungka kutjupa tjuṯangkuya riinga tjuṯaku, nikilitji tjuṯaku kutju kulira nyinapayi, Katutjaku kulintjawiya.” Palunya tjananya Yaatjayalu marrkuṉu. Yaṉangu tjuṯangka tjanala Yaatjayalu yalatji marrkulpayi, kuya palyalwiya nyinanytjaku. “Yalatjiya kulila!, mayutju Katutjalu nyurrangarrinya watjaṉi, ‘Kuyatjarranyurra nyinanyi mantarra kuyatjarra nguwanpa. Ngayuluṉa nyurrampa Katutjalu kuya waṉinytjala, mantarra tjulkuratjarralpi, kiliinalpinyurra nyinaku, kuyatjarrawiya.’”
 <range>
 <range>
@@ -17952,6 +18036,7 @@ Papilunanya ngurrara tjuṯangku tjananya Tjarutjalumanya ngurrara tjuṯa tjung
 
 
 
+
 (9:; 11:; 53:) Kurayitjanya kanalpayilampa ngalya yankunytjaku Yaatjayalu irriṯi yalatji watjaṉu, “Yaṉangu tjuṯaya mungawana nguwanpaya nyinarra waṉinyi, kuya kutjuya kulira nyinapayi, mungangka kutu nyinakitjaya yunytjurringanyi. Yalatji nyinarraya tili tiṉa nguwanpa nyakulpi. Kuyatjarraya nyinaku mirrirrikitja. Paluru tjana tili tiṉa nguwanpa Kurayitjanya nyaku. Nyakulaya yalatji nintingku kulilku, ‘Katutjalulampa palumpa katja nyinatjunu. Yiṯi wiima nyinarra tiṉarriku. Mayutju tiṉalampa yilta nyinaku. Palunyangkala yalatji katja palunya waḻkula! Katja palunya palyalingkulampa nyinaku. Palurulanya nintilku Katutjanya. Yilta katja palunya mayutju tiṉalampa nyinaku, Katutjanyapula paawu kutjutjarra. Katja paluru paapa tiṉa nguwanpalampa nyinaku. Palurulanya Katutjaku kalypa nyinatjunkupayi. Kanalpayi paluru Kurayitjalulanya yaṉangu tjuṯa yaṉṯayaṉṯalku, kutulanya yaṉṯayaṉṯara kanyinmalpa, ngula nyinanytja tjuṯaṯarra. Mayutju tiṉa Tapitalu tjananya tjukarurru kanyintja nguwanpa, kanalpayi paluru tjananya Tapitaku walytja ngaṉṯitja tjuṯa tjukarurrungku tjananya kutu yaṉṯayaṉṯanmalpa. ‘Watiya piḻṯirringu. Palulanguru watiya palula yukiri nyuwana pakaṉu Yukiri nyuwana pakaṉutja nguwanpa, kanalpayi palunya yutirringkula kanalampa nyinaku. Yirriṯi wati Tjiitjiyinya Tapitaku paapa mirrirringu, palunyatjanu ngula palumpa walytja ngaṉṯitja kana nyinaku. Kanalpayi paluru ninti puntu nyinaku, Katutjaku kurrunpatjarra. Paluru nguḻuwiya nyinarra tjukarurrungku tjananya nintinmalpa. Uwankarraku ninti nyinarra Kurayitjanya mayutju Katutjaku waarrkana nguwanpa nyinaku. ‘Kanalpayi paluru tjananya aṉangu tjuṯa tjukarurrungku watjalku maralpa tjuṯa yaṉṯayaṉṯalkitjangku, mayutju tjuṯaku nguḻurringkunytjawiyangku. Mayutju paluru tjana puṯu tjingapungku Kurayitjalu maralpa tjuṯanya wantinytjaku.’” Yaatjayalulanya nintiṉu kanalpayi Kurayitjanya nganampa kuya waṉikitja tjitjaku. Yaatjaya paluru tjananya yalatji tjakultjunu, “Nganaṉanya tjitjantankutjipingkamarra Kurayitjanyalampa tjitjaku nganampa kuya waṉikitja. Yurrunpala wiyawanangku yalatji kuliṉu, ‘Paluru tjitjaku Katutjalu ngaparrtjingku pungkunytjala.’ Yalatji wiya. Nganampa kuya waṉikitja paluru tjitjaku, nganaṉanya kuyatjarra Katutjalu pungkupayingkamarra. Kurayitja paluru tjitjakulampa, nganaṉa Katutjaku kalypalpi nyinanytjaku. Kurayitja palunya tjana yalatji tjitjantankunytjala Katutjalu kuyalampa waṉiku kana kutu nyinanytjaku. Yalatji Katutjalulanya kana nyinatjunku nganampa kuyanguru Kurayitjanya mirrirringutjangka.” Yalatji Katutjalu Yaatjayanya yirriṯi nintiṉu paluru piipangka wakantjaku. Yaatjayalu yalatji watjaṉu Kurayitjanyalampa kuya waṉikitja waralyngarala tjitjanytjaku, yurrunpa.
 <range>
 <range>
@@ -18791,6 +18876,7 @@ Papilunanya ngurrara tjuṯangku tjananya Tjarutjalumanya ngurrara tjuṯa tjung
 <range>
 <range>
 <range>
+
 
 
 
@@ -19242,6 +19328,7 @@ Papilunanya ngurrara tjuṯangku tjananya Tjarutjalumanya ngurrara tjuṯa tjung
 
 
 (8:22; 14:20,21) Tjirimayanya tjanampa yaṉangu tjuṯaku watjilpa yulangu, kulintjawiyangkuya kuya kutu palyaṉingi. Yalatji tjanala watjaṉu, “Kuya waṉirra palyalpayi yaalytji? Ngangkaritjarra nguwanpa yaalytji? Paṉa Kiliitanya ngurrara tjuṯangku mirritjina tjuṯa kanyira puṯu ngangkaritjunkupayi, kuya waṉikitjangku. Palunyatjanu kutunyurra ngayuku walytja tjuṯa kuyatjarra nyinarra waṉinyi.” Tjirimayalu tjanampa Katutjanya yalatji tjapiṉu, “Yiltalatjunta wiyawana nyinarra kuya palyalpayi nganampatju irriṯi wiyarringutja tjuṯaṯarra. Tjungungkulatjunta mayutju Katutjala kuya palyara tjakultjunanyi. Irriṯi nyinanytja tjuṯanya tjananya nyuntu watjaṉu tjanampaṉu ngaṉṯitja tjuṯa yaṉṯayaṉṯalkitjangku. Palunyatjanu nganaṉanyatju yaṉṯayaṉṯara kanyila!, wantinytjawiyangku. Nyuntupalatju tjukarurru kutu nyinakitja yunytjurringanyi.”
+
 
 
 
@@ -21380,6 +21467,11 @@ Tjirimayanyaya karrpira nyinatjunu kutjupa tjuṯawana ngurra Papilunalakutu kat
 
 
 
+
+
+
+
+
 (1:; 2:; 3:; 34:; 36:) Papilunanya ngurrara tjuṯangku tjananya Tjarutjalumanya ngurrara tjuṯa tjungura tjananya katirra kanyiṉingi ngurra Papilunangka, Tjarutjalumangka yila nyinanytja tjuṯaṯarra. Tjilirratjarra tjuṯangku tjananya kanyiṉangi ngurra walytjakutu rayitpayiki tjalkaḻungkupayingkamarra. Ngurra palulaya nyinarra watjilarringu, ngurra walytjaku. Yalatji watjilpa nyinarra kuliraya yalatji piipangka wakaṉu, “Ngurra Papilunangkalatju karrungka nyinarra yulangi, ngurra Tjarutjalumalakutu rayitpayiki yankukitja. Kiitawu wangkatjingantjawiyangkulatju katu tjunkula wantingu. Papilunanya ngurrara tjuṯangkulanyatju puṯu yinkatjingalkitjangku yalatjiya watjaṉu, ‘Tuḻku nyurrangarri Tjarutjalumala yinkapayinyurra, kuwarriya wangkatjingaraya yinka!’ Nganaṉatju Tjarutjalumanya ngurrara tjuṯangku tjananya watjaṉu, ‘Wiya. Ngurra kutjupangka wiyalatju yunyparrirra yinkakitjangku kuliṉi.’” Ngurra Papilunangka wati Yitjikiyalanya Katutjaku wangka watjalpayi nyinangi. Katutjalu nintintjala Yitjikiyalalu tjukurrpa nyangu yalatji. Kana nyinapayi puupala parra yankupayi, wiilatjarra nguwanpa. Yalatji nyakula kutjupa nyangu yaṉangu nguwanpa tjiiyingka nyinanytjala. Yaṉangu nguwanpa paluru Yitjikiyalanya piipa karrpilpa nintiṉu. Nintira watjaṉu ngalkunytjaku. Yitjikiyalalu ngalkuṉu. Palunyatjanu yaṉangu nguwanpa paluru Yitjikiyalanya watjaṉu, yankula Katutjaku wangka tjakultjunkunytjaku, Yitjurilaku walytja ngaṉṯitja tjuṯangka. Yalatji Yitjikiyalalu tjukurrmankula nyangu. Yitjikiyalalu tjananya yaṉangu tjuṯangka wangka kutjupa tjuṯa watjara, wangka yalatji tjananya mayutju tjuṯangka watjaṉu, Katutjalu nintintjala, “Ngayulu nyurrangarrinya mayutju tjuṯa watjaṉi. Tjiipi tjuṯaku mayutju nguwanpanyurra nyinanyi. Tjiipi tjuṯa nguwanpaya Yitjurilaku walytja ngaṉṯitja tjuṯa nyinarra waṉinyi. Tjiipiku mayutju tjuṯa nguwanpangku tjananya wiya nyurrangarri tjukarurrungku kanyilpayi. Tjiipiku mayutjungku mayi palyakutu tjiipi tjuṯa katipayi. Mayutju palunya nguwanpa wiyanyurra nyinanyi, wiyanyurra yaṉangu tjuṯa palyangku yaṉṯayaṉṯara kanyilpayi. Walytjaku kutjunyurra kulira nyinapayi yaṉangu tjuṯa tjukarurru kanyintjawiya. Yitjurilaku ngaṉṯitja tjuṯanyurra kutjupa kutjupa tjuṯangka kuwarri nyinarra waṉinyi, ngurra walytjawiyangka. Ngayulu nyurrangarrinya tjungulku ngurra walytjangkalpinyurra nyinanytjaku. Ngurra walytjangka ngayulu nyurrangarrinya yaṉṯayaṉṯanmalpa.” Yitjikiyalalu tjananya yaṉangu tjuṯangka Katutjaku wangka piyuku watjaṉu yalatji, “Ngulaṉa nyurranya Katutjalu ngurra walytjakutu rayitpayiki katiku, Tjarutjalumalakutu. Ngurra palula nyurrangarri tjuṯalingku nyinaku. Waaḻa palyara mayi pakaltjingara palyalpinyurra piyuku ngurra palula nyinaku. Palunyatjanutjunyurra ngayuku wangkaku ninti nyinamalpa. Yaṉangu kutjungka kurrunpa walytjaṉa mantjira tjunku kurrunpa kutjupa. Palunyatjanu yaṉangu kutjupangkaṯarra kurrunpa walytja mantjira ngayulu kutjupalpiṉa tjunku. Yalatjiṉa nyurrangarrila yaṉangu tjuṯangka tjunku kurrunpa kutjupa, ngayukutjunyurra tjukarurru kutu nyinanytjaku. Ngayuku kurrunpaṯarra ngayulu nyurrangarrila tjarrpatjunku. Kurrunpa paluru nyurrangarrinya rapalku, ngayuku wangkaku nyurrangarri tjukarurru kutu nyinanytjaku.”
 <range>
 <range>
@@ -21941,6 +22033,9 @@ Tjana wati tjirripala palunya Tjatarakanya, Mitjakanya, Yapinikunya ruupangka ta
 
 
 
+
+
+
 Papilunanya ngurrara tjuṯaku mayutju tiṉa Nipukanitjanya nyinarra mirrirringu. Palunyatjanu palumpa katja Pilytjatjanya tjanampa mayutju tiṉa nyinangi. Mayutju Pilytjatjalu tjananya palumpa waarrkana mayutju tjuṯa yaḻṯingu, tjunguya ngalkula tjikira yunyparrinytjaku. Tjungurringkulaya pulakina tjikintjala Pilytjatjalu tjananya waarrkana kutjupa tjuṯangka watjaṉu yankula panikina palya tjuṯa mantjira ngalya katinytjaku. Panikina palunya tjuṯa palumpa paapangkungarri yirriṯi mantjiṉu Katutjaku tjaatjingka, tawunu Tjarutjalumangka. Mantjiraya ngalya katinytjala panikina palunya tjuṯangka tjana pulakina yintira tjikilpayi, Katutjanya nguwanpa kutjupa tjuṯa waḻkulpayi. Katutjaku yulytjangka tjikira Katutjanya nguwanpa kutjupa tjuṯa waḻkuntjawiyangkuya wantimara. Palunyangka waaḻangka katu marangku kutu wangka wakara wanaṉu, yaṉangungku ngarala wakantjawiya. Mayutju Pilytjatjalu wakaṉutja nyakula puṯu riitarrirra nguḻurringkula tititingarangu. Waarrkana kutjungka paluru raapangku watjaṉu ninti tjuṯa tjananya yaḻṯirra ngalya katinytjaku. Ngalya yankulaya ngaranytjala mayutju Pilytjatjalu tjananya watjaṉu, “Katuya nyawa!, waaḻangka wakaṉutja ngaranyi. Puṯulatju riitarringu, wangka kutjupa ngaranyi. Kutjungkuṉi riitarrirra nintintjala, wati palunya mantarra palyangkalpiṉa tjarrpatjunkula nyinatjunku.” Puṯuya riitarrirra nintintjala kutjupangku watjaṉu Taniyalanya yaḻṯinytjaku. Taniyalanya ngalya yankula ngaranytjala, mayutju Pilytjatjalu tjapiṉu wangka palunya riitarrirra nintintjaku. Palunyatjanu Taniyalalu Pilytjatjanya alatji watjaṉu, “Nyuntupa paapa, kutu Katutjaku wiyawana nyinarra tjukarurrurringkula palyalpi nyinapayi. Palunya nguwanpa, nyuntu Pilytjatja, wiyanu palya nyinanyi. Katutjaku yulytjanyurra panikina tjuṯa mantjira tjikilpayi, Katutjaku nguḻurringkunytjawiyangku. Yalatjinyurra tjikira Katutjanya nguwanpa tjuṯa waḻkulpayi, Katutjanya kutju kulintjawiyangku. Palunyatjanu Katutjalu wangka palatja wakara tjunu, nyuntunyanta nintilkitjangku. Wangka palatja yalatji ngaranyi. Nyuntu mayutjuwiyalpi nyinaku. Mayutju kutjarra kutjupangkulpi tjananya nyuntupa waarrkana tjuṯa kanyilku, kutju Mitiyanya ngurrarangku kutjupa Patjanya ngurrarangku.” Palunyangka mayutju Pilytjatjalu watjantjala, Taniyalanya mantarra palyangka tjarrpatjunkula nikilitji mayutjukuṉu waralytjunu nguṉṯiwana. Papilunanya ngurrara tjuṯaku mayutju tiṉalpi nyinangu, nampa tjirri. Munga palula kutjupa tjuṯangkuya Pilytjatjanya mirrintanu. Wati Tjaratjanyalpi tjanampa mayutju tiṉalpi nyinangi.
 <range>
 <range>
@@ -21971,6 +22066,7 @@ Papilunanya ngurrara tjuṯaku mayutju tiṉa Nipukanitjanya nyinarra mirrirring
 <range>
 <range>
 <range>
+
 Mayutju Nipukanitjanya mirrirrinytjala palumpa katja Pilytjatjanya wiyawana nyinangi. Palumpa waarrkana tjirripalangku mungangka mirri pungu. Palunyatjanu tjanampa Papilunanya ngurrara tjuṯaku mayutju tiṉa Tarayatjanya nyinangi. Mayutju Tarayatjalu yaṉangu tjuṯa ngurrtjara mayutju tjuṯa waan yantaṯan tuuntiyi ngaratjunu. Kamantaku mayutju palunya tjuṯangku paṉa kutjupa kutjupa ngurrara tjananya kanyiṉingi. Palunyatjanu tjananya mayutju Tarayatjalu Taniyalanya anta mayutju kutjarra kutjupa ngurrtjaṉu mayutju tiṉa tjirripalalpiya nyinanytjaku. Tjanaya mayutju panyapa tjuṯa, waan yantaṯan tuuntiyiku mayutju tiṉa nyinangi. Taniyalanya waarrka yatjikingku palyalpayi nyinangi. Palunyatjanu mayutju tiṉa Tarayatjanyara yunypa nyinangi, kanya mayutju palunya kutjarraṯarrara Taniyalaku yunytjuwiya nyinangi, mayutju kutjupa tjuṯaṯarra. Tjanaya yunytjurringu mayutju Tarayatjalu Taniyalanya payira wantirriyantjaku. Puṯuya kuliṉu Tarayatjanya tjingapungkunytjaku Taniyalanya payira wantirriyantjaku. Palunyatjanuya rawangku kulira mayutju Tarayatjalakutu yankula yalatji watjaṉu, Taniyalanya wantirriyalkitjangku. Yalatjiya watjaṉu, “Tarayatja. Nyuntu mayutju tiṉalampa palya nyinanyi. Nganaṉatju kuliṉi nyuntunya kutjulatjunta yaṉangu tjuṯangku tjapira waḻkuntjaku, kutjupa tjapira waḻkuntjawiyangku. Katutjanya nguwanpa kutjupangka yaṉangu kutjupangkaṯarra, wiyalatju tjapira waḻkuntjaku. Purayitiyi puupala nyuntunya kutjulatjunta Tarayatjanya tjapira waḻkuntjaku.” Wangka yalatji kulira mayutju Tarayatjalu yunyparringkula watjaṉu luwu palunya nguwanpa ngaranytjaku, Tarayatjanya kutjuya waḻkuntjaku. Mayutju paluru watjaṉu tjinguru yaṉangungku, Katutjangka tjinguru Katutjanya nguwanpa kutjupangka, tjinguru yaṉangu kutjupangka tjapira waḻkuntjala, katirraya layina tjuṯangka tjarrpatjunkunytjaku, ngalkulaya wiyantjaku. Yalatji luwu watjara wantingu Purayitiyi puupala ngaranytjaku. Yirriṯi yalatji luwu watjara wantirra wiya mayutjulu tjinytjimilalpayi.
 <range>
 <range>
@@ -22200,6 +22296,8 @@ Palunyatjanu mayutju Tarayatjalu watjaṉu, Taniyalanyaya witira katirra layina 
 
 
 
+
+
 (1:1; 4:1,2; 9:3,4) Mayutju maṉkurrpa tjanampa Tjuutaku walytja ngaṉṯitja tjuṯa nyinangi, yini yalatji, Yatjayanya, Tjuutjamanya, Yiiyatjanya Yitjikayanya. Palunyatjanu tjanampa mayutju tiṉa Tjiripumanya Tjiyuwatjaku katja nyinangi, Yitjurilaku walytja ngaṉṯitja tjuṯaku. Mayutju paluru tjuṯaya nyinanyingka wati Wutjiyalu tjananya yalatji Katutjaku wangka tjakultjunu, “Yitjurilaku walytja ngaṉṯitja tjuṯangkuya kulila! Ngayulu Katutjalu nyurranya yilta yitjipungku, tjukarurru nyinanytjawiyangka, kuyanyurra kutu palyara nyinanytjala. Kutjupa ngurrara tjuṯangku nyurranya ngalya yankula pikangku pungkuku. Ngayunyaṉinyurra kulilwiyangku wantingutjangka ilta ngayulu nyurrangarrinya ngurra kutjupakutu iyalku waarrkana tjuṯa nyinanytjaku. Mayutju kutjupangkulpi nyurranya kanyilku, wiyanyurra mayutju walytjatjarra nyinaku. Ngurra palulanyurra nyinarra wiyalpiṉinyurra pungkula kutjanmalpa tjawirrilyi. Ngula kutjulpiṉinyurra ngalya yankula ngayunya puḻkapungku, ngurra walytjangka, palyalpinyurra nyinaku.”
 <range>
 
@@ -22358,6 +22456,8 @@ Palunyatjanu mayutju Tarayatjalu watjaṉu, Taniyalanyaya witira katirra layina 
 
 
 
+
+
 (1:; 2:) Katutjalu wati Tjuwulanya nintiṉu yalatji tjananya Katutjaku wangka tjakultjunkunytjaku, Yitjurilaku walytja ngaṉṯitja tjuṯakutu, “Tjuṯangkuya wangka kulila!, tjiḻpi tjuṯangkuṯarra. Wangka ngaatjanya tjananya katjapiṯingka yuṉṯalpiṯingka nintila! Palunya tjuṯangkuya kulira tiṉarrirra tjanampaṉu katjapiṯingka yuṉṯalpiṯingka nintintjaku. Kutuya kulila! Kutjupa tjuṯangku nyurrangarrimpa ngurrangka ngalya yankula pikangku pungkula kilytjuntanku. Palunyatjanu kutjupa tjuṯangku nyurrangarrinya ngalya yankula piyuku pikangku pungkula ngurra tjuṯa kilytjuntanku. Yalatji nyurranya tjuṯa kutjupangku tjuṯa kutjupangkuya ngalya yankula pikangku pungkula ngurra tjuṯa kilytjuntankula wiyalku. “Ngula ngayuluṉa Katutjalu nyurrangarrimpa walytja ngaṉṯitja tjuṯangka tjananya ngayuku kurrunpa wantirriyara tjarrpatjunku. Palunyatjanuya ngayuku wangka tjakultjurinamalpa nyurrangarrimpa walytja ngaṉṯitja tjuṯangku.”
 <range>
 <range>
@@ -22405,6 +22505,27 @@ Palunyatjanu mayutju Tarayatjalu watjaṉu, Taniyalanyaya witira katirra layina 
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22614,6 +22735,7 @@ Wati Yamitayiku katja Tjuunanya nyinangi, Katutjaku wangka watjalpayi. Mayutju K
 <range>
 <range>
 <range>
+<span class='add'>(1:17; 2:1-10)</span> Tjuunanya yurukutu waṉingutjangka piitji tiṉangku kuuḻtjura kanyiṉingi, mayutju Katutjalu iyaṉutjangka. Palunyatjanu wiḻangka yunngulpi Tjuunanya ngarringi. Wiḻangka ngarrirra Tjuunalu Katutjanya yalatji tjapiṉu, “Mayutju Katutja. Tjapiṉiṉanta kanantjakuṉin. Yurungka yunnguwanangkuṉanta mirrirrikitjangku tjapiṉi. Yaṉangu kutjupa tjuṯangkuya Katutjanya nguwanpa tjuṯanya waḻkuṉi, kanya ngayulu nyuntunya kutju waḻkunmalpa. Mayutju Katutja. Nyuntu kutju yaṉangu kanalpayi, ngayunyalpi kanala!” Palunyatjanu piitji tiṉa paluru paṉakutu ankula yulkapatjunkula waṯutjunu wati Tjuunanya. Paṉangkalpi waṯungarangi. Palunyatjanu Katutjalu Tjuunanya iyaṉulpi Ninapalakutu.   
 (1:17; 2:1-10) Tjuunanya yurukutu waṉingutjangka piitji tiṉangku kuuḻtjura kanyiṉingi, mayutju Katutjalu iyaṉutjangka. Palunyatjanu wiḻangka yunngulpi Tjuunanya ngarringi. Wiḻangka ngarrirra Tjuunalu Katutjanya yalatji tjapiṉu, “Mayutju Katutja. Tjapiṉiṉanta kanantjakuṉin. Yurungka yunnguwanangkuṉanta mirrirrikitjangku tjapiṉi. Yaṉangu kutjupa tjuṯangkuya Katutjanya nguwanpa tjuṯanya waḻkuṉi, kanya ngayulu nyuntunya kutju waḻkunmalpa. Mayutju Katutja. Nyuntu kutju yaṉangu kanalpayi, ngayunyalpi kanala!” Palunyatjanu piitji tiṉa paluru paṉakutu ankula yulkapatjunkula waṯutjunu wati Tjuunanya. Paṉangkalpi waṯungarangi. Palunyatjanu Katutjalu Tjuunanya iyaṉulpi Ninapalakutu.
 <range>
 <range>
@@ -22798,6 +22920,8 @@ Katutjalu tjananya mirri pungkuwiyangku wantingutjangka, Tjuunanya Katutjaku ngu
 
 
 
+
+
 (1:; 2:) Katutjaku wangka watjalpayingku wati Yapakakalu tjananya Tjuutaku walytja ngaṉṯitja tjuṯangka yalatji watjaṉu, “Ngayuluṉa Katutjalu Papilunanya ngurrara tjuṯa nyinatjunku mayutju tjuṯa nyurrampa nyinanytjaku. Yaṉangu kutjupa tjuṯakuṯarra paluru tjana mayutju tjuṯa nyinaku, paṉa tjuṯawana nyinanytja tjuṯaku. Papilunanya ngurrara tjuṯangku nyurrangarrinya Tjarutjalumalakutu yankula pikangku pungku aḻṯuruwiyangku. Paṉa kutjupa kutjupa ngurrara tjuṯa tjananya pungku.” Wati Yapakakalu tjananya piyuku yalatji watjaṉu, “Papilunanya ngurrara tjuṯangkuya yankula kuya palyalpayi tjuṯa mirri pungku, kanya Katutjaku tjukarurru nyinapayi tjuṯa kana kutu nyinaku.”
 <range>
 <range>
@@ -23156,38 +23280,42 @@ Katutjalu tjananya mirri pungkuwiyangku wantingutjangka, Tjuunanya Katutjaku ngu
 
 
 
-(1:; 3:1; 4:5) Tjuwu tjuṯaya wiyawana nyinanytjala, Katutjalu wati Malakayinya nintiṉu, yankula tjananya palumpa wangka nintintjaku. Wangka tjuṯa tjananya nintiṉangi, Katutjakulpiya tjukarurru nyinanytjaku. Malakayilu tjananya Katutjaku wangka piyuku yalatji watjaṉu, “Kulilaya! Wati kutju, ngayuku wangka tjakultjunkupayi, ngayulu Katutjaluṉa nyurrangarrimpa wantirriyalku, nintintjaku nyurrangarrinya. Palunyatjanu mayutju tiṉa nyurrangarrimpa ngalya yankula nyinaku. Mayutju palumpanyurra paṯara nyinanytjaku. Paluru yankula ngayuku tjaatji tiṉangka nyinarra, paluru nyurranya nintilku ngayuku wangka. Paluru nyurrangarrinya watjalku, ‘Katutjalu yirriṯi watjaṉu nyurrangarrinya yaṉṯayaṉṯalkitjangku.’” Malakayilu tjananya Katutjaku wangka yalatji piyuku tjakultjunu, “Kulilaya! Ngayulu Katutjalu nyurrangarrinya watjaṉi. Ngayuku wangka watjalpayinya, Yilaatjanya ngayulu nyurrangarrimpa wantirriyalku yurrunpa. Palunyatjanu ngayuluṉa tjananya kuya palyalpayi tjuṯa kuutawutjungka wangkarra pikantanku. Palula yurrunpa nyurrampa Yilaatjanya yanku.”
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-<range>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
 
 (1:; 3:1; 4:5) Tjuwu tjuṯaya wiyawana nyinanytjala, Katutjalu wati Malakayinya nintiṉu, yankula tjananya palumpa wangka nintintjaku. Wangka tjuṯa tjananya nintiṉangi, Katutjakulpiya tjukarurru nyinanytjaku. Malakayilu tjananya Katutjaku wangka piyuku yalatji watjaṉu, “Kulilaya! Wati kutju, ngayuku wangka tjakultjunkupayi, ngayulu Katutjaluṉa nyurrangarrimpa wantirriyalku, nintintjaku nyurrangarrinya. Palunyatjanu mayutju tiṉa nyurrangarrimpa ngalya yankula nyinaku. Mayutju palumpanyurra paṯara nyinanytjaku. Paluru yankula ngayuku tjaatji tiṉangka nyinarra, paluru nyurranya nintilku ngayuku wangka. Paluru nyurrangarrinya watjalku, ‘Katutjalu yirriṯi watjaṉu nyurrangarrinya yaṉṯayaṉṯalkitjangku.’” Malakayilu tjananya Katutjaku wangka yalatji piyuku tjakultjunu, “Kulilaya! Ngayulu Katutjalu nyurrangarrinya watjaṉi. Ngayuku wangka watjalpayinya, Yilaatjanya ngayulu nyurrangarrimpa wantirriyalku yurrunpa. Palunyatjanu ngayuluṉa tjananya kuya palyalpayi tjuṯa kuutawutjungka wangkarra pikantanku. Palula yurrunpa nyurrampa Yilaatjanya yanku.”
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+<range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(1:; 3:1; 4:5) Tjuwu tjuṯaya wiyawana nyinanytjala, Katutjalu wati Malakayinya nintiṉu, yankula tjananya palumpa wangka nintintjaku. Wangka tjuṯa tjananya nintiṉangi, Katutjakulpiya tjukarurru nyinanytjaku. Malakayilu tjananya Katutjaku wangka piyuku yalatji watjaṉu, “Kulilaya! Wati kutju, ngayuku wangka tjakultjunkupayi, ngayulu Katutjaluṉa nyurrangarrimpa wantirriyalku, nintintjaku nyurrangarrinya. Palunyatjanu mayutju tiṉa nyurrangarrimpa ngalya yankula nyinaku. Mayutju palumpanyurra paṯara nyinanytjaku. Paluru yankula ngayuku tjaatji tiṉangka nyinarra, paluru nyurranya nintilku ngayuku wangka. Paluru nyurrangarrinya watjalku, ‘Katutjalu yirriṯi watjaṉu nyurrangarrinya yaṉṯayaṉṯalkitjangku.’” Malakayilu tjananya Katutjaku wangka yalatji piyuku tjakultjunu, “Kulilaya! Ngayulu Katutjalu nyurrangarrinya watjaṉi. Ngayuku wangka watjalpayinya, Yilaatjanya ngayulu nyurrangarrimpa wantirriyalku yurrunpa. Palunyatjanu ngayuluṉa tjananya kuya palyalpayi tjuṯa kuutawutjungka wangkarra pikantanku. Palula yurrunpa nyurrampa Yilaatjanya yanku.”
 
 
 
@@ -23210,6 +23338,12 @@ Katutjalu tjananya mirri pungkuwiyangku wantingutjangka, Tjuunanya Katutjaku ngu
 
 
 
+
+
+
+
+
+<span class='add'>(1:; 3:1; 4:5)</span> Tjuwu tjuṯaya wiyawana nyinanytjala, Katutjalu wati Malakayinya nintiṉu, yankula tjananya palumpa wangka nintintjaku. Wangka tjuṯa tjananya nintiṉangi, Katutjakulpiya tjukarurru nyinanytjaku. Malakayilu tjananya Katutjaku wangka piyuku yalatji watjaṉu, “Kulilaya! Wati kutju, ngayuku wangka tjakultjunkupayi, ngayulu Katutjaluṉa nyurrangarrimpa wantirriyalku, nintintjaku nyurrangarrinya. Palunyatjanu mayutju tiṉa nyurrangarrimpa ngalya yankula nyinaku. Mayutju palumpanyurra paṯara nyinanytjaku. Paluru yankula ngayuku tjaatji tiṉangka nyinarra, paluru nyurranya nintilku ngayuku wangka. Paluru nyurrangarrinya watjalku, ‘Katutjalu yirriṯi watjaṉu nyurrangarrinya yaṉṯayaṉṯalkitjangku.’ ” Malakayilu tjananya Katutjaku wangka yalatji piyuku tjakultjunu, “Kulilaya! Ngayulu Katutjalu nyurrangarrinya watjaṉi. Ngayuku wangka watjalpayinya, Yilaatjanya ngayulu nyurrangarrimpa wantirriyalku yurrunpa. Palunyatjanu ngayuluṉa tjananya kuya palyalpayi tjuṯa kuutawutjungka wangkarra pikantanku. Palula yurrunpa nyurrampa Yilaatjanya yanku.”   
 
 Yini ngaa tjuṯaya Yiitju Kurayitjaku walytja tjuṯaya nyinangi. Yiitju Kurayitjanya mayutju Tapitaku walytja ngaṉṯitja nyinangi. Mayutju Tapitanya Yipuramaku walytja ngaṉṯitja nyinangi.
 Yipuramalu katja Yatjikanya mantjiṉu. Yatjikalu katja Tjikupanya mantjiṉu. Tjikupalu katja tjuṯa mantjiṉu. Tjuutanya palumpa katja nguruṯitja nyinangi.
@@ -27692,6 +27826,7 @@ Ngaa kutjarrangku wati Kiyatjalu, wati Yaritjakatjalupula wiya Tayananya panypur
 Tjinguru Timitiritjalungarri kuliṉi ngaa kutjarranya kuru watjalkitjangku. Tjana kuutawutjukutu yankula palunya kutjarra watjantjaku, kuutawutjuku mayutjungka, ngaangka wiya. Kuutawutju tjuṯa, alytjura ngaranyi, kuwarri.
 Tjingurunyurra yara kutjupa watjalkitja yunytjurringanyi kaantjaḻa tjuṯangka. Paṯalaya! Ngula kaantjaḻa tjuṯa miitingi tiṉangka tjungurriku. Miitingi palula nyurrangarri wangkanytjaku.
 Kuwarri nyurrangarri pikarringkula wangkarra waṉinytjala, mayutju kamanta ngurrarangkulanya tjinguru payilku yalatji, ‘Nyaaku nyurrangarri pika wangkarra tjungurringu kuwarri?, kamanta ngurrara tjuṯalanyatju pungkukitja, yilta? Nyurrangarri pikarringkula tjungurrinytjawiyangku wantimara.’” Mayutju kutju paluru tjananya piyuku watjaṉu, “Nyurrangarri nyaaku pikarringkula wangkarra waṉingu kuwarri? Wangka yalatji kamanta ngurrarangku nganaṉanya tjapintjala nganaṉa wangkakitjangku puṯu kulilku.”
+Mayutju paluru tjananya watjara iyaṉu, tjana ngurrakutu yankunytjaku.   
 Yaṉangu paluru tjana ngurrakutu yanutjangka Puulalu wati kutju iyaṉu Yiitjuku walytja tjuṯangka yalatji watjantjaku, “Puulanya yunytjurringanyi nyurrangarri tjungurrinytjaku.” Tjana tjungurringanyingka Puulalu tjananya Yiitjuku wangka nintira rapaṉu. Puulalulpi tjananya watjaṉu, “Kala, ngayulu yananyilpi manta Matjatuniyalakutu.” Yalatji watjara tjananya wantikatingu.
 Manta palulawana yankula Puulalu Yiitjuku walytja tjuṯa tjananya nintirinangi tawunu tjuṯangka, tjana Yiitjuku rapa nyinanytjaku. Palulanguru paluru manta Kiritjilakutulpi yanu.
 Manta palula Puulanya nyinangu, maanytja tjirripala. Paluru puutangkalpi kaḻpakitjarringu manta Tjiriyalakutu yankukitja. Palulanguru paluru tjakulpa yalatji kuliṉu, “Tjuwu tjuṯaya tjungurringkula miitingi wangkangu nyuntunya puutangka pungkukitja.” Pungkupayi tjuṯangkamarra Puulalu kuliṉu tjina yankunytjaku ngaṉṯikutu manta Matjatuniyalawana.
@@ -29122,6 +29257,7 @@ Piipa ngaatja ngayulu wakara wantirriyalku nyurrangarri yurrunpa kulira tjukarur
 Ngayuku walytja tjuṯa, Kurinytjiyanya ngurrara tjuṯa, wangka ngaatjanyalpinyurra kulintjaku. Wangka panyapa ngayulu piipa ngaangka wakara wantirriyaṉi, nyurrangarri riitarringkula kulintjaku. Wangka palulawananyurra tjukarurru nyinanytjaku. Yiitjuku walytja kutjupa tjuṯakunyurra palya nyinanytjaku, kalypa. Yalatjinyurra palya nyinanytjala Katutjanya nyurrangarrimpa yunytjurringkula yaṉṯayaṉṯalku, yunypanyurra nyinanytjaku.
 Yiitjuku walytja kutjupa nyakula yunyparriwa!, nyakula wantinytjawiyangku. Yiitjuku walytja ngaa ngurrara tjuṯangku nyurrangarrinya yalatji watjaṉu, “Yiitjuku nganaṉa palya nyinanyi.”
 Yiitju Kurayitjanya nganampa mayutju nyinanyi. Ngayulu yunytjurringanyi paluru nyurrangarrinya yaṉṯayaṉṯara kanyintjaku. Katutjanya yunytju nyurrangarrimpa kutu nyinaku. Palumpa kurrunpa nyurrangarrila nyinanyingka kalypanyurra nyinanytjaku.
+
 Manta Kilitjiyalawananyurra nyinanyi ngurra tjuṯawana. Kututja nyurrangarri tjungurringkupayi Yiitju Kurayitjanya puḻkapungkunytjaku. Ngayulu Puulalu, ngayuku walytja tjuṯangkuṯarra piipa ngaatjanya wakara wantirriyaṉi riitarringkula kulintjaku. Yiitju Kurayitjalu paapa Katutjaluṯarra watjaṉu ngayulu palumpa waarrka palyantjaku, wiya mayutju yaṉangungku yalatji watjaṉu, wiya. Yiitju Kurayitja palumpara Katutjanya yunyparringkula mirringuru yilta palunya pakaltjingaṉu.
 <range>
 Kuliṉiṉa paluru kutjarra nyurrangarrinya aḻṯururringkula yaṉṯayaṉṯalku yunypanyurra nyinanytjaku.

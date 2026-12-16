@@ -926,6 +926,7 @@ Laban dit encore à Jacob : « Voici ce monceau et voici le monument que j’
 Ce monceau est témoin et ce monument est témoin que je n’avancerai pas vers toi au delà de ce monceau, et que tu n’avanceras pas vers moi au delà de ce monceau et de ce monument, pour faire du mal.
 Que le Dieu d’Abraham, le Dieu de Nachor et le Dieu de leurs pères soient juges entre nous ! » Et Jacob jura par la Terreur d’Isaac.
 Et Jacob offrit un sacrifice sur la montagne, et il invita ses frères au repas. Ils mangèrent donc et passèrent la nuit sur la montagne.
+
 Laban se leva de bon matin ; il baisa ses fils et ses filles et les bénit ; puis il partit, pour retourner dans sa maison.
 Jacob poursuivit son chemin, et des anges de Dieu le rencontrèrent.
 En les voyant, il dit : « C’est le camp de Dieu ! » et il donna à ce lieu le nom de Mahanaïm.
@@ -1741,6 +1742,10 @@ Moïse répondit : Voici, je vais sortir de chez toi, et je prierai Yahweh, et 
 Moïse sortit de chez Pharaon et pria Yahweh.
 Et Yahweh fit selon la parole de Moïse, et les scarabées s’éloignèrent de Pharaon, de ses serviteurs et de son peuple ; il n’en resta pas un seul.
 Mais Pharaon endurcit son cœur cette fois encore, et il ne laissa pas aller le peuple.
+
+
+
+
 Yahweh dit à Moïse : « Va vers Pharaon et dis-lui : Ainsi parle Yahweh, le Dieu des Hébreux : Laisse aller mon peuple, afin qu’il me serve.
 Si tu refuses de le laisser aller, et si tu le retiens encore,
 voici que la main de Yahweh sera sur tes troupeaux qui sont dans les champs, sur les chevaux, sur les ânes, sur les chameaux, sur les bœufs et sur les brebis : ce sera une peste très meurtrière.
@@ -2143,6 +2148,7 @@ Tu ne blasphémeras pas contre Dieu, et tu ne maudiras pas un prince de ton peup
 Tu ne différeras pas de m’offrir les prémices de ta moisson et de ton pressoir. Tu me donneras le premier-né de tes fils.
 Tu feras de même du premier-né de ta vache et de ta brebis : il restera sept jours avec sa mère et le huitième jour tu me le donneras.
 Vous serez pour moi des hommes saints ; vous ne mangerez pas la chair déchirée qui se trouvera dans les champs : vous la jetterez aux chiens.
+
 Tu ne sèmeras pas de faux bruit ; tu ne donneras pas la main à un méchant en lui servant de témoin à charge.
 Tu ne suivras pas la multitude pour faire le mal, et tu ne déposeras pas dans un procès en te mettant du côté du grand nombre pour faire fléchir la justice.
 Tu ne favoriseras pas non plus un faible dans son procès.
@@ -2878,6 +2884,13 @@ Quiconque en touchera la chair sera saint. S’il en rejaillit du sang sur un v�
 Le vase de terre dans lequel elle aura cuit sera brisé ; si elle a cuit dans un vase d’airain, il sera nettoyé et rincé dans l’eau.
 Tout mâle parmi les prêtres en mangera : c’est une chose très sainte.
 Mais on ne mangera aucune victime pour le péché dont on doit porter le sang dans la tente de réunion pour faire l’expiation dans le sanctuaire : elle sera brûlée au feu.
+
+
+
+
+
+
+
 Voici la loi du sacrifice de réparation ; c’est une chose très sainte.
 C’est dans le lieu où l’on égorge l’holocauste que sera égorgée la victime de réparation. On en répandra le sang sur l’autel tout autour.
 On en offrira toute la graisse, la queue, la graisse qui enveloppe les entrailles,
@@ -4228,6 +4241,21 @@ La terre ouvrit sa bouche et les engloutit, eux et leurs familles, avec tous les
 Ils descendirent vivants dans le séjour des morts, eux et tout ce qui leur appartenait ; et la terre les recouvrit, et ils disparurent du milieu de l’assemblée.
 Tout Israël, qui était autour d’eux, s’enfuit à leur cri ; car ils disaient : « Fuyons, de peur que la terre ne nous engloutisse ! »
 Un feu sortit d’auprès de Yahweh et consuma les deux cent cinquante hommes qui offraient le parfum.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Yahweh parla à Moïse, en disant :
 « Dis à Eléazar, fils d’Aaron, le prêtre, de retirer les encensoirs du milieu de l’embrasement et d’en répandre au loin le feu, car ils sont sanctifiés.
 Des encensoirs de ces gens qui ont péché contre leur propre vie, qu’on fasse des lames étendues, pour en recouvrir l’autel des holocaustes ; car on les a présentés devant Yahweh, et ils sont devenus saints ; ils serviront de signe aux enfants d’Israël. »
@@ -4647,6 +4675,7 @@ Vous offrirez un holocauste, un sacrifice par le feu d’agréable odeur à Yahw
 avec leur oblation et leurs libations, pour le taureau, le bélier et les agneaux, selon leur nombre, d’après la règle.
 Vous offrirez aussi un bouc en sacrifice pour le péché, sans préjudice de l’holocauste perpétuel, de son oblation et de sa libation.
 Tels sont les sacrifices que vous offrirez à Yahweh dans vos fêtes, sans préjudice de vos vœux et de vos offrandes volontaires : vos holocaustes, vos oblations, vos libations et vos sacrifices pacifiques. »
+
 Moïse parla aux enfants d’Israël selon tout ce que Yahweh lui avait ordonné :
 Moïse parla aux chefs des tribus des enfants d’Israël, en disant : « Voici ce que Yahweh ordonne :
 Si un homme fait un vœu à Yahweh ou s’il fait un serment pour s’imposer à soi-même un engagement, il ne violera pas sa parole ; tout ce qui est sorti de sa bouche, il le fera.
@@ -5271,6 +5300,7 @@ Observe et écoute toutes ces choses que je t’ordonne, afin que tu sois heureu
 Lorsque Yahweh, ton Dieu, aura exterminé les nations là où tu vas pour les chasser de devant de toi, que tu les auras chassées et que tu habiteras dans leur pays,
 prends garde que tu ne sois pris au piège en les imitant, après qu’elles auront été détruites devant toi. Garde-toi de rechercher leurs dieux, en disant : « Comment ces nations servaient-elles leurs dieux ? Je veux faire de même, moi aussi. »
 Tu n’agiras pas ainsi à l’égard de Yahweh, ton Dieu ; car elles faisaient pour leurs dieux toutes les abominations que déteste Yahweh, et même elles livrent au feu leurs fils et leurs filles en l’honneur de leurs dieux.
+
 Toutes les choses que je vous prescris, vous les observerez en les mettant en pratique, sans y rien ajouter et sans en rien retrancher.
 S’il s’élève au milieu de toi un prophète ou un songeur qui t’annonce un signe ou un prodige,
 et que s’accomplisse le signe ou le prodige dont il t’a parlé en disant : « Allons après d’autres dieux, — des dieux que tu ne connais pas ! — et servons-les, »
@@ -5499,6 +5529,7 @@ Tu ne feras rien à la jeune fille ; il n’y a pas en elle de crime digne de m
 L’homme l’a rencontrée dans les champs, la jeune fille fiancée a crié, mais il n’y avait personne pour la secourir.
 Si un homme rencontre une jeune fille vierge non fiancée, la saisit et couche avec elle, et qu’ils soient surpris,
 l’homme qui a couché avec elle donnera au père de la jeune fille cinquante sicles d’argent, et elle sera sa femme, parce qu’il l’a déshonorée, il ne pourra pas la renvoyer, tant qu’il vivra.
+
 Nul ne prendra la femme de son père et ne soulèvera la couverture du lit de son père.
 Celui dont les testicules ont été écrasés ou dont l’urètre a été coupé n’entrera pas dans l’assemblée de Yahweh.
 Le fruit d’une union illicite n’entrera pas dans l’assemblée de Yahweh ; même sa dixième génération n’entrera pas dans l’assemblée de Yahweh.
@@ -5708,6 +5739,7 @@ ils sont allés servir d’autres dieux et se prosterner devant eux, des dieux q
 La colère de Yahweh s’est enflammée contre ce pays, et il a fait venir sur lui toutes les malédictions écrites dans ce livre.
 Yahweh les a arrachés de leur sol avec colère, avec fureur et avec une grande indignation, et il les a jetés sur une autre terre, comme on le voit aujourd’hui. »
 Les choses cachées sont à Yahweh, notre Dieu ; les choses révélées sont pour nous et pour nos enfants, à jamais, afin que nous mettions en pratique toutes les paroles de cette loi.
+
 Lorsque toutes ces choses seront venues sur toi, la bénédiction et la malédiction que j’ai mises devant toi, et que tu les auras de nouveau prises à cœur, au milieu de toutes les nations parmi lesquelles t’aura chassé Yahweh, ton Dieu,
 si tu reviens à Yahweh, ton Dieu, et que tu obéisses à sa voix, toi et tes enfants, de tout ton cœur et de toute ton âme, selon tout ce que je te prescris aujourd’hui,
 alors Yahweh, ton Dieu, ramènera tes captifs et aura compassion de toi ; il te rassemblera de nouveau du milieu de tous les peuples chez lesquels Yahweh, ton Dieu, t’aura dispersé.
@@ -7839,6 +7871,7 @@ Saül partit avec ses hommes à la recherche de David. David, l’ayant appris, 
 Saül marchait d’un côté de la montagne, et David avec ses hommes de l’autre côté de la montagne ; David se hâtait pour échapper à Saül, tandis que Saül et ses hommes cernaient David et ses hommes pour s’emparer d’eux.
 Un messager vint vers Saül en disant : « Hâte-toi de venir, car les Philistins ont fait invasion dans le pays. »
 Saül cessa de poursuivre David, et s’en alla à la rencontre des Philistins. C’est pourquoi on appela ce lieu Séla-Hammachleqoth.
+
 David monta de là et s’établit dans les lieux forts d’Engaddi.
 Lorsque Saül fut revenu de la poursuite des Philistins, on vint lui dire : « Voici que David est au désert d’Engaddi. »
 Saül prit trois mille hommes d’élite d’entre tout Israël, et il alla à la recherche de David et de ses gens jusque sur les rochers des boucs sauvages.
@@ -8511,6 +8544,7 @@ Le roi dit : « Tout va-t-il bien pour le jeune homme, pour Absalom ? » Ach
 Et le roi dit : « Ecarte-toi et tiens-toi ici. » Il s’écarta et demeura là.
 Et voici qu’arriva le Couschite ; il dit : « Que le roi mon seigneur apprenne une bonne nouvelle ! Aujourd’hui Yahweh t’a fait justice de tous ceux qui s’élevaient contre toi. »
 Le roi dit au Couschite : « Tout va-t-il bien pour le jeune homme, pour Absalom ? » Le Couschite répondit : « Qu’ils soient comme ce jeune homme, les ennemis de mon seigneur le roi et tous ceux qui s’élèvent contre toi pour te faire du mal ! »
+
 Le roi, tremblant d’émotion, monta dans la chambre au-dessus de la porte et pleura. Il disait en marchant : « Mon fils Absalom ! Mon fils, mon fils Absalom ! Que ne suis-je mort à ta place ! Absalom mon fils, mon fils ! »
 On vint dire à Joab : « Voici que le roi pleure et se lamente sur son fils. »
 La victoire, ce jour-là, fut changée en deuil pour tout le peuple, car le peuple entendit dire en ce jour-là : « Le roi est affligé à cause de son fils. »
@@ -8865,6 +8899,20 @@ Josaphat, fils de Pharué, en Issachar ; —
 Séméï, fils d’Ela, en Benjamin ; —
 Gabar, fils d’Uri, dans le pays de Galaad, pays de Séhon, roi des Amorrhéens, et de Og, roi de Basan : il y avait un seul intendant pour cette contrée.
 Juda et Israël étaient nombreux comme le sable qui est sur le bord de la mer ; ils mangeaient, buvaient et se réjouissaient.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Salomon dominait sur tous les royaumes, depuis le fleuve jusqu’au pays des Philistins et à la frontière d’Égypte ; ils apportaient des présents et ils furent assujettis à Salomon tous les jours de sa vie.
 Salomon consommait chaque jour en vivres : trente cors de fleur de farine et soixante cors de farine commune,
 dix bœufs gras, vingt bœufs de pâturage et cent moutons, sans compter les cerfs, les chevreuils, les daims et les volailles engraissées.
@@ -9851,6 +9899,7 @@ Joïada conclut, entre Yahweh, le roi et le peuple, l’alliance par laquelle il
 Et tout le peuple du pays entra dans la maison de Baal, et ils la démolirent ; ils brisèrent entièrement ses autels et ses images, et ils tuèrent devant les autels Mathan, prêtre de Baal. Après avoir mis des gardiens dans la maison de Yahweh,
 le prêtre Joïada prit les centurions, les Cariens et les coureurs, et tout le peuple du pays, et ils firent descendre le roi de la maison de Yahweh, et ils entrèrent dans la maison du roi par la porte des coureurs ; et Joas s’assit sur le trône des rois.
 Tout le peuple du pays se réjouit, et la ville fut tranquille ; et l’on fit mourir Athalie par l’épée dans la maison du roi.
+
 Joas avait sept ans lorsqu’il devint roi.
 La septième année de Jéhu, Joas devint roi, et il régna quarante ans à Jérusalem. Sa mère s’appelait Sébia, de Bersabée.
 Joas fit ce qui est droit aux yeux de Yahweh tout le temps que le prêtre Joïada lui donna ses instructions.
@@ -10537,6 +10586,21 @@ de l’autre côté du Jourdain, vis-à-vis de Jéricho, à l’orient du Jourda
 Cadémoth et ses pâturages, Méphaat et ses pâturages ;
 et de la tribu de Gad, Ramoth en Galaad et ses pâturages, Manaïm, et ses pâturages,
 Hésebon et ses pâturages, Jézer et ses pâturages.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Fils d’Issachar : Thola, Phua, Jasub et Siméron : quatre. —
 Fils de Thola : Ozi, Raphaïa, Jériel, Jémaï, Jebsem et Samuel, chefs de leurs maisons patriarcales issues de Thola, vaillants hommes, inscrits d’après leurs générations, au temps de David, au nombre de vingt-deux mille six cents. —
 Fils d’Ozi : Izrahia. Fils de Izrahia : Michaël, Obadia, Johel et Jésia : en tout cinq chefs.
@@ -11232,6 +11296,7 @@ Et maintenant, que mon seigneur envoie à ses serviteurs le froment, l’orge, l
 Et nous, nous couperons des bois du Liban, autant que tu en auras besoin ; et nous te les expédierons par mer en radeaux jusqu’à Joppé, et toi, tu les feras monter à Jérusalem.
 Salomon compta tous les étrangers qui étaient dans le pays d’Israël, d’après le dénombrement qu’avait fait David, son père. On en trouva cent cinquante trois mille six cents.
 Et il en prit soixante-dix mille pour les fardeaux, quatre-vingt mille pour tailler les pierres dans la montagne, et trois mille six cents comme surveillants pour faire travailler le peuple.
+
 Salomon commença à bâtir la maison de Yahweh à Jérusalem, sur le mont Moria, qui avait été indiqué à David, son père, au lieu qu’avait préparé David, sur l’aire d’Ornan le Jébuséen.
 Il commença à bâtir le deuxième jour du deuxième mois, en la quatrième année de son règne.
 Voici les fondements que posa Salomon pour bâtir la maison de Dieu. La longueur, en coudées de l’ancienne mesure, était de soixante coudées, et la largeur de vingt coudées.
@@ -11493,6 +11558,7 @@ Yahweh frappa les Ethiopiens devant Asa et devant Juda, et les Ethiopiens priren
 Asa et le peuple qui était avec lui les poursuivirent jusqu’à Guérar, et il tomba un si grand nombre d’Ethiopiens, qu’il n’y eut plus pour eux espoir de rétablissement, car ils furent brisés devant Yahweh et devant son camp. Asa et son peuple firent un très grand butin ;
 ils frappèrent toutes les villes autour de Guérar, car la terreur de Yahweh était sur elles ; ils pillèrent toutes les villes, car il s’y trouvait un grand butin.
 Ils frappèrent aussi les tentes des troupeaux, et ils capturèrent un grand nombre de brebis et des chameaux ; et ils s’en revinrent à Jérusalem.
+
 L’Esprit de Dieu vint sur Azarias, fils d’Oded,
 qui alla au-devant d’Asa et lui dit : « Ecoutez-moi, Asa, et tout Juda et tout Benjamin. Yahweh est avec vous quand vous êtes avec lui ; si vous le cherchez, il se laissera trouver par vous ; mais si vous l’abandonnez, il vous abandonnera.
 Pendant longtemps Israël a été sans vrai Dieu, sans prêtre qui enseignât, sans loi ;
@@ -12385,6 +12451,12 @@ De quelque endroit que vous entendiez le son de la trompette, rassemblez-vous au
 Et nous travaillions à l’œuvre, la moitié d’entre nous tenant des lances depuis le lever de l’aurore jusqu’à l’apparition des étoiles.
 Dans ce même temps, je dis encore au peuple : « Que chacun, avec son serviteur, passe la nuit dans Jérusalem, pour nous servir de garde pendant la nuit, et travailler pendant le jour. »
 Mais ni moi, ni mes frères, ni mes gens, ni les hommes de garde qui me suivaient, ne quittions nos vêtements ; chacun ne les ôtait que pour l’ablution.
+
+
+
+
+
+
 Et il s’éleva une grande plainte des gens du peuple et de leurs femmes contre leurs frères les Juifs.
 Il y en avait qui disaient : « Nous, nos fils et nos filles, nous sommes nombreux ; recevons du blé, afin que nous mangions et que nous vivions. »
 Il y en avait qui disaient : « Nous engageons nos champs, nos vignes et nos maisons pour recevoir du blé durant la famine. »
@@ -12495,6 +12567,7 @@ quatre cent trente cinq chameaux et six mille sept cent vingt ânes.
 Plusieurs des chefs de famille firent des dons pour l’œuvre. Le gouverneur donna au trésor mille dariques d’or, cinquante coupes, cinq cent trente tuniques sacerdotales.
 Plusieurs des chefs de famille donnèrent au trésor de l’œuvre vingt mille dariques d’or et deux mille deux cents mines d’argent.
 Ce que le reste du peuple donna fut de vingt mille dariques d’or, deux mille mines d’argent et soixante-sept tuniques sacerdotales.
+C’est ainsi que les prêtres et les lévites, les chantres, les portiers, des gens du peuple, les Nathinéens et tout Israël s’établirent dans leurs villes.   
 Le septième mois étant arrivé, et les enfants d’Israël étant établis dans leurs villes, tout le peuple s’assembla comme un seul homme sur la place qui est devant la porte de l’Eau. Et ils dirent à Esdras, le scribe, d’apporter le livre de la loi de Moïse, que Yahweh a prescrite à Israël.
 Et le prêtre Esdras apporta la loi devant l’assemblée, les hommes et les femmes et tous ceux qui étaient assez intelligents pour l’entendre : c’était le premier jour du septième mois.
 Il lut dans le livre, depuis le matin jusqu’au milieu du jour, sur la place qui est devant la porte de l’Eau, en présence des hommes et des femmes et de ceux qui étaient assez intelligents pour l’entendre ; tout le peuple prêtait l’oreille à la lecture du livre de la loi.
@@ -12550,6 +12623,7 @@ Nos rois, nos chefs, nos prêtres et nos pères n’ont pas mis en pratique votr
 Dans leur royaume, au milieu des nombreux bienfaits que vous leur accordiez, dans le pays vaste et fertile que vous leur aviez livré, ils ne vous ont pas servi, et ils ne se sont pas détournés de leurs œuvres mauvaises.
 Et voici qu’aujourd’hui nous sommes esclaves ! Voici que nous sommes esclaves sur la terre que vous avez donnée à nos pères pour en manger les fruits et jouir de ses biens !
 Elle multiplie ses produits pour les rois que vous avez établis sur nous, à cause de nos péchés. Ils disposent à leur gré de nos corps et de notre bétail, et nous sommes dans une grande détresse. »
+
 En conséquence de tout cela, nous contractâmes un engagement sacré que nous mîmes par écrit, et nos chefs, nos lévites et nos prêtres y apposèrent leur sceau.
 Voici ceux qui apposèrent leur sceau : Néhémie, le gouverneur, fils de Helchias.
 — Sédécias, Saraïas, Azarias, Jérémie,
@@ -13924,6 +13998,14 @@ Il fait bouillonner l’abîme comme une chaudière, il fait de la mer un vase d
 Il laisse après lui un sillage de lumière, on dirait que l’abîme a des cheveux blancs.
 Il n’a pas son égal sur la terre, il a été créé pour ne rien craindre.
 Il regarde en face tout ce qui est élevé, il est le roi des plus fiers animaux.
+
+
+
+
+
+
+
+
 Job répondit à Yahweh et dit :
 Je sais que tu peux tout, et que pour toi aucun dessein n’est trop difficile.
 « Quel est celui qui obscurcit le plan divin, sans savoir ? » Oui, j’ai parlé sans intelligence de merveilles qui me dépassent et que j’ignore.
@@ -17485,6 +17567,7 @@ De plus, toute sa vie il mange dans les ténèbres ; il a beaucoup de chagrin, 
 Voici donc ce que j’ai vu : c’est qu’il est bon et séant pour l’homme de manger et de boire, et de jouir du bien-être dans tout son travail, auquel il se livre sous le soleil, durant les jours de vie que Dieu lui donne ; car c’est là sa part.
 De plus, pour tout homme à qui Dieu donne richesses et biens, avec pouvoir d’en manger, d’en prendre sa part et de se réjouir de son travail, c’est là un don de Dieu.
 Car alors il ne songe guère aux jours de sa vie, parce que Dieu répand la joie dans son cœur.
+
 Il est un mal que j’ai vu sous le soleil, et ce mal est grand sur l’homme :
 Tel homme à qui Dieu a donné richesses, trésors et gloire, et qui ne manque pour son âme de rien de ce qu’il peut désirer ; mais Dieu ne lui permet pas d’en jouir, car c’est un étranger qui en jouit : voilà une vanité et un mal grave.
 Quand un homme aurait engendré cent fils, eût vécu de nombreuses années, et que les jours de ses années se seraient multipliés, si son âme ne s’est pas rassasiée de bonheur, et qu’il n’ait pas même eu de sépulture, je dis qu’un avorton est plus heureux que lui.
@@ -17694,6 +17777,7 @@ une seule est ma colombe, mon immaculée ; elle est l’unique de sa mère, la 
 « Quelle est celle-ci qui apparaît comme l’aurore, belle comme la lune, pure comme le soleil, mais terrible comme des bataillons ? »
 J’étais descendu au jardin des noyers, pour voir les herbes de la vallée, pour voir si la vigne pousse, si les grenadiers sont en fleurs.
 Je ne sais, mais mon amour m’a fait monter sur les chars de mon noble peuple.
+
 Reviens, reviens, Sulamite ? Reviens, reviens, afin que nous te regardions. L’ÉPOUX. Pourquoi regardez-vous la Sulamite, comme une danse de Machanaïm. LE CHOEUR.
 Que tes pieds sont beaux dans tes sandales, fille de prince ! La courbure de tes reins est comme un collier, œuvre d’un artiste.
 Ton nombril est une coupe arrondie, où le vin aromatisé ne manque pas. Ton ventre est un monceau de froment, entouré de lis.
@@ -17918,6 +18002,7 @@ Car la malice s’est allumée comme un feu ; elle dévore les ronces et les é
 Par le courroux de Yahweh des armées, le pays est embrasé, et le peuple est devenu la proie des flammes. Nul n’épargne son frère.
 On coupe à droite, et l’on a faim ; on dévore à gauche, et l’on n’est pas rassasié ; chacun dévore la chair de son bras ; Manassé contre Ephraïm, Ephraïm contre Manassé, tous deux ensemble contre Juda.
 Avec tout cela, sa colère ne s’est pas détournée, et sa main reste étendue.
+
 Malheur à ceux qui rendent des arrêts iniques, et aux scribes qui écrivent des sentences injustes,
 écartant du tribunal les faibles, et dépouillant de leur droit les affligés de mon peuple, faisant des veuves leur proie, et pillant les orphelins !
 Que ferez-vous au jour de la visite, et dans la catastrophe qui viendra de loin ? Vers qui fuirez-vous pour avoir du secours, et où déposerez-vous vos trésors ?
@@ -18964,6 +19049,7 @@ Ne vous irritez pas à l’extrême, ô Yahweh, et ne vous souvenez pas à jamai
 Vos villes saintes sont devenues un désert ; Sion est devenue un désert, Jérusalem une solitude.
 Notre maison sainte et glorieuse, où nos pères célébraient vos louanges, est devenue la proie des flammes, et tout ce qui nous était cher a été dévasté.
 En face de ces maux, vous contiendrez-vous, ô Yahweh ? Vous tairez-vous et nous affligerez-vous à l’excès ?
+
 Je me laissais rechercher de qui ne me demandait pas ; je me laissais trouver de qui ne me recherchait pas ; je disais : « Me voici ! Me voici ! » à une nation qui ne portait pas mon nom.
 J’étendais mes mains tout le jour vers un peuple rebelle, vers ceux qui marchent dans la voie mauvaise, au gré de leurs pensées ;
 vers un peuple qui me provoquait, en face, sans arrêt, sacrifiant dans les jardins, brûlant de l’encens sur des briques,
@@ -19268,6 +19354,7 @@ Ainsi parle Yahweh : Que le sage ne se glorifie pas de sa sagesse ; que le for
 Mais que celui qui se glorifie se glorifie en ceci : d’avoir de l’intelligence et de me connaître. Car je suis Yahweh, qui exerce la miséricorde, le droit et la justice sur la terre ; car c’est à cela que je prends plaisir, — oracle de Yahweh.
 Voici que des jours viennent, — oracle de Yahweh, où je châtierai tout circoncis avec l’incirconcis :
 L’Égypte, Juda, Edom, les fils d’Ammon, Moab, et tous ceux qui se rasent les tempes, qui habitent le désert ; car toutes les nations sont incirconcises, et toute la maison d’Israël est incirconcise de cœur.
+
 Ecoutez la parole que Yahweh vous adresse, maison d’Israël :
 Ainsi parle Yahweh : N’apprenez pas la voie des nations, et ne soyez pas effrayés par les signes du ciel, comme les nations s’en effraient ;
 Car les coutumes des nations ne sont que vanité ; c’est du bois qu’on coupe dans la forêt, un ouvrage de la main du sculpteur, façonné avec le ciseau,
@@ -21006,6 +21093,11 @@ Je prendrai plaisir en vous comme en un parfum d’agréable odeur, quand je vou
 Et vous saurez que je suis Yahweh, quand je vous aurai amenés dans la terre d’Israël, au pays que j’ai juré, la main levée, de donner à vos pères.
 Là vous vous souviendrez de vos voies et de tous les crimes par lesquels vous vous êtes souillés ; et vous vous prendrez vous mêmes en dégoût pour toutes les mauvaises actions que vous avez commises.
 Et vous saurez que je suis Yahweh quand j’agirai envers vous à cause de mon nom, et non selon vos voies mauvaises et vos crimes détestables, maison d’Israël, — oracle du Seigneur Yahweh. »
+
+
+
+
+
 La parole de Yahweh me fut adressée en ces termes :
 « Fils de l’homme, tourne ta face dans la direction de Théman ; fais découler ta parole vers le sud, et prophétise contre la forêt de la campagne du midi ;
 et dis à la forêt du midi : Ecoute la parole de Yahweh ! Ainsi parle le Seigneur Yahweh : Voici que je vais allumer au milieu de toi un feu, et il dévorera en toi tout arbre vert et tout arbre sec ; la flamme dévorante ne s’éteindra point, et toute face sera brûlée par elle, du midi au septentrion.
@@ -21941,6 +22033,9 @@ Mais, à la fin des jours, moi, Nabuchodonosor, je levai les yeux vers le ciel, 
 Tous les habitants de la terre ne comptent pour rien devant lui ; il agit comme il lui plaît avec l’armée des cieux et avec les habitants de la terre, et il n’y a personne pour lui frapper sur la main et lui dire : « Que faites-vous ? »
 Dans le même temps, ma raison me revint et, pour la gloire de ma royauté, ma majesté et ma splendeur me revinrent ; mes conseillers et mes grands me rappelèrent, je fus rétabli dans ma royauté, et ma puissance s’accrut encore.
 Maintenant, moi, Nabuchodonosor, je loue, j’exalte et je glorifie le roi du ciel, dont toutes les œuvres sont vraies et les voies justes, et qui peut humilier ceux qui marchent avec orgueil. »
+
+
+
 Le roi Baltasar fit un grand festin à mille de ses princes, et en présence de ces mille il but du vin.
 Excité par le vin, Baltasar fit apporter les vases d’or et d’argent que Nabuchodonosor, son père, avait enlevés du temple qui est à Jérusalem, afin que le roi et ses princes, ses femmes et ses concubines, s’en servissent pour boire.
 Alors on apporta les vases d’or qui avaient été enlevés du temple de la maison de Dieu qui est à Jérusalem, et le roi et ses princes, ses femmes et ses concubines s’en servirent pour boire.
@@ -21971,6 +22066,7 @@ Theqel (pesé) : tu as été pesé dans les balances et trouvé léger.
 Perès (divisé) : ton royaume sera divisé et donné aux Mèdes et aux Perses. »
 Alors, sur l’ordre de Baltasar, on revêtit Daniel de pourpre, on lui mit au cou une chaîne d’or, et on publia à son sujet qu’il commanderait en troisième dans le royaume.
 Dans la nuit même, Baltasar, roi des Chaldéens, fut tué.
+
 Et Darius le Mède reçut la royauté, étant âgé d’environ soixante-deux ans.
 Il plut à Darius d’établir sur le royaume cent vingt satrapes, pour être répartis dans tout le royaume.
 Et il mit au-dessus d’eux trois ministres, dont Daniel était l’un, et ces satrapes devaient leur rendre compte, afin que le roi ne fût pas lésé.
@@ -22170,6 +22266,8 @@ Elle conçut encore et enfanta une fille ; et Yahweh dit à Osée : « Nomme
 Mais j’aurai compassion de la maison de Juda, et je les sauverai par Yahweh, leur Dieu ; je ne les sauverai ni par l’arc et l’épée, ni par le combat, ni par les chevaux et les cavaliers. »
 Elle sevra Lô-Ruchama ; puis elle conçut et enfanta un fils.
 Et Yahweh dit à Osée : « Nomme-le Lô-Ammi, car vous n’êtes pas mon peuple, et moi je ne serai pas votre Dieu. »
+
+
 Le nombre des enfants d’Israël sera comme le sable de la mer, qui ne se mesure, ni ne se compte ; et au lieu où on leur disait : « Vous n’êtes pas mon peuple, » on leur dira : « Fils du Dieu vivant !
 Et les enfants de Juda et les enfants d’Israël se réuniront, ils se donneront un même chef et monteront hors du pays, car grande sera la journée de Jezrahel.
 Dites à vos frères : « Ammi ! » et à vos sœurs : « Ruchama ! »
@@ -22318,6 +22416,7 @@ Comment te délaisserais-je, Ephraïm, te livrerais-je, Israël ? Comment te la
 Je ne donnerai pas cours à l’ardeur de ma colère, je ne détruirai pas de nouveau Ephraïm. Car je suis Dieu, moi, et non pas homme : au milieu de toi est le Saint, et je ne viendrai pas dans ma fureur.
 Ils iront après Yahweh ; comme un lion, il rugira. Quand il rugira, lui, ses fils accourront tremblants, de l’Occident.
 Ils accourront, tremblants comme un oiseau, de l’Égypte, et comme une colombe, du pays d’Assur ; et je les ferai habiter dans leurs maisons, — oracle de Yahweh.
+
 Ephraïm m’a environné de mensonge, et la maison d’Israël de tromperie ; Juda aussi est sans frein vis-à-vis de Dieu, et vis-à-vis du Saint, qui est fidèle.
 Ephraïm se repaît de vent, et il court après le vent d’orient. Tout le jour il accumule le mensonge et la violence ; ils concluent alliance avec Assur, et l’huile est transportée en Égypte.
 Yahweh a aussi procès avec Juda ; il va châtier Jacob selon ses voies, il lui rendra selon ses œuvres.
@@ -22348,6 +22447,7 @@ L’iniquité d’Ephraïm est liée, son péché est mis en réserve.
 Les douleurs de l’enfantement viennent pour lui ; c’est un enfant dénué de sagesse ; car, le moment venu, il ne se présente pas pour naître.
 Je les délivrerai de la puissance du schéol, je les rachèterai de la mort. Où est ta peste, ô mort ? Où est ta destruction, ô schéol ? Le repentir est caché à mes yeux.
 Car Ephraïm fructifiera au milieu de ses frères ! mais le vent d’orient viendra ; le souffle de Yahweh montera du désert ; sa source se desséchera, sa fontaine tarira ; il pillera les trésors de tous les objets précieux.
+
 Samarie sera punie, car elle s’est révoltée contre son Dieu ; ils tomberont par l’épée ! Leurs petits enfants seront écrasés, et l’on fendra le ventre de leurs femmes enceintes.
 Reviens, Israël, à Yahweh, car tu es tombé par ton iniquité.
 Prenez avec vous des paroles, et revenez à Yahweh ; dites-lui : « Otez toute iniquité et prenez ce qui est bon ! Que nous vous offrions, au lieu de taureaux, les paroles de nos lèvres.
@@ -22405,11 +22505,32 @@ Vos aires se rempliront de froment, et les cuves regorgeront de vin nouveau et d
 Je vous compenserai les années qu’ont dévorées la sauterelle, le yélek, le chasil et le gazam, ma grande armée, que j’avais envoyée sur vous.
 Vous mangerez abondamment et vous serez rassasiés, et vous louerez le nom de Yahweh, votre Dieu, qui a fait pour vous des merveilles ; et mon peuple ne sera plus jamais confus.
 Et vous saurez que je suis au milieu d’Israël ! Moi, je suis Yahweh, votre Dieu, et il n’y en a pas d’autre, et mon peuple ne sera plus jamais confus !
+
+
+
+
+
 Et il arrivera après cela que je répandrai mon Esprit sur toute chair. Et vos fils et vos filles prophétiseront, vos vieillards auront des songes, vos jeunes gens verront des visions.
 Même sur les serviteurs et sur les servantes, en ces jours-là je répandrai mon esprit.
 Je ferai paraître des prodiges dans les cieux et sur la terre, du sang, du feu et des colonnes de fumée.
 Le soleil se changera en ténèbres, et la lune en sang, avant que vienne le jour de Yahweh, grand et terrible.
 Et quiconque invoquera le nom de Yahweh sera sauvé ; car sur la montagne de Sion et de Jérusalem, il y aura une réunion de sauvés, comme l’a dit Yahweh, et parmi les survivants que Yahweh appelle !
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Car voici qu’en ces jours-là et en ce temps-là, où je ramènerai les captifs de Juda et de Jérusalem,
 j’assemblerai toutes les nations, et je les ferai descendre dans la vallée de Josaphat ; et là j’entrerai en jugement avec elles, au sujet de mon peuple et de mon héritage d’Israël, qu’elles ont dispersé parmi les nations, et de mon pays qu’elles ont partagé.
 Car ils ont jeté le sort sur mon peuple, ils ont donné le jeune garçon pour une courtisane, et ils ont vendu la jeune fille pour du vin, et ils ont bu.
@@ -22614,6 +22735,7 @@ Les hommes ramaient pour ramener le vaisseau à la terre, mais ils ne le purent 
 Alors ils crièrent à Yahweh et dirent : « Ah ! Yahweh, que nous ne périssions pas pour l’âme de cet homme, et ne nous chargez pas d’un sang innocent ; car c’est toi, Yahweh, qui as fait comme il t’a plu. »
 Et prenant Jonas, ils le jetèrent à la mer ; et la mer calma sa fureur.
 Et les hommes furent saisis d’une grande crainte pour Yahweh ; ils offrirent un sacrifice à Yahweh et firent des vœux.
+
 Et Yahweh fit venir un grand poisson pour engloutir Jonas ; et Jonas fut dans les entrailles du poisson trois jours et trois nuits.
 Et des entrailles du poisson Jonas pria Yahweh, son Dieu.
 Il dit : De la détresse où j’étais, j’ai invoqué Yahweh, et il m’a répondu ; du ventre du schéol, j’ai crié : tu as entendu ma voix.
@@ -22715,6 +22837,7 @@ Je retrancherai de ta main les sortilèges, et il n’y aura plus chez toi de de
 J’exterminerai du milieu de toi tes idoles et tes stèles, et tu n’adoreras plus l’ouvrage de tes mains.
 J’arracherai du milieu de toi tes aschéras, et je détruirai tes villes.
 Et dans ma colère et dans ma fureur, je tirerai vengeance des peuples qui n’auront pas écouté.
+
 Ecoutez donc ce que dit Yahweh : — Lève-toi et vide ta querelle devant les montagnes, et que les collines entendent ta voix !
 Ecoutez, montagnes, la querelle de Yahweh, et vous, immuables fondements de la terre ! Car Yahweh a une querelle avec son peuple ; et il va plaider contre Israël. —
 Mon peuple, que t’ai-je fait, en quoi t’ai-je causé de la peine ? Réponds-moi.
@@ -22765,6 +22888,7 @@ De toi est sorti celui qui médite le mal contre Yahweh, celui qui forme des des
 Ainsi parte Yahweh : Bien qu’ils soient intacts et nombreux, ils seront moissonnés et disparaîtront. Je t’ai humiliée et je ne t’humilierai plus.
 Et maintenant, ô Juda, je briserai son joug de dessus toi, et je romprai tes liens.
 Quant à toi, voici ce qu’a ordonné Yahweh : Il n’y aura plus de postérité de ton nom ; je détruirai de la maison de ton Dieu les images taillées et celles de fonte ; je prépare ton sépulcre, parce que tu as été léger.
+
 Voici sur les montagnes les pieds d’un messager de bonnes nouvelles, qui annonce la paix. Célèbre tes fêtes, ô Juda, accomplis tes vœux ! Car il ne passera plus chez toi ; le méchant est entièrement détruit.
 Un destructeur s’avance contre toi ; garde la forteresse, surveille le chemin, affermis tes reins, ramasse toute ta force !
 Car Yahweh rétablit la gloire de Jacob, ainsi que la gloire d’Israël, parce que des pillards les ont pillés, et ont détruit leurs ceps.
@@ -22962,6 +23086,10 @@ Et l’ange qui parlait avec moi me dit : « Proclame ceci : Ainsi parle Yah
 et je suis animé d’un grand courroux contre les nations qui vivent dans l’opulence ! Car moi, j’étais un peu irrité ; et elles ont, elles, travaillé à la ruine.
 C’est pourquoi ainsi parle Yahweh : Je reviens à Jérusalem avec compassion ; ma maison y sera rebâtie, — oracle de Yahweh des armées, et le cordeau sera étendu sur Jérusalem.
 Proclame encore ceci : Ainsi parle Yahweh des armées : Mes villes regorgeront encore de biens, et Yahweh consolera encore Sion, et choisira encore Jérusalem. »
+
+
+
+
 Je levai les yeux et je vis : Et voici quatre cornes .
 Et je dis à l’ange qui parlait avec moi : « Que sont celles-ci ? » Il me dit : « Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem. »
 Et Yahweh me fit voir quatre forgerons.
@@ -23211,6 +23339,12 @@ Vous foulerez les méchants, car ils seront comme de la cendre sous la plante de
 Souvenez-vous de la loi de Moïse mon serviteur, auquel je donnai en Horeb des préceptes pour tout Israël et des ordonnances.
 Voici que je vous envoie Élie, le prophète, avant que vienne le jour de Yahweh, grand et redoutable.
 Il ramènera le cœur des pères vers les enfants et le cœur des enfants vers les pères, de peur que je ne vienne et que je ne frappe la terre d’anathème.
+
+
+
+
+
+
 Livre de la genèse de Jésus-Christ, fils de David, fils d’Abraham.
 Abraham engendra Isaac ; Isaac engendra Jacob ; Jacob engendra Juda et ses frères ;
 Juda, de Thamar, engendra Pharès et Zara ; Pharès engendra Esron ; Esron engendra Aram ;
@@ -27692,6 +27826,7 @@ car ces hommes que vous avez amenés ici ne sont ni des sacrilèges, ni des blas
 Que si Démétrius et ceux de son industrie ont à se plaindre de quelqu’un, il y a des jours d’audience et des proconsuls : que chacun fasse valoir ses griefs.
 Si vous avez quelque autre affaire à régler, on en décidera dans l’assemblée légale.
 Nous risquons, en effet, d’être accusés de sédition pour ce qui s’est passé aujourd’hui, car il n’existe aucun motif qui nous permette de justifier cet attroupement. » Ayant parlé ainsi, il congédia l’assemblée.
+
 Lorsque le tumulte eut cessé, Paul réunit les disciples, prit congé d’eux et partit pour la Macédoine.
 Il parcourut cette contrée, en adressant aux disciples de nombreux exhortations, et se rendit en Grèce,
 où il passa trois mois. Il se disposait à faire voile pour la Syrie, quand les Juifs lui dressèrent des embûches. Alors il se décida à reprendre la route de Macédoine.
@@ -29122,6 +29257,7 @@ C’est pourquoi je vous écris ces choses pendant que je suis loin de vous, afi
 Du reste mes frères, soyez dans la joie, rendez-vous parfaits, consolez-vous, ayez un même sentiment, vivez en paix, et le Dieu d’amour et de paix sera avec vous.
 Saluez-vous les uns les autres par un saint baiser. Tous les saints vous saluent.
 Que la grâce de notre Seigneur Jésus-Christ, l’amour de Dieu et la communication du Saint-Esprit soient avec vous tous !
+
 Paul, apôtre, non de la part des hommes, ni par l’intermédiaire d’un homme, mais par Jésus-Christ et Dieu le Père, qui l’a ressuscité d’entre les morts,
 ainsi que tous les frères qui sont avec moi, aux Eglises de Galatie ;
 à tous grâce et paix de la part de Dieu le Père et de notre Seigneur Jésus-Christ,

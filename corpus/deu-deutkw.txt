@@ -926,6 +926,7 @@ Da sprach Laban zu Jakob: Wohlan, dieser Steinhaufe und der Malstein, den ich au
 Zeuge soll sein dieser Steinhaufe und Zeuge soll sein der Malstein; weder ich darf über diesen Steinhaufen hinausgehen zu dir hinüber, noch darfst du über diesen Steinhaufen und diesen Malstein in böser Absicht hinausgehen zu mir herüber.
 Der Gott Abrahams und der Gott Nahors sei Richter zwischen uns, der Gott ihres Vaters. Jakob aber schwur bei dem, den sein Vater Isaak fürchtete.
 Hierauf schlachtete Jakob Opfertiere auf dem Berge und lud seine Stammesgenossen ein, das Mahl zu halten. Da hielten sie das Mahl und übernachteten auf dem Berge.
+
 Am andern Morgen früh aber küßte Laban seine Enkel und seine Töchter und nahm Abschied von ihnen. Sodann brach Laban auf und kehrte zurück an seinen Wohnsitz.
 Auch Jakob war seines Wegs gezogen; da begegneten ihm die Engel Gottes.
 Da sprach Jakob, als er sie erblickte: Das ist das Heerlager Gottes! Daher nannte er jenen Ort Mahanaim.
@@ -1741,6 +1742,10 @@ Mose erwiderte: O König! Sobald ich draußen bin, werde ich bei Jahwe Fürbitte
 Hierauf verließ Mose den Pharao; sodann legte er Fürbitte bei Jahwe ein.
 Jahwe aber that, wie Mose erbeten hatte, und erlöste den Pharao, sowie seine Höflinge und Unterthanen von den Hundsfliegen, so daß auch nicht eine übrig blieb.
 Der Sinn des Pharao wurde jedoch auch diesmal wieder verstockt, und er ließ das Volk nicht ziehen.
+
+
+
+
 Hierauf befahl Jahwe Mose: Begieb dich zum Pharao und kündige ihm an: So spricht Jahwe, der Gott der Hebräer: Laß mein Volk ziehen, damit es mich verehre!
 Denn wenn du dich weigerst, sie ziehen zu lassen, und sie noch ferner zurückhältst,
 so wird Jahwes Hand über dein Vieh auf dem Felde, die Pferde, Esel, Kamele, Rinder und Schafe kommen in Gestalt einer sehr schweren Pest.
@@ -2143,6 +2148,7 @@ Gott sollst du nicht lästern und einen Vorgesetzten deines Volkes nicht verwün
 Deinen Überfluß und das Beste deines Kelterertrags sollst du nicht vorenthalten. Den Erstgeborenen deiner Söhne sollst du mir geben.
 Ebenso sollst du es halten mit deinem Rind und deinem Schaf: sieben Tage hindurch soll es bei seiner Mutter bleiben; am achten Tage sollst du es mir darbringen.
 Und ihr sollt mir reine Leute sein. Fleisch aber, das im Freien von wilden Tieren zerrissen worden ist, dürft ihr nicht genießen, sondern sollt es den Hunden vorwerfen.
+
 Du sollst kein falsches Gerücht aussprengen. Biete dem, der eine ungerechte Sache hat, nicht die Hand, für ihn Zeugnis abzulgen und so das Recht zu verdrehen.
 Du sollst nicht dem großen Haufen folgen, um Böses zu thun. Bei einer Rechtssache sollst du nicht, der Mehrheit dich anschließend, Aussagen machen und so das Recht beugen.
 Du sollst nicht die Partei des Angesehenen ergreifen, wenn er eine Rechtssache hat.
@@ -2878,6 +2884,13 @@ Jeder, der das Fleisch von ihm berührt ist dem Heiligtume verfallen; und wenn e
 Irdenes Gefäß, in dem es gekocht wurde, muß zerbrochen werden; wurde es aber in einem kupfernen Gefäße gekocht, so muß dieses gescheuert und gehörig ausgespült werden.
 Alles, was männlich ist unter den Priestern, darf es essen; hochheilig ist es.
 Alle die Sündopfer aber, von denen ein Teil des Blutes ins Offenbarungszelt gebracht worden ist, um die Sühnegebräuche im Heiligtume zu vollziehen, dürfen nicht gegessen werden, sondern sind zu verbrennen.
+
+
+
+
+
+
+
 Und dies sind die Bestimmungen in betreff des Schuldopfers; hochheilig ist es.
 Da, wo man das Brandopfer schlachtet, soll man auch das Schuldopfer schlachten, und das Blut desselben soll man ringsum an den Altar sprengen.
 Das gesamte Fett aber soll man von ihm darbringen: Den Fettschwanz und das Fett, welches die Eingeweide bedeckt,
@@ -4228,6 +4241,21 @@ und die Erde that ihren Mund auf und verschlang sie samt ihren Behausungen und a
 So fuhren sie mit allem, was ihnen gehörte, lebendig hinab in die Unterwelt, und die Erde schloß sich über ihnen, so daß sie mitten aus der Gemeinde verschwunden waren.
 Und ganz Israel, das rings um sie her war, floh bei ihrem Geschrei, denn sie dachten: die Erde könnte uns sonst auch verschIingen!
 Und es ging Feuer aus von Jahwe und verzehrte die zweihundertundfünfzig Männer, die das Räucherwerk darbrachten.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Und Jahwe redete mit Mose also:
 Sage Eleasar, dem Sohne Aarons, des Priesters, er soll die Räucherpfannen von der Brandstätte aufheben, und streue das Feuer in einiger Entfernung von hier aus. Denn
 die Räucherpfannen dieser Frevler sind dem Heiligtume verfallen, nachdem sie mit ihrem Leben gebüßt haben; man schlage sie breit zu Blechen und überziehe damit den Altar. Denn sie haben sie hingebracht vor Jahwe, und so sind sie dem Heiligtume verfallen. So mögen sie nun zu einem Wahrzeichen für die Israeliten werden.
@@ -4647,6 +4675,7 @@ Und an Brandopfern, als Feueropfer lieblichen Geruchs für Jahwe, habt ihr darzu
 nebst den zugehörigen Speisopfern und Trankopfern zu dem Farren, dem Widder und den Lämmern, entsprechend ihrer Anzahl, wie es sich gebührt.
 Ferner einen Bock zum Sündopfer, außer dem regelmäßigen Brandopfer nebst dem zugehörigen Speisopfer und Trankopfer.
 Diese Opfer habt ihr Jahwe herzurichten an euren Festen, außer dem, was ihr an Brandopfern, Speisopfern, Trankopfern und Heilsopfern infolge von Gelübden oder als freiwillige Spende darbringen werdet.
+
 Und Mose gab den Israeliten Anweisung, ganz wie Jahwe Mose befohlen hatte.
 Und Mose redete zu den Stammhäuptern der Israeliten also: Dies ist's, was Jahwe befohlen hat.
 Wenn jemand Jahwe ein Gelübde thut oder einen Eid schwört, durch den er sich selbst zu einer Enthaltung verpflichtet, so soll er sein Wort nicht brechen, genau so, wie er es ausgesprochen hat, soll er handeln.
@@ -5271,6 +5300,7 @@ Beobachte und befolge alle diese Gebote, die ich dir gebe, damit es dir und dein
 Wenn Jahwe, dein Gott, die Völker vor dir ausrottet, zu deren Vertreibung du dorthin ziehst, und wenn du sie vertrieben und in ihrem Lande Wohnung genommen hast,
 so hüte dich, daß du nicht, nachdem sie vor dir vertilgt sind, dich bestricken lässest, es ihnen nachzuthun, und daß du dich nicht nach ihren Göttern erkundigst, indem du fragst: Wie pflegten doch diese Völker ihre Götter zu verehren, daß ich auch so verfahre?
 Du darfst in betreff der Verehrung Jahwes, deines Gottes, nicht so verfahren. Denn alles, was Jahwe ein Greuel ist, was er haßt, haben sie gegenüber ihren Göttern gethan; verbrennen sie doch ihren Göttern sogar ihre Söhne und Töchter.
+
 Ihr sollt auf die Befolgung aller der Gebote, die ich euch gebe, achten, ohne daß du etwas hinzufügst oder davon thust.
 Wenn in deiner Mitte ein Prophet oder einer, der Träume hat, auftritt und dir ein Zeichen oder Wunder ankündigt,
 und das Zeichen oder Wunder eintrifft, das er dir ankündigte, indem er zugleich aufforderte: Laßt uns anderen Göttern nachfolgen - Göttern, die du nicht kennen gelernt hast - und laßt uns ihnen dienen!
@@ -5499,6 +5529,7 @@ Dem Mädchen aber soll man nichts anhaben, denn das Mädchen hat kein todeswürd
 Denn da er sie auf freiem Felde angetroffen hat, kann die verlobte Jungfrau geschrieen haben, ohne daß ihr jemand zu Hilfe kommen konnte.
 Wenn jemand eine Jungfrau, die nicht verlobt ist, antrifft, sie ergreift und ihr beiwohnt, und sie ertappt werden,
 so hat der Mann, der ihr beigewohnt hat, dem Vater des Mädchens fünfzig Silbersekel zu bezahlen; sie aber soll ihm als Frau angehören, weil er sie geschwächt hat, und er soll sein Leben lang nicht das Recht haben, sich von ihr zu scheiden.
+
 Niemand soll das Weib seines Vaters heiraten und so die Decke seines Vaters aufheben. Wer aus der Gemeinde Gottes auszuschließen sei. Reimhaltung des Kriegslagers.
 Der Gemeinde Jahwes darf keiner angehören, der durch Hodenzerquetschung oder durch das Abschneiden der Harnröhre verstümmelt ist.
 Der Gemeinde Jahwes darf kein Bastard angehören; keiner, der auch nur im zehnten Gliede von einem solchen abstammt, darf der Gemeinde Jahwes angehören.
@@ -5708,6 +5739,7 @@ und hingingen, andern Göttern zu dienen und sich vor ihnen niederzuwerfen, vor 
 Darum entbrannte der Zorn Jahwes über dieses Land, so daß er den ganzen Fluch, der in diesem Buch aufgezeichnet ist, über dasselbe brachte;
 und Jahwe riß sie im Zorn und Grimm und in heftiger Erbitterung aus ihrem Boden heraus und schleuderte sie in ein anderes Land, wie man noch heute gewahren kann.
 Das in der Zukunft Verborgene steht bei Jahwe, unserem Gotte; was aber offenbar ist, gilt uns und unseren Kindern immerdar, damit wir alle Worte dieses Gesetzes erfüllen.
+
 Wenn sich einst alles dieses, der Segen und der Fluch, was ich dir in Aussicht stelle, an dir erfüllt haben wird, und du es unter allen den Völkern, unter die dich Jahwe, dein Gott, verstoßen hat, zu Herzen nimmst
 und dich samt deinen Kindern von ganzem Herzen und von ganzer Seele zu Jahwe, deinem Gotte, bekehrst und seiner Stimme gehorchst in allem, was ich dir heute gebiete,
 so wird Jahwe, dein Gott, dein Geschick wenden und sich deiner erbarmen und wird dich wiederum sammeln aus allen den Völkern, unter die dich Jahwe, dein Gott, verstreut hat.
@@ -7839,6 +7871,7 @@ Als aber Saul mit seinen Leuten sich aufmachte, ihn zu suchen, hinterbrachte man
 Da marschierte nun Saul mit seinen Leuten an der einen, und David mit seinen Leuten an der anderen Seite des Gebirgs, wobei David sich angstvoll beeilte, Saul zu entrinnen, während Saul mit seinen Leuten im Begriffe stand, David und seine Leute zu umgehen, um ihrer habhaft zu werden,
 als plötzlich ein Bote bei Saul eintraf mit der Meldung: Mache dich schleunigst auf den Weg, denn die Philister sind ins Land eingebrochen!
 Da stand Saul von der Verfolgung Davids ab und zog den Philistern entgegen. Daher nennt man jene Örtlichkeit Fels der Abteilungen.
+
 David zog von dort herauf und hielt sich auf den Berghöhen von Engedi auf.
 Als nun saul von seinem Zuge gegen die Philister zurückgekehrt war, meldete man ihm: David befindet sich jetzt in der Wüste Engedi.
 Da nahm Saul 3000 aus ganz Israel auserlesene Leute und machte sich auf den Weg, David und seine Leute auf der Vorderseite der Steinbockfelsen zu suchen.
@@ -8511,6 +8544,7 @@ Der König fragte: Geht es dem jungen Manne, dem Absalom, wohl? Ahimaaz sagte: I
 Der König erwiderte: Tritt beiseite und stelle dich hierher! Da trat er beiseite und stand da,
 als eben der Mohr eintraf. Der Mohr rief: Mein königlicher Herr lasse sich frohe Botschaft melden; denn heute hat Jahwe dir Recht geschafft gegenüber allen, die sich gegen dich empört haben!
 Der König fragte den Mohren: Geht es dem jungen Manne, dem Absalom, wohl? Der Mohr erwiderte: Mögen die Feinde meines königlichen Herrn und alle, die sich feindlich wider dich erheben, dem jungen Manne gleich werden!
+
 Da erbebte der König, ging in das Obergemach im Thore hinauf und weinte. Im Gehen aber rief er die Worte: Mein Sohn Absalom! Mein Sohn, mein Sohn Absalom! O wäre doch ich statt deiner gestorben, Absalom, mein Sohn, mein Sohn!
 Als nun Joab hinterbracht wurde: der König weint und härmt sich um Absalom!
 Da gestaltete sich an jenem Tage der Sieg für das ganze Volk zu einer Trauer, weil das Volk an jenem Tage die Kunde vernahm: Der König grämt sich um seinen Sohn!
@@ -8865,6 +8899,20 @@ Josaphat, der Sohn Paruahs, in Issachar;
 Simei, der Sohn Elas, in Benjamin;
 Geber, der Sohn Uris, im Lande Gilead, dem Lande Sihons, des Königs der Amoriter, und Ogs, des Königs von Basan; nur ein Vogt war in dem Lande.
 Die Bewohner von Juda und Israel waren zahlreich, wie der Sand am Meere, schmausten und waren voll Fröhlichkeit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Und Salomo war Herrscher über alle Königreiche vom Euphratstrom an bis zu dem Lande der Philister und bis an die Grenze Ägyptens; sie brachten Geschenke dar und waren Salomo all' sein Leben lang unterthan.
 Es belief sich aber der Speisebedarf Salomos täglich auf dreißig Kor Feinmehl und sechzig Kor gewöhnliches Mehl,
 zehn gemästete Rinder, zwanzig von der Weide geholte Rinder und hundert Schafe, ungerechnet die Hirsche, Gazellen und Damhirsche und das gemästete Geflügel.
@@ -9851,6 +9899,7 @@ Und Jojada schloß den Bund zwischen Jahwe und dem König und dem Volke, daß si
 Sodann begab sich alles Volk des Landes in den Tempel des Baal und riß ihn nieder. Seine Altäre und Bilder zerstörten sie gründlich; Mattan aber, den Priester des Baal, töteten sie vor den Altären. Hierauf bestellte der Priester Wachen für den Tempel Jahwes
 und nahm die Hauptleute über die Hundertschaften und die Karer und Trabanten und alles Volk des Landes, und sie führten den König aus dem Tempel Jahwes hinab und gelangten durch das Trabantenthor in den königlichen Palast, und er setzte sich auf den königlichen Thron.
 Da war alles Volk des Landes fröhlich, und die Stadt blieb ruhig. Athalja aber töteten sie im königlichen Palaste mit dem Schwert.
+
 Sieben Jahre war Jehoas alt, als er König ward.
 Im siebenten Jahre Jehus ward Jehoas König und vierzig Jahre regierte er zu Jerusalem; seine Mutter aber hieß Zibja und stammte aus Berseba.
 Und Jehoas that, was Jahwe wohlgefiel, sein ganzes Leben lang, weil der Priester Jojada ihn unterwiesen hatte.
@@ -10537,6 +10586,21 @@ Und jenseits des Jordans gegenüber von Jericho, östlich vom Jordan, erhielten 
 Kedemoth samt den zugehörigen Weidetriften und Mephaath samt den zugehörigen Weidetriften.
 Und vom Stamme Gad: Ramoth in Gilead samt den zugehörigen Weidetriften, Mahanaim samt den zugehörigen Weidetriften,
 Hesbon samt den zugehörigen Weidetriften und Jaser samt den zugehörigen Weidetriften.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Und die Söhne Issachars waren: Thola, Pua, Jasub und Simron, zusammen vier.
 Und die Söhne Tholas: Ussi, Rephaja, Jeriel, Jahemai, Jibsam und Samuel, Häupter ihrer Familien in Thola, kriegstüchtige Männer nach ihren Geschlechtern. Ihre Anzahl betrug zur Zeit Davids 22600.
 Die Söhne Ussis waren: Jisrahja; die Söhne Jisrahjas: Michael, Obadja, Joel, Jissia, insgesamt fünf Familienhäupter.
@@ -11232,6 +11296,7 @@ So möge denn nun mein Herr den Weizen, die Gerste, das Öl und den Wein, von de
 Wir aber wollen Bäume auf dem Libanon fällen, soviel du irgend bedarfst, und wollen sie dir als Flöße auf dem Meer nach Japho bringen; du aber magst sie dann hinauf nach Jerusalem schaffen.
 Und Salomo zählte alle die Fremdlinge, die im Lande Israel wohnten, nach der Zählung, bei der sie sein Vater David gezählt hatte; da fanden sich 153600.
 Von diesen machte er 70000 zu Lastträgern, 80000 zu Steinhauern im Gebirge und 3600 zu Aufsehern, damit sie die Leute zur Fronarbeit anhielten.
+
 Und Salomo begann den Tempel Jahwes zu Jerusalem auf dem Berge Moria, wo Jahwe seinem Vater David erschienen war, zu erbauen, an dem Platze, den David bereitet hatte, auf der Tenne des Jebusiters Ornan.
 Und zwar begann er mit dem Bau am zweiten Tage des zweiten Monats, im vierten Jahre seiner Regierung.
 Und dies war die Grundlegung zum Bau des Tempels Gottes von seiten Salomos: Die Länge betrug - nach altem Maße - sechzig Ellen, die Breite zwanzig Ellen.
@@ -11493,6 +11558,7 @@ Und Jahwe schlug die Kuschiten vor Asa und vor den Judäern, so daß die Kuschit
 Asa aber und die Krieger, die er bei sich hatte, verfolgten sie bis Gerar, und es fielen von den Kuschiten so viele, daß ihrer keiner am Leben blieb; denn sie wurden zerschmettert vor Jahwe und seinem Heer. Und sie trugen ungeheure Beute davon
 und überwältigten alle die Städte rings um Gerar; denn der Schrecken Jahwes war über sie gekommen. Und so plünderten sie alle diese Städte; denn es gab viel darin zu plündern.
 Auch die Zelte mit den Viehherden überwältigen sie und führten Schafe in Menge und Kamele als Beute von dannen und kehrten zurück nach Jerusalem.
+
 Da nun kam der Geist Gottes über Asarja, den Sohn Obeds,
 und er ging hinaus, trat vor Asa und sprach zu ihm: Hört mich, Asa und ihr Judäer und Benjaminiten insgesamt! Jahwe ist mit euch, wenn ihr zu ihm haltet! Wenn ihr ihn sucht, so wird er sich von euch finden lassen; wenn ihr ihn aber verlaßt, so wird er euch auch verlassen!
 Aber lange Zeit war Israel ohne den wahren Gott, ohne Priester, die es belehrten, und ohne Gesetz.
@@ -12385,6 +12451,12 @@ Da, wo ihr den Trompetenschall hört, dahin sollt ihr euch zu uns versammeln; un
 So arbeiteten wir an dem Bau, während die eine Hälfte von ihnen die Lanzen hielt, vom Aufgange der Morgenröte bis zum Hervortreten der Sterne.
 Auch sprach ich zu jener Zeit zum Volke: Ein jeder möge samt seinen Leuten die Nacht in Jerusalem verbleiben, damit sie uns während der Nacht als Wachtposten dienen und tagsüber am Bau.
 Aber weder ich, noch meine Brüder und meine Leute, noch die wachhabenden Mannschaften, die unter meinem Befehle standen, legten jemals unsere Kleider ab, und jeder hatte seine Waffe zu seiner Rechten.
+
+
+
+
+
+
 Es erhob sich aber ein großes Geschrei seitens der gewöhnlichen Leute und ihrer Weiber gegen ihre jüdischen Brüder.
 Da sagten welche: Unsere Söhne und Töchter müssen wir verpfänden; möge man uns doch Getreide zukommen lassen, damit wir zu essen haben und am Leben bleiben!
 Und andere sagten: Unsere Felder und Weinberge und Häuser müssen wir verpfänden; möge man uns doch Getreide zukommen lassen in der Teuerung!
@@ -12495,6 +12567,7 @@ Kamele: 435, Esel: 6720.
 Und ein Teil der Familienhäupter spendete zum Tempeldienst. Der Statthalter spendete für den Schatz: an Gold tausend Drachmen, fünfzig Sprengschalen, 30 Priesterröcke.
 Und einige von den Familienhäuptern spendeten zum Schatze für den Tempeldienst: an Gold 20000 Drachmen und an Silber 2200 Minen.
 Und was das übrige Volk spendete, betrug an Gold 20000 Drachmen und an Silber 2000 Minen, und siebenundsechzig Priesterröcke.
+Und so wohnten die Priester und die Leviten und die Thorhüter und die Sänger und ein Teil des Volks und die Tempeldiener und sämtliche Israeliten in ihren Städten.   
 Als aber der siebente Monat herankam, während die Israeliten in ihren Städten waren, (1) da versammelte sich das ganze Volk wie ein Mann auf den freien Platz vor dem Wasserthor. Und sie baten Esra, den Schriftgelehrten, das Buch des Gesetzes Moses herbeizubringen, welches Jahwe den Israeliten anbefohlen hatte.
 Da brachte Esra, der Priester, das Gesetz herzu vor die Versammlung, die Männer und Weiber und alle, die verständig genug waren, um zuzuhören, am ersten Tage des siebenten Monats.
 Und er las daraus vor, angesichts des freien Platzes vor dem Wasserthore, von Tagesanbruch bis zum Mittag, in Gegenwart der Männer und der Weiber und derer von den Kindern, die es verstehen konnten, indem die Ohren von ganz Israel auf das Buch des Gesetzes gerichtet waren.
@@ -12550,6 +12623,7 @@ Und unsere Könige, unsere Obersten, unsere Priester und unsere Väter haben dei
 Und obwohl sie in ihrem eigenen Reiche wohnten und inmitten der großen Segensfülle, die du ihnen schenktest, und in dem weiten und fetten Lande, das du ihnen überließest, haben sie dir doch nicht gedient und ihr schlimmes Treiben nicht aufgegeben.
 Siehe, wir sind jetzt Knechte, und das Land, das du einst unseren Vätern verliehst, damit sie seine Früchte und seine Segensfülle genießen sollten, - in dem sind wir nun Knechte!
 Seinen reichen Ertrag giebt es den Königen, die du um unserer Sünden willen über uns gesetzt hast; sie verfügen über unsere Leiber und über unser Vieh, wie es ihnen gutdünkt, und so sind wir in großer Bedrängnis!
+
 Auf Grund alles dessen gingen wir eine Verpflichtung ein und unterschrieben. Und auf dem Versiegelten waren unterzeichnet unsere Obersten, unsere Leviten und unsere Priester.
 Und auf den versiegelten Urkunden standen: Nehemia, der Statthalter, der Sohn Hakaljas, und Zedekia,
 Seraja, Asarja, Jeremia,
@@ -13924,6 +13998,14 @@ Es macht die Tiefe sieden wie einen Topf, macht das Wasser einem Salbenkessel gl
 Hinter ihm leuchtet ein Pfad auf; man hält die Flut für Silberhaar.
 Nichts kommt ihm gleich auf Erden, ihm, das geschaffen ist, sich nie zu fürchten.
 Auf alles Hohe sieht es herab - ein König ist es über alle Stolzen!
+
+
+
+
+
+
+
+
 Dann antwortete Hiob Jahwe und sprach:
 Ich weiß, daß du alles vermagst, und daß kein Plan für dich unausführbar ist.
 “Wer da verhüllt Ratschluß ohne Einsicht”? Darum sprach ich es aus in Unverstand, Dinge, zu wunderbar für mich, die ich nicht begriff!
@@ -17485,6 +17567,7 @@ Dazu sind alle seine Tage in Finsternis und Trauer und viel Unmut und Leid und V
 Fürwahr, was ich als gut, als schön ersehen habe, ist dies, daß einer esse und trinke und Gutes genieße bei aller seiner Mühe, womit er sich müht unter der Sonne, alle seine Lebenstage hindurch, die ihm Gott gegeben hat; denn das ist sein Teil.
 Auch wenn Gott irgend einem Menschen Reichtum und Schätze verliehen und in stand gesetzt hat, davon zu genießen und sein Teil dahinzunehmen, und sich an seiner Arbeit zu erfreuen: das ist eine Gabe Gottes.
 Denn ein solcher denkt nicht viel an die Kürze seiner Lebenstage, indem Gott die Freude seines Herzens gewährt.
+
 Es giebt ein Übel, das ich gesehen unter der Sonne, das lastet schwer auf dem Menschen:
 wenn Gott einem Reichtum und Schätze und Ehre giebt, so daß er für sich nichts entbehrt von allem, was er begehrt, Gott aber ihm nicht Macht giebt, davon zu genießen, sondern ein fremder Mann genießt es - das ist eitel und ein schlimmes Leiden.
 Wenn einer hundert Kinder zeugte und viele Jahre lebte und seiner Lebenstage viele wären, er sich aber nicht an dem Guten sättigte, und ihm auch kein Begräbnis zu teil würde, so sage ich: glücklicher als er ist die Fehlgeburt.
@@ -17694,6 +17777,7 @@ Eine nur ist meine Taube, meine Reine, sie, die eine ihrer Mutter, die Auserwäh
 Wer ist's, die herabblickt wie die Morgenröte, schön wie der Mond, rein wie die Sonne, furchtbar wie Bannerscharen?
 Zum Nußgarten war ich hinabgegangen, mich an den frischen Trieben des Thals zu erfreun, zu sehn, ob der Weinstock sproßte, ob die Granaten blühten.
 Unversehens hat mein Verlangen mich geführt zu dem Wagen der Leute eines Edlen.
+
 Wende dich, wende dich, Sulamith, wende dich, wende dich, daß wir dich anschaun! Was wollt ihr an Sulamith schauen? etwa den Reigen im Doppelchor?
 Wie schön sind deine Füße in den Schuhen, du Tochter eines Edlen! Die Wölbungen deiner Hüften sind wie Halsgeschmeide, das Werk von Künstlerhänden,
 dein Schoß ein gerundetes Becken, dem der Mischwein nicht fehlen darf, dein Leib ein Weizenhaufen, mit Lilien umsteckt,
@@ -17918,6 +18002,7 @@ Denn die Gottlosigkeit brannte wie Feuer, das Dornen und Gestrüpp verzehrt, und
 Durch den Ingrimm Jahwes der Heerscharen brannte das Land aus, und wurde das Volk wie dem Feuer zur Speise, keiner verschonte den andern!
 Rissen sie rechts Stücke ab, so blieben sie doch hungrig; fraßen sie links, so wurden sie doch nicht satt. Sie fraßen ein jeder das Fleisch seines eigenen Arms:
 Manasse den Ephraim und Ephraim den Manasse, sie beide vereint wider Juda, - bei alledem wandte sich sein Zorn nicht, und blieb seine Hand noch ausgereckt.
+
 Wehe denen, die Unheilsgesetze geben, und den Schreibern, die immerfort Qual schreiben,
 daß sie die Geringen vom Rechtsweg abdrängen und die Elenden meines Volks ihres Rechtes berauben, daß die Witwen ihre Beute werden, und sie die Waisen ausplündern.
 Was wollt ihr doch thun am Tage der Heimsuchung und wenn die Verheerung von fern her einbricht? Zu wem wollt ihr um Hülfe fliehen und wo euren Reichtum lassen?
@@ -18964,6 +19049,7 @@ Zürne, Jahwe, nicht gar zu sehr und gedenke nicht für immer der Verschuldung! 
 Deine heiligen Städte sind zur Wüste geworden: Zion ist zur Wüste geworden, Jerusalem zur Einöde.
 Unser heiliger und herrlicher Tempel, in welchem unsere Väter dich lobpriesen, ist in Flammen aufgegangen, und alles, was uns köstlich war, ist ein Trümmerhaufe geworden.
 Kannst du darob dennoch an dich halten, Jahwe, in Schweigen verharren und ganz und gar uns niederbeugen?
+
 Ich ließ mich erkunden von solchen, die nicht nach mir fragten, ließ mich finden von solchen, die mich nicht suchten; ich sprach: da bin ich, da bin ich! zu einem Volke, das meinen Namen nicht anrief.
 Den ganzen Tag habe ich meine Hände ausgebreitet nach einem widerspenstigen Volke, nach solchen, die den schlimmen Weg wandeln, ihren eigenen Gedanken nach:
 nach Leuten, die mich zum Zorne reizen immerfort ins Angesicht hinein, indem sie in den Gärten opfern und auf den Ziegelsteinen räuchern,
@@ -19268,6 +19354,7 @@ So spricht Jahwe: Ein Weiser rühme sich nicht seiner Weisheit, und der Starke r
 sondern dessen rühme sich, wer sich rühmen will, daß er klug sei und mich erkenne, daß ich, Jahwe, es bin, der Gnade, Recht und Gerechtigkeit auf Erden übt, denn an diesen habe ich Wohlgefallen, - ist der Spruch Jahwes.
 Fürwahr, es wird die Zeit kommen, ist der Spruch Jahwes, wo ich alle Unbeschnittenen heimsuchen werde:
 Ägypten und Juda, Edom und die Ammoniter und Moab und alle mit abgestutztem Haarrand, die in der Wüste wohnen, - denn alle Heiden sind unbeschnitten, alle vom Hause Israel aber sind unbeschnittenen Herzens.
+
 Hört das Wort, welches Jahwe zu euch redet, ihr vom Hause Israel:
 So spricht Jahwe: An die Weise der Heidenvölker gewöhnt euch nicht, noch zittert vor den Zeichen des Himmels, weil die Heidenvölker vor ihnen zittern!
 Denn die Satzungen der Völker - der Götze ist's: von Holz aus dem Walde schnitzt man ihn, ein Werk von Künstlerhänden, mit dem Schnitzmesser hergerichtet;
@@ -21006,6 +21093,11 @@ Als einen lieblichen Geruch will ich euch gnädig annehmen, wenn ich euch aus de
 Da sollt ihr dann erkennen, daß ich Jahwe bin, wenn ich euch in das Land Israel bringe, in das Land, dessen Verleihung ich euren Vätern einst zugeschworen habe.
 Da werdet ihr dann eures Wandels und aller eurer schlimmen Thaten gedenken, durch die ihr euch verunreinigt habt, und werdet vor euch selbst Ekel empfinden wegen aller der Schlechtigkeiten, die ihr begangen gabt.
 Und ihr sollt erkennen, daß ich Jahwe bin, wenn ich so mit euch verfahre um meines Namens willen, nicht gemäß eurem bösen Wandel und euren verruchten Thaten, o Haus Israel, ist der Spruch des Herrn Jahwe.
+
+
+
+
+
 Und das Wort Jahwes erging an mich folgendermaßen:
 Menschensohn, richte dein Angesicht nach Süden zu und ergieße deine Rede gegen Mittag und weissage wider den Wald des Gefildes im Südland
 und sprich zum Walde des Südlandes: Höre das Wort Jahwes! So spricht der Herr Jahwe: Fürwahr, ich zünde ein Feuer in dir an, das soll alle frischen Bäume und alle dürren Bäume in dir verzehren. Die Flammenlohe soll nicht erlöschen, und alle gesichter vom Südlande bis zum Norden sollen durch sie versengt werden.
@@ -21941,6 +22033,9 @@ Nach Verlauf der festgesetzten Zeit aber erhob ich, Nebukadnezar, meine Augen zu
 Und alle Erdenbewohner sind neben ihm wie nichts zu achten; er verfährt, wie er will, mit dem Himmelsheer und den Erdenbewohnern, und niemand ist, der ihm in den Arm fallen könnte und zu ihm sagen dürfte: Was machst du?
 Alsbald kam ich wieder zu Verstand und zum Ruhme meines Königtums gelangte ich wieder zu meiner früheren Majestät und zu meinem früheren Glanze. Meine Minister und Großen suchten mich auf; ich wurde wieder über mein Reich gesetzt, und noch größere Macht als zuvor wurde mir verliehen.
 Jetzt lobe und danke ich, Nebukadnezar, und preise den König des Himmels, dessen Thaten alle wahrhaftig, und dessen Wege gerecht sind, und der die hochmütig Wandelnden zu demütigen vermag.
+
+
+
 Der Kölnig Belsazar veranstaltete ein großes Mahl für seine tausend Großen und trank in Gegenwart der Tausend Wein.
 In der Weinlaune nun befahl Belsazar, die goldenen und silbernen Gefäße, die sein Vater Nebukadnezar aus dem Tempel zu Jerusalem weggenommen hatte, herbeizubringen, damit der König und seine Großen, seine Gemahlinnen und Kebsweiber daraus tränken.
 Da wurden die goldenen Gefäße herbeigebracht, die man aus dem Hauptraume des Gotteshauses zu Jerusalem weggenommen hatte, und der König und seine Großen, seine Gemahlinnen und Kebsweiber tranken daraus.
@@ -21971,6 +22066,7 @@ tekel bedeutet: du bist auf der Wage g e w o g e n und zu leicht erfunden worden
 peres (Einzahl zu pharsin) bedeutet: dein Reich ist z e r t e i l t und den Medern und Persern gegeben.
 Da gab Belsazar Befehl, Daniel mit Purpur zu bekleiden, ihm die goldene Kette um den Hals zu hängen und vor ihm auszurufen, daß er als Dritter über das Reich herrschen solle.
 In derselben Nacht aber wurde Belsazar, der chaldäische König, getötet,
+
 und Darius, der Meder, erhielt das Reich in einem Alter von zweiundsechzig Jahren.
 Es gefiel Darius, hundertundzwanzig Satrapen über das Reich zu setzen, die im Reiche verteilt sein sollten,
 und an die Spitze derselben drei Oberbeamte zu stellen, von denen Daniel einer war, damit ihnen jene Satrapen Rechenschaft ablegten, und der König niemals einen Schaden erlitte.
@@ -22170,6 +22266,8 @@ Da wurde sie abermals schwanger und gebar eine Tochter. Da wies er ihn an: Nenne
 Dem Hause Juda aber will ich Vaterliebe erzeigen und ihnen Rettung schaffen durch Jahwe, ihren Gott; aber nicht will ich ihnen durch Bogen, noch durch Schwert, noch durch Kampf, noch durch Rosse und Reiter Rettung schaffen!
 Als sie nun “Nichtgeliebt” entwöhnt hatte, wurde sie wieder schwanger und gebar einen Sohn.
 Da sprach er: Nenne ihn: Nichtmeinvolk! Denn ihr seid nicht mein Volk und ich gehöre nicht zu euch.
+
+
 Es soll aber die Zahl der Israeliten dem Sande des Meeres gleich werden, der sich nicht messen und nicht zählen läßt. Und statt daß man von ihnen sagt: Ihr seid Nichtmeinvolk! soll man sie Söhne des lebendigen Gottes nennen!
 Und die Judäer und die Israeliten sollen sich zusammenscharen und sich ein Oberhaupt wählen und aus dem Lande heranziehen; denn der Tag von Jesreel wird gewaltig sein.
 Benennt eure Brüder: Mein Volk! und eure Schwestern: Geliebt!
@@ -22318,6 +22416,7 @@ Wie könnte ich dich darangeben, Ephraim, dich preisgeben, Israel! Wie könnte i
 Mein heißer Zorn soll nicht zur That werden; ich will den Schritt nicht thun, Ephraim zu verderben. Denn ich bin Gott und nicht ein Mensch; als heiliger Gott wohne ich unter Euch und komme nicht zu euch in Wut.
 Sie werden Jahwe folgen, der wird gleich einem Löwen brüllen; ja, er wird brüllen, und Söhne werden zitternd herbeieilen.
 Wie Vögel werden sie zitternd aus Ägypten herbeieilen und wie Tauben aus dem Lande Assyrien. Dann will ich sie in ihren Häusern friedlich wohnen lassen, ist der Spruch Jahwes.
+
 Von allen Seiten bieten mir die Ephraimiten Falschheit und die Israeliten Täuschung, Juda aber schwankt noch immer hin und her Gott gegenüber und gegenüber dem Hochheiligen, der beständig ist.
 Die Ephraimiten haben ihr Gefallen an Sturm und jagen dem Ostwinde nach; jeden Tag häufen sie Lüge und Gewaltthat: sie schließen ein Bündnis mit den Assyriern, und zu den Ägyptern wird Öl gebracht.
 Aber Jahwe wird mit Juda ins Gericht gehen und wird Jakob nach seinem Wandel heimsuchen, ihm nach seinen Handlungen vergelten.
@@ -22348,6 +22447,7 @@ Ephraims Schuld ist sicher verschlossen, seine Sünde wohl verwahrt.
 Geburtswehen erfassen es; aber es gleicht einem unfügsamen Kinde. Denn wenn es Zeit ist, tritt es nicht in den Muttermund.
 Sollte ich sie aus der Gewalt der Unterwelt befreien, sollte ich sie vom Tod erlösen? Wo sind deine Seuchen, o Tod? Wo sind deine Qualen, o Unterwelt? Meine Augen kennen kein Mitleid mehr!
 Denn mag Ephraim auch als Fruchtbaum unter den Bruderstämmen dastehen, es bricht ein Ostwind herein, ein Sturm Jahwes, aus der Steppe sich erhebend, daß seine Brunnen vertrocknen, und seine Quellen versiegen. Er selbst wird seinen Schatz aller kostbaren Kleinode berauben müssen.
+
 Samaria muß es büßen, daß es gegen seinen Gott widerspenstig war; durch das Schwert sollen sie fallen, die zarten Kinder sollen zerschmettert, die Schwangeren aufgeschlitzt werden.
 Kehre um, o Israel, zu Jahwe, deinem Gott! Denn durch deine Verschuldung kamst du zu Fall.
 Nehmt reuige Worte mit euch und kehrt damit um zu Jahwe! Sprecht zu ihm: Verzeihe doch ganz und gar die Schuld und greife zur Güte, so wollen wir dir als Farren die Gelübde unserer Lippen entrichten:
@@ -22405,11 +22505,32 @@ Es füllen sich die Tennen mit Getreide, und die Keltern strömen über von Most
 Ich leiste euch vollen Ersatz für die Jahre, die die Heuschrecken, die Fresser, Abschäler und Nager aufgezehrt haben, - mein großes Heer, daß ich gegen euch losließ.
 Ihr sollt reichlich zu essen haben und satt werden und sollt den Namen Jahwes, eures Gottes, preisen, der wunderbar an euch gehandelt hat, und in Zukunft soll mein Volk nimmermehr zu Schanden werden.
 Ihr sollt inne werden, daß ich inmitten Israels bin; bin ich doch Jahwe, euer Gott, außerdem es keinen giebt, und in alle Zukunft soll mein Volk nimmermehr zu Schanden werden!
+
+
+
+
+
 Darnach aber werde ich über alles Fleisch meinen Geist ausgießen; da werden eure Söhne und eure Töchter prophezeien, eure Greise werden Träume haben und eure Jünglinge Gesichte schauen.
 Sogar über Sklaven und Sklavinnen werde ich in jenen Tagen meinen Geist ausgießen.
 Ich werde Wunderzeichen am Himmel und auf Erden erscheinen lassen: Blut und Feuer und Rauchsäulen.
 Die Sonne wird sich in Finsternis Wandeln und der Mond in Blut vor dem Anbruche des großen und schrecklichen Tages Jahwes.
 Aber ein jeder, der den Namen Jahwes anruft, wird gerettet werden. Denn auf dem Berge Zion und zu Jerusalem soll Rettung sein, wie Jahwe gesagt hat, und unter den Übrigen für den, den Jahwe beruft.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Denn fürwahr, in jenen Tagen und in jener Zeit, wo ich das Geschick Judas und Jerusalems wandeln werde,
 will ich alle Nationen versammeln und sie in das Tal Josaphat hinunterführen, um dort mit ihnen ins Gericht zu gehen wegen meines Volks und meines Erbteils Israel, weil sie es unter die Heiden versprengt und mein Land zerstückt haben;
 weil sie die Angehörigen meines Volkes verlosten, den Knaben für eine Hure hingaben und das Mädchen um Wein verhandelten und zechten.
@@ -22614,6 +22735,7 @@ Die Männer strengten sich an, das Schiff wieder ans Land zu treiben, aber es ge
 Da riefen sie Jahwe an und sprachen: Ach, Jahwe! Laß uns doch nicht umkommen um des Lebens dieses Mannes willen und laß uns nicht unschuldig vergossenes Blut zur Last fallen! Denn du, Jahwe, thatest, wie es dir wohlgefiel!
 Hierauf nahmen sie Jona und warfen ihn ins Meer; da stand das Meer von seinem Toben ab. Die Männer aber gerieten in große Furcht vor Jahwe, brachten Jahwe ein Schlachtopfer und gelobten Gelübde.
 
+
 Jahwe aber beorderte einen großen Fisch, Jona zu verschlingen. Und Jona war im Leibe des Fisches drei Tage und drei Nächte.
 Da betete Jona im Leibe des Fisches zu Jahwe, seinem Gott,
 und sprach: Aus meiner Bedrängnis rief ich Jahwe an, da antwortete er mir; aus dem Schoße der Unterwelt schrie ich um Hilfe, und du hörtest mein Rufen.
@@ -22715,6 +22837,7 @@ die Zauberdinge aus deiner Hand vertilgen, und Beschwörer soll es bei dir nicht
 Ich will deine Schnitzbilder und deine Malsteine aus dir vertilgen, und du sollst fortan nicht mehr das Werk deiner Hände anbeten.
 Ich will deine Ascheren aus dir ausreißen und deine Götzenbilder vernichten
 und will in Zorn und Grimm Rache üben an den Völkern, die nicht gehorsam gewesen sind.
+
 Hört doch, was Jahwe spricht: Auf, rechte vor den Bergen, daß die Höhen deine Stimme hören!
 Hört, ihr Berge, den Rechtsstreit Jahwes, und merkt auf, ihr Grundfesten der Erde! Denn Jahwe hat einen Rechtsstreit mit seinem Volk und geht mit Israel ins Gericht.
 “Mein Volk, was habe ich dir gethan und womit bin ich dir lästig gefallen? Sage gegen mich aus!
@@ -22765,6 +22888,7 @@ Aus dir ging hervor, der Böses wider Jahwe ersann, der Heilloses plante.
 So spricht Jahwe: Mögen sie auch zahlreich und noch so viele sein, so werden sie eben so vertilgt und werden dahinfahren. Habe ich dich gedemütigt, so werde ich dich doch nicht nochmals demütigen.
 Und nun will ich sein Joch, das auf dir liegt, zerbrechen und deine Fesseln zerreißen.
 Wider dich aber wird Jahwe Befehl thun: Dein Name soll fortan durch keine Aussaat mehr erhalten bleiben! Aus dem Tempel deines Gottes will ich Schnitzbilder und Gußbilder vertilgen, will dir ein Grab herrichten, denn du bist verworfen!
+
 Schon erscheinen auf den Bergen die Füße des Freudenboten, der Frieden verkündigt. Feiere, Juda, deine Feste, bezahle deine Gelübde, denn fortan wird der Heillose dich nicht mehr durchziehn - er ist gänzlich hinweggetilgt!
 Es rückt der Zerstörer gegen dich heran: Wahre die Festung! Spähe aus auf die Straße, raffe dich zusammen, rüste dich gewaltig!
 Denn Jahwe stellt die Hoheit Jakobs wieder her, wie die Hoheit Israels; denn Räuber haben sie beraubt und ihre Ranken zugrunde gerichtet.
@@ -22962,6 +23086,10 @@ und der Engel, der mit mir redete, sprach zu mir: Verkündige laut und sprich: S
 und bin in heftigem Zorn über die sorglos ruhigen Nationen entbrannt, die, als ich ein wenig zornig war, eigenmächtig zum Unglücke mithalfen.
 Darum spricht Jahwe also: Ich wende mich erbarmend Jerusalem wieder zu: mein Tempel soll darin wieder aufgebaut werden, ist der Spruch Jahwes der Heerscharen, und die Meßschnur soll über Jerusalem ausgespannt werden.
 Ferner verkündige laut und sprich: So spricht Jahwe der Heerscharen: Fortan werden sich meine Städte vor Wohlergehen weit ausdehnen, und Jahwe wird Zion wiederum trösten und Jerusalem wiederum erwählen.
+
+
+
+
 Ich blickte auf und sah, da zeigten sich auf einmal vier Hörner.
 Als ich nun den Engel, der mit mir redete, fragte: Was haben diese zu bedeuten? sprach er zu mir: Das sind die Hörner, die Juda, Israel und Jerusalem verstreut haben.
 Sodann ließ mich Jahwe vier Schmiede schauen,
@@ -23211,6 +23339,12 @@ und werdet die Gottlosen zertreten, daß sie unter den Sohlen eurer Füße zu As
 Gedenkt an das Gesetz meines Knechtes Mose, dem ich am Horeb Satzungen und Rechte für ganz Israel anbefohlen habe.
 Fürwahr, ich werde euch den Propheten Elia senden, bevor der große und furchtbare Tag Jahwes hereinbricht,
 daß er die Väter mit den Söhnen und die Söhne mit den Vätern aussöhne, damit ich nicht komme und den Bannfluch an dem Lande vollstrecke.
+
+
+
+
+
+
 Stammbaum Jesus Christus', des Sohnes Davids, des Sohnes Abrahams:
 Abraham zeugte den Isaak, Isaak aber zeugte den Jakob, Jakob aber zeugte den Juda und seine Brüder,
 Juda aber zeugte den Pares und den Zarah von der Thamar, Pares aber zeugte den Hesron, Hesron aber zeugte den Aram,
@@ -27692,6 +27826,7 @@ Ihr habt da diese Männer vorgeführt, sie sind aber keine Tempelräuber, noch L
 Wenn nun Demetrius und die Künstler, seine Genossen, eine Sache gegen jemand haben, so gibt es Gerichtstermine und Proconsuln, sie sollen einander verklagen.
 Wenn ihr aber einen Antrag sonst habt, so mag es in der gesetzlichen Gemeindeversammlung bereinigt werden.
 Droht uns doch des heutigen Tags wegen eine Aufruhrklage, ohne daß eine Ursache da wäre, womit wir diesen Auflauf rechtfertigen könnten. Und mit diesen Worten entließ er die Versammlung.
+
 Nachdem der Lärm gestillt war, beschied Paulus die Jünger zu sich, ermahnte sie und verabschiedete sich, und zog ab nach Makedonia.
 Nachdem er diese Landschaft durchreist und ihnen viele Ermahnung gegeben hatte, gieng er nach Hellas.
 Und da er nach einem dreimonatlichen Aufenthalt, wie er sich eben nach Syria einschiffen wollte, seitens der Juden durch einen Anschlag bedroht ward, entschloß er sich über Makedonia zurückzukehren.
@@ -29122,6 +29257,7 @@ Darum schreibe ich dies aus der Ferne, damit ich nicht, wenn ich da bin, kurzen 
 Kurz, Brüder, freuet euch, und lasset euch zurechtbringen, ermahnen; seid einerlei Sinnes, haltet Frieden, so wird der Gott der Liebe und des Friedens mit euch sein.
 Grüßet euch wechselweise mit dem heiligen Kuß. Es grüßen euch die Heiligen alle.
 Die Gnade des Herrn Jesus Christus und die Liebe Gottes und die Gemeinschaft des heiligen Geistes mit euch allen.
+
 Paulus, Apostel, nicht von Menschen her, noch durch einen Menschen, sondern durch Jesus Christus, und Gott den Vater, der ihn von den Toten erweckt hat,
 sowie alle Brüder, die bei mir sind an die Gemeinden von Galatia.
 Gnade euch und Friede von Gott dem Vater und unserem Herrn Jesus Christus,

@@ -926,6 +926,7 @@ Layipankurawarntirlu walakuwarntirlu palunyanangu marnani, “Jayikapju parla ng
 <range>
 <range>
 <range>
+
 Nyanartijangka yinjilwarntila palurla pirriyani wurnajangkawu. Jayikapju parlanyanu marni, “Kunyungurla parla minyarti ngurra Ngarpukura.” Nyanartijangka kaparnngurni manya Jayikapju yiparni piyirnwarnti kajalurn. Papajinyankurakarti Yijuwukarti manya yiparni kurlirrara wangkijarti. Wali Yijuwurla palunyanta pirriyani, marni palurla kujartikarra, “Jayikap mangurla jalarrarni pirriyanku ngajajpurru, wartangurni pa yanana kayilungu.” Nyanartijangka palunyanta tikiyani Jayikapkarti kayili kaparnkarti. Marni palurla Jayikapku, “Papajpurru mangu pirriyanana wartangurni piyirn pajajarti.” Nyanartijangka Jayikap rayinjarrinyala. Pungka ngarta papajinyankurarlu. Nyantungu pa pinapinakarrinya jarlujangka yangka Yijuwurlu parla marni walimpa pungupurru. Nyanartijangka Ngarpuwu parla marni Jayikapju, “Ngarpu, nyuntungu pajin jularni ngampurrikanupurru. Yarnta pajan yinya manawarnti pajajaa piyirnwarnti warrkammayinwarnti mapirrirni yapawarntijaa kuyiwarnti. Nganapartu nganapartu pajan yinya nyuntungu. Yarr marna ngaju piyirn, nira pajin wulyumarnana. Papajirlu ngaja pungka ngajukurakarrarlu pirla. Ngampurrikarrku pajan jalarra nyuntungu ngajukurakarrarla papajikarrarla. Rayinkarrinyana marnarla. Pungka ngarnapanya nukarni marninwarntijaa yapawarnti. Nyanartirlamarra marnanpanya ngampurrikananku. Pungka ngarnapanya.” Nyanartijangka marnila manyanangu Jayikapju warrkammayinwarntiwu, “Ngurrujarrakujiwu parliparla Yijuwu kamulwarntijaa tangkiwarntijaa purlumanwarnti. Kangkula mantarla kajalurn Yijuwu.” Yarnta parlanyanu marni ranyjingurni muntanga, “Wirriyakujiwu marna ngajukura papaji. Yipawu marnarla kajalurn kuyiwarnti, nyanartijangka paja langkarnikarrku kulingajirtarlu wulyungu. Ngangakujiwula palu kuyiwarntirlu nyanartiwarntirlu.” Wali yiparni parla kajalurn. Nyantu kayilirni lama kirrarnani. Nyanartikarrarni pukanyja manya yiparni nyantukurawarnti kartujarrajaa marninjarrawarlany warrkammayinjarra. Yapawarntijaa warrkammayinwarnti mapirrirni manya yiparni. Yarnta kuyiwarntijaa manawarnti nukarni manya kajalurni yiparni Jayikapju. Marni manyanangu, “Yanku manta kurlirra tirriny martuwarrarlal. Ngaju marna minyayirla lama kirralku.” Nyanartijangka pukanyjala parla nganpayi pirriyani Jayikapku. Turturlikananila pilanyanu kulingu, wanyjarra parlanyanta maja ngunawu, kunyungurla Jayikap kunyungurla nganpayiwarlany. Wali turturlikanani pilanyanu kitangarni pilangurla rakarrakanya. Yangka ngungkupinya Jayikapkura maya nyanawurlu nganpayiwarlanyju, marni parlanyanu, “Kunyungurla minyartirlu nganpayirlu paja yukarnukujiwu.” Wali nyanartijangkarlu mirtalpala pinya Jayikap. Marnila parla Jayikapku, “Jarlu parlingu rakarrakangana, yartajpantaja.” “Ngajirta. Tarrpartarnanku marnanta jutungu. Japirlyungkuliny manurla Ngarpu ngajupurru, nyanartila marnanta yartajpanku.” Wali marni parla nganpayirlu nyanartirlu, “Ngana man nyuntu yini, julajirlanyanu.” “Ngaju marna Jayikap.” “Kayan ngan Jayikap nguna. Kanarlany marnanta yiniwarlany julawu Yijirayil. Tumaj man Ngarpu turturlikanani, yarnta man yukarnukujirni. Piyirnwarnti kanarlanywarnti mapirrirni manunya kaninykujirnani nira.” Wali Jayikapju parla marni nyantuwarlanyku, “Kala ngana man nyuntu yini. Julajirlanyanu.” “Ngajirta ngajan yiniwu japirlyungka. Pinarri pajin ngunarla. Ngampurrikanankujal marnanta.” Nyanartijangka wurnala parlanyanta yani rakarrarla. Wali Jayikapju parlanyanu marni, “Kunyungurla marna minyarti nganpayi turturlikani Ngarpu pukanyja. Yarnta marna warrarni nguniny wanji. Ngajirtarni paja pungkarla pirlawurra. Wali nyanartirni ngurra pa yini yutukani Piniyil Jayikapju. Nyanartijangka jamurn purangu turtapinya Jayikap wurnala jakarnkanya. Nyikitkarrala yanani mirtal pungujangka.
 <range>
 <range>
@@ -1531,6 +1532,37 @@ Walimpawarlany Jawujap purrkujarrinya. Marnila manyanangu jarntuwarntiwu, “Nga
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7839,6 +7871,7 @@ Nyanartijangka yaplaparni Tayipit Juwulkurajangka mayarujangka rayin. Karla pa y
 
 
 
+
 Wali nyanartijangka Juwul jakarni kurlirra, tumaj palurla jularni nyantungurni kurlirrawarlanyjangkarlu. Marni palurla, “Tayipit pa minyayirla kirrarnana.” Juwullu parla muwupungani kulipariwarntijawurlu. Nyantu pa ranyji kirrarnani yininga pamarrwarntirla Pilikutkurawarntirla. Tayipitngurra palu kirrarnani ranyji pamarra najinga. Nyanarti pa naji kakarrangujarti kirlingirri pukanyjajilinyparni purlkajinyangu. Pirriyanila palu Juwulngurra. Nyantukurawarnti manya wanyjani, palkangala palu karrinyani. Nyantumipala Juwul manyanangurla takurryani ngapajangkajaa miyijangka. Wali yutantinyala kirlingirrirla jut nganpayi Juwul. Ngajirta manya nyakarla Tayipitngurra. Wali nyanya palu, marnila palurla Tayipitku, “Pungka.” Jinjinyungani palurla. Kujarti palurla marni, “Ngarpungu mangu yiparni pungupurru, pungkula man.” Wali jarlkarra pirriyani manyanta nayipjarti wartangurni ranyji. Kuwutmiparnila manyanta jungankarranya. Juwul pa ngurrpa kirrarnani. Ngajirta parla pinarri. Nyanartijangka Tayipit parla yawiyijarrinya. Pinapinakarrinyani, “Nganpayi minyarti pa Ngarpukura. Ngarpungu pa jarlu kurajpinya. Kayan ngarna ngajungu pungka.” Jarrmanila manyanangu nyantukurawarntiwu ngajirta ngartalu pungka. Nyanartijangka Juwul turtapinya walimpa ngarrjarni kirrarnurla, palkakartila manyanangurla tirrinyyani. Nyanartijangka Tayipit parla partalurni yani kirlingirrikarti. Papajanila parla. Marni parla, “Purlka. Minyarti nyaka.” Jirrimartarni parla kuwutjangka kunku yangka manyanta jungani. Yarntarni parla marni Juwulku, “Pungkarla marnanta, yangkala marnanta wanyjani. Ngajukurawarntirlu pajilu marni pungupurru, ngajungu marnangu yawiyijarrinya, tumaj manta Ngarpungu kurajpinya king. Wayila pajin pinarri ngunawu, ngajirta marnangu kulijarrirla. Ngaju nganajangkarlu pajan nira waangana pungupurru nyuntungu.” Yarnta parla marni Tayipittu, “Kunyungurla pajan kunyarr pirla wajilpungana, yarnta pirniny. Wali Ngarpungu parlinya nyangany nyantungu paja wanji yungany.” Wali Juwullu manyanta jangkumani, “Wara, ngajukura paji karrinyana jarntu.” Nyanartijangka manyanta milngarli pirriyanijaa lungani. Marni parla, “Nyuntungu pajan wanyjani, ngajirta pajan pungkarla. Ngaju marna yakurr.” Kujarti manyanu jularni Juwullu. Yarntarni parla marni Juwullu Tayipitku, “Mapunparni manta Ngarpungu kurajpinya king ngunangupurru. Warra man ngunawu king. Wali ngajirta nganunya pungka ngajukurawarnti jirnanyunguwarnti yangka marna ngaju pirlajarriwu.” Tayipittu parla yu marni. Nyanartijangka Juwul tikiyani kayili nyantukurarlurra ngurra Kipiyarlurra. Tayipit pa warrarni ranyji kirrarnani Juwullamarra, pungka ngarta.
 <range>
 <range>
@@ -8718,6 +8751,7 @@ Wali nyanartijangka parri nyanarti pa mimijarrinya Pajiyipakura. Wali Tayipittu 
 
 
 
+
 Nyanartijangka parri yangkarti Jalaman purlkajarrinya. Wali Tayipit ngarpunyankura pa purrkujinyangujarrinya. Kayan ngarta wurna marri yanantarla. Kunyungurla tititikarrala yanani. Wali jarlu pa kurajpinya Tayipittu Jalaman kingkujirnupurru walimpapurru. Nyanartijangka Tayipitkurarlu walakuwarlanyju parlanyanu wulyumarnani nyantu king ngunangupurru kajalujangkarlu ngamajiwarlanykurarlu yiningu Yatinajarlu. Wali jarlu pa kurajpinya Tayipittu Jalaman, ngajirta nyantu. Nyanartijangka pamarrkartila manya kanya Yatinajarlu kingkujirnupurru. Kingkujiwu palu nyantu. Kanya manya ngajanyankurawarntijaa purlkawarnti warrkammayinwarnti. Ngajirta parla Jalamanku jularla Yatinajarlu. Nyantuwarntiwu manyanangu Jalamanngurrawu ranyjimarrarni. Ngarnani palurla wirriyarlu Yatinajangurrarlu miyijaa kuyi, kingkujiwula palu yangkarti nganpayi Yatinaja.
 <range>
 <range>
@@ -8865,6 +8899,20 @@ Wali marninkujarra pila kayanta ngurranga yukarnani muntajartijarra. Nyanartijan
 
 
 Nyanartijangka Jalaman manyanangu purlka ngunangani piyirnwarntiwu pajawu Yijirayiljangkawujaa Jutajangkawu. Wali palu ngarnani miyijaa kuyi purlka. Wirriya palu kirrarnani. Purlka manyanangu king marnparni kirrarnani, ngurtpala palanta ngunangani Jutakarrajiwarntirlujaa Yijirayilkarrajiwarntirlu. Yarnta kanarlanywarntiwu marrijangkawarntiwu mapirrirni manyanangu ngunangani purlka Jalaman. Nyantuwarntirlu marrijangkawarntirlu palurla rayinkarrarlu pamarr yungani. Nyangani palu, “Purlka pa minyarti nganpayi.”
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nyanartijangka palu kingwarntiwarlanyju pinakarrinya nyapartukarra manyanangu Jalaman ngunangani purlka jirrkirlikanujuwaljaa yirrikanujuwal. Wali palunya yiparni kingwarntiwarlanyju nyantu pinakarrinyupurru.   
 Wali kayilungurlu parla wangki yiparni kingwarlanyju Tayiyajangkarlu. Tayipitku parla jarlu wulyumarnani nyanartirlu nganpayirlu. Nyanartijangka tikirryiparnila parla Jalamantu kayili kujarti wangki. “Wali pa jarlu ngartakkarrarla mayaru Ngarpukura Tayipittu ngajukurarlu ngarpungu, tumaj manya kuli pungani kanarlanywarnti marrijangkawarnti, nyanartila Ngarpungu lamakujirni kankarnumarrangujangkarlu. Ngaju marna kirrarnana kulingajirta jirnajangka. Wali marna ngajungu ngartakpanku mayaru nyanarti Ngarpukura. Wayila nyuntukurarla mayarurla palu pajangal karrinyana manawarnti yarnta nyuntukurawarnti piyirnwarnti palu jirrkirl warrkamjuwalwarnti. Pinarri palurla nyantuwarnti nguniny manawu pajanupurrujaa mayaru ngartakanupurru. Ngajukurawarnti palurla ngurrpa. Wali palu pajarrku manawarnti, yarnta palunya ngajukurawarnti marlamanku nyuntukurawarntirlu. Kayanta palu warrkammalku.”
 <range>
 <range>
@@ -9664,6 +9712,7 @@ Yarntarni manyanangu marni Nayimantu, “Ngajukurarla yalayirla pila martuwarraj
 <range>
 <range>
 <range>
+
 
 
 
@@ -13941,12 +13990,48 @@ Kujartikarra palunya pakulkangani nyantuwarntikurajangka ngurrarajangka Jutajang
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Puju nganawurti piyirn parla ngajirta Ngarpuwu jingkirti warralpungka, yarnta ngajirta manya mapunikarra lirrkarnpungujuwal ngarlajawurlu. Nyanarti piyirn pa wirriya nguniny Ngarpukurarlal. Yarnta pa Ngarpukura wangki tapungmanany. Wangkingu Ngarpukurarlu pa ngarrurtakujilany. Ngarpukura wangki pa pinapinakarrilany nira jutungu. Yangka kumantajaa jininyara pukanyja pa pinapinakarrilany. Nyanarti piyirn, nyanarti marnin pa manajilinyparni yangka ngapanga karrilany martuwarrarla rirringkirla. Ngapangu kalypajarrilany, kirtily martalany, wulyuwulyurni martalany. Kayan ngarta lalkajarri warnjaljaa kayan ngarta miyingajirtajarri. Yitilalwarlany yitilalwarlany manya miyi martalany. Manangu parlipanya pinayungany. Yangka piyirn manajilinypala nguniny, wulyungal yanany nira. Martalany pa wulyu miyijilinyparni. Kujarti pa nguniny Ngarpukura piyirnjaa marnin.
 <range>
 <range>
 <range>
 <range>
 <range>
+
+
+
 
 
 
@@ -22598,6 +22683,42 @@ Ngarpungu parlipangu jularni kujarti, “Ngajirta nganurlanyanu karrartajarri, m
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Ngarpungu parla marni Jawunawu, “Yanta kakarra mayarukarti Ninipakarti. Purlkajinyangu pa nyanarti mayaru. Julanyanangu piyirnwarntiwu nyanartikarrajiwarntiwu minyarti wangki ngajukurajangka. Yakurrjinyangu palu nguniny pujurni. Pinarri marnanyanangu, nyanartijangka marnanyanangu kulijarrinya yangkala marna mayaru pungku, piyirnwarnti mapirri marnanya pungku.” Wali Jawuna lurrpantinykarrany karla. Ranyjiwantinya parlanyanta Ngarpuwu. Pirriyani mayarurla yininga Japanga. Nyanartijangka parlipinya ngurti ngapakarraji pawut karrinyujangka marnpa. Nyanarti pawut parla wurnawu jamurnkujarrinya karlapurru. Nyanartijangka parayankarrany manyanangurla piyirnwarntirla. Pamarr manya yinya wurnapurru. Takurryanila pawutta kaninykaniny. Nyanartijangka wurnakujirni palu pawut warrkammayinwarntirlu pawutkarrajiwarntirlu. Karla palu marri yantarla Payinkarti. Wali Jawuna pa manyanjarrinya wurnanga wurnanga. Ngurrurnkarra pa yukarnani kaninykaniny manyan. Wali jamurn palu kaparnjarrinya, walypa manyanangu yiparni Ngarpungu walypa purlkajinyangu. Yarr pa pawut wirrinyjalkarra pinya. Nyanartijangkarlu mana palu tarratarrapinya. Tarrapinya palunya manawarnti purlkawarnti yarpalwurra. Nyanartiwarntirlu warrkammayinwarntirlu palurla ngarntikanya nyantuwarntikura mana marlamanupurru Ngarpujilinyparni. Nyanartijangka piyirn purlka takurryani kaninykaniny. Pawutku parla maja nyanarti. Jawuna pa nyanya manyanjangka, parnkimani. Mani parla, “Parnkijarri. Nyapartujarrinyana man. Turtapungka Jawuna. Japirryungku manurla nyuntukura Ngarpu kankarral, mulawurtu ngarlipangu yawiyijarri. Lamakuji ngartapinya walypajaa ngapa, ngapangu ngarlipanya nganyja.” Nyanartijangka warrkammayinwarntirlu palurlanyanu marni, “Ngantungurlipanya kujikani. Yiniwarnti nyakurlipanyanu.” Nyanyala palunyanu yiniwarnti, yinijarti yinijarti wali. Layi palu kurajpinya yini Jawuna. Marni palurla, “Nyuntungu marnanpanya kujikani Jawuna. Nyuntungu marnanpanya kujikani. Minyartila pinya yiparni walypajaa ngapa Ngarpungu kujikanujangka. Nyapartujarrinyana man minyayirla pawutta. Wanyjurlajangka man pirriyani, julanyanu taki.” Wali jangkumani manyanangurla Jawunarlu, “Ngajirta, ngaju marna Juwuj. Ngarpu marna japirlyungany, nyantu pa kayan kankarni nguniny. Jarlu pinya ngartakpani mulnyijaa ngapa. Yap yani marna Ngarpungurni marri. Nyanartila marnanyirrangurla parayanukarranya.” Wali nyanartijangka wangkijangka rayinjarrinyala palu warrkammayinwarnti. Marni palurla, “Ngajirta ngan kujartijarri. Mapunikarrarla manyanta Ngarpunga. Nganajangkarlu manyanta panypinya.” Nyanartijangka kulijarrinya pa walypa. Jamurn pa tirlpurrjungantarla nyanarti pawut. Wali marni palurla warrkammayinwarntirlu Jawunawu, “Nyapartukujiwu parlipa walypajaa ngapa lamakujirnupurru.” Wali Jawunarlu manyanangurla jangkumani, “Tarrapungkajalu ngapanga kaparn, nyanartila pila lamajarriwu walypajaa ngapa. Ngajungu marnanya kujikani.” Wali jarrmarni palurlanyanu warrkammayinwarntirlu. “Ngajirta, warra ngunawu yawiyi. Yarr parlipa kangku, ngajirta ngarlipa tarrapungka. Tikiyanku parlipa rirringkikarti.” Nyanartijangka jarti palu ngurti jawukangani rirringkikarti. Karlalani palu ngapa mayajinyangu manawarntijawurlu. Kaparnparni pa walypangu kurinyjikarra kangani pawut nyanarti. Jarti palu wurnakujirni. Nyanartijangka japirlyinyala palu Ngarpu kankarral. Marni palurla, “Ngarpu, nganpayi minyarti marnalu tarrapungku. Lamajarriwula pila walypajaa ngapa. Nyanartijangka ngajirta ngarnanpanya pungka purntungu. Minyarti nyuntukura ngapajaa walypa yangka man yiparni.” Wali warntarni palu nganpayi Jawuna, tarrapinyala palu jupuk ngapanga kaparn muntanga. Wali nyanartikarra partalurnila pila lamajarrinya walypajaa ngapa. Rayinjarrinyala palu warrkammayinwarnti. Nyanya palu walypajaa ngapa pila lamajarrinya. Mapunikani palurla nyanartikarra Ngarpuwu. Nyanartijangka kuyila palurla kamparni warlunga. Minyjurrminyjurr parla kankarral yani kamparnujangka. Parntimanila Ngarpungu. Marnila palurla, “Nyuntuwu marnangulu mapunikarralany Ngarpu.” Nyanartijangka takingurni parla Jawunawu yiparni kapi purlka yawiyijarrinyurla Ngarpungu. Parlipinya kapingu, nyurnungkujirnila. Muntanga pa martarnani kaninykaniny wanji. Ngajirta pirlajarrirla, yararni pa wanji martarnani muntanga.
 <range>
 <range>
@@ -22614,6 +22735,7 @@ Ngarpungu parla marni Jawunawu, “Yanta kakarra mayarukarti Ninipakarti. Purlka
 <range>
 <range>
 <range>
+
 Wali kapingurni manyanta kaninykaninyngurni ngarntimanani Jawunarlu Ngarpunga. “Ngarpu, japirryungana marnanta. Nyuntungujal pajan nyangany. Kujikani marnanyanu ngajungu, nyanartijangka marna ngunangana ngapanga kaninyjinyangu. Jarti marna kalayilanana marlamanupurru. Nyuntu marnanta japirryungana kankarral. Wali pinakarrinya pajan. Kaninyjinyangu marna ngunangana pirlawarntikurarla. Japirryungana marnanta, nyuntungula pajan pinakarrinyana mapunparni. Yarnta pajan nyuntungu tarrapinya, ngapakarti kaninyparral. Yarnta ngapa pajarla pirriyani. Kuparlaparla pajarla yani kankarnumarrangu. Kulajan walirni ngunyipinya, minya kujalajan warrarni pinakarrinyani. Kayan ngarnangu nyaka yarntarni mayaru nyuntukura yangka marna pirlajarrirla. Ngapangu paja ngarni, nyanartila paja ngayila rukukani. Jurlu paja karrpirni kurrjangu.” Yarntarni Jawunarlu parla marni Ngarpuwu, “Ngapanga marna nguja kaninyjinyangu yangka pirlawarntikurarla ngurranga rukjawurla rukjartijinyangu. Kayan ngarta nganawurti tikirrturtapungkarla. Nyanayirla marna nguja. Ngarpu, nyuntungu pajan tikirrkujirni kaninyjangka. Nyuntungu pajan wanjikujirni. Purlka pajin nyuntu. Kularna walirni pirlajarrinya, minya kujalajan tikirrkujirni kaninyjangka nyuntungu. Japirlyungani marnanta, pinakarrinyala pajan nyuntungu. Jangkumani pajanurla nyuntukurangurni mayarungurni. Piyirnwarntirlu kanarlanywarntirlu palunya japirlyungany manawarnti marlamanupurru. Purlkakujilany palunya manawarnti Ngarpujilinyparni. Minyartiwarntirlu mantalu wanyjani nyuntu. Jarlu mantalu ngarntikangani nyuntu marlamanupurru. Jalarra palurlanyanu ngarntikangana manawarnti Ngarpujiliny nyantuwarntikura. Ngarpu, wirriya marnangu nguniny. Nyuntungu pajan kaninyjangka warntarni ngapangajangka. Marlamani pajan. Wanjikujirni pajan nyuntungu kaninyjangka.” Wali yarntarni parla marni Ngarpuwu, “Kuyi marnanta yungku, kampawu marnangu. Parntimankula man kujirirriny. Ngapajangka kaninyjangka pajan marlamani. Wanjikujirni pajan nyuntungu. Nyanartila marnangu kampawu kuyi warlunga. Parntimankula man kujirirriny kankarnumarrangurlu. Jarlu marnangu marni wangki mapunikanupurrujaa warrkammarnupurru. Jalarra marnangu nyuntuwu warrkammalku. Ngajirta yangkartijiliny jarlu, yangka marna lurrpantinya. Jalarra marnangu nyuntuwu warrkammalku mapunjinyangu. Mapunikarralany marnangurla nyuntunga. Ngarpu, nyuntu man kayan marlamanujuwaljaa wanjikujirnujuwal.” Wali Jawuna pa nyanayirla ngunangani kapinga ngurrawarntirla murrkurnta. Nyanartijangka kapiwu parla Ngarpungu marni, “Kangka nyanarti nganpayi rirringkirlurra. Kurlpakarrku man pulparra.” Wali kapingu parla mapunikani, kanyala, kurlpakkanila rirringkirla pulparra.
 <range>
 <range>
@@ -22646,6 +22768,18 @@ Nyanartijangka Jawuna ngajirta pa wirriya ngunarla. Kulijarrinya parla Ngarpuwu.
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -28688,6 +28822,7 @@ Nyanartijangka yangka pilanya yungurlakani pamarrwarnti Jurujulumkarrajiwarnti, 
 
 
 
+
 Ngarni palu miyi Jesusjujaa piyirnwarntirlu mapirrikarrajiwarntirlu. Nyanartikarrarni Jutajju Jesus pirtinyikarrku. Wali yangka palu miyi ngarnani, Jesusjula purlkangu miyi warntarni.
 Jamalkanyala parla miyiwu Ngarpu, nyanartijangka junganila. Marnila manyanangu piyirnwarntiwu, “Minyarti miyi pa karrkin ngajukura. Nyurrawarntiwu manyirrangu nguniny yungujangka. Kujartikarra manta jungananku pinalkarrapurru. Ngajula pajanta pinapinakarrinyanku.” Wali miyila palu ngarni Jesusngurrarlu.
 Nyanartijangkarlu narangalparni Jesusju warntarni pakirti wurujarti. Marnila manyanangu, “Minyarti wuru pa jurrmartajangka jalarrajangka. Junpungany pa nungujawurlu ngajukurajawurlu. Yangka manta kujarti ngarnanku pinalkarrawurra, ngajula pajanta pinapinakarrinyanku.”
@@ -28807,6 +28942,7 @@ Jesus Kurayij parlipangu pirlajarrinya, yutukani palu najinga, turtapinyala. Wan
 Wali jarluwarlany pa kajalkajal pirlajarrinya nganpayi layi yini parla Ratam. Nyanartijangka layiwarlany nganpayiwarlany pa kajalkajal wanjikujirni Ngarpungu, yini parla Jesus Kurayij.
 Kujartikarra parlipa nukarnini Ratamjiliny pirlajarriwu. Yarntarni Jesus Kurayijjiliny parlipanya Ngarpukurawarnti wanjikujiwu Ngarpungu, yangka parlipa Jesus mapunikarralany.
 Wali nyanturni pa kajalurni wanjijarrinya. Kayan ngalu kanarlanywarnti kajalurni wanjijarri, tumaj Jesus pa kajalkajal. Jarlu pa nyantuliny Ngarpungu wanjikujirni, yarntarni parlipangu jarrkanya ngalimpawu jirnanyunguwu. Walimpa pa tikiyanku purlka nyantu Jesus, tikiyanujangkarlula manya wanjikujiwu Jesuskurawarnti, yangka palu mapunikarralany.
+
 
 
 

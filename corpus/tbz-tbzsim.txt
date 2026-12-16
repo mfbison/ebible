@@ -926,6 +926,7 @@ Kɛ̀ Dɑmɑɑ dɔ̀: Ntɛ ditɑ̃́cóù n còú ndì nɛ̀ ditɑ̃́rì n fì�
 Di ntɑ̃́cóù nɛ̀ di ntɑ̃́rì dɛ̀ ntú ti tɑummɛ̀ kó dibɛnkɛ̀rì. M bɑ́ɑ́ dɛ̀ pɛ̃ɛ̃tɛ́ kɛ́kɔtɛ ɑ bíɛ́kɛ̀ kɛ́dɔɔ̀ mɛyɛi, ɑ mɛ mbɑ́ɑ́ dɛ̀ pɛ̃ɛ̃tɛ́ kɛ́kɔtɛní m bíɛ́kɛ̀ kɛ́dɔɔ̀ mɛyɛi.
 Kuyie nhAbɑrɑhɑmmu nɛ̀ Nɑɔɔ bɛ̀ tũ nkù ni nti wúó! Kɛ̀ Sɑkɔbuu pɑrìkɛ̀ kɛ́yú Kuyie nho cicɛ Isɑki dé kù yètìrì,
 kɛ́féútɛ́ fɛɔ̃̀fɛ̀ Kuyie, kɛ́yú o kɔbɛ kɛ̀ bɛ̀ɛ cɑ́ɑ́kɛ́ kɛ́nyié nditɑ̃rì ĩ́nkɛ̀.
+
 Kɛ̀ dɛ̀ɛ wentɛ́ dikṹnweńnì, kɛ̀ Dɑmɑɑ ɔrí o kó bɛsɑpɑ̀mbɛ̀ nɛ̀ bɛ bí, kɛ́ ì pɑ̃ mɛsɑ̀ɑ̀ nkɛ́kò.
 Kɛ̀ Sɑkɔbuu sɔɔtɛ́ o cèmmu, kɛ̀ Kuyie ntɔ̃rɛ̀ɛ ò co.
 Kòo yɛ̀ yɑ̀ kɛ dɔ̀: Kuyie nkó dikɑ̀rì ndi diɛ. Mɛm̀mɛ ò dɛ̀ yumɛ̀ kɛ dɔ̀ Mɑɑnɑimmu (dɛ̀ɛ̀ tu yɛkɑ̀rɛ̀ yɛ̀dɛ́ɛ̀).
@@ -1741,6 +1742,10 @@ Kɛ̀ Mɔyiisi dɔ̀: N yóó ítɛ́ ɑ borɛ̀ kɛ́bɑ́ntɛ̀mu ti Yiɛ̀ nK
 Kɛ̀ Mɔyiisii ítɛ́ okpɑ̀ɑ̀tì borɛ̀ kɛ́bɑ́ntɛ̀ ti Yiɛ̀ nKuyie.
 Kɛ̀ ti Yiɛ̀ nKuyie ndɔɔ̀ wè kù bekɛ tì, kɛ́dennɛ tidɔndɔntì okpɑ̀ɑ̀tì nɛ̀ o tɔ̃mbɛ̀ nɛ̀ o nìtìbɛ̀ bɛ cɛ̃́ĩ, kudɔndɔnkù mɑkù í nkpɑɑ́ bɑ́ kumɑ́ɑ̀.
 Kòo kpɑ̀ɑ̀tì bɑɑ wɛ̃tɛ kɛ́kpénkùnnɛ o to kɛ́yetɛ Isidɑyɛɛribɛ bo yɛ̀mɛ̀.
+
+
+
+
 Mɛm̀mɛ kɛ̀ ti Yiɛ̀ nKuyie nnɑ́kɛ́ Mɔyiisi kɛ dɔ̀: Kɔtɛ okpɑ̀ɑ̀tì cĩ́ɛ̃̀tɛ̀ kóò nɑ̀kɛ́ kɛ dɔ̀: Ti Yiɛ̀ nKuyie, tínti Ebedeebɛ ti tũ nkù tu ɑ́ yóu tínti kù kó bɛnìtìbɛ̀ kɛ̀ tí yɛ̀ kɛ́ kù fìé iwũɔ̃.
 Kɑ̀ɑ yetɛ bɛ̀ bo yɛ̀mɛ̀, kɑ̀ɑ bɑɑ kpɑɑ́ yetírí,
 kù bo duɔ́ nkɛ̀ muwũɔ̃̀kṹṹ ntɑnní mɛdiɛ̀ nkɛ́kuɔ ɑ wũɔ̃: Sisɛ̃ĩ́ nɛ̀ sɑ̃mmɑrímúbɛ̀ nɛ̀ yòyóbɛ̀ nɛ̀ inɑ̀ɑ̀kɛ nɛ̀ ipe nɛ̀ sibɔɔ́.
@@ -2143,6 +2148,7 @@ Di bɑ́ɑ́ sɑ̃́ɑ̃́ mmí nKuyie, di mɛ mbɑ́ɑ́ sɑ̃́ɑ̃́ ndi kóo
 Di níí n duɔ́ ndi diitì ketitì nɛ̀ di tebɛ ketiyɛ̀ nɛ̀ bɛ̀ɛ̀ tú Mpo.
 Kɛ̀ wèè nɑ̀ɑ̀fɛ̀ yoo o pìèfɛ̀ pɛitɛ́ fɛ birɛ ḿmɔkɛ yɛwe yɛ̀yiekɛ̀, diniínnì yiè kòò dɛ̀ nni nféútɛ́.
 Di tú n kó bɛnìtìbɛ̀ mbɛ, ńdònnɛ̀ pɑ́íí! Dì bɑ́ ncɑ́ɑ́ mmusĩ̀mmù pĩ nfɛ̀ɛ̀ ɔ̃̀fɛ̀, di níí fɛ̀ duɔ́ n simɔɔ́.
+
 Òmɔù bɑ́ɑ́ keè siyɑ́ɑ̀bìsí kɛ́ ntì sɔkɛ́nɛ̀. Òmɔù bɑ́ɑ́ kónnɛ́ oyɛiwe.
 Òmɔù bɑ́ɑ́ tũnnɛ kusṹkù kɛ́dɔɔ̀ mɛyɛi. Òmɔù bɑ́ɑ́ yie nkusṹkù kpɛti kɛ́dɔɔ̀ dɛ̀ɛ̀ í wenni.
 Òmɔù bɑ́ɑ́ kónnɛ́ òmɔù kòò í nɑɑti, bɑ́ kòò tu ocĩ̀rì.
@@ -2878,6 +2884,13 @@ Kòo tɔù mɔù kɑ̀ɑ́kɛ́ dɛ kó kumɑɑ nhò kúmu, kɛ̀ mɛyĩ̀ĩ̀ m
 Kɛ̀ bɛ̀ ì bèńnɛ́nɛ̀ tiyɑɑtì kó tɛkṹmbotɛ̀ kɛ dèè bɛ̀ɛ tɛ̀ pɔ̀ntɛ. Kɛ̀ disɔɔwũɔ̃̀ kpɛtɛ mɛ nni ntɛ bɛ̀ɛ tɛ̀ ɔ̀ú mɛsɑ̀ɑ̀.
 Ikuɔ́ nìùbɛ̀ cɛ̃́ĩ kɔbɛ bɛɛ̀ bo nɑ kɛ́ ì di, dɛ kó imɑɑ ntu bɛ̀ m pɑ̃ ì nyi.
 Kɛ̀ bɛ̀ n fèútɛ́ fɛ̀ɛ̀ ɔ̃̀fɛ̀ mɛyɛi ncĩ́ɛ̃́mmɛ̀ kpɛ́í nkɛ tɑnnɛ̀ fɛ yĩ̀ĩ̀ mmɛtɑummɛ̀ tou miɛkɛ kɛ dɔ̀ɔ̀ mɛyɛi ncĩ́ɛ̃́mmɛ̀ kó ikuɔ́ bɛ̀ɛ fɛ̀ cɔ́u.
+
+
+
+
+
+
+
 Ntɛ mɛyɛi nhũtímù kó ikuɔ́ yó ndòmmɛ̀: Dɛ kó fɛɔ̃̀fɛ̀ níí yó ntú bɛ̀ m pɑ̃ fɛ̀ nfɛ.
 Bɛ̀ɛ fɛ̀ nni nféútɛ́ bɛ̀ feu dɛ̀ bɛ̀ tùɔ̀ nyì, kɛ̀ ikuɔ́ nìùtìi míɛ́tɛ́ mɛyĩ̀ĩ̀ ndiwũɔ̃tɔ̀nnì kɛ́fitɛ́.
 Kɛ̀ bɛ̀ n duɔ́ ndɛ̀ɛ̀ tu mɛkùɔ̀ nkpɛrɛ, kuyóú nɛ̀ mɛkùɔ̀ mmɛ̀ɛ̀ dɑ̀ɑ́tí tinɑutì
@@ -4228,6 +4241,21 @@ kɛ́ɑɑtɛ kɛ́ bɛ̀ mɑɑ́nko bɛmbɛ nɛ̀ bɛ cɛ̃́ĩ kɔbɛ nɛ̀ Kod
 Kɛ̀ bɛ̀ɛ tɑ kudɔnkù bɛfòùbɛ̀ nɛ̀ bɛ kpɛrɛ bɛ̀ mɔ̀kɛ dɛ̀, kɛ̀ kɛtenkɛ̀ɛ mutìnnɛ. Mɛm̀mɛ bɛ̀ kpɑɑkɛmɛ̀ bɛ kɔbɛ Isidɑyɛɛribɛ cuokɛ̀.
 Bɛ̀ɛ̀ kó dimɑ̀ɑ̀ dɛ̀ bo kɛ̀ bɛ̀ɛ keè bɛ dɑbùò kɛ́ncooti kɛ tú: Tí cokɛ́nɛ̀ kɛtenkɛ̀ yɑ̀ɑ̀ bo ti mɑɑ́nko!
 Mɛm̀mɛ kɛ̀ ti Yiɛ̀ nKuyie ncṹũnní muhɑ̃ɑ̃́ nkɛ̀ mùù cɔ́útóo bɛnìtìbɛ̀ sikɔusìdɛ́ nɛ̀ sipísìnùmmù (250) bɛmbɛ bɛ̀ɛ̀ do tuɔ̀ ntihúúntì.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Kɛ̀ ti Yiɛ̀ nKuyie mbɛ́innɛ̀ Mɔyiisi kɛ dɔ̀:
 Nɑ́kɛ́ Anɔɔ birɛ Edeɑsɑɑ ikuɔ́ nìùtì kɛ tú n yɛ̃ nwèe pṹtɛ́ sisɔɔsékɛ́búkúsí kɛ́fũũ mmuhɑ̃ɑ̃́. Kɛ yɛ̃́ bɛ̀ sì nni nduɔ́mmɛ̀mu kɛ̀ sì tu n kpɛsi.
 Bɛ̀ɛ̀ sì tɔní kɛ̀ bɛ̀ ku kɛ yietí bɛ yɛi. Dí sì mɑ timɑ́tipenti kɛ́dɑri n wũɔ̃tɔ̀nnì kɛ̀ dɛ̀ ndò mmɛbɛnkùmɛ̀ Isidɑyɛɛribɛ bɛmɔu kpɛ́í.
@@ -4647,6 +4675,7 @@ Dɛ yiè dí n féútɛ́ dinɑɑdɑɑ̀ dìmɑ́ɑ̀, yɛpedɑpɑ̀ɑ̀ nyɛ̀y
 Kɛ̀ dí yíɛ́nɛ̀ tidiitì nɛ̀ mɛnɑɑ̀ kɛ̀ dɛ̀ mmɑnɛ̀ dinɑɑdɑɑ̀ nɛ̀ yɛpedɑkɛ̀ nɛ̀ yɛpedɑpɑ̀ɑ̀ ndɛ̀ mɑ̀mɛ̀, kɛ́ndònnɛ̀ di mɔkɛmɛ̀ dɛ kó mɛmɑntímɛ̀.
 Dí kuɔ dibɔdɑɑ̀ dìmɑ́ɑ̀ mɛyɛi ncĩ́ɛ̃́mmɛ̀ kpɛ́í, kɛ́mbúútí di n feu ì yɛwe yɛmɔu kɛ tuɔ̀ nnɛ̀ dɛ kó tidiitì nɛ̀ dɛ kó mɛnɑɑ̀.
 Kɛ̀ dɛ kó dimɔ̀nnì níí tùɔ̀kɛ di yóó i nni nfíé kɛ́mbúútí di n feu ì di n cɑ̀nnɛnɛ̀ yɛ̀ɛ̀ nɔ̀ kpɛ́í nɛ̀ di n feu ì nɛ̀ diwɛ̀ì nɛ̀ di n feu ì kɛ tuɔ̀ nnɛ̀ dɛ kó tidiitì nɛ̀ dɛ kó mɛnɑɑ̀ nnɛ̀ di n feu ì mɛtɑummɛ̀ kpɛ́í.
+
 Kɛ̀ Mɔyiisii nɑ́kɛ́ Isidɑyɛɛribɛ ti Yiɛ̀ nKuyie nhò nɑ̀kɛ́ tì timɔu.
 Mɛm̀mɛ kɛ̀ Mɔyiisi bɛ́innɛ̀ Isidɑyɛɛribɛ botí kó bɛkótíbɛ̀ kɛ́ bɛ̀ nɑ̀kɛ́ kɛ dɔ̀: Ntɛnɛ̀ ti Yiɛ̀ nKuyie mbɛ́i ntì.
 Kù tu kòo mɔù kù cɑ̀nnɛnɛ̀ dinùù kɛ pɑ̀rìkɛ̀ kɛ yu ku yètìrì kɛ yɛ̃ nhò yóó kù dɔ̀ɔ̀ mɛ̀, ò bɑ́ɑ́ yóu ò bo mɛ̀ dɔ̀ɔ̀ mɛ̀. Ò dò nkɛ́ mɛ̀ dɔɔ̀mu mɛmɔu.
@@ -5271,6 +5300,7 @@ Kéntɛ́nɛ̀ itié n di nɑ́ɑ́ nyì nkɛ́tũnnɛ ì yɛ̃mmɛ̀, mɛm̀mɛ
 Ti Yiɛ̀ nKuyie ndi tũ nkù bo kuɔ dìì mɔ̀nnì ibotí tɛì kɛ̀ dí tɑ bɛ tenkɛ̀. Kɛ̀ di fìètɛ dìì mɔ̀nnì bɛ tenkɛ̀ kɛ kɑ̀ri,
 di bɑ́ɑ́ dítínnɛ́ dimɑ́ɑ̀ kɛ́ bɛ̀ teetɛ́nɛ̀, dí ndɑkɛ kɛ̀ bɛ bɔkɛ̀ bɑ́ɑ́ di pĩ́, di bɑ́ɑ́ yɛ̀ fìé iwũɔ̃, di bɑ́ nwɑnti kɛ́yĩ́ɛ̃́tɛ́ bɛ̀ do feu mɛ̀ɛ̀ botí iwũɔ̃ bɛ bɔkɛ̀ kɛ́ yɛ̀ tũ̀nnɛ.
 Di bɑ́ɑ́ tũnnɛ dɛ kó ibotí bɑ́ɑ́ mmɛ̀ɛ̀ botí i bɔkɛ̀ kɛ́ mmɛ̀ bɑ̀ɑ́ ti Yiɛ̀ nKuyie nkùù di te, kɛ yɛ̃́ ti Yiɛ̀ nKuyie ndɛ̀ wùómmɛ̀ isɔkɛ nyi. Bɛ̀ tùɔ̀nnɛ̀mu bɛ bí initidɑɑì nɛ̀ initipòì bɛ bɔkɛ̀.
+
 Dí ndɑkɛ kɛ́ntũ n di nɑ̀kɛ́ tì, di bɑ́ɑ́ yíɛ́ tìmɑtì, di mɛ mbɑ́ɑ́ yɑɑtɛ tìmɑtì.
 Kɛ̀ dɛ̀ dò nhòmɔù buotɛ́ di cuokɛ̀ kɛ nɑ́ɑ́ Kuyie mpɑ̃ɑ̃nɑ́ɑǹtì, yoo ò yɑ̀u mɛbɛnkùmɛ̀, kòò di nɑ̀kɛ́ kɛ yɛ̃ ndɛ̀mɑrɛ̀ cɑ̀nnɛ bo dɔɔ̀.
 Kòò tu dí fíé iwũɔ̃ yɛbɔkɛ̀ di do í yɛ̃́ yɛ̀, bɑ́ kòò do di nɑ̀kɛ́ kɛ yɛ̃ ndɛ̀ɛ̀ bo dɔɔ̀, kɛ̀ dɛ̀ dɔ̀ɔ̀,
@@ -5499,6 +5529,7 @@ Di bɑ́ɑ́ kuɔ dɛsɑpùmbirɛ, dɛ̀ í dɔ̀ɔ̀ mɛyɛi mmɛ̀ɛ̀ dò nd�
 Kɛ yɛ̃́ bɛ̀ mɑ̀ɑ́mɛ̀ dikpɑ́ɑ̀ ndi òmɔù do í kɛ̀ bo, kòo sɑpɑ̀ɑ̀ mbo kuɔ́ nkɛ̀ wèe ò dɛɛtɛ́.
 Kɛ̀ dɛ̀ mɛ ntu onitidɔ̀ù mɔù weè mɑ̀ɑ́nɛ̀ osɑpɑ̀ɑ̀ nwèè í yɛ̃́ onitidɔ̀ù, kɛ í mɔkɛ o dɑcɛ̃nnì koò pĩ kɛ duɔ́nɛ̀, kòò mɔù bɛ̀ yɑ̀,
 dɛ yiɛ̀ nyietí osɑpɑ̀ɑ̀ ncicɛ mɛdítíbii sipísìnùmmù kóò tùótɛ́ kɛ́puokɛ, kɛ yɛ̃́ ò wè pĩ̀ḿmɛ̀ kɛ duɔ́nɛ̀, ò bɑ́ɑ́ ò yóu nɛ̀ ò bo mbomɛ̀.
+
 Òmɔù bɑ́ɑ́ duɔ́nɛ̀ o cicɛ pokù mɔù. A bɑ́ɑ́ fietɛ dɛ̀ɛ̀ tu ɑ cicɛ kpɛrɛ.
 Kɛ̀ bɛ̀ fɔ̃̀ntɛ onitidɔ̀ù mɔù, yoo bɛ̀ kèétɛ́ o tɑkoncĩɛ̃, ò bɑ́ nkɔkɛ́ ti Yiɛ̀ nKuyie nkɔbɛ miɛkɛ.
 Kɛ̀ Isidɑyɛɛri mɔù tùótɛ́ onitipòkù wèè í tú bɛ kó kubotí kou, kɛ̀ bɛ̀ pɛitɛ́ dɛbirɛ. Dɛ kó dɛbirɛ bɑ́ nkɔkɛ́ ti Yiɛ̀ nKuyie nkɔbɛ cuokɛ̀ nɛ̀ bɛ yɑɑ̀bío kɛ́tuɔkɛnɛ̀ kutɔ̃nkù tɛpíítɛ̀ kɔku.
@@ -5708,6 +5739,7 @@ Kɛ̀ bɛ̀ tũ̀nnɛ yɛbɔkɛ̀ bɛ̀ do í yɛ̃́ yɛ̀ kɛ kɔ̃nkù kɛ y�
 Dɛɛ̀ te kɛ̀ ku miɛkɛ cɔ̀útɛ́ dɛ kó dihɛì, kɛ̀ kù duɔ́ nkɛ̀ mɛyɛi nkù nɑ̀kɛ́ mɛ̀ɛ̀ kpɛ́í, kɛ̀ mɛ̀ wɑ̃̀ri di mpɑ́tíri miɛkɛ kɛ̀ mɛ̀ bɛ̀ do.
 Nɛ̀ kɛmiɛkɛ nkɛ ti Yiɛ̀ nKuyie mbɛ̀ dɛ̀ìmɛ̀ bɛ tenkɛ̀ miɛkɛ, kɛ bɛ̀ yóu kɛ bɛ̀ yèètoo kɛtenkɛ̀ tɛkɛ̀, bɛ̀ mɛ̀ mbo kɛ̀ yíe.
 Ti Yiɛ̀ nKuyie nkùù di te kuù yɛ̃́ dɛ̀ɛ̀ sɔ̀ri kɛ ti bɛnkɛ ikuɔ́ ti bo nyɛ̃́ ì tínti nɛ̀ ti yɑɑ̀bío sɑ̃́ɑ̃̀, kɛ́ntũ nyì yɛ̃ mmù.
+
 Kɛ̀ Mɔyiisii sɔɔtɛ́ kɛ́bɛ́i nkɛ dɔ̀: N tì ndi nɑ̀kɛ́mu kɛ̀ n tu kɛ̀ di yie ti Yiɛ̀ nKuyie nkpɛti dí yɑ̀ mɛsɑ̀ɑ̀, kɛ̀ di tì yetɛ dí yɑ̀ mɛyɛi. Kɛ̀ di bɑɑ cĩ́ɛ̃́kɛ́ kɛ yetɛ ti Yiɛ̀ nKuyie nkùù di te ku kpɛti, kù yóó di yeètoomu ibotí tɛì miɛkɛ kɛ̀ dí nkɛ̀ bo kɛ́totí di yɛ̀mmɛ̀ tìì di tùɔ̀kɛní ti ĩ́nkɛ̀.
 Dɛ mɔ̀nnì kɛ̀ di wɛ̃̀tɛní ti Yiɛ̀ nKuyie nkùù di te ku borɛ̀ díndi nɛ̀ di bí nɛ̀ di yɑɑ̀bí kɛ́kéntɛ́ ku kpɛti nɛ̀ di yɛ̀mmɛ̀ mɛmɔu, bɑ́ wè nɛ̀ o yɛ̀mmɛ̀ mɛmɔu m mɛ̀ ndi tié ntì yíe.
 Dɛ mɔ̀nnì kù bo di kuɔ́ mmɛsémmɛ̀ kɛ́wɛ̃tɛ kɛ́tíí mbɛ̀ɛ̀ do cìɛ́tɛ́ kɛ bɛ̀ kpɛ̃nnɛ́ní.
@@ -7839,6 +7871,7 @@ Sɑuri nɛ̀ o ɑ̃ɑ̃pɔ̀mbɛ̀ kɛ̀ bɛ̀ɛ kɛ̀ kɔ̀tɛ o wɑmmù kɛ̀ 
 Sɑuri nɛ̀ o kɔbɛ kɛ̀ bɛ̀ mbo ditɑ̃rì píkù kuu, Dɑfiti nɛ̀ o kɔbɛ kɛ̀ bɛ̀ bo kutɛkù, kɛ̀ Dɑfiti ndɔ́ mɛcɑ̃ɑ̃ nkɛ bo yentɛ́nɛ̀ Sɑuri. Sɑuri nɛ̀ o kɔbɛ kɛ̀ bɛ̀ ò duúnnɛ̀ kɛ dèè kɛ dɔ́ kóò cɛ̃̀ɛ̃̀tɛ kɛ́pĩ́.
 Kòò mɔùu tuɔkɛní kɛ́nɑ́kɛ́ Sɑuri kɛ dɔ̀: Kɔtɛ mɛcɑ̃ɑ̃ nFidisitɛ̃ɛ̃bɛ bɛɛ̀ do dihɛì.
 Kɛ̀ Sɑurii kṹnnɔ́ɔ Dɑfiti kó mubɛ̀tìmù kɛ́cuó nFidisitɛ̃ɛ̃bɛ. Dɛɛ̀ te kɛ̀ bɛ̀ yu dɛ kó dibòrì kɛ tú Dipɑtɛtɑ̃rì.
+
 Kɛ̀ Dɑfitii ítɛ́ dɛborɛ̀ kɛ́kɔtɛ kɛ́mbo Ãnkedii yɛtɑ̃rɛ̀ ĩ́nkɛ̀.
 Kɛ̀ Sɑurii bɛti Fidisitɛ̃ɛ̃bɛ kɛ́deè kɛ́konní kɛ̀ bɛ̀ɛ ò nɑ̀kɛ́ kɛ dɔ̀: Dɑfiti bo Ãnkedii kó dikpɑ́ɑ̀.
 Kòo tɑ̃ɑ̃tɛ́ Isidɑyɛɛribɛ miɛkɛ bɛnitidɑɑbɛ̀ mɔ́mmɔmbɛ kɛ̀ bɛ̀ mbo sikɔupísìtɑ̃ɑ̃ti (3000) kɛ̀ bɛ̀ɛ kɔtɛ Dɑfiti nɛ̀ o kɔbɛ bɛ wɑmmù kɛ sɔ̃́ mbɛ̀ bo ditɑ̃rì bɛ̀ tu dì Sitɑ̃bɔɔ́ kó ditɑ̃rì ììkɛ̀.
@@ -8511,6 +8544,7 @@ Kòo kpɑ̀ɑ̀tì dɔ̀: Odɑpɑ̀ɑ̀ nhAbusɑdɔmmu kɔ̃̀ntì nɑɑtɑɑ̀?
 Kòo kpɑ̀ɑ̀tì dɔ̀: Ítɛ́, ɑ nɛ́ bɑ́ɑ́ dɛ́tɛ́. Kɛ̀ Ayimɑsi fũtɛ kɛ́nkémmú.
 Kɛ̀ Etiopii kouu tuɔkɛní kɛ dɔ̀: Okpɑ̀ɑ̀tì n dɑ tɔní tinɑ́ɑǹsɑ̀ɑ̀tì nti. Ti Yiɛ̀ nKuyie n dɑ kòńnɛ́mu yíe nkɛ dɑ dɛɛtɛ́nɛ̀ ɑ dootitɔbɛ̀.
 Kòo kpɑ̀ɑ̀tì dɔ̀: Kɛ̀ n kóo dɑpɑ̀ɑ̀ nhAbusɑdɔmmu kɔ̃̀ntì nɑɑtɑɑ̀? Kɛ̀ Etiopii kou dɔ̀: Bɛ̀ɛ̀ kó dimɑ̀ɑ̀ dɔ́nɛ̀ n yiɛ̀ nhokpɑ̀ɑ̀tì mɛyɛi ndɛ̀ɛ bɛ̀ dɔ̀ɔ̀ bɛ̀ dɔ̀ɔ̀mɛ̀ dɛ kóo dɑpɑ̀ɑ̀.
+
 Dɛ mɔ̀nnì kòo kpɑ̀ɑ̀tì yɛ̀mmɛ̀ɛ cɑɑ̀rɛ̀ mɛdiɛ̀ nkòò tɑ kudieku kùù bo dihɛì kó kuduotí dibòrì ĩ́nkɛ̀ kɛ́nkérí kɛ kɔnti kɛ tú: Áú yoo! Áú yoo! M birɛ Abusɑdɔmmu. M birɛ Abusɑdɔmmu! Kɛ̀ míì do nku dɛ̀ ntɔ̃ũ. Áú yoo! M birɛ Abusɑdɔmmu. M birɛ!
 Kɛ̀ bɛ̀ɛ nɑ́kɛ́ Soɑbu kɛ dɔ̀: Dɑfiti kuɔ̀mu Abusɑdɔmmu kpɛ́í nkɛ í dɔ́ kɛ́cĩ́ɛ̃́kɛ́.
 Diwɛ̀ì dìì do bɛ̀ bo bɛ̀ nɑmɛ̀ bɛ dootitɔbɛ̀, kɛ̀ dì nɛ́ nɑɑ́ ndidɑbònnì Isidɑyɛɛribɛ bɛmɔu kpɛ́í ndɛ yiè, kɛ yɛ̃́ bɛnìtìbɛ̀ bɛmɔu do kèèmɛ̀ okpɑ̀ɑ̀tì yɛ̀mmɛ̀ cɑ̀ɑ̀rɛ̀mɛ̀ o birɛ Abusɑdɔmmu kpɛ́í.
@@ -8865,6 +8899,20 @@ Kɛ̀ Pɑduyɑɑ Yosɑfɑti birɛ nte Isɑkɑɑ tempɛ̃.
 Kɛ̀ Edɑɑ birɛ Simɛii nte Bɛnsɑmɛɛ tempɛ̃.
 Kɛ̀ Uudi birɛ Kebɛɛ nte Kɑdɑɑdi tempɛ̃ nnɛ̀ Amɔriibɛ kpɑ̀ɑ̀tì Sionni ɛì nɛ̀ Bɑsɑ̃ɑ̃ kɔbɛ kpɑ̀ɑ̀tì Ɔku kpɛri. Kɛ̀ kùmɑ̀ndɑ́ɑ̀ diɛwè mbo òmɑ́ɑ̀ wèè bɑkɛ́ dɛ kó yɛhɛkɛ̀ tɛpíítɛ̀ nɛ̀ yɛ̀dɛ́ɛ̀.
 Sudɑɑ kɔbɛ nɛ̀ Isidɑyɛɛribɛ bɛ̀ do sũ kɛ dònnɛ̀ dɑ̀mɛ́ɛ̀rì nùù kó mubirímú mmu kɛ mɔkɛ kɛ yo nkɛ yɔ̃ nkɛ̀ dɛ̀ bɛ̀ nɑɑti.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Sɑdomɔɔ weè do bɑkɛ́ kukó ndiɛkù Efɑdɑti kó yɛkpɑ̀ɑ̀tìyɔ yɛmɔu kɛ́ntɔ kɛ́tuɔkɛnɛ̀ Fidisitɛ̃ɛ̃bɛ tenkɛ̀ Esibiti kó kutempɛ̃ mmɑ̀nku. Kɛ̀ dɛ kó yɛkpɑ̀ɑ̀tìyɔ yɛmɔuu ò bɔ̀útɛ́, kɛ́ nhò yietì dɑ̀mpóò.
 Kɛ̀ bɛ̀ ndò nkɛ́ nhò duɔ̀ mbɑ́ dìì yiè muyuo mmùù nɑ̀ɑ nkɛ í yɔ̀kɛ̀ mɛsɑ̀ɑ̀ ncìdóòbɛ̀ sikɔupísìwɛi (9000), mùù yɔ̀kɛ̀ mɛsɑ̀ɑ̀ ncìdóòbɛ̀ tɛkɔupípíítɛ̀ nɛ̀ sikɔùpísìni (18000),
 yɛnɑɑdɑkɛ̀ bɛ̀ soó nyɛ̀ kɛ yɛ̀ duɔ̀ ntidisɑ̀ɑ̀tì tɛpíítɛ̀, cɛ̃́nkoo kpɛyɛ sipísìdɛ́, ipe tɛkɔ̀ùtɛ̀ (100). Bɛ̀ í kɑ̀ɑnnɛ̀ iwũɔ̃ tɛì, siweí iwɑurìi nɛ̀ ipɛrí nɛ̀ sikoó bɛ̀ soó nsì kɛ sì duɔ̀ ntidisɑ̀ɑ̀tì.
@@ -9851,6 +9899,7 @@ Mɛm̀mɛ Yeoyɑdɑ duɔ́mmɛ̀ kɛ̀ bɛnìtìbɛ̀ɛ dɔúnnɛ̀ ti Yiɛ̀ nK
 Kɛ̀ bɛ̀ɛ wɛ̃nnɛ́ bɛmɔu kɛ́kɔtɛ dibɔɔ̀ Bɑɑdi cĩ́ɛ̃̀tɛ̀, kɛ́ tɛ̀ pɔ̀ntɛ, kɛ́puɔnnɛ̀ yɛwũɔ̃tɔ̀rɛ̀ nɛ̀ sitenkɑɑnìi pɑ́íí, kɛ́kuɔnɛ̀ o bɔɔyiɛ̀ mMɑtɑ̃ɑ̃ Bɑɑdi wũɔ̃tɔ̀rɛ̀ tɑkɛ́. Kɛ̀ ikuɔ́ nìùtì Yeoyɑdɑ wɑɑ́ mbɛ̀ɛ̀ yó mbɑɑ ti Yiɛ̀ nKuyie ncĩ́ɛ̃̀tɛ̀.
 Kɛ̀ Yeoyɑdɑ tíí mbɛhɑ̃ɑ̃pɔ̀mbɛ̀ bɛ̀ɛ̀ bɑkɛ́ bɛnìtìbɛ̀ tɛkɔ̀ùtɛ̀ kɔ̀ùtɛ̀ nɛ̀ dihɛì tɛrì Asii kó tihɑ̃ɑ̃pɔ̀ntì tìì bɑ̀ɑ okpɑ̀ɑ̀tì ti Yiɛ̀ nKuyie ncĩ́ɛ̃̀tɛ̀, kóò yɛ̀nnɛ̀ dibòrì bɛ̀ɛ̀ bɑ̀ɑ tɛkpɑ̀ɑ̀tìcĩ́ɛ̃̀tɛ̀ bɛ̀ bɑ̀ɑ dì, kóò tɑnnɛ̀ tɛkpɑ̀ɑ̀tìcĩ́ɛ̃̀tɛ̀ kòo nkɑri dikpɑ̀ɑ̀tìkɑ̀rì.
 Kɛ̀ bɛnìtìbɛ̀ bɛmɔu bo diwɛ̀ì miɛkɛ. Bɛ̀ do kùɔ dìì mɔ̀nnì Atɑdii bɑ́ kunɑmpoo tɛ̃́nkɛ í mbo dihɛì miɛkɛ.
+
 Soɑsi do yóó di tikpɑ̀tì kɛ mɔkɛ yɛbie nyɛ̀yiekɛ̀ ndi.
 Yeu kpɑ̀tì benni diyiénnì miɛkɛ nkɛ ò do nɑɑ́mmɛ̀ okpɑ̀ɑ̀tì kɛ́ntɔ tikpɑ̀tì kɛ dɔ̀ yɛbie nsipísìnɑ̀ɑ̀ kɛ bo Sedisɑdɛmmu. O yɔ̃ yètìrì do tú Sibiɑ nwe Bɛɛrisebɑɑ ɛì kou.
 Kɛ̀ Soɑsi ndɔɔri Kuyie ndɔ́ dɛ̀ o fòmmu mumɔu miɛkɛ, kɛ yɛ̃́ ikuɔ́ nìùtì Yeoyɑdɑ do ò tièmmɛ̀ mɛsɑ̀ɑ̀.
@@ -10537,6 +10586,21 @@ Ntɛ bɛ̀ do duɔ́ nyɛ̀ɛ̀ ɛkɛ̀ Mɛdɑdi kó kunɑɑ̀mùnkù kɔbɛ, S�
 <range>
 <range>
 <range>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Kɛ̀ Isɑkɑɑ kó ibí mbo ìnɑ̀ɑ̀: Todɑ nɛ̀ Puɑ nɛ̀ Yɑsubu nɛ̀ Simmudonni.
 Kɛ̀ Todɑ kpɛyi ntú: Usi nɛ̀ Defɑyɑ nɛ̀ Yediyɛɛdi nɛ̀ Yɑmmɑii nɛ̀ Ibusɑmmu nɛ̀ Sɑmmuyɛɛri, bɛɛ̀ do tú bɛkótíbɛ̀ Todɑ nɑɑ̀mùnkù miɛkɛ, kɛ tú yɛkɔ̃m̀bɔ̀ yɛmbɛ̀. Okpɑ̀ɑ̀tì Dɑfiti bɑkɛ́ dìì mɔ̀nnì bɛ̀ do bo sikɔupípísìdɛ́ nɛ̀ sikɔupísìdɛ́ nɛ̀ sikɔusìkuɔ̀ ndi (22600).
 Kɛ̀ Usii kpɛyi ntú Isidɑyɑ kɛ̀ Isidɑyɑɑ pɛitɛ́ Mikɑyɛɛri nɛ̀ Abudiɑsi nɛ̀ Sowɛɛdi nɛ̀ Isiyɑ bɛmɔu mɛmmɛ bɛ̀ do tú bɛ̀ɛ̀ kòtí bɛ̀mbɛ bɛ cɛ̃́ĩ miɛkɛ.
@@ -11232,6 +11296,7 @@ Fɔ̃́ n yiɛ̀ nkɑ̀ɑ bo duɔnní ɑ tɔ̃mbɛ̀ tidiitì bɛ̀ tu tì bèd�
 ti yóó dekɛmu ditɑ̃rì Dimɑɑ kɛ́ dɑ kɔ̃ũní dɛtie nhɑ dɔ́ dɛ̀ɛ̀ kó dimɑ̀ɑ̀ kɛ́ dɛ̀ boú kɛ́ dɛ̀ tɑnnɛ́ dɑ̀mɛ́ɛ̀rì kɛ̀ dɛ̀ɛ tuɔkɛ Sɑfɑɑ ɛì, kɑ̀ɑ dɛ̀ tùótɛ́ kɛ́kònnɛ̀ Sedisɑdɛmmu.
 Kɛ̀ Sɑdomɔɔ kɑɑ mbɛpɔ̀ɔ̀bɛ̀ bɛ̀ɛ̀ bo Isidɑyɛɛribɛ ɛì o cicɛ Dɑfiti do kɑ̀ɑ mbɛ̀, kɛ̀ bɛ̀ mbo bɛnìtìbɛ̀ tɛkɔupíkɔ̀ùtɛ̀ nɛ̀ sikɔupípísìnùmmù nɛ̀ sikɔupísìtɑ̃ɑ̃ti nɛ̀ sikɔusìkuɔ̀ (153600).
 Kòo dɛitɛ bɛnìtìbɛ̀ sikɔupípísìyiekɛ̀ (70000) kɛ̀ bɛ̀ bo ntɔu tinɛntì, sikɔupípísìni (80000) bɛ̀ɛ̀ bo ncɛ́ú yɛtɑ̃́rɛ̀ yɛtɑ̃rɛ̀ ĩ́nkɛ̀, bɛtɔbɛ̀ sikɔupísìtɑ̃ɑ̃ti nɛ̀ sikɔusìkuɔ̀ (3600) bɛ̀ɛ̀ bo mbɑɑ bɛtɔ̃mbɛ̀.
+
 Kɛ̀ Sɑdomɔɔ ketɛ́ ti Yiɛ̀ nKuyie ncĩ́ɛ̃̀tɛ̀ kó mumɑrimù Sedisɑdɛmmu Mɔdiyɑɑ tɑ̃rì ĩ́nkɛ̀. Ti Yiɛ̀ nKuyie ndo bɛnkɛ dɛ̀ kumɑ́ɑ̀ o cicɛ Dɑfiti Sebusiibɛ botí kou Odinɑnni yiɛ́ miɛkɛ kòo dɛ̀ tũ̀ntɛ.
 O kpɑ̀tì benni nɑɑnnì miɛkɛ kóo tɑ̃ɑ̃̀dɛ́rì miɛkɛ do nkɛ ò ketɛ́mɛ̀ Kuyie ncĩ́ɛ̃̀tɛ̀ mumɑrimù.
 Ntɛ Sɑdomɔɔ do mɑɑ́ Kuyie ncĩ́ɛ̃̀tɛ̀ kɛ̀ tɛ̀ ndòmmɛ̀: Ò do bennɛ́ tɛ bɛ̀ do beúmɛ̀ mmɛ dɛ mɔnnì kɛ̀ mɛokùmɛ̀ ḿbo mɛ́tìrì sipísìtɑ̃ɑ̃ti kɛ̀ mɛpɛ̃kùmɛ̀ ḿbo mɛ́tìrì tɛpíítɛ̀.
@@ -11493,6 +11558,7 @@ Dɛ mɔ̀nnì kɛ̀ ti Yiɛ̀ nKuyie nteennɛ̀ Asɑɑ nɛ̀ o kɔbɛ kɛ̀ bɛ�
 Kɛ̀ bɛ̀ɛ bɛ̀ bɛ̀ti kɛ́tuɔkɛnɛ̀ Kedɑɑri kɛ́ bɛ̀ kùɔ bɛmɔu bɑ́ òmɔù í nyentɛ́ ti Yiɛ̀ nKuyie nkɔbɛ bɛɛ̀ do bɛ̀ ɑutɛ́ kɛ́ɛí bɛ kpɛrɛ mɛdiɛ̀,
 kɛ́potɛ́ yɛhɛkɛ̀ yɛ̀ɛ̀ tɔ̀kɛ́nɛ̀ Kedɑɑri ɛì yɛ kɔbɛ. Bɛ kpɛrɛ bɛ̀ do mɔkɛ dɛ̀ do sũmu mɛdiɛ̀ nkɛ̀ bɛ̀ɛ dɛ̀ ɛí. Ti Yiɛ̀ nKuyie nkuù do bɛ̀ ɑ̃nnɛ́ kufɔ̃wɑɑ́ nkɛ̀ bɛ̀ɛ bɛ̀ ɑutɛ́,
 kɛ́tɑ bɛɔ̃cɛ̃mbɛ kó yɛkɑrɛ̀ kɛ́kpɑɑkɛ ipe pɛ́u nɛ̀ yòyóbɛ̀ kɛ́kònnɛ̀ Sedisɑdɛmmu.
+
 Kɛ̀ Kuyie nYɑɑ́ ncútɛ́ní Odɛdi birɛ Asɑdiɑ ĩ́nkɛ̀.
 Kòo ítɛ́ kɛ́kɔtɛ kɛ́conɛ̀ Asɑɑ kóò nɑ̀kɛ́ kɛ dɔ̀: Fɔ̃́ nhAsɑɑ nɛ̀ Sudɑɑ kɔbɛ nɛ̀ Bɛnsɑmɛɛ kɔbɛ, kémmúnɛ̀! Ti Yiɛ̀ nKuyie ndi bonɛ̀ di kù bonɛ̀ dìì mɔ̀nnì ndi, kɛ̀ di kù wɑmmú, di yóó kù yɑ̀mu, kɛ̀ di mɛ nkù bùtínnɛ́, kù di bútínnɛ́.
 Isidɑyɛɛribɛ dɛ̀ mɔ̀ntɛ di í tũmmɛ̀ Kuyie, di mɛ nyí mɔkɛ ikuɔ́ nìùtì wèè di tiè, bɑ́ di í mɔkɛ Kuyie nkuɔ́.
@@ -12385,6 +12451,12 @@ Kɛ̀ di bo kùù píkù kɛ kèè ditɑ̃tɛheù kuɔ́mmɛ̀, dí tíí nkɛ́
 Mɛm̀mɛ kɛ̀ ti níí mpĩ́ mmutɔ̃mmú kukṹnwentóo nɛ̀ kɛyènkɛ̀, ti miɛkɛ kɛ̀ dikéè níí ntɔ yɛkpɑ̃ɑ̃̀.
 Kɛ̀ n nɑ́kɛ́ bɛ̀ɛ̀ ni mutɔ̃mmú kɛ dɔ̀: Bɑ́ wè nɛ̀ o kó ditĩ̀nnì bɛ̀ níí nyié nSedisɑdɛmmu miɛkɛ kɛ níí nti bɑɑ kɛyènkɛ̀, kɛ̀ dɛ̀ wentɛ́ bɛ̀ mpĩ́ mmutɔ̃mmú.
 Mí nnɛ̀ n tebìí nɛ̀ n kó bɛtɔ̃mbɛ̀ nɛ̀ ti bɑ̀rìbɛ̀ bɛ̀ɛ̀ ti nɛínɛ̀, òmɔù í ndɛì o yɑ̀ɑ̀tì, bɑ́ wè kòò mpikú kukpɑ̀rìnɛnkù o nɔ̀ùtɛ̀ youtɛ.
+
+
+
+
+
+
 Diyiè mɑrì kɛ̀ Sifubɛ mɑbɛ̀, bɛnitidɑɑbɛ̀ nɛ̀ bɛnitipòbɛ̀ɛ ítɛ́ kɛ́nsɛ́í mbɛ tebìí mɛdiɛ̀.
 Kɛ bɛ̀ nɑ̀ɑ́ nkɛ tú: Tínti nɛ̀ ti bí ti sũmu initidɑɑì nɛ̀ initipòì dí ti duɔ́ ntidiitì kɛ̀ tí nyo nkɛ fòùnɛ̀.
 Kɛ̀ bɛtɔbɛ̀ tu: Dikònnì ɔ̃ɔ̃ tɑnní kɛ̀ ti duɔ́ ndɛpɑɑ ndɛ nɛ̀ ti kó titebiiti nɛ̀ ti cɛ̃́ĩ kɛ̀ bɛ̀ bo ti duɔ́ ntidiitì.
@@ -12495,6 +12567,7 @@ Kɛ̀ dihɛì kó bɛkótíbɛ̀ mɑbɛ̀ɛ pɑ̃mmú yɛpɑ̃rɛ̀ kɛ̀ bɛ̀ 
 Bɛhɛikɛ̀nkótíbɛ̀ do pɑ̃mmú yɛ̀ɛ̀ pɑ̃rɛ̀ miɛkɛ kɛ̀ mɛsɔɔ nní ḿbo yɛsɔɔwèrɛ̀ sikɔupípísìdɛ́ (20000) nɛ̀ timɑ́tì pɛ́ítì cìdóòbɛ̀ tɛkɔupíítɛ̀ nɛ̀ tɛkɔ̀ùtɛ̀ (1100).
 Kɛ̀ Isidɑyɛɛribɛ sɔmbɛɛ pɑ̃ yɛsɔɔwèrɛ̀ sikɔupípísìdɛ́ (20000), timɑ́tì pɛ́ítì cìdóòbɛ̀ tɛkɔupíítɛ̀ (1000) nɛ̀ yɛkɔutɛ́yɑɑ̀bòrɛ̀ sipísìkuɔ̀ nɛ̀ yɛ̀yiekɛ̀ ikuɔ́ nìùbɛ̀ kpɛ́í.
 Ikuɔ́ nìùbɛ̀ nɛ̀ Defiibɛ nɛ̀ bɛ̀ɛ̀ bɑ̀ɑ yɛbòrɛ̀ nɛ̀ bɛdèmbɛ̀ nɛ̀ Isidɑyɛɛribɛ miɛkɛ bɛ̀mɑbɛ̀ bɛ̀ɛ̀ pĩ mmutɔ̃mmú Kuyie ncĩ́ɛ̃̀tɛ̀ miɛkɛ nɛ̀ Isidɑyɛɛribɛ sɔmbɛ kɛ̀ bɛ̀ɛ kɑri bɛ ɛkɛ̀ bɛ ɛkɛ̀.
+
 Kɛ̀ Isidɑyɛɛribɛɛ wɛ̃nnɛ́ dinùù kɛ́tíí mbɛ̀ tu dìì bòrì mɛniɛ nkó dibòrì, kɛ́nɑ́kɛ́ ikuɔ́ wɑ̃ɑ̃̀tì Ɛsitɑdɑsi kɛ dɔ̀ wèe túótɛ́ní Kuyie nkuɔ́ pɑ́tíri kù do duɔ́ nkɛ̀ Mɔyiisii wɑ̃ri dì.
 Mɛm̀mɛ kɛ̀ ikuɔ́ nìùtì Ɛsitɑdɑsii túótɛ́ní Kuyie nkuɔ́ pɑ́tíri kɛ̀ bɛnìtìbɛ̀ɛ tíí, mbɛnitidɑɑbɛ̀ nɛ̀ bɛnitipòbɛ̀ nɛ̀ bɛ̀ɛ̀ kó dimɑ̀ɑ̀ mɔ̀kɛ mɛyɛ̀mmɛ̀ kɛ bo nɑ kɛ́keè, otɑ̃̀nkù yiénwè kó diyiè ketirì do ndi.
 Dɛndɛ dibòrì bɛ̀ tu dì mɛniɛ nkó dibòrì ò kɑ̀ɑmmɛ̀ Kuyie nkuɔ́ pɑ́tíri kɛ́ ndì kɑ̀ɑ̀ ndikṹnweńnì kɛ̀ diyiè yɑ̀ɑ cónnɛ́nɛ̀ yɛyɔ, kòo dì kɑ̀ɑ̀ mbɛnitidɑɑbɛ̀ nɛ̀ bɛnitipòbɛ̀ nɛ̀ bɛ̀ɛ̀ kó dimɑ̀ɑ̀ dò nkɛ́nɑ kɛ́keè. Bɛmɔu kɛ̀ bɛ̀ kémmú.
@@ -12550,6 +12623,7 @@ Ti kó bɛkpɑ̀ɑ̀tìbɛ̀ nɛ̀ bɛ̀ɛ̀ ti bɑkɛ́ nɛ̀ ikuɔ́ nìùbɛ�
 Bɑ́ nɛ̀ ɑ mɛ mbɛ̀ duɔ́mmɛ̀ dihɛì kɛ̀ bɛ̀ di te kɛ dì bɑkɛ́, kɑ̀ɑ bɛ̀ dɔ̀ɔ̀ mɛsɑ̀ɑ̀ mmɛ botí mmɛ botí dɛ kó kɛtendiɛkɛ̀, kɛtennɑtikɛ̀, bɛ̀ í nyie nkɛ dɑ tũ̀nnɛ, bɛ̀ í nyóu mɛdɔɔ̀rìmɛ̀ yɛimɛ.
 Ntɛ tínti yíe nkɛ tú tidɑɑtì dihɛì ɑ do duɔ́ ndì ti yɛmbɛ̀, kɛ dɔ̀ bɛ̀ ḿbo kɛ yo ntidiitì kɛ̀ dɛ̀ bɛ nɑɑti. Tíì nɛ́ nɑɑ́ ntidɑɑtì yíe ndɛ kó dihɛì miɛkɛ.
 Bɛkpɑ̀ɑ̀tìbɛ̀ ɑ duɔ́ nkɛ̀ bɛ̀ɛ ti nɑ ti yɛi ǹkpɛ́í bɛɛ̀ nɛ́ yo ndɛ kó tidiitì, kɛ ti dɔɔrinɛ̀ bɛ̀ dɔ́mɛ̀ tínti nɛ̀ ti wũɔ̃, kɛ̀ ti bo mɛyɛǹcɑɑ̀rìmɛ̀ diɛmɛ̀ miɛkɛ.
+
 Nɛ̀ dɛ̀ɛ̀ kó dimɑ̀ɑ̀ ti tùɔ̀kɛní dɛ kpɛ́í, kɛ̀ ti wɛ̃nnɛ́ kɛ́dɔúnnɛ̀ Kuyie ndinùù kɛ́wɑ̃ri dipɑ́tíri kɛ̀ ti kó bɛkpɑ̀ɑ̀tìbɛ̀ nɛ̀ Defiibɛ nɛ̀ ikuɔ́ nìùbɛ̀ kɛ̀ bɛ̀ɛ ĩkú bɛ nɔu.
 Ntɛ bɛ̀ɛ̀ do ĩkú bɛ nɔu bɛ yètɛ̀: Akɑdiɑ birɛ Nɛemii wèè do tú kùmɑ̀ndɑ́ɑ̀ nɛ̀ Sidikiɑ.
 Sedɑyɑ nɛ̀ Aɑsɑdiɑ Idimmɛyɑ.
@@ -13924,6 +13998,14 @@ Kɛ̀ fɛ̀ do dibinni dì fɑ̃̀ntɛmu tɛkṹmbotɛ̀ kɔ̃mɛ, kɛ̀ kubink
 Kɛ̀ fɛ̀ pɛ̃ɛ̃tɛ́ dɛ̀ dɛ̀ɛ̀ dɔúnko kuhɑ̃ɑ̃wenniku, kɛ̀ difɔ̃̀tìrì cũmpuri dontɛnɛ̀ tiyùpɛ́ítì.
 Kɛtenkɛ̀ ĩ́nkɛ̀ òmɔù í fɛ̀ bɑkɛ́, bɛ̀ fɛ̀ dɔ̀ɔ̀ nɛ̀ fɛ kɔ̃m̀bùɔ̀ ndi.
 Bɑ́ dɛ̀ɛ̀ dɛu fɛ̀ ɔ̃ nwetóomu, fɛɛ̀ bɑkɛ́ tiwɑnwɑntì timɔu dikpɑ́ɑ̀ miɛkɛ.
+
+
+
+
+
+
+
+
 Kɛ̀ Isɔbuu tɛ̃́nnɛ́ ti Yiɛ̀ nKuyie nkɛ dɔ̀:
 M bɑntɛ́mu kɛ dò nhɑ nɔ ndɛmɔu, n yɛ̃́mu tìmɑtì í bomɛ̀ ɑ yĩɛ̃kú tì.
 A nɑɑtimu ɑ bɛ́immɛ̀ kɛ tú: Wenninwe dɛ yiɛ̀ nwèè dɑ sɛi? Dɛ yiɛ̀ nyí bɑntɛ́mu, n do nɑ́ɑ́ ntìì pɛ̃ɛ̃tɛ́ tìnti n wɛ̃rímú, bɑ́ n yí yɛ̃́.
@@ -17485,6 +17567,7 @@ Ntɛ we kɛ ɑ́ɑ̀rì o fòmmu mumɔu kɛ bo yɛdɑbùò mmiɛkɛ nɛ̀ mɛyɛ
 Ntɛ n yɑ̀ kòo nìtì kó diwɛ̀ì tu dì: Ò bo dimɛ̀ kɛ́yɑ̃̀ kɛ̀ dɛ̀ nhò nɑɑtinɛ̀ o tɔ̃mmú ò pĩ̀ḿmù kɛtenkɛ̀ ĩ́nkɛ̀. Kòo dɔɔ̀nɛ̀ yɛwe Kuyie nhò duɔ́ nyɛ̀, dɛɛ̀ tu onìtì kó mucɔ̃́ntimu.
 Kuyie nduɔ́ nwè tikpɑ̀tì, kòò mɔ̀kɛ o kpɛrɛ kɛ yɛ̃́ ò bo yĩ́mɛ̀ kɛ́ dɛ̀ di, kɛ yɑ̀ o tɔ̃mmú kó diwɛ̀ì, Kuyie nkuù ò pɑ̃.
 Dɛ yiɛ̀ nhɔ̃ɔ̃ í nyɛ̃́ kɛ dò nho fòmmu kó yɛwe kũpúrì, kɛ yɛ̃́ Kuyie nhò duɔ́mmɛ̀ diwɛ̀ì mɛdiɛ̀.
+
 Kɛ̀ n yíɛ́ kɛ́yɑ̀ mɛborimɛ younkumɛ tɛ̃mɛ̀ kɛtenkɛ̀ ĩ́nkɛ̀ mɛ̀ɛ̀ yɔ̃̀ntɛ onìtì.
 Onìtì Kuyie mbo pɑ̃ wè tikpɑ̀tì, kòò mmɔkɛ o kpɛrɛ kòo yètìrì feí bɑ́ dɛ̀mɑrɛ̀ í ò dòńnì ò dɔ́ dɛ̀. Kuyie mmɛ nyí nyóu kòò dɛ̀ di, kòo tɔù weè nɛ́ dɛ̀ di. Dɛndɛ yóùmu dɛ̀ í dò nkɛ́bɑntɛ́.
 Yoo onìtì wèè mɔ̀kɛ ibí tɛkɔ̀ùtɛ̀ (100), kòo fòmmu mɔntɛ, ò mɛ nyí sɑ̀nnɛ̀ diwɛ̀ì kɛ ku, bɑ́ bɛ̀ í nhò kũnnɛ́ sɛ́i. Mí nkpɛ́í mbɛ̀ pùó nwè kɛ̀ tì donní o kpɛrɛ wenninɛ̀mu dɛ yiɛ̀ nkpɛrɛ.
@@ -17694,6 +17777,7 @@ Bɛmɔu miɛkɛ òmɔù mɑ́ɑ̀ weè tu m pokù, bɑ́ ò í dò nkɛ́sɛi, o
 wè nsɑpɑ̀ɑ̀ mbo yɛnní kɛ́nwenni miɛ mbotí, we nsɑpɑ̀ɑ̀ ntu yie, nwèè dònnɛ̀ diyennɛ́cɑ̀nnì, kɛ pɛ́ì kɛ dònnɛ̀ otɑ̃̀nkù, kɛ pĩnti kɛ dònnɛ̀ diyiè, kɛ tonnì kɛ dònnɛ̀ bɛhɑ̃ɑ̃pɔ̀mbɛ̀.
 N tɑti nkupúú nku dɛtie ndiɛrɛ̀ borɛ̀ kɛ bo yɑ̀ kɛ̀ nsɑ̀ kòò buɔtí dɛ̀ dipúrì dɛ̀ yìɛ̀ní, kɛ́yɑ̀ kɛ̀ nsɑ̀ kɛ̀ dɛtie mbɛ̀ tu dɛ̀ fínyĩ̀ kɛ̀ dɛ̀ pũ̀ǹtɛ kɛ́yɑ̀ kɛ̀ nsɑ̀ kɛ̀ kèdènɑ́tì kó dɛtie m pòrí.
 N do í yɛ̃́ kɛ dò mbɛ̀ bo n wɛ̃nnɛ́nɛ̀ sikpɑ̀ɑ̀tìbìí kɛ̀ n kɑri bɛ kpɑ̀rìsɑ̃ntɛ̀ miɛkɛ.
+
 Wɛ̃tɛní, wɛ̃tɛní Sunɛmmu ɛì kóo sɑpɑ̀ɑ̀! Wɛ̃tɛní, wɛ̃tɛní kɛ̀ ti ndɑ wúó. Dɛ̀ dòmmɛ kɛ̀ di n wúó mmí nSunɛmmu ɛì kóo sɑpɑ̀ɑ̀ kɛ̀ dɛ̀ dònnɛ̀ tihɑutì kó yɛtĩ̀rɛ̀.
 A nɑɑ̀cɛ̀i yiennɛ̀mu tinɛùtì, fɔ̃́ nhokpɑ̀ɑ̀tì kóo sɑpɑ̀ɑ̀, ɑ kɑ dònnɛ̀ oyɑ́ntì ɔ̃ɔ̃ dɔ̀ɔ̀ mɛdɛ̀ì nkɛ̀ mɛ̀ ndòmmɛ̀ mmɛ.
 A pɛ̃ri dònnɛ̀ dibòò ndi, mɛnɑɑ̀ nyí deu dìì miɛkɛ, ɑ pɔutì dònnɛ̀ tidiitì bɛ̀ tu tì bèdéè kó dicóù ndi mutepóó nfitɛ́ dì.
@@ -17918,6 +18002,7 @@ Dɛ kó bɛnìtìbɛ̀ yonku dò mmuhɑ̃ɑ̃́ mmu, kɛ cɔ́ú ntipotì nɛ̀ 
 Ti Yiɛ̀ nKuyie Mpɑkɛdɑɑ weè miɛkɛ cɔ̀útɛ́ bɛnìtìbɛ̀, kòo miɛkɛ kó muhɑ̃ɑ̃́ mbɛ̀ tùɔ̀, bɑ́ wè kòò cekɛ́ o yuu.
 Bɛ̀ níí yuntɛní kubɑkù yoú bíɛ́kɛ̀ dɛ̀ mɛ mbɑ́ɑ́ kuɔ bɛ kònnì, kɛ̀ bɛ̀ɛ ɛíní kucɑ̃̀nku bíɛ́kɛ̀ kɛ́mɑɑ́nko bɛ̀ mɛ mbɑ́ nsɑ̀nnɛ̀. Bɑ́ wè kòò cɑ̀ɑ́ nho kou bɑkù.
 Kɛ̀ Mɑnɑnsee kɔbɛ cɑ́ɑ́ nhEfɑdɑimmu kɔbɛ, kɛ̀ Efɑdɑimmu kɔbɛ cɑ́ɑ́ mMɑnɑnsee kɔbɛ, dɛ kó iwuɔ nyidɛ́ kɛ̀ ì wɛ̃nnɛ́ kɛ cɑ́ɑ́ nSudɑɑ kó kuwuɔ nkɔbɛ, bɑ́ nɛ̀ mɛmmɛ mí mbɛ Yiɛ̀ nKuyie m miɛkɛ í do, n kpɑɑ́ yuomu n nɔ̀ùtɛ̀ bɛ kpɛ́í.
+
 Di bo yɑ̀! Díndi bɛ̀ɛ̀ dɔunko siyɑ́ɑ̀bìsí kó ikuɔ́, kɛ ì diinko n nìtìbɛ̀ mɛsémmɛ̀.
 Bɑ́ di í kemmu bɛcĩ̀rìbɛ̀ kpɛti, kɛ bɛ̀ yetírínɛ̀ bɛ̀ dò nkɛ́nte dɛ̀. Kɛ ɛi bɛkúpobɛ̀ kpɛrɛ kɛ fekù iciribí kpɛrɛ.
 Kuyie nkó tiyɛ̃ĩti bo di do dìì yiè di bo yĩ́mɛ? Mɛhɑ́ɑ́rìmɛ̀ mɛ̀ɛ̀ ìtɛ́ní dɛdɛ́tirɛ̀ mɛ̀ bo di do dìì mɔ̀nnì, di bo cokɛ́ kɛ́cuó nkɛ kɛ̀ bɛ̀ dí teennɛ̀? Di bo dɔú ndɛ di kpɑ̀tì?
@@ -18964,6 +19049,7 @@ Bɑ́ nɛ̀ mɛmmɛ ti Yiɛ̀ nKuyie fɔ̃́ɔ̃̀ tu ti cicɛ, ti tú tiyɑɑt�
 A ɛkɛ̀ sɑ̀ɑ̀yɛ̀ dɔúnkomu kɛ nɑɑ́ ndikpɑ́ɑ̀, Siyɔ̃ɔ̃ nɑɑ́ ndikpɑ́ɑ̀ ndi kɛ̀ Sedisɑdɛmmu feítóo.
 A cɛ̃diɛtɛ̀, ɑ cɛ̃sɑ̀ɑ̀tɛ̀, ti yɛmbɛ̀ do dɛ́úkùnko tɛ̀ɛ̀ miɛkɛ ɑ yètìrì tɛ̀ cɔ̀útɛ́ muhɑ̃ɑ̃́ mmu, dɛsɑ̀ɑ̀rɛ̀ ti yɛ̀mmɛ̀ do nɑɑtinɛ̀ dɛ̀ kɛ̀ dɛ̀ cɑ̀kɛ.
 Ti Yiɛ̀ nKuyie ɑ bo nɑ kɛ́nwúó ndɛndɛ kó dimɑ̀ɑ̀ kɛ búútóoɑ̀? A bo nti wúónko kɛ ti yo nyifɛi diɛyì sɑ̃́ɑ̃̀?
+
 Mɛm̀mɛ kɛ̀ Kuyie mbɛ́i nkɛ dɔ̀: Bɛ̀ɛ̀ í n wɑɑ̀ n duɔ́ nkɛ̀ bɛɛ̀ m bekù bɛ kpɛti. Bɛ̀ɛ̀ do n wɑɑ̀ n duɔ́ nkɛ̀ bɛ̀ n yɑ̀mu. M bɛnkɛmu m mɑ́ɑ̀ kubotí kùù do í yu n yètìrì kɛ yĩ: Ntɛnɛ̀ mí, ntɛnɛ̀ mí.
 N diɛ̀kù n nɔ̀ùtɛ̀ ntɛ yɛwe yɛmɔu kuwuɔ nkùù í yie n kpɛti ku bíɛ́kɛ̀, kɛ̀ bɛ̀ tũ̀ nkucɛ yɛiku, kɛ dɔɔri bɛ yɛ̀mmɛ̀ dɔ́mɛ̀.
 Dɛ kó kuwuɔ nkɔbɛ n wɛ̃́nnìmu kɛ dɛ̀ feío kɛ feu iwũɔ̃ dɛpénnɛ̀ kó yɛtɔ̀rɛ̀ kɛ cɔ́unko tihúúntì titɑ̃́tì kó yɛdombiɛ nyĩ́nkɛ̀,
@@ -19268,6 +19354,7 @@ Ntɛ mí ndi Yiɛ̀ nKuyie n tú mù: Wèè ciì ò bɑ́ mpɔtì ò ciìmɛ̀, 
 Kɛ̀ wèè dɔ́ kɛ́mpɔtì ò mpɔtì ò ciìmɛ̀ mmɛ kɛ m bɑntɛ́, kɛ yɛ̃́ n túmɛ̀ di Yiɛ̀ nKuyie nkɛ dɔɔri mɛsɑ̀ɑ̀, kɛ tũ ntimɔ́mmɔnti kɛ dɔɔri dɛ̀ɛ̀ sìɛ́ kɛtenkɛ̀ ĩ́nkɛ̀, dɛndɛ dɛɛ̀ n nɑɑti mí ndi Yiɛ̀ nKuyie mmíì bɛ́i.
 Kɛ̀ ti Yiɛ̀ nKuyie mbɛ́i nkɛ dɔ̀: Dɛ yiè kpɑɑnímu kɛ̀ m bo ítɛ́ kɛ́cómmú, kɛ́potɛ́ bɛ̀ɛ̀ cɑ̃mmù bɛ̀ mɛ nyí m bɑ́ɑ́.
 N yitimu kɛ bo cómmú Esibiti kɔbɛ, nɛ̀ Sudɑɑ kɔbɛ nɛ̀ Sodɔmmu kɔbɛ nɛ̀ Amɔniibɛ nɛ̀ Mɔɑbiibɛ nɛ̀ bɛ̀ɛ̀ kó dimɑ̀ɑ̀ kuò bɛ tempɑ́ɑ́tì, bɛ̀ɛ̀ bo dikpɑ́ɑ̀ tɛdɔntɛ̀ kpɛri bíɛ́kɛ̀. Dɛ kó ibotí tú bɛ̀ɛ̀ í cɑ̃mmù bɛ̀mbɛ nɛ̀ Isidɑyɛɛribɛ kó kuwuɔ nkɔbɛ bɛ̀ɛ̀ cɑ̃mmù mucɑ̃mmù kɛ nɛ́ í m bɑ́ɑ́.
+
 Díndi Isidɑyɛɛribɛ kéntɛ́nɛ̀ di Yiɛ̀ nKuyie ntú mù:
 Kù tu: Di bɑ́ɑ́ tũnnɛ ibotí tɛì kɔbɛ dɔɔri dɛ̀ di bɑ́ɑ́ yɑ̀ mɛbɛnkùmɛ̀ cɑ̀mmɛ̀ mɑmɛ̀ dɛĩ́nkɛ̀ kɛ̀ di kɔ̃m̀bùɔ̀tìi do, bɛ̀ɛ̀ í yɛ̃́ Kuyie bɛɛ̀ kɔ̃m̀bùɔ̀tì dɛ̀ duò.
 Ibotí tɛì tũ nyɛbɔkɛ̀ nyɛ dɛtetìrɛ̀ kpɛyɛ, bɛ̀ ɔ̃ɔ̃ yɑ̀ mutie mmu dikpɑ́ɑ̀ kɛ́kɔ̃ṹ, kòo yɑ́ntìi cíɛ́kɛ́ tɛtenkɑɑnìtɛ̀,
@@ -21006,6 +21093,11 @@ M bo bɛ̀ dennɛní dìì mɔ̀nnì ibotí tɛì miɛkɛ bɛ̀ bo ndò n kpɛ́
 Bɛ̀ bo bɑntɛ́ kɛ dò n tú di Yiɛ̀ nKuyie m bo wɛ̃tɛ kɛ́ bɛ̀ tɑnnɛ́ dìì mɔ̀nnì bɛ tenkɛ̀ bɛmbɛ Isidɑyɛɛribɛ, n do bɛ́i nkɛ dɔ̀ n yóó duɔ́ nkɛ̀ bɛ yɛmbɛ̀.
 Dɛndɛ bɛ̀ yóó dentɛnímɛ̀ bɛ borimɛ nɛ̀ mɛdɔɔ̀rìmɛ̀ bɛ̀ sɑ̃ũ mɛ̀ɛ̀ miɛkɛ bɛmɑ́ɑ̀, dɛ mɔ̀nnì kɛ́pɛ̃ mbɛmɑ́ɑ̀ mɛyɛi mbɛ̀ dɔ̀ɔ̀ mɛ̀ɛ̀ kó dimɑ̀ɑ̀ kpɛ́í.
 Dɛ mɔ̀nnì n yóó bɛ̀ dɔ̀ɔ̀ dɛ̀, n yóó dɛ̀ dɔ̀ɔ̀ n yètìrì bɑ́ɑ́ cɑkɛ mɛ̀ɛ̀ kpɛ́í nkɛ, dɛ̀ í yó ntú mɛyɛi nnɛ̀ isɔkɛ kpɛrɛ bɛ̀ dɔ̀ɔ̀ dɛ̀ kpɛ́í. Dɛ mɔ̀nnì bɛ̀ bo bɑntɛ́ kɛ dò n tú Kuyie. Mí ndi Yiɛ̀ nKuyie mmíì bɛ́i.
+
+
+
+
+
 Kɛ̀ ti Yiɛ̀ nKuyie nni mbɛ́innɛ̀ kɛ dɔ̀:
 Onìtì fɔ̃́! Wɛ̃ɛ̃tɛ kubɑkù cɑ̃̀nku, diyiè yìɛ̀ní kɛ̀ɛ̀ bíɛ́kɛ̀ kó dikpɑ́ɑ̀ kɛ́cɑu ndɛ kó kutempɛ̃ nkɔbɛ kɛ́ bɛ̀ nɑ̀kɛ́ m pɑ̃ɑ̃nɑ́ɑǹtì.
 Á bɛ̀ nɑ̀kɛ́ kɛ dɔ̀: Mí ndi Yiɛ̀ nKuyie mmíì tu n yóó cɔ́u mmuhɑ̃ɑ̃́ mmu kubɑkù cɑ̃̀nku diyiè yìɛ̀ní kɛ̀ɛ̀ bíɛ́kɛ̀ kó dikpɑ́ɑ̀, kɛ̀ mùu cɔ́útɛ́ ndɛtekperɛ̀ nɛ̀ dɛsũ̀ũ̀rɛ̀. Bɑ́ dɛ kó fɛhɑ̃ɑ̃dɛɛ̀nfɛ̀ bɑ́ɑ́ kú, kɛ í cɔ̀útɛ́ kubɑkù cɑ̃̀nku diyiè yìɛ̀ní kɛ̀ɛ̀ bíɛ́kɛ̀ kɔbɛ bɛmɔu.
@@ -21941,6 +22033,9 @@ Yɛbie nyɛ̀yiekɛ̀ kó difɔ̃nkúò, mí nNɛbukɑnnɛsɑɑ kɛ̀ m bɔ́út
 Kutenkù kɔbɛ bɑ́ kɛ̀ bɛ̀ sũ ɑ í bɛ̀ kɑ̀ɑ̀nnɛ̀, ɑ dɔɔri ɑ dɔ́mɛ̀ mmɛ kɛtenkɛ̀ kɔbɛ nɛ̀ kɛĩ́nkɛ̀ kɔbɛ. Òmɔù bɑ́ɑ́ nɑ kɛ́yetɛ ɑ yɛ̃ mmù yoo ò dɑ sɛi.
 Dɛ mɔ̀nnì ndi n wɛ̃̀tɛ kɛ pɛ̀tɛ́mɛ̀ mɛyɛ̀mmɛ̀ mɛ̀ɛ̀ do te kɛ̀ n kpɑ̀tì ndɛu, kɛ̀ n kó bɛtũ̀mbɛ̀ nɛ̀ bɛkperíbɛ̀ kɛ̀ bɛ̀ɛ wɛ̃tɛ kɛ́ n yúní, kɛ̀ Kuyie nni nduɔ́ ntikpɑ̀tì, kɛ̀ n yètìrì nɛ́ dɔkɛ dɛukɛ kɛ́pɛ̃ɛ̃tɛ́ dì do dòmmɛ̀.
 Dɛ mɔ̀nnì mí nNɛbukɑnnɛsɑɑ kɛ̀ m bɛ́i nkɛ dɔ̀: Dɛɛ̀ kpɛ́í nte kɛ̀ n sɑ̃ntɛ fɔ̃́ nKuyie nkɛ dɑ dɛ́úkùnko. A dɔɔri dɛ̀ɛ̀ kó dimɑ̀ɑ̀ sìɛ́mu. A tɔ̃mmú mumɔu wennimu, kɑ̀ɑ nɔ nkɛ kɛ̃́kùnko sifeí yɛmbɛ̀.
+
+
+
 Diyiè mɑrì kòo kpɑ̀ɑ̀tì Bɑditɑsɑɑ ɑ̃nnɛ́ dibɑnni, kɛ́yú o ɛì kó bɛkperíbɛ̀, kɛ̀ bɛ̀ mbo tɛkɔupíítɛ̀ (1000) kɛ́mbo dibɑnni, kòò yɑ̃ mɛnɑɑ̀.
 O yɛ̀mmɛ̀ cɑ̀tɛ́ dìì mɔ̀nnì kòò dɔ̀, bɛ̀ɛ túótɛ́ní isɔɔbòòkɛ nɛ̀ timɑ́tì pɛ́ítì kpɛyi, o cicɛ Nɛbukɑnnɛsɑɑ do tɔní ì Sedisɑdɛmmu kó Kuyie ncĩ́ɛ̃̀tɛ̀ kɛ̀ bɛ̀ɛ yɑ̃̀nnɛ̀, wenwe nɛ̀ o ɛì kó bɛkperíbɛ̀ nɛ̀ o pobɛ̀ nɛ̀ o pocĩɛ̃̀.
 Kɛ̀ bɛ̀ɛ túótɛ́ní Kuyie ncĩ́ɛ̃̀tɛ̀ kó ibòòkɛ bɛ̀ do tɔní ì Sedisɑdɛmmu kɛ́duɔ́ nhokpɑ̀ɑ̀tì kɛ̀ bɛ̀ɛ yɑ̃̀nnɛ̀ wenwe nɛ̀ o ɛì kó bɛkperíbɛ̀ nɛ̀ o pobɛ̀ nɛ̀ o pocĩɛ̃̀.
@@ -21971,6 +22066,7 @@ Tekɛdi, kɛ̀ bɛ̀ bennɛ́ ɑ cɛ̃́ɛ̃́kù tɛbiètɛ̀ kɛ sɔ̃́ nhɑ 
 Pɑdisĩnni, bɛ̀ totɛ́ ɑ kpɑ̀tì kɛ tì duɔ́ mMɛdiibɛ nɛ̀ Pɛrisiibɛ.
 Kɛ̀ Bɑditɑsɑɑ duɔ́ nkòo tɔ̃mbɛ̀ɛ dɑ́tínnɛ́ Dɑnniyɛɛri tiyɑɑ̀sɑ̀ɑ̀tì kóò dùú mmɛsɔɔfĩmmɛ kɛ̀ bɛ̀ɛ pĩɛ̃kɛ́ kɛ dɔ̀ ò tu onititɑ̃ɑ̃́nwè o kpɑ̀tì miɛkɛ.
 Dɛ kó kɛyènkɛ̀ kɛmɑ́ɑ̀ miɛkɛ nkɛ bɛ̀ kùɔmɛ̀ okpɑ̀ɑ̀tì Bɑditɑsɑɑ.
+
 Kɛ̀ Dɑriyuusi Mɛdiibɛ botí kouu cɔutɛ́ tikpɑ̀tì, kɛ sɔ̃́ nhò mɔ̀kɛ yɛbie nsipísìkuɔ̀ nɛ̀ yɛ̀dɛ́ɛ̀.
 Mɛm̀mɛ kɛ̀ Dɑriyuusii ɑ̃nnɛ́ kùmɑ̀ndɑ́ɑ̀bɛ̀ tɛkɔ̀ùtɛ̀ nɛ̀ sipísìdɛ́ (120) o tempɛ̃ mmiɛkɛ kɛ̀ bɛ̀ mbɑkɛ́ nɛ̀ o yètìrì.
 Kòo tɑ̃ɑ̃tɛ́ mìníísìbɛ̀ bɛ̀tɑ̃ɑ̃ti bɛ̀ɛ̀ yó mbɑkɛ́ kùmɑ̀ndɑ́ɑ̀bɛ̀ kɛ bɛ̀ nɑ̀ɑ́ mbɛ tɔ̃mmú bo ncentì mɛ̀ɛ̀ botí kɛ̀ dɛ̀ɛ yie nkòo kpɛrɛ mɑrɛ̀ bɑ́ɑ́ cɑkɛ. Kɛ̀ Dɑnniyɛɛri ntú bɛ kóò mɔù,
@@ -22170,6 +22266,8 @@ Dɛ kó difɔ̃nkúò kòo yíɛ́ kɛ́púó nkɛ́pɛitɛ́ dɛnitipobirɛ, k�
 Kɛ̀ Sudɑɑ kɔbɛ biɛ, n yóó bɛ̀ kuɔ́mmu mmɛsémmɛ̀ kɛ́ bɛ̀ dɛɛtɛ́, mí mbɛ Yiɛ̀ nKuyie mmíì bɛ̀ te. N yí yó ntɔ mutɑ̃mmù yoo disiè, yoo n dokɛ́ kɛ́ bɛ̀ dɛɛtɛ́, yoo n dekɛ sikpɑ̀rìsɛ̃ĩ́, yoo n wɑɑ́ mbɛsɑ̃ndèèbɛ̀.
 Kɛ̀ weè Mpɛ̃̀ nkótɛ́ kòo ò cɑ̀tɛ́ kɛ yíɛ́ kɛ́púó nkɛ́pɛitɛ́ dɛnitidɑbirɛ.
 Kɛ̀ ti Yiɛ̀ nKuyie nhò nɑ̀kɛ́ kɛ dɔ̀: Yú we kɛ dɔ̀: Okpɑ́kpɑ̀rì, kɛ yɛ̃́ díndi Isidɑyɛɛribɛ di tɛ̃́nkɛ í túmɛ̀ n kɔbɛ, m mɛ ntɛ̃́nkɛ í bo di kpɛ́í.
+
+
 Kɛ̀ Kuyie mbɛ́i nkɛ dɔ̀: Diyiè mɑrì bo mbo kɛ̀ Isidɑyɛɛribɛɛ sṹṹ ndɑ̀mɛ́ɛ̀rì nùù kó mubirímú kɔ̃mɛ, kɛ bɑ́ ndò nkɛ́nɑ kɛ́kɑɑ nkɛ́deè. Bɛ̀ do bɛ̀ yu dɛ̀ kɛ tú bɛkpɑ́kpɑ̀rìbɛ̀, bɛ̀ bo bɛ̀ yu dɛ kɛ dɔ̀: Kuyie nfòùkù kó ibí.
 Dɛ mɔ̀nnì Sudɑɑ kɔbɛ nɛ̀ Isidɑyɛɛribɛ bɛ̀ bo wɛ̃nnɛ́, kɛ́wɑɑ́ nhokpɑ̀ɑ̀tì omɑ́ɑ̀, kɛ́yɛ̀ bɛ tenkɛ̀, dɛ kó diyiè bo ndɛu, bɛ̀ di ntú Sisedɛɛdi.
 Nɑ́kɛ́nɛ̀ di tebìí bɛkpɑ́kpɑ̀rìbɛ̀ kɛ dɔ̀, bɛ̀ tu n kɔbɛ, kɛ́nɑ́kɛ́ di tɑ̃bɛ̀ bɛ̀ do tú bɛ̀ Mpɛ̃̀ kɛ dɔ̀ m bɛ̀ dɔ́mu.
@@ -22318,6 +22416,7 @@ M bɑ́ɑ́ nɑ kɛ́ di yóu díndi Isidɑyɛɛribɛ! Isidɑyɛɛribɛ m bɑ́�
 N yí yóó yóu kɛ̀ m miɛkɛ di yɛ̀ díndi Isidɑyɛɛribɛ, n yɛ̀mmɛ̀ í yie m bo di kuɔmɛ̀, n tú Kuyie nku n yí tú onìtì, n tú Kuyie nku kɛ dò mpɑ́í pɑ́í, n yí yóó yóu kɛ̀ m miɛkɛɛ di yɛ̀ kɛ́tontɛ́.
 N nìtìbɛ̀ bɛ̀ do pĩ̀ḿmú bɛ̀ kɛ́kònnɛ̀ yɛhɛkɛ̀ tɛyɛ̀, bɛ̀ wɛ̃tinímu, mí mbɛ Yiɛ̀ nKuyie nkɛ̀ m bo mbɛ̀ ni, kɛ kontí dicìrícìrì tɛ̃mɛ̀ kɛ̀ bɛ̀ tũ. Bɛ bí bo yɛ̀nní diyiè tɑɑ̀ kɛ̀ɛ̀ bíɛ́kɛ̀ kɛ́nkpeutí kɛ́kɔtɛní m borɛ̀.
 Bɛ̀ itinímu Esibiti sikpɑ̃̀ncɛ́ndéi kɔ̃mɛ. Kɛ itiní Asidii yɛkpɛtìnɔ́nkperɛ tɛ̃mɛ̀, kɛ̀ m bo bɛ̀ tɑnnɛ̀ bɛ cɛ̃́ĩ miɛkɛ kɛ̀ bɛ̀ mbo. Mí ndi Yiɛ̀ nKuyie m míì bɛ́i.
+
 Kɛ̀ Kuyie mbɛ́i nkɛ dɔ̀: Isidɑyɛɛribɛ n sũ̀ṹnnɛ̀ siyɑ́ɑ̀bìsí nsi, Isidɑyɛɛribɛ n ciímmu, kɛ̀ Sudɑɑ kɔbɛ bɛɛ̀ kpɑɑ́ kɛ n tɑunɛ̀ kɛ dɔɔri n dɔ́ dɛ̀ sɑ̃́ɑ̃̀ mí nKuyie, kùù dò mpɑ́í pɑ́í.
 Isidɑyɛɛribɛ dii mɛkùɔ̀ nhEsibiti kɔbɛ kɛ wɑɑ̀ ntìì nɛ́potì dònnɛ̀ kuyɑɑkù nku, bɛ̀ dɔ̀ɔ̀rinɛ̀ Asidii kɔbɛ mɛ̀ɛ̀ tɑummɛ̀ dònnɛ̀ diyiè yìɛ̀ní kɛ̀ɛ̀ bíɛ́kɛ̀ kó kuyɑɑtonnìkù nku. Bɛ̀ sũ̀ṹ nsiyɑ́ɑ̀bìsí nsi nɛ̀ mucɑɑ̀rìmù.
 Mí ndi Yiɛ̀ nKuyie, nnɛ̀ Sudɑɑ kɔbɛ ti mɔkɛ tinɑ́ɑǹtì nti, m miɛkɛ kɛɛ̀ yɛ̀ Sɑkɔbu yɑɑ̀bí, kɛ̀ n yóó bɛ̀ potɛ́ kɛ́ bɛ̀ yietí bɛ yɛi.
@@ -22348,6 +22447,7 @@ N cũɔ̃́ Isidɑyɛɛribɛ kó mɛyɛi n dɔukù nku, m mɛ sɔ̀nnɛ dìì s�
 Kuyonku kùù bo di pĩ́, kù bo ndònnɛ̀ kupɛitɛ́yonku ɔ̃ɔ̃ pĩ́mmɛ̀ onitipòkù. Dɛbirɛ di púó ndɛ̀ mɛ ntú dibíyɛìnnì ndi, dɛ̀ í dɔ́ kɛ́yɛ̀nní.
 N yí yóó di dɛɛtɛ́nɛ̀ kudɔnkù, n yí yóó di dɛɛtɛ́nɛ̀ mukṹṹ. Mukṹṹ nyé ɑ kpɑ̀rìnɛntì? Kudɔukù yé ɑ wɛ̃rímú mùù kɔ̀ù?
 Mɛsémmɛ̀ tɛ̃́nkɛ í n tɔ́kɛ́nɛ̀. Bɑ́ nɛ̀ Isidɑyɛɛri kɔbɛ kpɛrɛ mɛ nyiémmɛ̀ o kɔbɛ cuokɛ̀ diyiè yìɛ̀ní kɛ̀ɛ̀ bíɛ́kɛ̀ kó kuyɑɑkperíkù kɔ̀rinímu, kuyɑɑkù kùù tònnì ku kèrínímu dikpɑ́ɑ̀ tɛdɔntɛ̀ bíɛ́kɛ̀, kɛ̀ yɛnɛ́bòrɛ̀ bo kṹṹ, kɛ̀ di birɛɛ kpeí. Dɛ kó kuyɑɑkù bo kɑ́útɛ́ di kpɑ̀tì di mɔkɛ tì, di kpɛrɛ dɛsɑ̀ɑ̀rɛ̀ kó dimɑ̀ɑ̀.
+
 Sɑmmɑrii kɔbɛ yóó yɑ̀mu bɛ yɛi nkó tiyeti, kɛ yɛ̃́ bɛ̀ n yetɛmɛ̀ mí mbɛ Yiɛ̀ nKuyie nkùù bɛ̀ te. Bɛ̀ bo bɛ̀ fìé kɛ́nɑu ibíbɛ́nní, kɛ́puoti bɛpɔupómpómbɛ̀.
 Kɛ̀ ti Yiɛ̀ nKuyie mbɛ́innɛ̀ ku pɑ̃ɑ̃nɑ́ɑǹtì nɑ́ɑǹtò kɛ dɔ̀: Díndi Isidɑyɛɛribɛ wɛ̃tɛnɛ̀ní mí ndi Yiɛ̀ nKuyie m borɛ̀, mí nwèè di te kɛ yɛ̃́ di yɛi mmɛɛ̀ di bɔmmɛ̀.
 Wɛ̃tɛnɛ̀ní Kuyie mborɛ̀ kɛ́ kù nɑ̀kɛ́ kɛ dɔ̀: Kuyie nhɑ tú wèè dɛ̀ì wènwe mɛyɛi, dɛitɛ ti yɛi nkɛ́cɔutɛ́ ti pɑ̃rɛ̀ yɛ̀ɛ̀ tu yɛsɑ̃ɑ̃ nti dɑ duɔ̀ nyɛ̀, ti nɑ ndɑ fìé ìì nɑ̀ɑ̀kɛ kó difɔ̃̀tìrì.
@@ -22405,11 +22505,32 @@ Tidiitì píɛmmu iyiɛ́, kɛ̀ mɛnɑɑ̀ nnɛ̀ mɛkɔpɑ̀mmɛ̀ kɛ̀ dɛ̀
 Kuyie ntu kù yóó di yietímu, kù do tɔ̃nní yɛbiɛ̀ nɛ̀ fɛcofɛ nɛ̀ sibɛi nɛ̀ yɛcɑ́dúɔ̀ nkɛ̀ dɛ̀ɛ cɑ́ɑ́kɛ́ dɛ̀.
 Di yóó dimu kɛ́dɛ, nkɛ nkù sɑ̃ntí, kunku kùù dɔ̀ɔ̀ tidiɛtì di kpɛ́í, kù tu ku nìtìbɛ̀ tɛ̃́nkɛ bɑ́ɑ́ di ifɛi, bìtì!
 Di bo bɑntɛ́ kɛ dò nkù bo di cuokɛ̀, díndi ku nìtìbɛ̀, kɛ̀ di kù tũ̀, nkɛ̀ otɔù mɔù í bo kɛ kù mɑ̀nnɛ̀. Kù tu ku nìtìbɛ̀ tɛ̃́nkɛ bɑ́ɑ́ di ifɛi bìtì nɛ̀ bɛ̀ bo mbomɛ̀.
+
+
+
+
+
 Kɛ̀ Kuyie mbɛ́i nkɛ dɔ̀: Dɛ bo yíɛ́ mí di Yiɛ̀ nKuyie nkɛ̀ n cṹũnko n Yɑɑ́ mbɛnìtìbɛ̀ bɛmɔu ĩ́nkɛ̀ di kó bɛdɑpɑ̀mbɛ̀ nɛ̀ di kó bɛsɑpɑ̀mbɛ̀ bɛ̀ bo nɑɑ́ m pɑ̃ɑ̃nɑ́ɑǹtì nɑ́ɑm̀bɛ̀, kɛ̀ bɛkótíbɛ̀ nyɑu n kó tidɔuǹtì, kɛ̀ bɛbɛ́mbɛ̀ nyɑu n kó mɛbɛǹkùmɛ̀.
 Dɛ kó yɛwe miɛkɛ n yóó cṹũnkomu n Yɑɑ́ n tɔ̃mbɛ̀, bɛnitidɑɑbɛ̀ nɛ̀ bɛnitipòbɛ̀ bɛ ĩ́nkɛ̀, kɛ̀ bɛ̀ɛ nɑɑ́ m pɑ̃ɑ̃nɑ́ɑǹtì nɑ́ɑm̀bɛ̀.
 Dɛ yiè m bo ɑ̃nnɛ́ mɛbɛnkùmɛ̀ cɑ̀mmɛ̀ mɛ̀ɛ̀ tu, kɛĩ́nkɛ̀ nɛ̀ kɛtenkɛ̀ dɛ̀ bo nɑɑ́mmɛ̀ mɛyĩ̀ĩ̀ nnɛ̀ muhɑ̃ɑ̃́, kɛ̀ kuyukúu dɑ́tínnɛ́ diwɛtirì kɔ̃mɛ.
 Diyiè bo sɔutɛ, kòo tɑ̃̀nkùu wũɔ̃tɛ́ kɛ́ndò mmɛyĩ̀ĩ̀, kɛ̀ ti Yiɛ̀ nKuyie nkó diyiè diɛrì nɛ́ nɑ kɛ́tuɔkɛní, dìì dɛu kɛ duò tikɔ̃m̀bùɔ̀tì.
 Dɛ mɔ̀nnì wèè bo kuɔ́nnɛ̀ ti Yiɛ̀ nKuyie nhò bo cootɛ́. Kɛ yɛ̃́ mɛdɛɛtímɛ̀ yó mbomɛ̀ Siyɔ̃ɔ̃ tɑ̃rì ĩ́nkɛ̀ nɛ̀ Sedisɑdɛmmu, ti Yiɛ̀ nKuyie nkuù do tì bɛ́i. Kù bo yú bɛ̀, bɛɛ̀ yó ntú bɛ̀ɛ̀ yentɛ́.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Kɛ̀ ti Yiɛ̀ nKuyie mbɛ́i nkɛ dɔ̀: Mí ndi Yiɛ̀ nKuyie m bo wɛ̃tɛ kɛ́íi ndìì mɔ̀nnì n nìtìbɛ̀ Sudɑɑ kɔbɛ nɛ̀ Sedisɑdɛmmu kɔbɛ.
 M bo tíí nyɛbotɛ̀ kubiriku bɛ̀ tu kù Sosɑfɑti (dɛ̀ɛ̀ tu Kuyie mbekù), n yóó dɛ̀ nyɛ bekɛ́nɛ̀ n nìtìbɛ̀ Isidɑyɛɛribɛ n tɑ̃ɑ̃tɛ́ bɛ̀ kɛ bɛ̀ te kpɛ́í, kɛ yɛ̃́ yɛ̀ bɛ̀ cíɛmmɛ̀ kɛ̀ bɛ̀ tɑ ibotí tɛì miɛkɛ kɛ yɛ̀ totí n tenkɛ̀.
 Bɛ̀ tɑ̃ɑ̃́ tɛ́tɛ́ nwe kɛ totí n nìtìbɛ̀ kɛ fiiti bɛ nitidɑbí kɛ yietì bɛnitipòbɛ̀ bɛ̀ɛ̀ dɔuti dɔutinɛ̀ bɛnitidɑɑbɛ̀, kɛ fiiti bɛnitipobí kɛ donnɛ̀ mɛnɑɑ̀.
@@ -22614,6 +22735,7 @@ Kɛ̀ bɛ̀ ncĩ́ɛ̃́kɛ́ kɛ pɑɑ̀tì mɛniɛ nnɛ̀ bɛ wɛ̃rímú mum�
 Mɛm̀mɛ kɛ̀ bɛ̀ɛ yóu kɛ́kuɔ́nnɛ̀ Kuyie nkɛ dɔ̀: Áú ti Yiɛ̀ nKuyie! Bɑ́ɑ́ ti kuɔ onìtì yie nkpɛ́í, ò bɑ́ɑ́ kú kɑ̀ɑ ti cɑɑ̀rɛ̀. Fɔ̃́ nKuyie nfɔ̃́ɔ̃̀ dɔ̀ɔ̀ ɑ dɔ́mɛ̀.
 Dɛ mɔ̀nnì kɛ̀ bɛ̀ɛ̀ túótɛ́ Sonɑɑsi kɛ́dootóo mɛniɛ mmiɛkɛ kɛ̀ dɑ̀mɛ́ɛ̀rìi cómmú.
 Kɛ̀ kufɔ̃wɑɑ́ mbɛ̀ ɑutɛ́ kɛ̀ bɛ̀ɛ yɔtɛ Kuyie nkɛ́ kù fèútɛ́ fɛɔ̃fɛ̀, kɛ́ kù cɑ̀nnɛnɛ̀ dinùù.
+
 Bɛ̀ dootóo mɛmmɛ Sonɑɑsi kɛ̀ Kuyie nduɔ́ nkɛ̀ tɛyĩndiɛtɛ̀ɛ ò mɑɑ́nko. Kòò dɔ̀ iyie nyìtɑ̃ɑ̃ti, dɛyènnɛ̀ dɛ̀tɑ̃ɑ̃ti tɛyĩǹtɛ̀ miɛkɛ.
 Kɛ̀ Sonɑɑsi mbɑ́ɑ́ nho Yiɛ̀ nKuyie nkɛ tú:
 Dɛ̀ m pɑ̀kɛ́mu n Yiɛ̀ nKuyie nkɛ̀ n dɑ kuɔ́nnɛ̀ kɑ̀ɑ n dɛɛtɛ́! N do bo kudɔnkù nku kɛ dɑ yu, kɑ̀ɑ kèè n tɑmmɛ̀.
@@ -22715,6 +22837,7 @@ M bo pɑɑ ntinitinɔ̀ntì di cuokɛ̀, opɑ̃ũ̀ tɛ̃́nkɛ bɑ́ mbo di ten
 M bo u di bɔkɛ̀ nɛ̀ di tenkɑɑnìi, bɑ́ di tɛ̃́nkɛ bɑ́ɑ́ nɑ kɛ́nínkú di dɔ̀ɔ̀ dɛ̀ nɛ̀ di nɔu dɛ ììkɛ̀ nɛ̀ di bo mbomɛ̀.
 M bo u di bɔɔ̀ Asedɑɑ teedɛí kɛ́puɔ ndi ɛkɛ̀ diɛyɛ̀.
 Dɛ mɔ̀nnì m miɛkɛ bo yɛ̀ mɛdiɛ̀ mbɛ̀ɛ̀ yetɛ n kpɛti, kɛ̀ m bɛ̀ potɛ́ kɛ́pɛitɛ.
+
 Kɛ̀ ti Yiɛ̀ nKuyie nní mbɛ́innɛ̀ kɛ dɔ̀: Ítɛ́ kɛ́cómmú kɛ́kpɑnnɛ̀ n nìtìbɛ̀ yɛtɑ̃rɛ̀ nɛ̀ sitɑ̃ɑ̃́ kɛ̀ dɛ̀ɛ keè.
 Nɑ́kɛ́ bɛ kɛ dɔ̀, ti Yiɛ̀ nKuyie ntu: Díndi yɛtɑ̃rɛ̀ keènɛ̀ Kuyie nkó tibeéntì. Díndi kɛtenkɛ̀ kó yɛsɑ̃ǹkɛ̀ yɛ̀ɛ̀ fìíkú teii keènɛ̀! Kù sɛimmu ku kɔbɛ kɛ kpɑnnɛ̀ Isidɑyɛɛribɛ.
 Mí ndi Yiɛ̀ nKuyie mmíì tu: Díndi n nìtìbɛ̀ n nɑ́kɛ́nɛ̀ n di cɑ̀kɛ mù. Di nh ɔ̀unɛ̀ bɑ nkpɛ́í? N nɑ́kɛ́nɛ̀!
@@ -22765,6 +22888,7 @@ Ninifu ɛì, fɔ̃́ɔ̃̀ miɛkɛ nkɛ, wèè wɑnti kɛ́ n dɔ̀ɔ̀ mí nKuy
 Kɛ̀ ti Yiɛ̀ nKuyie nyíɛ́ kɛ́bɛ́i nkɛ dɔ̀: Díndi Sudɑɑ kɔbɛ bɑ́ nɛ̀ di dootitɔbɛ̀ mɛ nsũmɛ̀ kɛ kpeńnì, m bo bɛ̀ kùɔ kɛ́ bɛ̀ dèè. Míì do duɔ́ nkɛ̀ bɛ̀ ndi fɛ̃́ũnko, m mɛ ntɛ̃́nkɛ í yó nsɔkɛ́ kɛ di fɛ̃́ũnko.
 Di mmɔ̀nnì n di dɛɛtɛ́nɛ̀mu Asidii kɔbɛ bɛ̀ɛ̀ do di fɛ̃́ũnko, kɛ di pìtɛ́ tidɑɑtì kó iwɛ̃ĩ.
 Díndi Ninifu kɔbɛ, ntɛnɛ̀ ti Yiɛ̀ nKuyie ntɑ̃ɑ̃tɛ́ tì di kpɛ́í: Di kó kufuku miɛkɛ òmɔù í yó nkpɑɑ́ wèè bo sɔɔtɛ́ di kó diyètìrì. Sibɔɔtenkɑɑnìi idɛí kpɛsi nɛ̀ timɑ́tì kpɛsi, dɛ̀ tɛ̃́nkɛ í yó nkpɑɑ́ di bɔɔtuo miɛkɛ. N keù di fɔ̃ti nku, di tɛ̃́nkɛ í tú bɛ̀mɑbɛ̀ ti Yiɛ̀ nKuyie nyììkɛ̀.
+
 Díndi Sudɑɑ kɔbɛ! Ntɛnɛ̀ wèè nɑ̀ɑ́ ntinɑ́ɑǹsɑ̀ɑ̀tì kɛ kéríní yɛtɑ̃rɛ̀ ĩ́nkɛ̀, ò tɔní diwɛ̀ì kó tinɑ́ɑǹtì nti. Sudɑɑ kɔbɛ mbɑɑ̀nnɛ̀ di bɑɑ, kɛ́ndɔɔri di dɔúnnɛ̀ yɛ̀ɛ̀ nɔ̀ ti Yiɛ̀ nKuyie, kɛ yɛ̃́ Asidii kóò kpɑ̀ɑ̀tì yɛiwe tɛ̃́nkɛ í wɛ̃tinímɛ̀ di borɛ̀, bɛ̀ ò dɛ̀ìtɛ pɑ́íí nwe.
 Díndi Ninifu kɔbɛ bɛ̀ di doti mudoò mmu, dekɛnɛ̀ dihɛì kó iduotí kɛ́mbɑɑ yɛbòrɛ̀, kɛ́pénnɛ́ icɛ, bɑ́ɑ́tínɛ̀ mɛsɑ̀ɑ̀, nkɛ pĩ́ ndimɑ́ɑ̀,
 Ti Yiɛ̀ nKuyie nwɛ̃ti kɛ bo duɔ́mmu Sɑkɔbu yɑɑ̀bí i wɛ̃rímú, kù wɛ̃ti kɛ bo cónnɛ́mu Isidɑyɛɛribɛ bɛ fɔ̃̀tìrì, bɛfèèbɛ̀ bɛɛ̀ do bɛ̀ pɔ̀ntɛ.
@@ -22962,6 +23086,10 @@ Nɑ́kɛ́ Sedisɑdɛmmu kɔbɛ nɛ̀ Siyɔ̃ɔ̃ kɔbɛ kɛ dɔ̀: Ti Yiɛ̀ nK
 Kɛ̀ ku miɛkɛ nɛ́ cɔ́ú mmɛdiɛ̀ nyibotí tɛì, ìì kɑ̀ri bɑ̀mmùù, kɛ yɛ̃́ ku miɛkɛ do pɛikɛmɛ̀ Isidɑyɛɛribɛ sɑ́m̀pɔ́ nwe, kɛ̀ kù ndɔ́ ìi yṹɔ̃́ mbɛ to, kɛ̀ ì nɛ́ tontɛ́ kɛ bɛ̀ tɑnnɛ́ mɛsémmɛ̀ miɛkɛ.
 Dɛɛ̀ kpɛ́í nte, kɛ̀ ti Yiɛ̀ nKuyie Mpɑkɛdɑɑ tu, kù wɛ̃ti kɛ bo dɔ̀ɔ̀ Sedisɑdɛmmu ɛì mɛsɑ̀ɑ̀, kɛ̀ ku cĩ́ɛ̃̀tɛ̀ɛ wɛ̃tɛ kɛ́mɑɑ́ di miɛkɛ, kɛ̀ bɛ̀ɛ wɛ̃tɛ kɛ́mɑɑ́ sicɛ̃́ĩ di miɛkɛ.
 Kɛ̀ Kuyie ntɔ̃nnìi yíɛ́ kɛ́ n nɑ́kɛ́ kɛ dɔ̀: Nɑ́kɛ́ bɛ kɛ tú: Mí ndi Yiɛ̀ nKuyie Mpɑkɛdɑɑ míì tu: nh ɛkɛ̀ yóó wɛ̃tɛ kɛ́píɛmmu mɛsɑ̀ɑ̀, kɛ̀ n wɛ̃tɛ kɛ́tiekɛ Sedisɑdɛmmu kɛ́bɑ́ntɛ̀ Siyɔ̃ɔ̃.
+
+
+
+
 Kɛ̀ nní nwúó nkɛ̀ Kuyie nni mbɛnkɛ kɛ̀ n yɑ̀ yɛyìè nyɛ̀nɑ̀ɑ̀.
 Kɛ̀ m bekɛ Kuyie ntɔ̃nnì dìì do n nɑ́ɑ́nnɛ̀ kɛ dɔ̀: Yɛ nyìè mbɛnkú bɑ? Kɛ̀ dì n tɛ̃́nnɛ́ kɛ dɔ̀: Yɛ̀ bɛnkú ibotí kperíyì nyi ìì do cíɛ nyIsidɑyɛɛribɛ Sudɑɑ kɔbɛ nɛ̀ Sedisɑdɛmmu kɔbɛ.
 Kɛ̀ dɛndɛɛ pɛ̃ɛ̃tóo kɛ̀ ti Yiɛ̀ nKuyie nní mbɛnkɛ bɛmɑ́ɑ́bɛ̀ bɛ̀nɑ̀ɑ̀.
@@ -23211,6 +23339,12 @@ Dɛ yiè di bo nɑ̀u bɛyɛibɛ kɛ̀ bɛ̀ɛ nɑɑ́ mmutɑ̃́ɑ̃́. Mí ndi
 Di bɑ́ɑ́ yɛ̃̀ nkóo tɔ̃ntì Mɔyiisi di duɔ́ nyìì kuɔ́ kpɛ́í. Ntũnnɛ̀ n tɑnnɔ̀ nɛ̀ n tié n do ò duɔ́ ndɛ̀ Ɔdɛbu tɑ̃rì ĩ́nkɛ̀ Isidɑyɛɛribɛ dimɔu di kpɛ́í.
 N yóó niitɛ́ kɛ́duɔ́nko m pɑ̃ɑ̃nɑ́ɑǹtì nɑ́ɑǹtò Edii nwe kɛ̀ diyiè diɛrì dìì duò tikɔ̃m̀bùɔ̀tì kɛ̀ dì nɛ́ nɑ kɛ́tuɔkɛní.
 Weè yóó wɛ̃tɛ kɛ́tɑu nyibí nɛ̀ i cicɛbɛ̀ kɛ́tɑu mbɛ̀ɛ̀ tu ibí cicɛbɛ̀ nɛ̀ bɛ bí, kɛ̀ dɛ̀ɛ yie nkɛ̀ m bɑ́ nkeróo kɛ́potɛ́ di kó dihɛì dimɔu pɑ́íí.
+
+
+
+
+
+
 Ntɛnɛ̀ Yesu Kirisi yɑ̀ɑ̀rìbɛ̀ kó kufuku: Yesu yɑ̀ɑ̀rì kótì tu Dɑfiti kɛ̀ Dɑfiti kóo yɑ̀ɑ̀rì kótì mɛ ntó tú Abɑrɑhɑmmu.
 Abɑrɑhɑmmu weè pɛitɛ́ Isɑki, kɛ̀ Isɑki pɛitɛ́ Sɑkɔbu, kɛ̀ Sɑkɔbu pɛitɛ́ Sudɑɑ nɛ̀ bɛtɔbɛ̀.
 Kɛ̀ Sudɑɑ pɛitɛ́ Pedɛsi nɛ̀ Isɑrɑɑ kɛ̀ bɛ yɔ̃ ntú Tɑmɑɑ, kɛ̀ Pedɛsi pɛitɛ́ Esidommu, kɛ̀ Esidommu pɛitɛ́ Arɑmu.
@@ -27692,6 +27826,7 @@ Di pĩ̀ńní bɛnìtìbɛ̀ biɛ mbɛ̀ mɛ nyí yùúkú dɛ̀mɑrɛ̀ ti kó 
 Kɛ̀ nsɑ̀ kɛ̀ Demɛtiriyuusi nɛ̀ o kɔbɛ kɛ̀ bɛ̀ mɔ̀kɛ nɛ̀ òmɔù tìmɑtì nti, yɛbeénwe bomu, kɛ̀ bɛbeémbɛ̀ bo, bɛ̀ dò nkɛ́nyu yɛ̀ bɛtɔbɛ̀.
 Kɛ̀ di mɔkɛ titɛtì mɑtì di bo nɑ kɛ́ tì tũ̀ntɛ bɛbeémbɛ̀ borɛ̀.
 Kɛtenkɛ̀ yɛmbɛ̀ bo nɑ kɛ dɔ̀ ti dɔ́ kɛ́yetɛ bɛ kpɛti nɛ̀ tìì dɔ̀ɔ̀ yíe nti kpɛ́í nkɛ yɛ̃́ ti í yóó nɑmɛ̀ kɛ́nɑ́kɛ́ mùù te kɛ̀ bɛnìtìbɛ̀ tìí.
+Ò bɛ́i mɛmmɛ kɛ́deè kɛ́cíɛ mbɛnìtìbɛ̀.   
 Dikɔnkɔɔ̀nnì dèè dìì mɔ̀nnì kɛ̀ Pɔɔrii tíí nYesu kɔbɛ kɛ́yɑ́úkùnnɛ bɛ kɔ̃̀ntì kɛ́ bɛ̀ cɑu nkɛ́ítɛ́ kɛ́nkɔri Mɑseduɔnni.
 Kɛ́nyɑ́úkùnko Yesu kɔbɛ kɔ̃̀ntì yɛhɛkɛ̀ pɛ́u miɛkɛ kɛ́kɔtɛ Kɛrɛsi.
 Kɛ́mmɔkɛ bɛtɑ̃̀ɑ̃̀bɛ̀ bɛ̀tɑ̃ɑ̃ti kɛ́ndɔ́ kɛ nɑ nkɔ̀tɛ Sidii kɛ́keè Sifubɛ ò dìímɛ̀ kɛ́yóu kɛ́wɛ̃tɛ Mɑseduɔnni.
@@ -29122,6 +29257,7 @@ Dɛɛ̀ te kɛ̀ n di wɑ̃̀ri dipɑ́tíri kɛ kpɑɑ́o, kɛ̀ dɛ̀ bo yie n
 N kɔbɛ dɛ̀ ndi nɑɑti, kɛ̀ di nkótírí Kuyie nkó kucɛ miɛkɛ, kɛ nyɑ́úkùnko ditɔbɛ̀ kɔ̃̀ntì, kɛ́nwɛ̃ ndinùù, kɛ́nnɑɑtinɛ̀ ditɔbɛ̀. Kuyie nkùù ti dɔ́ kɛ ti duɔ́ ndiwɛ̀ì kù ndi bonɛ̀.
 Dɔunɛ̀ ditɔbɛ̀ mɛsɑ̀ɑ̀. Kirisi kɔbɛ bɛmɔu bɛ̀ɛ̀ bo diɛ mbɛ̀ di dɔunkoo.
 Ti Yiɛ̀ nYesu Kirisi kó mɛsɑ̀ɑ̀ nní ndi bonɛ̀, kɛ̀ Kuyie nni ndi dɔ́, kɛ̀ Muyɑɑ́nsɑ̀ɑ̀mù mùù ti tɑunko kɛ̀ mù ndi bonɛ̀ dimɔu.
+
 Mí mPɔɔri Yesu kó ditɔ̃nnì míì di wɑ̃̀ri, bɛnìtìbɛ̀ bɛɛ̀ í n duɔ́ ndɛ kó mutɔ̃mmú yoo onìtì mɔù, Yesu Kirisi nɛ̀ ti cicɛ Kuyie nkùù te kòò yɑ̃̀ńtɛ́, bɛɛ̀ mù nni nduɔ́.
 N kɔbɛ bɛ̀ɛ̀ m bonɛ̀, bɛ̀ di dɔunko díndi Kirisi kɔbɛ bɛ̀ɛ̀ bo Kɑdɑsii, kɛ tú
 Kuyie nti cicɛ nɛ̀ ti Yiɛ̀ nYesu Kirisi bɛ̀ di dɔɔ̀ mɛsɑ̀ɑ̀ nkɛ di duɔ́ ndiwɛ̀ì.

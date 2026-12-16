@@ -926,6 +926,7 @@ Kwuja! Yimini-rringka-langwa amurndakenena angwarnda nganyangwa ninguwurra-murnd
 <range>
 Eneja nakina Neningikarrawara Aburiyama-langwa nibina-murrada ngarningka Neyawa-langwa kini-lyangkuwerribikajungwunama nakina yakuwa-langwa-da,” ni-yama Lebina Jekabu-wa. Eneja kembirra Jekaba ni-yarrkakumarna ayakwa nari-yada a-yarrkuwarrukwajuma amurndakakina ayakwa Lebina-langwa. Akina ayakwa ni-yarrkakumarnuma akwa neni-yengbijuwama nenimikirra Neningikarrawara, nibina-murrada nungwenikba Ajika neni-yangmarngkwajuwa-mulangwa nakina.
 Biya nu-wardanga bulukwa akwa ni-daka angwura-manja yakwujina alingajirrirra-manja angakarjiyinga-manja angalya. Neningikarrawara-langwa ni-dakama akina. Biya nen-ardijuwa warnumamalya ena-langwa akwa ne-yebukeyinuma wurrakina. Biya nuw-eyijinu-mulangwa kembirra nuw-ambilyuma yakwujina meningalyarrngwalyilya marringa akina-manja ngawa angakarjiyinga-manja angalya.
+Kembirra mingka-manja meninguwurdarriya-wiya mamawura nu-mirajangu-manja eneja nakina Lebina, neni-lawurangka nakina lukwuniyawa wurriyarrngwiyarrngwena akwa nenilirraki-lawurangka dadiyawenikba-kiya. Biya ni-likena arakba ni-lawurradina angalyu-wa nakina-da.   
 Enejukwaba Jekaba ni-lalika angalya ebina kajungwa neniki-lawurradi-yada nakina nungwenikba-wa. Biya ni-likena nakina lukwakwa ngawu...wa. Aburraja kembirra wurrukwala warnikumamurikaja Neningikarrawara-langwa nen-akburranga nakina.
 Umba neni-rringka-manja Jekaba wurrakina warnikumamurikaja Neningikarrawara-langwa, ni-yama nakina, “Neningikarrawara-langwa angalya ena-da,” ni-yama nakina. Biya yadikina ni-yengbijuwa angalya emikirra Meyeneyuma mena akina ekirra Meyeneyuma ne-yaminama “ambilyuma angalya.”
 Biya kembirra neni-larrka nakina arakba wurrukwala warnungkwarba na-lyengmanguma narru-wilyakama ayakwa ena-langwa nawenikba-wa Yijawa. Aburraja nen-akburranga arakba nakina Yijawa wurrakina akina-manja aringbirra angalya Yiduma.
@@ -22598,6 +22599,126 @@ Eneja Jawijiba kembirra nakina ni-jungwa arakba yakwujina ngawa Yijiba-manja. Ma
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Nakine-ka Jawuna nenikuwenikba Amideya-langwa nakina. Eneja Yaweya ni-yengbinuma ayakwa enuwa-wa
 akwa ni-yama, “Jeyi! Likaja arakba engembu-wa Niniba-wa. Arume-ka akina angalya akwa aminuwurrakwulyumida alikira iya warnumamalya. Ki-likaja nungkuwa yikumini-yengbina nganyangwa ayakwa wurrumurndakakinu-wa warnumamalya wurruminakina angalya yakwujina Niniba-manja. Akwa ki-yama, ‘Yaweya n-awinyambadume-ka nakina nungkwurruwa-wa mena neningme-ka nakina karniniyerriya karnumamalya kirrakina-da,’ ki-yamina ka-makina nungkuwa wurrumurndakakina-manja warnumamalya,” ni-yama nakina Yaweya Jawuna-wa.
 Eneja Jawuna nara kin-engkirrikena nakina akinu-wa ayakwa Yaweya ni-yengbinu-murruwa enuwa-wa. Nara kembirra kini-likena angerriba alyengmu-wa Niniba-wa, umba ni-lyangkarrngajungwa nakina mingku-wa mamurukwa, ni-ngayindangu-mubaba neniki-lyumadi-yada Yaweya-langwa. Biya ni-dirrirnda nakina angerriba mijiyelyu-wa memikirra Jawuba makina. N-alilikenu...wa. Yakwujina mijiyelya-manja ni-yar•da. N-andeya nakina akena numa-rringka muwilyaba mijiyanga yakwujina num-ambilyuwar•dumurra. Mamuki-liki-yada makina engku-wa akwaburrangarnu-wa engembu-wa Beyinu-wa. Biya kembirra ni-likena arakba nakina Jawuna akwa neni-yendabena numinakinu-wa mijiyanga nubungkawa neniki-liki-yada nakina makina-manja ngawa mijiyanga Beyinu-wa, akwa nenu-kwa angwarnda yakwujina. Ni-lyumadinume-ka nakina Jawuna Yaweya-langwa. Kembirra Jawuna akwa ngawa wurrumurndakakina wurrukwala warningumijiyanga warnungkwarba nawurra-jawudiyina arakba mijiyangu-wa. Biya namurndaki-likena arakba wurrakina-da.
@@ -22614,6 +22735,7 @@ Akena aburraja wurrumurndakakina warningumijiyanga warnungkwarba nara kenumin-en
 Kembirra nuw-ardanga arakba Yaweyu-wa wurrumurndakakina warnungkwarba wurruminakina mijiyanga. “Yaweya!” ne-yama. “Yikinu-wardena-manja naka nenungkwarba nare-ka ningkena a-jungwajuma yirruwa,” ne-yama wurrakina Yaweyu-wa. “Yarningme-ka yarna nungkuwa-bina ena ningki-larrkamurra wiyerrirda yangkwurrangwa-da,” ne-yama wurrakina-da.
 Kembirra neni-rndirrka Jawuna neni-ngkajika akwa nenu-kuwakuwurra wurrakina angerriba makardu-wa. Ngalaja akina-wiya ngawa nuw-ar•darra akina wiyerrirda. Nara arakba kuw-angkarrina. Num-erriminja ngalajukwaba makarda, numi-lyurrkwuda makina-da. Nara ngarningka arakba kumu-warumajungwuna-da. Milyurrkwa arakba kembirra makina makarda-da.
 Kembirra wurrumurndakakina warnungkwarba warningumijiyanga narruma-rringka-manja makina makarda numi-lyurrkwuduma, namurndak-akbar•da angwurra wurrakina Yaweya-langwa. Akwa kembirra narru-manga awilyaba jiba akwa nenuminu-wardanga Yaweya-langwi-yada akina. Biya ne-yama enuwa-wa, “Yarningma yarna nungkuwa Yaweya ningkakina ningkingbuda angwurra,” ne-yama. “Kembirra yiki-yar•diya-manja ngarningka yarna angalya-manja kaminu-wardenama ngarningka awilyaba jiba akwa ke-yangmarngkwajinama nungkuwa-wa yarningangkawura, mena yarningma yarna arakba nungkuwa ningkingbuda angwurra ningkakina-da,” ne-yama wurrakina-da.
+Umba ngalaja akina akwalya amakwulyumida nuw-ambilyuma arrawa makina-manja ngawa makarda. Eneja nakina ni-yengbina Yaweya akinu-wa amakwulyumida akwalya akwa ni-yama, “Jeyi! Likaja angerriba ni-rukwungir•diya nangaba nenungkwarba,” ni-yama nakina akinu-wa akwalya. Kembirra ngalaja akwalya nuw-angkarra akwa nenaki-rukwungir•da angerriba arrawu-wa mulkwu-wa nakina Jawuna. Kembirra yakwujina ngawa akwalya-langwa-manja mulkwa eneja Jawuna n-ambilyuma arakba mabiyakarbiya mamawura akwa marringa nakina-da.   
 Biya Jawuna nu-buriyamina nakina Yaweyu-wa ena-langwu-wa Nubungkawa akuwakarrawa-langwa akwalya. Biya ni-yama,
 “Ningu-werrikawarriyadinuma ngayuwa mena ku-wurrilangu-bu ningi-lyangkiyama, akwa kembirra ning-ardanguma ngayuwa nungkuwa-wa kajungwa ningkeniku-mamurikaji-yada ngayuwa ningkakina. Nungkwaja yimin-engkirrikama nganyangwa ayakwa. Ning-ambilyu-manja ngayuwa makarda-manja mijirrkarrawa warninikijungwa-langwa-manja angalya, ning-ardanguma ngayuwa nungkuwa-wa akwa yimin-engkirrikama ayakwa nganyangwa.
 Yu-wurrume-ka mijirrkarrawu-wa ngawa meningarrawu-wa makarda. Ngumu-wurumbijuwama ngalaja makarda akwa karrikarrawara numu-warumajungwunuma mamakwulyumide-ka.
@@ -22646,6 +22768,18 @@ Biya num-ambijanga arakba mamawura, biya numu-wurduwurdanga karrawaru-wa makina.
 Eneja arakba ni-yama nakina Neningikarrawara enuwa-wa, “Mena-burra ningkakina ebina-langwa amarda ningk-awinyambadinama? Nara-maka ningkakina akina-langwa amarda k-awinyambadina-da!” ni-yama nakina Neningikarrawara Jawuna-wa-da. Eneja ni-yama Jawuna, “Yawu, amandangwa ningena k-awinyambadinama akina-langwa amarda-da. Ningene-ka amandangwa ning-awinyambadinama arakba-da. Karukwe-ka ki-jungwunuma!” ni-yama nakina Jawuna Neningikarrawaru-wa-da.
 Eneja ni-yama nakina Yaweya nenu-maka nakinu-wa Jawuna, “Arngkawura-me-ka na-lungkuwarrinuma akina amarda umba mingka-manja marringa na-jungwunuma. Nara nungkuwa ki-lungkuwabijuwa akina akena yanda ningk-errukwulinama akinu-wa amarda-na!
 Nganjukwaba ningena ngayuwa ning-errukwulinama angwurre-ka wurrumurndakibinu-wa warnumamalya WarningiNiniba. Akina-manja ngawa angalya wurruwurrakwulyumide-ka warnumamalya wurrakina nawurrak-ambilyama. Aburrajukwaba wurruwurrakwulyumida wurrakina wurriyukwayuwa. Wurrakine-ka wurriyukwayuwa wurrikikamarra awurruwurrariya. Ngalajukwaba ababurna bulukwa-murriya akina-manja angalya nuw-ambilyamurra. Aminakina-langwa kembirra wurrumurndakakina warnumamalya nara ka-wardanga ngayuwa-da,” ni-yama Yaweya Jawuna-manja-da. Ena-bu ngawa-da.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -26990,6 +27124,8 @@ Eneja Jesus ni-yama Bidu-wa, “Kini-ngayindena-manja ngayuwa naka kin-ambilya-m
 Aburraja wurrukwala warnikabuburrakiyuwa Jesus-langwa nuw-engkirrika enena ayakwa. Na-lyangkiyama nakina nenungkwarba nara a-jungwuma. Akena Jesus nara akina kini-yama, “Nara a-jungwuma nakina,” umba ni-yamama, “Kini-ngayindena-manja ngayuwa naka kin-ambilya-manja neniba yanda-langwa ngawuya ki-lawurradina-manja yangkwurrangwa, nara nungkwa-langwa enena umba waka nganyangwa ningakwukawura-murra-langwa ningen-akwurrajinama-langwa nakina ningena,” ni-yamama nakina Jesus.
 Nakina-bina nenungkwarba nibina-murrada nibina kirrenu-makinama nungkwurruwa amurndakenena-langwa-da. Kirrenumin-arrikarranguma ababurna-langwa ayakwa enena-manja jurra. Aduwaba-langwa ngarningma ngarna alyangmandukwuna-wiya amurndakibina ni-yamama nakina.
 N-ambilyu-wiya neniba Jesus, ni-yamama ngarningka ababurna arruburrubuda warka. Dukwa ningena ngawa-maka k-arrikarrikarranguma ababurna-langwa awilyuwilyaba-wiya jurra-manja amurndakibina ni-yamama-langwa. Akena nara-maka ebina angalya ningeniki-lyangburrukwaja-langwa enena-manja angalya angkwulyumidi-yada jurra k-arrikarranguma-langwa ngayuwa. Ena ngawa.
+
+
 
 
 

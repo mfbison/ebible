@@ -926,7 +926,7 @@ Leban gwakwara Jekọb sị, “Lee nkume ndị a a wụsara nʼebe a na ogidi m
 Nkume ndị a a wụsara bụ akaebe, ogidi a bụkwa ihe ama. Agaghị m agabiga nkume ndị a a wụsara gafeeta nʼakụkụ nke gị ime gị ihe ọjọọ. Gị onwe gị agaghị agabiga nkume ndị a a wụsara na ogidi a gafeeta nʼakụkụ nke m ime m ihe ọjọọ.
 Ka Chineke Ebraham na Chineke Nahọ, Chineke nna ha, bụrụ onye ikpe nʼetiti mụ na gị.” Ya mere Jekọb ji onye ahụ a na-atụ egwu nke nna ya Aịzik ṅụọ iyi.
 Ọ chụrụ aja nʼala ugwu ugwu ahụ, kpọọ ndị ikwu ya niile oriri. Mgbe ha richara nri, ha rahụrụ ụra nʼebe ahụ.
-
+Nʼisi ụtụtụ echi ya, Leban biliri sutu ụmụ ya ndị inyom na ụmụ ụmụ ya ọnụ. Ọ gọziri ha, hapụ ha laghachi ụlọ ha.   
 Jekọb nʼonwe ya hapụrụ gawa nʼihu nʼije ya. Ndị mmụọ ozi Chineke zutere ya nʼụzọ.
 Mgbe Jekọb hụrụ ha, o kwuru sị, “Ebe a bụ ụlọ ikwu Chineke!” Ọ kpọrọ ebe ahụ, Mahanaim.
 Mgbe ahụ, Jekọb zipụrụ ndị ozi ka ha jee hụ Ịsọ nwanne ya nwoke nʼala Sia, nʼobodo Edọm.
@@ -1742,10 +1742,10 @@ Mgbe ihe ndị a na-eme, Fero kpọrọ Mosis na Erọn gwa ha okwu sị, “Gaa
 Mosis zaghachiri Fero sị, “Nke ahụ abụghị ihe ziri ezi, nʼihi na aja anyị na-aga ịchụrụ Onyenwe anyị Chineke anyị bụ ihe rụrụ arụ nʼanya ndị Ijipt. Ọ bụrụ na anyị achụọ aja a nʼihu ha, ha ga-eji nkume tugbuo anyị.
 Anyị ga-aga njem ụbọchị atọ nʼime ọzara gaa chụọrọ Onyenwe anyị Chineke anyị aja, dịka o nyere anyị iwu ka anyị mee.”
 Fero zaghachiri ha sị, “Aga m ekwenye ka unu ga chụọrọ Onyenwe anyị Chineke unu aja nʼọzara, ma unu agaghị aga ebe dị anya. Ugbu a, kperenụ m ekpere.”
-
-
-
-
+Mosis zara Fero sị ya, “Ngwangwa m si nʼihu gị pụọ, aga m arịọ <span class='nd'>Onyenwe anyị</span> arịrịọ. Echi, a ga-esite nʼụlọ Fero, na nʼụlọ ndị na-ejere ya ozi, na nʼụlọ ndị Ijipt niile wezuga ijiji ndị a. Ọ ga-adị mkpa na Fero ga-elezi anya hapụ ịghọ aghụghọ ọzọ site ịjụ ka ụmụ Izrel gaa chụọrọ <span class='nd'>Onyenwe anyị</span> aja.”   </div><div class='p'> 
+Mgbe ahụ, Mosis sitere nʼihu Fero pụọ rịọọ <span class='nd'>Onyenwe anyị</span> ka o mee ka ijiji ndị a gabiga.   
+<span class='nd'>Onyenwe anyị</span> mere dịka Mosis rịọrọ. Ijiji ndị a sitere nʼụlọ Fero na ụlọ ndị na-ejere ya ozi na ụlọ ndị Ijipt niile pụọ. O nwekwaghị ijiji ọ bụla fọdụrụ nʼala ahụ.   
+Ma nʼoge a, Fero gara nʼihu ime ka obi ya sie ike. O kweghị ka ụmụ Izrel laa.   
 Mgbe ahụ, Onyenwe anyị gwara Mosis sị ya, “Jekwuru Fero sị ya. ‘Nke a bụ ihe Onyenwe anyị Chineke ndị Hibru kwuru, “Hapụ ndị m ka ha gaa fee m.”
 Ọ bụrụ na ị jụ, ma gaa nʼihu igbochi ha,
 aka Onyenwe anyị ga-ewebata oke ọrịa na-efe efe nke ga-abịakwasị igwe anụ ụlọ unu niile dị nʼubi. Ya bụ, ịnyịnya unu, na ịnyịnya ibu unu, na ịnyịnya kamel unu, na ehi unu, na atụrụ unu na ewu unu.
@@ -2148,7 +2148,7 @@ Nʼihi na uwe ahụ nwere ike bụrụ naanị ihe o nwere, maọbụ uwe ọ ga
 “Ekwulula aha Chineke, abụkwala onye na-achị ndị gị ọnụ.
 “Atụfukwala oge ọbụla nʼịkwụghachi onyinye unu kwesiri inye. Maọbụ nke mkpụrụ ala ubi gị, na nke mmanya vaịnị gị, na ụgwọ i kwesiri ịkwụ. “Ị ghaghị inye m nwa gị nwoke e buru ụzọ mụọ.
 Otu a ka ị ga-emekwa banyere mkpụrụ mbụ nke ehi gị na atụrụ gị. Ị ga-ewebata ya nye m nʼụbọchị nke asatọ site nʼoge a mụrụ ha, mgbe ị hapụsịrị ha nne ha ụbọchị asaa.
-
+“Unu ga na-abụrụ m ndị dị nsọ. Nʼihi nke a, wezuganụ onwe unu nʼebe anụ a dọgburu adọgbu dị. Unu erikwala anụ dị otu a, kama tụpụrụnụ ya nkịta.   
 “Ị gaghị agbasa akụkọ ụgha ọbụla. Esokwala mmadụ ọjọọ nwekọọ ihe ọbụla site nʼịgba ama ị maara na ọ bụghị eziokwu.
 “Ị gaghị eso igwe mmadụ mee ihe ọjọọ. Mgbe ị na-agba akaebe nʼụlọikpe, ị gaghị esonye igwe mmadụ ndị na-atụgharị ikpe ziri ezi.
 Nʼebe nwa ogbenye nọ, ị gaghị ekpelara ya nʼoge ikpe nʼihi na ọ bụ nwa ogbenye.
@@ -2884,13 +2884,13 @@ Onyenwe anyị gwakwara Mosis sị,
 Ha ga-etinye ya mmanụ, ghee ya nʼite. Ị ga-ebubata ya mgbe a gwọkọrọ ya nke ọma, chee ya dịka aja ọka a nyawasịrị anyawasị nke isisi ya dị Onyenwe anyị ezi mma.
 Nwa nwoke ahụ nke ga-anọchi ya dịka onye nchụaja e tere mmanụ bụ onye ga-akwado ya. Ọ bụ oke ruuru Onyenwe anyị ebighị ebi, bụrụkwa nke a ga-esure ọkụ kpamkpam.
 Onyinye mkpụrụ ọka ọbụla nke onye nchụaja nyere ka a ga-akpọ ọkụ kpamkpam. A gaghị eri ya eri.”
-
-
-
-
-
-
-
+<span class='nd'>Onyenwe anyị</span> sịrị Mosis,   
+“Gwa Erọn na ụmụ ya ndị ikom, sị, ‘Ndị a bụ usoro iwu unu ga-edebe banyere aja mmehie. A ga-egbu anụ aja mmehie nʼihu <span class='nd'>Onyenwe anyị</span>, nʼebe ahụ a na-egbu anụ aja nsure ọkụ. Ọ bụ ihe dịkarịsịrị nsọ.   
+Onye nchụaja chụrụ ya ga-eri anụ ya, ọ bụ nʼakụkụ ebe nsọ ahụ, ya bụ nʼogige ụlọ nzute ahụ ka a ga-anọ rie ya.   
+Ihe ọbụla metụrụ anụ nke ọbụla aka, ga-aghọ ihe dị nsọ. Ọ bụrụkwa na ọbara ya efesa nʼuwe ọbụla, ị ga-asụ uwe ahụ nʼakụkụ ebe nsọ ahụ.   
+A ghaghị itiwa ite aja e ji sie anụ ahụ. Ọ bụrụkwanụ nʼite bronz ka e siri ya, a ga-asa ite ahụ mmiri nke ọma, saa ya ka ọ dị ezi ọcha.   
+Nwoke ọbụla a mụrụ nʼezinaụlọ ndị nchụaja nwere ike iri anụ ahụ, ọ bụ ihe dịkarịsịrị nsọ.   
+Ma a gaghị eri anụ aja mmehie ọbụla, bụ nke e webatara ọbara ya nʼime ụlọ nzute maka ikpuchi mmehie nʼEbe nsọ ahụ. Aghaghị ịkpọ ya ọkụ.   
 “ ‘Ndị a bụ usoro iwu banyere aja ikpe ọmụma, bụ nke dịkarịsịrị nsọ.
 A ga-egbu anụ aja ikpe ọmụma ahụ nʼebe a na-egbu anụ aja nsure ọkụ, were ọbara ya fesaa nʼakụkụ niile nke ebe ịchụ aja.
 Abụba ya niile ka a ga-enye dịka onyinye: abụba dị nʼọdụdụ ya, na abụba niile kpuchiri ihe dị nʼime afọ ya,
@@ -4241,21 +4241,21 @@ ala ahụ meghere ọnụ ya, loo ha, na ezinaụlọ ha niile, na ndị ahụ n
 Ha niile rịdaruru nʼala ndị nwụrụ anwụ na ndụ. Ala ahụ kpuchikwara ha niile, si otu a mee ka ha laa nʼiyi.
 Ndị Izrel niile nọ ha gburugburu gbara ọsọ, mgbe ha tiri mkpu akwa, na-asị, “Ala na-agakwa iloda anyị.”
 Mgbe ahụ, ọkụ si nʼebe Onyenwe anyị nọ dara, rechapụ narị mmadụ abụọ na iri ise ndị ahụ na-enye onyinye aja nsure ọkụ na-esi isi ụtọ.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<span class='nd'>Onyenwe anyị</span> gwara Mosis okwu sị ya,   
+“Gwa Elieza nwa Erọn, onye nchụaja, ka o site nʼọkụ ahụ wepụta ihe ịgụ ọkụ ndị ahụ niile nʼihi na ha dị nsọ. Ọ ga-ekposakwa icheku ọkụ niile nʼakụkụ niile.   
+Ha bụ ihe ịgụ ọkụ nke ndị ikom sitere na mmehie ha tufuo ndụ ha. Ka etipịa ihe ịgụ ọkụ ndị ahụ. Mee ha ka ha ghọọ ihe sara mbara nke a ga-eji machite ebe ịchụ aja, nʼihi na e chere ha nʼihu <span class='nd'>Onyenwe anyị</span>, ha aghọọla ihe dị nsọ. Ka ha bụrụ ihe ịrịbama nye ndị Izrel niile.”   </div><div class='p'> 
+Ya mere Elieza, onye nchụaja, chịkọtara ihe ịgụ ọkụ bronz ndị ahụ nke ndị ahụ a kpọrọ ọkụ wetara, tipịa ha, mee ka ha ghọọ ihe sara mbara e ji ekpuchi ebe ịchụ aja,   
+dịka <span class='nd'>Onyenwe anyị</span> nyere ya nʼiwu site nʼọnụ Mosis. Ka ọ bụrụ ihe ncheta nye ndị Izrel niile na onye mba ọzọ a na-enyeghị ike, nke na-esiteghị nʼagbụrụ Erọn, ekwesighị ịbịaru <span class='nd'>Onyenwe anyị</span> nso isure aja nsure ọkụ nye ya, ka ihe mere Kora na ndị sonyere ya ghara ime ha.   </div><div class='p'> 
+Ma nʼụtụtụ echi ya, nzukọ Izrel niile malitere itamu ntamu megide Mosis na Erọn sị, “Unu egbuchaala ndị nke <span class='nd'>Onyenwe anyị</span>.”   </div><div class='p'> 
+Ma mgbe ọgbakọ Izrel zukọtara imegide Mosis na Erọn, mgbe ha chere ihu nʼụlọ nzute, na mberede, igwe ojii kpuchiri ụlọ nzute ahụ, ebube <span class='nd'>Onyenwe anyị</span> pụtakwara ihe.   
+Mgbe ahụ, Mosis na Erọn gara nʼihu ụlọ nzute ahụ.   
+Ma Onyenwe anyị gwara Mosis sị,   
+“Sinụ nʼetiti ọgbakọ a pụọ ka m bibie ha nʼotu ntabi anya.” Ha dara kpuo ihu nʼala.   </div><div class='p'> 
+Mgbe ahụ, Mosis sịrị Erọn, “Ngwa, were ihe ịgụ ọkụ ma site nʼebe ịchụ aja gụnye ya ọkụ. Tinye ya ụda na-esi isi ụtọ. Burukwa ya gaa ngwangwa nʼetiti nzukọ Izrel ka i kpuchiere ha mmehie ha, nʼihi na iwe ọkụ <span class='nd'>Onyenwe anyị</span> adakwasịla ha. Nrịa nrịa na-efe efe amalitekwalarị ibibi ha.”   
+Erọn mere dịka Mosis kwuru. O mere ngwangwa gbaba nʼetiti ndị Izrel nʼihi na nrịa nrịa ahụ ebidola nʼezie ịdakwasị ha. Erọn mụnyere ụda na-esi isi ụtọ ahụ ọkụ, si otu ahụ kpuchiere ha mmehie ha niile.   
+O guzokwara nʼetiti ndị dị ndụ na ndị nwụrụ anwụ tutu ihe otiti ahụ akwụsị.   
+Ma ihe otiti ahụ egbuolarị puku mmadụ iri, puku anọ na narị asaa (14,700). A gụnyeghị ndị niile ahụ so Kora nwụọ nʼụbọchị gara aga.   
+Mgbe ahụ, Erọn laghachikwutere Mosis nʼọnụ ụzọ ụlọ nzute ahụ, nʼihi na nrịa nrịa ahụ na-efe efe akwụsịla.   
 Mgbe ahụ, Onyenwe anyị gwara Mosis okwu sị ya,
 “Gwa ụmụ Izrel okwu, sitekwa nʼaka ha nata mkpanaka iri na abụọ otu mkpanaka nʼisi onyendu nke ebo ọbụla. Dekwasị aha onyendu ọbụla nʼahụ mkpanaka nke ya.
 Ma nʼelu mkpanaka Livayị dekwasị aha Erọn. A ga-enwe otu mkpanaka maka onyendu ebo ọbụla.
@@ -4675,7 +4675,7 @@ Chụọ aja nsure ọkụ, nke isisi ya dị Onyenwe anyị ezi ụtọ. Ị ga
 Ihe ga-eso aja oke ehi, ebule na ụmụ atụrụ ndị ahụ bụ aja mkpụrụ ọka na aja ihe ọṅụṅụ dịka e si nye ya nʼiwu.
 Tinyekwa otu mkpi maka aja mmehie ya na aja nsure ọkụ a na-achụ nʼoge ha, na aja mkpụrụ ọka, na aja ihe ọṅụṅụ so ha.
 “ ‘Tinyere onyinye a na-enye dịka nkwa e kwere si dị, na onyinye afọ ofufu unu, unu ga-akwadoro Onyenwe anyị onyinye ndị a nʼoge mmemme a kara aka unu: aja nsure ọkụ unu, onyinye mkpụrụ ọka na onyinye ihe ọṅụṅụ na aja udo.’ ”
-
+Ya mere Mosis gwara ụmụ Izrel ihe niile <span class='nd'>Onyenwe anyị</span> nyere ya nʼiwu ịgwa ha.   
 Mosis kpọkọtara ndị ndu ebo Izrel niile gwa ha sị: “Ihe ndị a ka Onyenwe anyị nyere nʼiwu:
 Mgbe nwoke ọbụla kwere Onyenwe anyị nkwa, maọbụ ṅụọ iyi ime ihe ọbụla, ọ gaghị emebi nkwa dị otu a. Kama ọ ga-emezu ihe niile dịka o kwuru ya.
 “Ọ bụrụ na nwaagbọghọ nọ nʼụlọ nna ya ekwe Onyenwe anyị nkwa maọbụ ṅụọ iyi ime ihe ọbụla,
@@ -5300,7 +5300,7 @@ Lezie anya, debe iwu ndị a niile m na-enye gị. Ọ bụrụ na i mee ya, ihe
 Onyenwe anyị Chineke gị ga-ala mba niile bi nʼala ahụ ị na-aga ibuso agha nʼiyi. Ma mgbe i si nʼala ahụ chụpụ ha, ị ga-ebichi nʼala ha.
 Mgbe ị lachara ha nʼiyi, lezie anya ka ị ghara ịma nʼọnya, site nʼịjụ ajụjụ ka ịjụpụta otu ha si efe chi ha, na-asị, “Mba ndị a o si aṅaa na-efe chi ha ofufe? Anyị ga-emekwa otu a.”
 Efekwala Onyenwe anyị bụ Chineke gị dịka ha si efe chi ha, nʼihi na mgbe ha na-efe chi ha ofufe, ha na-eme ihe arụ dị iche iche nke Onyenwe anyị kpọrọ asị. Ọ bụladị ụmụ ha ndị ikom na ndị inyom ka ha na-esure nʼọkụ nye chi ha dị iche iche dịka aja.
-
+Lezienụ anya hụ na unu na-eme ihe niile bụ nke m nyere unu nʼiwu. Unu etinyela ihe nʼime ya maọbụ wepụkwa ihe site na ya.   
 Ọ bụrụ na onye amụma, maọbụ onye na-akọwa nrọ apụta nʼetiti gị kwee nkwa na ihe ịrịbama maọbụ ihe dị ebube na-aga ime,
 ọ bụrụkwa na ihe ịrịbama ahụ maọbụ ihe ebube ahụ e kwuru maka ya emezuo, emesịa onye amụma ahụ na-asị, “Ka anyị gbaso chi ndị ọzọ dị iche, ka anyị feekwa ha,” bụ chi ndị ị na-amaghị,
 egela okwu onye amụma maọbụ ọrọ nrọ ahụ ntị. Nʼihi na Onyenwe anyị bụ Chineke unu na-ele unu ule ịmata ma unu jikwa obi unu, na uche unu hụ ya nʼanya.
@@ -5529,7 +5529,7 @@ Aka nwaagbọghọ ahụ dị ọcha, ọ dịghị mmehie o mere nke ikpe ọnw
 A pụrụ ị sị na nwaagbọghọ ahụ tiri mkpu ma ọ dịghị onye nọ ịnapụta ya.
 Ọ bụrụ na nwoke ọbụla ejiri ike jide nwaagbọghọ na-amaghị nwoke, nke nwoke ọbụla na-ekwebeghị nkwa ịlụ, mee ka ha abụọ dinaa,
 nwoke ahụ ga-akwụ nna nwaagbọghọ ahụ iri shekel ọlaọcha ise. Ọ ga-alụkwa nwaagbọghọ ahụ nʼihi na o mebiela ya. Ọ gakwaghị achụpụ ya ụbọchị niile nke ndụ ya.
-
+Nwoke ọbụla agaghị alụ nwunye nna ya, nʼihi na ọ bụ nwunye nna ya. Ime ihe dị otu a bụ imerụ ihe ndina nna ya.   
 Nwoke ọbụla echipịara mkpụrụ amụ ya, maọbụ nke e bipụrụ mkpụrụ amụ ya, agaghị esonye na mkpọkọta Onyenwe anyị.
 Nwa ọbụla a mụtara site nʼịkwa iko agakwaghị esonye na mkpọkọta Onyenwe anyị, ụmụ ụmụ ya, ruo nʼọgbọ nke iri, agakwaghị esonye na mkpọkọta Onyenwe anyị.
 Onye Amọn, maọbụ onye Moab, agaghị esonye na mkpọkọta Onyenwe anyị, ọ bụladị ruo nʼọgbọ nke iri ha.
@@ -5739,7 +5739,7 @@ Mba niile ga-ajụ sị, “Gịnị mere Onyenwe anyị ji mee ihe dị otu a n
 Nʼihi na ha fere chi ndị ọzọ ofufe, kpọọkwa isiala nye ha, bụ chi ndị nke ha na-amaghị, chi ndị nke ọ na-enyeghị ha.
 Ọ bụ ya mere iwe Onyenwe anyị ji dị ọkụ megide ala a, meekwa ka o zidata nʼisi ha ọbụbụ ọnụ niile e dere nʼime akwụkwọ a.
 Nʼoke iwe ya na ọnụma ya ka Onyenwe anyị ji hopu ha site nʼala ha, werekwa ha tụba nʼala ọzọ, dịka ọ dị ugbu a.”
-
+Ihe niile e zoro ezo dịrị <span class='nd'>Onyenwe anyị</span> Chineke anyị, ma ihe ndị ahụ niile e kpughere ekpughe dịịrị anyị, dịkwara ụmụ anyị ruo mgbe ebighị ebi, ka anyị nwee ike ịgbaso na imezu okwu niile nke iwu a.   
 Mgbe ihe ndị a niile ga-emezu nʼebe unu nọ, ya bụ, ngọzị niile na ọbụbụ ọnụ niile m gụpụtara nʼihu unu, ọ bụrụ na unu ga na-atụgharị uche na ha nʼetiti mba ndị ahụ Onyenwe anyị Chineke unu ga-achụba unu,
 ọ bụrụkwa na unu ekpebie nʼobi unu nʼoge ahụ ịlọghachikwute Onyenwe anyị Chineke unu, ọ bụrụ na unu, na ụmụ unu ga-eji obi unu niile na mmụọ unu niile mezuo iwu ndị a niile m nyere unu taa.
 Mgbe ahụ, Onyenwe anyị bụ Chineke unu ga-anapụta unu. Ọ ga-enwe obi ebere nʼebe unu nọ kpọkọtakwa unu site na mba niile ebe ọ chụsasịrị unu.
@@ -7871,7 +7871,7 @@ Sọl na ndị agha ya bịarutere ebe ahụ malite chọwa Devid. Mgbe a gwara 
 Mgbe ha ruru nʼebe ahụ, Sọl na ndị agha ya nọ nʼotu akụkụ ugwu ahụ, Devid na ndị agha ya nọkwa nʼakụkụ nke ọzọ, na-eme ngwa ka ha gbanarị Sọl. Ma Sọl na ndị agha ya na-abịa nnọọ nso ijide Devid.
 Ma nʼotu mgbe ahụ, onyeozi bịakwutere Sọl sị ya, “Mee ngwangwa, lọta, nʼihi na ndị Filistia apụtala ibuso Izrel agha.”
 Ngwangwa, Sọl sitere nʼịchụ Devid chigharịa azụ, lọta ibuso ndị Filistia agha. Site nʼoge ahụ, a kpọrọ ebe ahụ Devid nọ, Sela Hamahlekot, nke pụtara, Nkume Nkewa.
-
+Devid si nʼebe ahụ pụọ gaa biri nʼebe e wusiri ike nke En-Gedi, ebe o zoro onwe ya.   
 Mgbe Sọl sitere nʼịlụso ndị Filistia agha lọta, a gwara ya sị, “Devid nọ nʼọzara En-Gedi.”
 Sọl chịịrị puku ndị agha atọ a zụrụ nke ọma site nʼIzrel niile, pụọ ịchọ Devid na ndị ikom ya nʼetiti ọgba nkume, na nʼakụkụ ụzọ dị warawara nke Ewu Ọhịa.
 Mgbe ọ bịaruru nso nʼọgba atụrụ nke dị nʼụzọ ahụ, otu ọgba nkume dị nʼebe ahụ, Sọl banyere nʼime ya, ịga mposi. Devid na ndị ikom ya nọ nʼime ime ọgba nkume ahụ.
@@ -8544,7 +8544,7 @@ Eze jụrụ ya sị, “Oleekwanụ maka nwokorobịa ahụ bụ Absalọm? Ọ
 Eze gwara ya sị, “Chere nʼebe a.” Ahimaaz chigharịrị chere.
 Mgbe ahụ, onye Kush ahụ bịarutere sị, “Onyenwe m bụ eze, nụrụ oziọma a. Taa Onyenwe anyị ekpepụtala gị site nʼịnapụta gị nʼaka ndị niile biliri imegide gị.”
 Eze jụrụ onye Kush ahụ, “Nwokorobịa ahụ bụ Absalọm, ọ nọkwa nʼudo?” Onye Kush ahụ zaghachiri, “Ka ndị iro onyenwe m bụ eze na ndị niile na-ebili imejọ gị dị ka nwokorobịa ahụ!”
-
+Okwu a metụrụ eze nʼahụ nke ukwuu, o biliri rigoo nʼụlọ nke dị nʼọnụ ụzọ ama, nọdụ nʼebe ahụ kwaa akwa. Ọ nọ na-akwa akwa mgbe ọ na-aga, na-eti mkpu akwa na-asị, “O, nwa m, Absalọm! O nwa m, nwa m, Absalọm. A sịkwarị na m nwụrụ nʼọnọdụ gị! O, Absalọm nwa m, nwa m oo!”   
 Ọ dịghị anya ozi ruru Joab ntị sị, “Lee, eze na-akwa akwa, na-eru ụjụ nʼihi Absalọm.”
 Mgbe ndị agha ya nụrụ na eze nọ nʼoke iru ụjụ nʼihi nwa ya, mmeri ha ghọọrọ ha ihu mgbarụ nʼụbọchị ahụ.
 Ndị agha Devid niile zobatasịrị onwe ha nʼime obodo dịka a ga-asị na ha bụ ndị ihere na-eme dịka ndị e meriri nʼagha.
@@ -8899,20 +8899,20 @@ Jehoshafat nwa Parua onye na-achị Isaka.
 Shimei nwa Ela onye na-achị Benjamin.
 Gebea nwa Uri, onye na-achị Gilead (ala Saịhọn eze ndị Amọrait, na nke Ọg eze Bashan). Naanị ya ka e doro dịka gọvanọ ala ahụ.
 Nʼoge a, ndị Juda na Izrel bara ụba nʼọnụọgụgụ dịka aja dị nʼakụkụ osimiri. Ha dịkwa ukwuu nʼọnụọgụgụ. Ha na-eri na-aṅụ, na-emekwa onwe ha obi ụtọ.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Ala niile Solomọn na-achị sitere nʼoke osimiri Yufretis ruo ala ndị Filistia, rukwaa nʼoke ala ndị Ijipt.<a href="#FN2" class="notemark">†<span class="popup">Oke alaeze niile Solomọn bụ dịka Chineke kweere ya Ebraham na nkwa Jen 15:18-21; Dit 17; 11:24; Jos 1:4.</span></a> Ndị niile a lụgburu nʼagha nʼobodo ndị a na-atụta ụtụ ha na-enye Solomọn. Ha nọgidekwara nʼokpuru Solomọn ụbọchị niile nke ndụ ya.   </div><div class='p'> 
+Ihe oriri a na-ewebata nʼụlọ Solomọn ụbọchị niile bụ otu narị bushel ụtụ ọka na iri bushel asatọ, na iri akpa ọka a kwọrọ akwọ isii,   
+na ehi iri mara abụba, na iri ehi abụọ a zụrụ nʼebe a na-azụ anụ, na narị atụrụ na ewu. A gụnyeghị anụ ele na mgbada na oke ele na ọkụkọ ọma<a href="#FN3" class="notemark">‡<span class="popup">Ya bụ, ụgbala mmiri</span></a> a na-ewebata.   
+Nʼihi na ọ chịrị alaeze niile a ruo nʼakụkụ ọdịda anyanwụ nke osimiri Yufretis, site na Tifsa ruo na Gaza.<a href="#FN4" class="notemark">§<span class="popup">Tifsa ruo na Gaza, bụ obodo dị nʼọwụwa anyanwụ nke ugwu. Ọ bụ oke alaeze Solomọn nʼugwu, bụrụkwa obodo dị mkpa nke dị nʼakụkụ osimiri Yufretis. Gaza na Filistia bụ obodo ndị dị nso nʼosimiri Mediterenịan. Ha bụ oke ala nʼọwụwa anyanwụ nke ndịda alaeze ahụ.</span></a> O nwekwara udo nʼakụkụ niile.   
+Nʼoge ndụ Solomọn niile, Juda na Izrel site na Dan ruo Bịasheba bi nʼudo. Nwoke ọbụla nọ nʼokpuru osisi vaịnị na nʼokpuru osisi fiig nke ya.<a href="#FN5" class="notemark">*<span class="popup">Nwoke ọbụla nọ nʼokpuru osisi vaịnị na nʼokpuru osisi fiig nke ya Nke a pụtara nʼezinaụlọ ọbụla, biri nʼudo na nchekwa nʼụlọ ha. Jer 23:6.</span></a>   </div><div class='p'> 
+Ọnụọgụgụ ụlọ a na-etinye ụgbọ agha ịnyịnya na-adọkpụ nke Solomọn nwere dị puku anọ. Ọnụọgụgụ ịnyịnya a na-agba agba o nwere dị puku iri na abụọ.<a href="#FN6" class="notemark">†<span class="popup">Dit 17:16</span></a>   </div><div class='p'> 
+Nʼọnwa ọbụla, ndị ahụ a họpụtara ịchị Izrel na-ewetara eze Solomọn na ndị ụlọ ya ihe oriri. Ha adịghị ekwekwa ka otu ihe kọọ nʼụlọ ya.   
+Ha na-ewetakwa ọka balị na ahịhịa ọka nʼebe o kwesiri, maka ịnyịnya na-adọkpụ ụgbọ agha na ịnyịnya ụkwụ ọsọ ndị ọzọ dịka ihe ha ketara nʼụtụ si dị.   </div><div class='s'>Amamihe Solomọn </div> <div class='p'> 
+Chineke nyere Solomọn amamihe, na uche nghọta, na mmụọ ịmụta ọtụtụ ihe nke bara ụba dịka aja dị nʼakụkụ osimiri.   
+Amamihe Solomọn dị ukwuu karịa amamihe ndị si ọwụwa anyanwụ.<a href="#FN7" class="notemark">‡<span class="popup">Ebe a, na-ekwu banyere ebo ndị Arab bi na mpaghara ọwụwa anyanwụ Palestia. Jen 25:6; Nkp 6:3,33; 7:12; 8:10</span></a> Nʼezie, ọ dị ukwuu karịakwa amamihe ndị maara ihe nʼIjipt.   
+Ọ maara ihe karịa onye ọbụla, karịa Etan onye Ezra, na Heman, na Kalkol, na Dada, ụmụ ndị ikom Mahol. Ihe banyere ịdị ukwuu ya gbasara na mba niile gbara ha gburugburu.   
+Ọ tụrụ puku ilu atọ, deekwa abụ ọnụọgụgụ ha dị otu puku na ise.   
+O kwuru okwu banyere osisi, site na osisi sida nke Lebanọn ruo nʼahịhịa hisọp nke na-eto na mgbidi aja, na ihe banyere ụmụ anụmanụ na anụ ufe, na anụ na-akpụgharị nʼala nakwa azụ.   
+Ndị eze niile dị nʼụwa bụ ndị bịara ịnụrụ banyere amamihe ya zitere ndị si na mba niile dị iche iche ịnụrụ okwu amamihe Solomọn.   
 Mgbe Hiram eze Taịa nụrụ na eteela Solomọn mmanụ ịbụ eze nʼọnọdụ nna ya Devid, o zipụrụ ndị ozi ya ijekwuru Solomọn, nʼihi na ya na Devid bụ enyi, dịrịkwa na mma.
 Mgbe ahụ, Solomọn zigara Hiram ozi, sị ya:
 “Ị maara na Devid nna m enweghị ike iwu ụlọnsọ ukwuu nye Aha Onyenwe anyị Chineke ya, nʼihi agha niile ọ lụrụ mgbe ọ dị ndụ. Ọ nọkwa na-eche ka Onyenwe anyị nye ya udo.
@@ -9899,7 +9899,7 @@ Jehoiada mere ka ọgbụgba ndụ dị nʼetiti Onyenwe anyị na eze, na ndị
 Ndị niile nke ala ahụ gara nʼụlọ nchụaja Baal kwatuo ya. Ha tidasịrị ebe nchụaja na arụsị niile dị nʼebe ahụ mee ka ọ darisịa, gbukwaa Matan onye nchụaja Baal nʼihu ebe ịchụ aja ahụ. Mgbe ahụ, Jehoiada onye nchụaja, debekwara ndị nche ka ha lekọta ụlọnsọ ukwu Onyenwe anyị.
 Ọ kpọọrọ ndị ọchịagha na-achị narị ndị agha, ha na ndị Karị, na ndị nche, ha na ndị ala ahụ niile, ha niile dupụtara eze site nʼụlọnsọ Onyenwe anyị site nʼọnụ ụzọ ndị nche banye nʼụlọeze. Eze were ọnọdụ ya nʼelu ocheeze.
 Ndị ala ahụ niile ṅụrịrị ọṅụ nke ukwuu, obodo ahụ dakwara jụụ, nʼihi na e ji mma agha gbuo Atalaya nʼụlọeze.
-
+Joash<a href="#FN7" class="notemark">‡<span class="popup">Maọbụ, Jehoash</span></a> gbara afọ asaa mgbe ọ malitere ịbụ eze.   
 Nʼafọ nke asaa, nke ọchịchị Jehu nʼIzrel, ka Joash malitere ịbụ eze na Juda. Iri afọ anọ ka ọ chịrị dịka eze na Jerusalem. Aha nne ya bụ Zibịa onye Bịasheba.
 Joash mere ihe ziri ezi nʼanya Onyenwe anyị ụbọchị niile nke Jehoiada onye nchụaja ziri ya ihe.
 Ma naanị na o wezugaghị ebe ịchụ aja niile dị nʼugwu. Ndị Juda nọgidere na-achụ aja dị iche iche nʼebe ahụ, na-esurekwa ihe nsure ọkụ na-esi isi ụtọ.
@@ -10586,21 +10586,21 @@ E fekwara nza nye ikwu Merari obodo iri na abụọ site nʼala ebo Ruben, na Ga
 Otu a ka ndị Izrel si nye ndị Livayị obodo ndị a na ebe ịta nri nke anụ ụlọ dị.
 Site nʼebo Juda, na Simiọn, na Benjamin ka e si kenye ha obodo ndị ahụ a kpọrọ aha ha na mbụ.
 E sitere nʼala ndị ebo Ifrem kenye ụfọdụ nʼime ndị agbụrụ Kohat obodo ụfọdụ.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Nʼala ugwu ugwu Ifrem e kenyere ha Shekem (obodo mgbaba), na Gaza,   
+na Jokmeam, na Bet-Horon,   
+na Aijalon, na, Gat Rimọn, tinyere ebe ịta nri nke anụ ụlọ gbara ya gburugburu.   </div><div class='li'> 
+Site nʼọkara ebo Manase, ndị Izrel nyere ndị ikwu Kohat fọdụrụ obodo ndị a: Anea na Bileam, tinyere ala ebe ịta nri anụ ụlọ ha.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Ndị Geshọm natara obodo ndị a:  </div><div class='li'>Site nʼagbụrụ ọkara ebo Manase ha natara Golan, nke dị na Bashan, na Ashtarọt, tinyere ebe ịta nri nke anụ ụlọ ha.   </div><div class='li'> 
+Ebo Isaka nyere ha Kedesh, Daberat,   
+Ramọt na Anem, tinyere ebe ịta nri anụ ụlọ niile dị ha gburugburu.   </div><div class='li'> 
+Ebo Asha nyere ha Mashal, Abdon,   
+Hukọk na Rehob, tinyere ebe ịta nri anụ ụlọ niile dị ha gburugburu.   </div><div class='li'> 
+Ebo Naftalị nyere ha Kedesh nʼime Galili, Hamọn na Kiriatem, tinyere ebe ịta nri nke anụ ụlọ ha.   </div><div class='b'> &#160; </div> <div class='li4'> 
+Ndị ebo Zebụlọn nyere ụmụ Merari ndị Livayị fọdụrụ ala ndị a:  </div><div class='li'>Jokneam, Kata, Rimọn na Taboa, tinyere ebe ịta nri anụ ụlọ ha.   </div><div class='li'> 
+Ma nʼofe osimiri Jọdan, nʼọwụwa anyanwụ obodo Jeriko, ndị ebo Ruben nyere ha obodo Beza dị nʼọzara, nyekwa ha Jahaz,   
+Kedemot na Mefaat, tinyere ebe ịta nri nke anụ ụlọ ha niile.   </div><div class='li'> 
+Ndị ebo Gad nyere ha Ramọt nke Gilead, Mahanaim,   
+Heshbọn na Jeza, tinyere ebe ịta nri nke anụ ụlọ ha niile.   
 Isaka mụrụ ụmụ anọ: Tola, na Pua, na Jashub, na Shịmrọn.
 Ụmụ Tola ndị ghọrọ ndịisi ezi bụ ndị a: Uzi, na Refaya, na Jeriel, na Jamai, na Ibsam, na Samuel. Nʼoge Devid bụ eze, ọnụọgụgụ ndị agha sitere nʼetiti ha dị iri puku abụọ na abụọ, na narị isii. (22,600).
 Uzi mụrụ Izrahaya. Izrahaya amụta ndị a: Maikel, Ọbadaya, Juel na Ishaya. Ha niile bụkwa ndịisi ikwu ha.
@@ -11296,7 +11296,7 @@ Onye nne ya si nʼebo Dan nke dị nʼIzrel, ma nna ya bụ onye Taịa. Ọ b�
 “Ugbu a, ka onyenwe m zitere ndị ohu ya ọka wiiti ahụ, na ọka balị, na mmanya vaịnị, na mmanụ oliv, dịka ọ kwere na nkwa.
 Anyị ga-egbutu osisi niile ị chọrọ site nʼugwu Lebanọn, sitekwa nʼosimiri budata ha obodo Jopa, ebe i nwere ike isite buruo ha Jerusalem.”
 Emesịa, Solomọn gụrụ ndị ọbịa niile bi nʼala Izrel ọnụ, dịka Devid mere, achọpụtara na ha dị narị puku iri ise na atọ, na narị isii (153,600).
-
+O mere iri puku ndị ọrụ asaa (70,000) nʼime ha ka ha bụrụ ndị na-ebu ibu, na ọnụọgụgụ dị iri puku asatọ (80,000) ka ha bụrụ ndị ga-awa nkume, meekwa puku ndị ikom atọ na narị isii (3,600), ndị ga-abụ ndịisi ọrụ ime ka ọrụ na-aga nke ọma.   
 Mgbe ahụ, Solomọn malitere iwu ụlọnsọ ukwu Onyenwe anyị. Ọ bụ nʼugwu Mọrịa, nke dị na Jerusalem, ka e wukwasịrị ya, nʼebe ahụ Onyenwe anyị mere ka Devid bụ nna ya hụ ya anya. Ọ bụ nʼala ebe ịzọcha ọka Arauna, onye Jebus, ebe ahụ Devid họpụtara.
 O bidoro iwu ụlọ ahụ nʼabalị nke abụọ, nke ọnwa abụọ, nʼafọ nke anọ, nke ọchịchị eze ya.
 Ntọala Solomọn tọrọ maka iwu ụlọnsọ Chineke dị iri mita abụọ na asaa nʼogologo, mita itoolu nʼobosara. (Nke a bụ ma ejiri ihe ọtụtụ ochie).
@@ -11558,7 +11558,7 @@ Mgbe ahụ, Asa kpọkuru Onyenwe anyị Chineke ya, si, “Onyenwe anyị ọ d
 Onyenwe anyị tigbukwara ndị Kush niile ahụ nʼihu Asa na Juda. Ndị Kush gbakwara ọsọ.
 Asa na ndị agha ya chụrụ ha ọsọ chụruo ha obodo Gera ebe ọtụtụ ndị Kush dara, ruo na o nwekwaghị onye fọdụrụ ndụ nʼime ha. E tigburu ha nʼihu Onyenwe anyị na ndị agha ya. Ndị Juda bukọọrọ ọtụtụ ihe nkwata nʼagha dị iche iche.
 Ha bibiri obodo niile gbara Gera gburugburu, nʼihi na egwu Onyenwe anyị dakwasịrị obodo ndị ahụ niile. Ndị Juda bukọọrọ ọtụtụ ihe nkwata nʼihi na ọtụtụ ihe dị nʼobodo ndị ahụ.
-
+Ha busokwara ebe obibi ndị na-azụ anụ ụlọ agha, chikọrọ igwe atụrụ na ewu na ịnyịnya kamel. Emesịa ha laghachiri Jerusalem.   
 Mgbe ahụ, Mmụọ nke Chineke dakwasịrị Azaraya nwa Oded.
 Ọ pụrụ jekwuru Asa sị ya, “Geenụ m ntị, gị Asa na ndị Juda niile na Benjamin. Onyenwe anyị ga-anọnyere unu oge niile unu na-eme okwu ya. Unu ga-achọta ya mgbe ọbụla unu chọrọ ya. Ma ọ ga-agbakụta unu azụ oge ọbụla unu nupuru isi nʼiwu ya.
 Ma ọtụtụ oge dị anya ndị Izrel nọ na-enweghị Chineke nke ezie, ha enweghịkwa onye nchụaja ga-ezi ihe, ha enweghịkwa iwu Chineke
@@ -12451,12 +12451,12 @@ Mgbe m lezichara ihe niile anya, eguzooro m ọtọ sị ndị ahụ a na-asọp
 Mgbe ndị iro anyị chọpụtara na anyị amatala izu ọjọọ ha, na Chineke emebiekwala atụmatụ ha, anyị onwe anyị laghachiri nʼọrụ anyị nke iwuzi mgbidi ahụ.
 Sitekwa nʼoge ahụ gaa nʼihu, anyị kere onwe anyị ụzọ abụọ. Ụfọdụ ndị ji ùbe, ọta na ụta na-anọ na nche mgbe ndị ọzọ na-arụ ọrụ. Ndịisi niile pụtakwara guzo nʼazụ ndị Juda niile ebe ha nọ nʼihu ọrụ ha.
 Ndị na-edo nkume na ndị ọrụ ọbụla debere ngwa ọgụ ha nʼebe ọ ga-eru ha aka mgbe ọbụla ha na-arụ ọrụ.
-
-
-
-
-
-
+Ndị ọzọ tinyere mma agha ha nʼukwu ha. Ndị na-egbu opi nọkwa m nʼakụkụ mgbe niile maka ịfụ opi mgbe a chọrọ ya.   </div><div class='p'> 
+Mgbe ahụ, asịrị m ndị niile a na-asọpụrụ, ndị ọchịchị na ndị mmadụ ọzọ ahụ niile, “Ọrụ anyị nwere ịrụ dị ukwuu, gbasapụkwa, anyị anọkọtaghị ọnụ nʼotu ebe, ekewakwara anyị ebe dị iche iche na mgbidi.   
+Ya mere, mgbe ọbụla unu nụrụ ụda opi, gbaranụ ọsọ bịa nʼebe m nọ. Chineke ga-alụkwara anyị ọgụ.”   </div><div class='p'> 
+Ya mere, anyị nọgidere nʼọrụ anyị site nʼìhè mbụ nke ụtụtụ rụọ mgbe kpakpando pụtara. Ọkara nʼime ndị ọrụ jikwa ùbe nọrọ na nche.   
+Agwara m ndịisi ọrụ niile okwu sị ha na onyeisi ọrụ ọbụla na ndị na-enyere ya aka nʼọrụ ga na-anọ na Jerusalem nʼabalị niile. Nʼụzọ dị otu a, ndị ọrụ ga-arụ ọrụ ha nʼoge ihe dị, ma ha ga-anọkwa na nche nʼabalị.   
+Nʼoge ndị a niile, eyipụghị m uwe m yi nʼahụ. O nwekwaghị onye ọbụla ọzọ, maọbụ nwanne m nwoke, maọbụ ndị nche na-eso m onye yipụrụ uwe ya ma onye ukwu ma onye nta. Mma agha anyị na-adịkwa anyị nʼukwu mgbe niile, ọbụladị mgbe anyị chọrọ mmiri.   
 Nʼoge ahụ, ụfọdụ ezinaụlọ bidoro itamu ntamu megide ndị Juu ibe ha.
 Ụfọdụ na-atamu na-asị, “Anyị na ụmụ anyị dị ukwuu nʼọnụọgụgụ. Ọ bụrụ na anyị ga-eri nri dị ndụ, o kwesikwara ka anyị nwee ike ịzụrụ ọka.”
 Ndị ọzọ na-asịkwa, “Anyị agbaala ubi anyị, ubi vaịnị anyị na ụlọ anyị nʼibe ka anyị nweta mkpụrụ ubi nʼoge ụnwụ.”
@@ -12567,7 +12567,7 @@ nke a agụnyeghị ndị ohu ndị ikom na ndị inyom dị puku asaa, na nar�
 Ma ụfọdụ nʼime ndịisi ezinaụlọ nyere onyinye maka ọrụ ahụ. Onyeisi ọchịchị tinyere nʼụlọakụ otu puku darik ọlaedo (1,000), iri efere ọlaedo ise (50) na uwe ndị nchụaja narị ise na iri atọ (530).
 Ụfọdụ ndịisi ezinaụlọ tinyere nʼụlọakụ maka ije ozi ahụ, darik ọlaedo puku iri abụọ (20,000), na ọtụtụ minas ọlaọcha puku abụọ na narị abụọ (2,200).
 Nkpọkọta ọnụọgụgụ nke ndị mmadụ fọdụrụ nyere bụ, darik ọlaedo puku iri abụọ (20,000), na minas ọlaọcha puku abụọ (2,000), na uwe ndị nchụaja iri isii na asaa (67).
-
+Ndị nchụaja, na ndị Livayị, na ndị nche ọnụ ụzọ, ndị ọbụ abụ na ndị na-eje ozi nʼụlọnsọ, tinyere ụfọdụ ndị mmadụ na ndị Izrel niile fọdụrụ, gara birikwa nʼobodo nke ha.  
 Ndị mmadụ niile zukọrọ dịka otu onye na mbara ala dị nʼỌnụ Ụzọ Ama Mmiri. Ha gwara Ezra onye nkuzi ka ọ weta akwụkwọ Mosis, nke Onyenwe anyị nyere ndị Izrel nʼiwu.
 Ya mere, Ezra, onye nchụaja wepụtara akwụkwọ Iwu ahụ nʼụbọchị mbụ nke ọnwa asaa nʼihu mkpọkọta ahụ bụ nke ndị ikom na ndị inyom na onye ọbụla ga-aghọta ihe mejupụtara.
 O chere ihu nʼỌnụ Ụzọ Ama Mmiri were oke olu gụọ ya site nʼụtụtụ ruokwa ehihie nʼihu ndị nwoke, ndị nwanyị na ndị ọzọ nwere ike ịghọta ihe o na-agụ. Mmadụ niile gekwara ntị na ngụpụta nke akwụkwọ iwu ahụ.
@@ -12623,7 +12623,7 @@ Ndị eze anyị, ndị ndụ anyị na ndị nchụaja na nna nna anyị edebeg
 Ọ bụladị mgbe ha nọ nʼalaeze nke aka ha na-ekpori ndụ, nke oke ịdị mma gị nke ị mere ka o rute ha aka, nʼala ọma ahụ sara mbara nwere ume i nyere ha, ha efeghị gị ofufe, ha esitekwaghị nʼụzọ ọjọọ ha chigharịa.
 “Ma lee, anyị bụ ndị ohu taa, e, anyị bụ ndị ohu nʼala ahụ i nyere nna nna anyị ha, ka ọ bụrụ ebe ha ga-esi rie mkpụrụ ọ mịpụtara na ihe ọma ọ na-amịpụta.
 Nʼihi mmehie anyị, mkpụrụ ọma niile a na-esi na ya wepụta ka ndị eze ahụ niile i mere ka ha na-achị anyị na-ewere. Ha nwere ike nʼahụ anyị, na nʼebe anụ ụlọ anyị dị ka o si dị ha mma. Anyị na-ahụjukwa anya.
-
+“Nʼihi ihe ndị a niile, anyị na-ekwe gị nkwa ugbu a na anyị ga-efe gị. Anyị, ndịisi anyị, ndị Livayị na ndị nchụaja, na-etinye aha anyị nʼọgbụgba ndụ a.”   
 Ndị tinyere aka, nʼakwụkwọ ahụ bụ: Onyeisi ọchịchị: Nehemaya nwa Hakalaya. Zedekaya,
 Ndị ọzọ bụ Seraya, Azaraya, Jeremaya,
 Pashua, Amaraya, Malkija,
@@ -13998,14 +13998,14 @@ Akpụkpọ anụ ahụ ya bụ ihe jikọtara ọnụ nke ọma, ha siri ike na
 Obi ya dị ike dịka nkume, dịka nkume e ji akwọ ihe.
 Mgbe o bilitere ọtọ, ndị dike na-atụ oke ụjọ; ha na-alaghachi azụ nʼihi mmagharị ya.
 O nweghị mma agha ọbụla pụrụ igbochi ya, o nwekwaghị ùbe igwe, maọbụ àkụ maọbụ ihe ọbụla a pịrị ọnụ ya apị nke pụrụ igbochi ya.
-
-
-
-
-
-
-
-
+Nʼebe ọ nọ, igwe dị ka ahịhịa;  </div><div class='q2'>bronz dịkwa ka osisi rere ure nʼebe ọ nọ.   </div><div class='q'> 
+Àkụ adịghị eme ka ọ gbalaga,  </div><div class='q2'>ịtụ ya nkume dị ka ịtụ ya igbugbo ọka.   </div><div class='q'> 
+Mkpọrọ osisi na-adị ya ka ahịhịa ọka,  </div><div class='q2'>ọ na-achị ọchị na mkpọtụ arụa na-eme.   </div><div class='q'> 
+Okpuru afọ ya dị ka ejuju dị nkọ,  </div><div class='q2'>nke na-ahapụ ụzọ nʼapịtị dịka igwe eji azọcha mkpụrụ ọka site nʼogbe ya.   </div><div class='q'> 
+Ọ na-eme mmiri dị ogbu ka ọ gbọọ dịka ite;  </div><div class='q2'>ọ na-akpagharị oke osimiri ka ọ dị ka mmanụ otite dị nʼite.   </div><div class='q'> 
+Ọ na-ahapụ ụfụfụ nʼazụ mgbe ọ na-aga;  </div><div class='q2'>mmadụ ga-eche na ọ osimiri nwere isi awọ.   </div><div class='q'> 
+O nweghị ihe ọzọ dị nʼụwa yiri ya,  </div><div class='q2'>o nweghị ihe na-emenye ya ụjọ.   </div><div class='q'> 
+Ọ na-eleda ndị mpako niile anya.  
 Mgbe ahụ, Job zara Onyenwe anyị sị:
 “Amara m na ị pụrụ ime ihe niile; ọ dịghị atụmatụ gị nke a pụrụ ikposa.
 Ị jụrụ sị, ‘Onye bụ onye nke a ji okwu ihe ọmụma na-adịghị na ya na-eme ka atụmatụ m ghara ịpụta ihe?’ Nʼezie, ekwuru m banyere ihe ndị m na-aghọtaghị, ihe ndị dị oke ebube karịa m ịmata.
@@ -17567,7 +17567,7 @@ Ma nke a bụ ihe ọjọọ nke na-egbu mgbu nʼobi. Mmadụ na-ala dịka o si
 Ụbọchị ndụ ya niile, ọ na-eri ihe nʼọchịchịrị, site oke mgbagwoju anya, na nsogbu na iwe.
 Ma achọpụtara m na ọ bụ ihe dị mma na ihe kwesiri omume, ka nwoke rie ihe ma ṅụọkwa ihe ọṅụṅụ Ka ọ chọtakwa afọ ojuju nʼime ndọgbu niile nke ọrụ ọ ruru nʼokpuru anyanwụ, nʼoge mkpụmkpụ ndụ nke Chineke nyere ya. Nʼihi na nke a bụ oke ya.
 Ọzọkwa, ọ bụrụ na Chineke enye mmadụ akụnụba na ihe nweta, ma nyekwa ya ike ọ ga-eji kporie ndụ nʼime ihe ndị a, ya nabata nke a dị ka oke ya ma were ọṅụ rụọ ọrụ ya. Ha bụ onyinye si nʼaka Chineke.
-
+Ebe ọ bụ na Chineke enyela ya obi ụtọ, ụbọchị ndụ ya ekwesighị iwetara ya oke echiche.   
 Ọ dị ihe ọjọọ ọzọ nke m hụrụ nʼokpuru anyanwụ, nke na-anyịdo ụmụ mmadụ.
 Chineke na-enye mmadụ akụnụba, na ihe nnweta, na nsọpụrụ, na-emekwa ka ha nwee ihe niile ha chọrọ, ma ọ dịghị enye ha ike ịnụ ụtọ ha; ma onye ọzọ na-anụ ụtọ ha. Nke a bụ ihe efu, bụrụkwa ihe jọgburu onwe ya.
 Mmadụ nwere ike mụta narị ụmụ, o nwekwara ike nwee ndụ ogologo ruo agadi, ma ọ bụrụ na o nweghị ike ịnụ ụtọ akụnụba ya, ọ bụrụkwa na o nwetaghị ụdị olili ruru ya, ana m asị, na nwa nwụrụ nʼafọ dị mma karịa ya.
@@ -17777,7 +17777,7 @@ ma gị onwe gị, nduru m, ezigbo m zuruoke, pụrụ iche nʼetiti ha niile. N
 Onye bụ onye a, pụtara ihe dịka chi ọbụbọ, nke mara mma dịka ọnwa, na-enwu dịka anyanwụ, dị ebube ka dị usuu kpakpando na-aga nʼahịrị nʼahịrị?
 Agara m nʼubi a gbara ogige ebe a kụrụ mkpụrụ osisi, ile ihe na-etopụta ọhụrụ na ndagwurugwu, ilekwa akwụkwọ ndụ ọhụrụ ndị na-epupụta nʼosisi vaịnị, na ị mata ma nʼosisi pomegranet ọ mara ifuru.
 Tupu m mata ebe m nọ, agụ nke mkpụrụobi m adọtala m tinye nʼetiti ụgbọ agha nke ndị eze ala m.
-
+Laghachi azụ, gị onye Shulam, laghachi azụ;  
 Lee ka ụkwụ gị si dị mma nʼime akpụkpọụkwụ gị ada nwa eze. Apata ụkwụ gị abụọ dị ezi mma dịka nkume oke ọnụahịa, ọrụ aka nke ezigbo onye ọkwa ǹka.
 Otubo gị mara mma dịka iko nke a gbajuru mmanya. Ukwu gị dị ka ukwu ọka e ji okoko urodi gbaa gburugburu.
 Ara gị abụọ dị ka ụmụ mgbada abụọ nke otu nne mụrụ nʼotu oge.
@@ -18002,7 +18002,7 @@ Ya mere, Onyenwe anyị agaghị enwe mmasị nʼụmụ okorobịa ahụ, ọ g
 Nʼezie, ajọ omume na-ere dị ka ọkụ: ọ na-erepịa ogwu na uke, ọ na-emekwa ka oke ọhịa nwuru ọkụ, mee ka anwụrụ ọkụ si na ya rigoruo na mbara eluigwe.
 Nʼihi iwe ahụ Onyenwe anyị, Onye pụrụ ime ihe niile na-ewe, ahụhụ ọ ga-enye ga-adị ka ọkụ na-ere ere; ọ na-erepịa ala ahụ niile na ndị bi nʼime ya; ọ dịkwaghị onye ga-azọpụta ibe ya.
 Nʼala ahụ niile, ma nʼaka nri ma nʼaka ekpe, onye ọbụla ga-agbalị ịdọtara onwe ya ihe oriri. Ha ga-eri ma afọ agaghị eju ha; nʼezie, ha ga-eri ọ bụladị anụ ahụ ụmụ nke aka ha.
-
+Ndị Manase ga-alụso ndị Ifrem ọgụ, ndị Ifrem ga-alụsokwa ndị Manase ọgụ.  
 Ahụhụ na-adịrị ndị niile na-atụpụta iwu na-ezighị ezi; ndị niile na-atụpụta iwu mmegbu,
 iji napụ ndị ogbenye ihe ruru ha nakwa ịnapụ ndị m a na-emegbu emegbu ikpe ziri ezi, na-emekwa ka ụmụ nwanyị di ha nwụrụ bụrụ anụ oriri ha na izunara ụmụ na-enweghị nne na nna ihe ha nwere.
 Gịnị ka unu ga-eme nʼụbọchị m ga-abịa ileta unu? Gịnị ka unu ga-eme nʼụbọchị m ga-eweta ịla nʼiyi, nke ga-esi nʼebe dị anya bịara unu? Onye ka unu ga-agbakwuru maka enyemaka? Ọ bụ ebe ka unu ga-ahapụ akụ unu niile?
@@ -19049,7 +19049,7 @@ Ma otu ọbụla o si dị, gị Onyenwe anyị bụ Nna anyị. Anyị bụ ụ
 Biko, Onyenwe anyị, anọgidela na-eweso anyị iwe; echetakwala mmehie anyị ọzọ ruo mgbe ebighị ebi. Biko, lekwasị anyị anya nʼihi na ndị gị ka anyị bụ.
 Obodo nsọ gị niile aghọọla ọzara; ọ bụladị Zayọn aghọọla ọzara, Jerusalem, ebe tọgbọrọ nʼefu.
 Ụlọnsọ ukwu anyị ahụ mara mma, nke dịkwa nsọ, ebe nna anyị ha nọ too gị, ma feekwa gị ofufe, abụrụla ihe a gbara ọkụ. Ihe niile mara mma nʼime ya alaala nʼiyi.
-
+Mgbe ihe niile gasịrị, <span class='nd'>Onyenwe anyị</span>, ị ga-ejisi onwe gị ike?  
 “Ana m egosipụta onwe m nye ndị ahụ na-adịghị ajụ ase m. Ọ bụkwa ndị ahụ na-adịghị achọsi m ike na-achọta m. Ana m agwa mba ahụ nke na-adịghị akpọku aha m, asịrị m, ‘Lee m, anọ m nʼebe a.’
 Ogologo ụbọchị niile ka m gbasapụrụ aka m abụọ nye ndị na-enupu isi, bụ ndị na-agbaso ụzọ na-ezighị ezi ndị a na-agbaso ihe ọbụla ha tụpụtara nʼuche ha,
 ndị na-anọgide na-akpasu m iwe nʼihu m mgbe niile, ndị na-achụ aja nʼubi ha a gbara ogige, nʼebe ịchụ aja eji brik wuo,
@@ -19354,7 +19354,7 @@ Gwa ha, sị, “Otu a ka Onyenwe anyị kwubiri, “ ‘Ozu ndị nwụrụ a
 Otu a ka Onyenwe anyị kwuru, “Ka onye maara ihe hapụ ịnya isi nʼihi amamihe ya, ka onye dị ike ghara ịnya isi nʼihi ịdị ike ya, ka ọgaranya hapụkwa ịnya isi nʼihi ịba ụba nke akụ ya,
 kama, onye ọbụla na-anya isi, ya nyaa isi nʼihi nke a: na o nwere uche ịghọta na mụ onwe m bụ, Onyenwe anyị nke na-eme obi ebere, na-ekpe ikpe ziri ezi na ezi omume nʼụwa. Nʼihi nʼihe ndị a ka m na-enwe obi ụtọ,” ka Onyenwe anyị kwubiri.
 “Lee, ụbọchị ahụ na-abịa,” ka Onyenwe anyị kwupụtara, “mgbe m ga-ata ndị ahụ niile nke e biri ugwu naanị nʼanụ ahụ ha ahụhụ.
-
+Ya bụ ndị Ijipt, Juda, Edọm, Amọn, na Moab, na ndị ahụ niile bi nʼọzara nʼebe dị anya. Nʼihi na, nʼezie, mba ndị a niile bụ ndị a na-ebighị ugwu. Ọ bụladị ụlọ Izrel niile bụ ndị a na-ebighị ugwu nʼime obi ha.”   
 Nụrụnụ ihe Onyenwe anyị na-agwa unu, ụmụ Izrel.
 Nʼihi na otu a ka Onyenwe anyị kwuru, “Unu amụtala ụzọ ndị mba ọzọ, unu atụkwala ụjọ ihe ịrịbama niile nke na-apụta ihe na mbara eluigwe, ọ bụ ezie na ndị mba dị iche iche na-atụ ha ụjọ.
 Nʼihi na omenaala ndị mmadụ ahụ abaghị uru. Ha na-aba nʼọhịa gbute osisi, nke onye ǹka osisi na-eji anyụike pịara ha ihe.
@@ -21093,11 +21093,11 @@ Aga m anabatakwa unu dịka onyinye ihe nsure ọkụ na-esi isi ụtọ, mgbe m
 Mgbe m mere ka unu lọta nʼala Izrel, bụ ala ahụ m weliri aka elu ṅụọ iyi inye nna nna unu ha, unu ga-amata na mụ onwe m bụ Onyenwe anyị.
 Nʼebe ahụ, unu ga-echeta obibi ndụ na omume mmehie niile unu ji merụọ onwe unu. Unu ga-asọkwa onwe unu oyi, nʼihi ihe ọjọọ niile unu mere.
 Unu ga-amata na mụ onwe m bụ Onyenwe anyị, mgbe m mesochara unu mmeso nʼihi aha m, na-agụghị ajọ omume unu maọbụ otu ụzọ ọjọọ niile unu si dị, unu bụ ụlọ Izrel. Otu a ka Onye kachasị ihe niile elu, bụ Onyenwe anyị kwupụtara.’ ”
-
-
-
-
-
+Okwu <span class='nd'>Onyenwe anyị</span> ruru m ntị, sị,   
+“Nwa nke mmadụ, chee ihu gị nʼụzọ ndịda. Kwuokwa okwu megide ala ahụ dị na ndịda, na oke ọhịa niile dị na ndịda.   
+Sị oke ọhịa ndịda ahụ, ‘Nụrụ okwu nke <span class='nd'>Onyenwe anyị.</span> Otu a ka Onye kachasị ihe niile elu, bụ <span class='nd'>Onyenwe anyị</span> kwuru: Ana m akwado isunye gị ọkụ, nke ga-erechapụ osisi niile dị nʼime gị, ma ndị dị ndụ ma ndị kpọnwụrụ akpọnwụ. A pụghị imenyụ oke ọkụ ahụ, ọ ga-erechapụkwa ihu niile site na ndịda ruo nʼugwu niile.   
+Ihe niile bụ mmadụ, ga-ahụ na mụ onwe m bụ <span class='nd'>Onyenwe anyị</span>, sunyere ọkụ ahụ. A gaghị emenyụkwa ya.’ ”   </div><div class='p'> 
+Mgbe ahụ, ekwuru m sị, “Ewoo, Onye kachasị ihe niile elu, bụ <span class='nd'>Onyenwe anyị</span> ha na-ekwu banyere m, sị, ‘Ọ bụghị naanị ilu ka ọ na-atụ?’ ”   
 Mgbe ahụ, okwu Onyenwe anyị ruru m ntị, sị,
 “Nwa nke mmadụ, chee ihu gị nʼụzọ Jerusalem, buo amụma megide ụlọnsọ ukwu ahụ. Bukwaa amụma megide ala Izrel
 sị ala Izrel otu a, ‘Otu a ka Onyenwe anyị na-ekwu, Mụ onwe m na-emegide gị. Aga m esite nʼọbọ mịpụta mma agha m, site na gị gbuchapụ ma onye ezi omume na onye ajọ omume.
@@ -22033,9 +22033,9 @@ Mgbe ọ ka kpụ okwu ahụ nʼọnụ, otu olu si nʼeluigwe kwuo okwu, “Ihe
 A ga-esi nʼetiti ndị mmadụ chụpụ gị, ka ị gaa soro ụmụ anụmanụ biri nʼọhịa. Ị ga-atakwa ahịhịa dịka oke ehi, afọ asaa ga-agasị tutu ruo mgbe ị ghọtara na ọ bụ Onye kachasị ihe niile elu na-achị achị nʼalaeze dị niile nke ụwa. Ọ na-enyefekwa ha nʼaka onye ọbụla ọ chọrọ ka ọ chịa.”
 Nʼotu oge ahụ kwa, okwu ndị a e kwuru banyere Nebukadneza mezuru. E sitere nʼetiti ụmụ mmadụ chụpụ ya, ọ gakwara nʼọhịa taa ahịhịa dịka oke ehi, igirigi nke eluigwe dekwara ahụ ya ruo mgbe ajị dị ya nʼahụ toro ogologo dịka nku ugo, mbọ ụkwụ na aka ya dịkwa ka mbọ ụmụ nnụnụ.
 Mgbe oge a gafesịrị, mụ bụ Nebukadneza leliri anya m elu. Mgbe ahụ kwa ka m ghọrọ mmadụ nwere uche ọzọ. Etokwara m, ma kpọọkwa isiala nye Onye ahụ kachasị ihe niile elu, sọpụrụkwa Onye ahụ na-adị ndụ ruo mgbe niile ebighị ebi. Onye ọchịchị ya na-adịghị agwụ agwụ, onye alaeze ya na-adị site nʼọgbọ ruo nʼọgbọ.
-
-
-
+Mmadụ niile bi nʼụwa   </div><div class='qm2'>bụ ihe efu nʼihu ya.  </div><div class='qm'>Nʼihi na ọ na-eme ihe ọbụla ọ chọrọ  </div><div class='qm2'>nʼetiti usuu ndị bi nʼeluigwe,  </div><div class='qm2'>na nʼetiti ndị bi nʼụwa.  </div><div class='qm'>O nweghị onye pụrụ igbochi ya,  </div><div class='qm2'>maọbụ onye pụrụ ịjụ ya sị ya, “Gịnị mere iji mee ihe ndị a?”  </div><div class='pm'> 
+Mgbe uche m laghachiri dịka mmadụ, enwetaghachikwara m ugwu na nsọpụrụ na alaeze m. Ndị na-adụ m ọdụ laghachikwara bịakwute m, ha na ndị na-ejere m ozi. E mekwara ka m bụrụkwa eze ọzọ nʼalaeze m. Ugwu na nsọpụrụ m nwere ugbu a karịrị ugwu na nsọpụrụ m nwere nʼoge gara aga.   
+Ugbu a, mụ bụ Nebukadneza na-eto, na-asọpụrụ Eze nke eluigwe, nʼihi na ọrụ ya niile dị mma, ụzọ ya niile kwụ ọtọ. Nʼihi na o nwere ike ijide ndị nganga kwanye ha ọnụ nʼime ntụ.   
 Eze Belshaza, kpọrọ puku ndịisi nọ nʼalaeze ya oriri, ebe ha nọ ṅụọ nnọọ mmanya dị ukwuu.
 Mgbe Belshaza na-aṅụ mmanya ya, ọ nyere iwu ka a chịtara ya iko ọlaedo na ọlaọcha nke nna ya bụ Nebukadneza si nʼụlọnsọ ukwu dị na Jerusalem chịkọta, ka eze na ndị a mara aha ha nʼalaeze ya, na ndị nwunye ya, na ndị iko ya jiri ha ṅụọ mmanya.
 Ya mere, a chịtara iko ọlaedo ndị e si nʼụlọnsọ ukwu Chineke dị na Jerusalem chịkọta. Eze na ndị a mara aha ha nʼalaeze ya na ndị nwunye ya na ndị iko ya jiri ha ṅụọ mmanya.
@@ -22066,7 +22066,7 @@ Nʼihi na i lelịala Chineke nke eluigwe. Ị wepụtara iko ndị a e si nʼ�
 “Parsin, ekewala alaeze gị nyefee ya nʼaka ndị Midia na Peshịa.”
 Mgbe ahụ Belshaza nyere iwu ka e yikwasị Daniel uwe odo odo ndị eze ahụ, ka e yinye ya ihe olu ọlaedo. O nyekwara iwu ka e kwusaa nʼalaeze ya niile, na o meela ya onye ọchịchị nke atọ nʼalaeze ahụ.
 Nʼabalị ụbọchị ahụ kwa ka e gburu Belshaza eze ndị Kaldịa.
-
+Nʼabalị ahụ kwa ka Daraiọs onye Midia, bidoro ịchị dịka eze. Ọ gbara iri afọ isii na abụọ nʼoge o bidoro ịchị.   
 Ọ dị Daraiọs mma ịhọpụta ndịisi dị otu narị na iri abụọ, ndị ga-anọ nʼalaeze ahụ niile dịka ndị nnọchite anya eze.
 O họpụtakwara ndịisi atọ ọzọ dịka ndịisi ha, nke otu onye nʼime ha bụ Daniel. Ndị a bụ ndị ga na-agụkọrọ ha otu ihe si aga, ka ihe ọbụla ghara ifunarị eze.
 Ọ dịghị anya, ọ pụtara ihe nye eze na Daniel kwesiri ntụkwasị obi karịa ndịisi na ndị nlekọta ahụ niile. Nʼihi na amamihe ya, na ike ọrụ ya dị ukwuu. Nke a mere ka eze chee echiche kpebie ime ya onyeisi nʼalaeze niile.
@@ -22266,8 +22266,8 @@ Emesịa, Goma tụụrụ ime ọzọ, mụta nwa nwanyị. Ọ gwara ya, “Ah
 Ma aga m enwe obi ebere nʼahụ ụlọ Juda. Mụ onwe m ga-azọpụta ha site na Onyenwe anyị bụ Chineke ha. Agaghị m eji ngwa agha ọbụla, dịka ụta maọbụ mma agha maọbụ ike ibu agha maọbụ ịnyịnya maọbụ ndị na-agba ịnyịnya zọpụta ha.”
 Mgbe ọ jụrụ Lo-Ruhama ara, ọ tụụrụ ime ọzọ, mụọ nwa nwoke.
 Onyenwe anyị sịrị, “Kpọọ aha ya Lo-ammi, nke pụtara unu abụghị ndị m, nʼihi na unu abụghị ndị nke m, mụ onwe m abụkwaghị Chineke unu.
-
-
+“Ma ọnụọgụgụ ụmụ Izrel ga-adị ka aja dị nʼọnụ oke osimiri nke a na-apụghị ịgụta ọnụ maọbụ tụọ nʼihe ọtụtụ. Nʼebe ahụ a nọ sị ha, ‘Unu abụghị ndị m,’ nʼebe ahụ ka a ga-anọ sịkwa ha, ‘Ụmụ Chineke dị ndụ ka unu bụ.’   
+A ga-achịkọtakwa ndị Juda na ndị Izrel ọnụ. Ha ga-ahọpụtakwara onwe ha otu onyeisi, si nʼala ahụ rigopụta, nʼihi ihe ukwu ka ụbọchị Jezril ga-abụ.   
 “Gwa ụmụnne gị ndị nwoke Ami, ‘nke pụtara ndị m,’ gwakwa ụmụnne gị nwanyị Ruhama, nke pụtara, ‘Unu ndị m hụrụ nʼanya.’
 “Unu guzogidenụ nne unu, rịọọnụ ya, nʼihi na ọ bụghị nwunye m, mụ onwe m abụkwaghị di ya. Gwanụ ya ka o wezuga ịkwa iko site nʼihu ya, ya wezugakwa ịgba akwụna nke dị nʼetiti ara ya abụọ.
 Ma ọ bụghị otu a, aga m eyipụ ya uwe ya mee ka ọ gbara ọtọ, aga m eme ka o gbara ọtọ dị ka nʼụbọchị ahụ a mụrụ ya. Aga m eme ya ka ọ dị ka ọzara, ka ọ ghọọ nʼala kpọrọ nkụ, were akpịrị ịkpọ nkụ mee ka ọ nwụọ.
@@ -22416,7 +22416,7 @@ Ndị m ekpebiela nʼobi ha ịhapụ m. Nʼagbanyeghị na ha na-akpọ m Chine
 Agaghị m emezu iwe ọkụ m maọbụ bibiekwa Ifrem ọzọ. Nʼihi na abụ m Chineke, abụghị m mmadụ. Abụ m Onye Nsọ na-ebi nʼetiti unu. Agaghị m emegidekwa obodo ha.
 Nʼihi na ha ga-agbaso Onyenwe anyị. Ọ ga-agbọkwa ụja dịka ọdụm. Mgbe ọ gbọrọ ụja, ụmụ ya ga-eji ịma jijiji site nʼakụkụ ọdịda anyanwụ bịakwute ya.
 Dịka igwe nnụnụ ka ha ga-ama jijiji bịa site nʼIjipt, dịka nduru ka ha ga-efelata site nʼAsịrịa. Aga m eme ka ha biri nʼụlọ ha ọzọ,” otu a ka Onyenwe anyị kwupụtara.
-
+Ifrem e jirila okwu ụgha gbaa m gburugburu,  
 Akaọrụ Ifrem bụ naanị ịchụso ikuku, ọ na-achụso ikuku si nʼọwụwa anyanwụ bido nʼụtụtụ ruo nʼabalị. Otu a ka ha si eme ka ịgha ụgha, na ime ihe ike na-abawanye ụba. Ha na Asịrịa na-agbakwa ndụ, ha na-ebugakwa mmanụ nʼIjipt.
 Onyenwe anyị na-akpọ Juda ikpe. Ọ ga-ata Jekọb ahụhụ dịka ụzọ ya si dị, kwụghachikwa ya dịka omume ya si dị.
 Mgbe ọ nọ nʼafọ nne ya ka o jidere nwanne ya nwoke nʼikiri ụkwụ. Mgbe ọ ghọrọ dimkpa, ya na Chineke gbara mgba.
@@ -22447,7 +22447,7 @@ Njehie nke Ifrem ka e kechikọtara debe; a na-edetukwa mmehie ya niile nʼakw�
 Ihe mgbu nke dịka ihe mgbu nwanyị ime na-eme na-abịakwasị ya; maọbụ nwantakịrị na-enweghị uche. Mgbe oge ya zuru, ọ jụrụ ịpụta site nʼọnụ akpanwa ka a mụpụta ya.
 “Aga m anapụta ha site nʼike nke Ala mmụọ. Aga m agbapụta ha site nʼọnwụ. Gị ọnwụ, olee ebe ajọọ ọrịa gị niile na-efe efe dị? Gị ala mmụọ, olee ebe ike ịla nʼiyi gị dị? “Agaghị m enwe ọmịiko ọbụla,
 ọ bụ ezie na ya onwe ya bụ onye na-amị mkpụrụ nʼetiti ụmụnne ya niile. Ma oke ifufe si nʼọwụwa anyanwụ, nke Onyenwe anyị zitere, ga-esi nʼọzara fekwasị ya. Isi iyi niile ga-ata, olulu mmiri ya ga-atakọrọkwa. A ga-apụnara ya ihe dị nʼụlọakụ ya niile, na akụ niile o nwere.
-
+Sameria aghaghị ịta ahụhụ ikpe ọmụma ya,  
 Lọghachikwutenụ Onyenwe anyị Chineke unu, unu ndị Izrel; nʼihi na ọ bụ mmehie unu wetaara unu ịsọ ngọngọ.
 Chịrịnụ okwu nʼọnụ unu lọghachikwute Onyenwe anyị. Gwanụ ya sị, “Gbaghara mmehie anyị niile, jirikwa ihuọma nabata anyị, ka anyị si otu a jiri egbugbere ọnụ anyị chụọrọ gị aja.
 Ndị Asịrịa enweghị ike ịzọpụta anyị, ọ bụghị nʼelu ịnyịnya agha ka anyị ga-anọkwasị. Anyị agaghị asịkwa ‘Chi anyị ka unu bụ’ nye ihe ndị ahụ anyị jiri aka anyị pịa, nʼihi na nʼime gị, ka ndị na-enweghị nne na nna na-achọta obi ebere.”
@@ -22505,32 +22505,32 @@ Ebe ịzọcha ọka gị niile ga-ejupụtakwa na mkpụrụ ọka, ebe ịnara
 “Aga m enyeghachi afọ niile nke igurube riri, ndị ahụ nke igurube ukwu na igurube nta, na ụkpana, na ndị mbibi ọzọ riri, bụ usuu ndị agha ahụ m zitere nʼetiti unu.
 Unu ga-eri ka unu siri chọọ, rijuchaa afọ, unu ga-etokwa Onyenwe anyị bụ Chineke unu, onye rụrụ ọrụ ebube ndị a nʼihi unu. Ọ dịkwaghị mgbe ọzọ ihere ga-eme ndị m.
 Mgbe ahụ unu ga-amata na m nọ nʼebe a nʼetiti ndị m Izrel. Unu ga-amatakwa na naanị m bụ Onyenwe anyị bụ Chineke unu, na ọ dịkwaghị onye ọzọ. Ihere agaghị emekwa ndị m ọzọ.
-
-
-
-
-
+“Ma emesịa,  </div><div class='q2'>aga m awụkwasị mmadụ niile Mmụọ m.  </div><div class='q'>Ụmụ unu ndị ikom, na ụmụ unu ndị inyom ga-ebu amụma.  </div><div class='q2'>Ndị okenye nwoke unu ga-arọ nrọ.  </div><div class='q2'>Ụmụ okorobịa unu ga-ahụkwa ọhụ.   </div><div class='q'> 
+Nʼụbọchị ahụ, aga m awụsa mmụọ m  </div><div class='q2'>ọbụladị nʼahụ ndị ohu m ndị nwoke na ndị nwanyị.   </div><div class='q'> 
+Aga m egosi ihe ebube dị iche iche na mbara eluigwe,  </div><div class='q2'>na nʼelu ụwa;  </div><div class='q2'>a ga-ahụ ọbara, na ire ọkụ, na ogidi anwụrụ ọkụ.   </div><div class='q'> 
+Anyanwụ ga-agbanwe ghọọ ọchịchịrị,  </div><div class='q2'>ọnwa ga-aghọkwa ọbara,  </div><div class='q2'>tupu ụbọchị <span class='nd'>Onyenwe anyị</span> abịa, bụ ụbọchị ahụ dị ukwu dịkwa oke egwu.   </div><div class='q'> 
+Ọ ga-erukwa na onye ọbụla nke na-akpọku aha <span class='nd'>Onyenwe anyị</span>  
 “Nʼihi na, lee, nʼụbọchị ahụ, nʼoge ahụ, mgbe m ga-eweghachi akụnụba nke Juda na Jerusalem,
 na m ga-achịkọta mba niile nke ụwa, mee ka ha zukọọ na Ndagwurugwu Jehoshafat. Nʼebe ahụ, ka mụ onwe m ga-ama ha ikpe, nʼihi ihe ha mere ihe nketa m, na ndị nke m Izrel. Nʼihi na ha chụsasịrị ndị m nʼetiti mba niile, kee ala m nʼetiti onwe ha.
 Ha fere nza nʼihi ndị m, were ụmụ m ndị nwoke gbanwere ụmụ akwụna. Ha rere ụmụ m ndị nwanyị nʼihi mmanya, nʼihi inweta mmanya ha ga-aṅụ.
 “Ọ bụ gịnị ka unu nwere megide m, unu Taịa na Saịdọn, na unu obodo ahụ niile dị gburugburu ala ndị Filistia? O nwere ihe m mere nke unu na-akwụghachi m ụgwọ ya? Ọ bụrụ nʼezie na unu na-akwụghachi m ụgwọ, mụ onwe m ga-eji ọsọ kwụghachi unu ihe ọjọọ niile unu mere.
 Nʼihi na unu weere ọlaọcha m na ọlaedo m, burukwa ihe dị oke ọnụahịa niile m nwere, bulaa ha nʼụlọnsọ chi unu.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Unu refuru ndị Juda na ndị Jerusalem, resi ha ndị Griik, si otu a wega ha nʼebe dị anya site nʼala ha.   </div><div class='p'> 
+“Lee, aga m esi nʼebe ahụ unu refuru ha kpọlite ha. Aga m emekwa ka ihe ndị ahụ niile unu mere bịaghachi unu nʼisi.   
+Aga m ewere ụmụ unu ndị nwoke na ndị nwanyị resi ha ndị Juda, ndị ga-eresi ha ndị Sheba, bụ mba tere anya.” <span class='nd'>Onyenwe anyị</span> ekwuola ya.   </div><div class='q'> 
+Kwupụtanụ nke a nʼetiti mba niile:  </div><div class='q2'>Jikerenụ agha!  </div><div class='q'>Kpọteenụ ndị dike nʼagha.  </div><div class='q2'>Ka ndị agha niile a zụziri azụzi bịaruo nso ibu agha.   </div><div class='q'> 
+Kpụgharịanụ mma oge unu ka ha bụrụkwa mma agha,  </div><div class='q2'>kpụgharịakwanụ mma ịkwa osisi unu ka ha ghọọ ùbe.  </div><div class='q'>Ka onye na-adịghị ike kwuo sị,  </div><div class='q2'>“Adị m ike!”   </div><div class='q'> 
+Chịkọta onwe unu ọsịịsọ, bịa, unu mba niile, nọ nʼebe niile.  </div><div class='q2'>Zukọtaanụ nʼebe ahụ.  </div><div class='b'> &#160; </div> <div class='q'>Kpọdata ndị agha gị dị ike <span class='nd'>Onyenwe anyị</span>!   </div><div class='b'> &#160; </div> <div class='q'> 
+“Ka akpọlitekwa mba niile,  </div><div class='q2'>mee ka ha niile bịaruo na Ndagwurugwu Jehoshafat,  </div><div class='q'>nʼihi na ọ bụ nʼebe ahụ  </div><div class='q2'>ka m ga-anọ kpee mba nọ nʼakụkụ niile ikpe.   </div><div class='q'> 
+Tinye mma iwe ihe ubi,  </div><div class='q2'>nʼihi na mkpụrụ ubi achaala.  </div><div class='q'>Bịa zọchaa mkpụrụ vaịnị,  </div><div class='q2'>nʼihi nʼebe ịzọcha mmanya ejula,  </div><div class='q2'>ebe ịnara mmanya gị niile ejubigakwala oke,  </div><div class='q'>nʼihi na ajọ omume ha dị ukwuu.”   </div><div class='b'> &#160; </div> <div class='q'> 
+Ọtụtụ igwe mmadụ, ọtụtụ igwe mmadụ!  </div><div class='q2'>Ha jupụtara na ndagwurugwu mkpebi ikpe ahụ!  </div><div class='q'>Nʼihi na ụbọchị <span class='nd'>Onyenwe anyị</span> dị nso,  </div><div class='q2'>na ndagwurugwu mkpebi nhọrọ ahụ.   </div><div class='q'> 
+Anyanwụ na ọnwa ga-agbaji oji,  </div><div class='q2'>kpakpando agakwaghị enye ìhè.   </div><div class='q'> 
+<span class='nd'>Onyenwe anyị</span> ga-ebigbọ na Zayọn,  </div><div class='q2'>olu ya ga-ada nʼime Jerusalem.  </div><div class='q2'>Elu ụwa na mbara eluigwe ga-amakwa jijiji.  </div><div class='q'><span class='nd'>Onyenwe anyị</span> ga-abụrụ ndị ya ebe mgbaba.  </div><div class='q2'>Ọ ga-abụrụ ndị Izrel ebe e wusiri ike.   </div><div class='s'>Ngọzị dịrị ndị nke Chineke </div> <div class='q'> 
+“Mgbe ahụ, unu ga-amata na mụ onwe m bụ <span class='nd'>Onyenwe anyị</span> Chineke unu  </div><div class='q2'>bi na Zayọn, nʼugwu m dị nsọ.  </div><div class='q'>Jerusalem ga-abụ ebe dị nsọ.  </div><div class='q2'>Ndị mba ọzọ agakwaghị esite nʼime ya gabiga ọzọ.   </div><div class='b'> &#160; </div> <div class='q'> 
+“Nʼụbọchị ahụ, mmanya ọhụrụ ga-esi nʼugwu ukwu niile na-atapụtasị,  </div><div class='q2'>mmiri ara ehi ga na-erupụtakwa site nʼugwu nta niile;  </div><div class='q2'>mmiri ga na-asọkwa na ndagwurugwu niile nke Juda ebe mmiri si eru.  </div><div class='q'>Isi iyi ga-esitekwa nʼụlọnsọ ukwu <span class='nd'>Onyenwe anyị</span> sọpụta  </div><div class='q2'>dee Ndagwurugwu Shitim.   </div><div class='q'> 
+Ma Ijipt ga-atọgbọrọ nʼefu,  </div><div class='q2'>Edọm ga-aghọkwa mkpọmkpọ ebe,  </div><div class='q'>nʼihi ihe ike ha mere ndị Juda,  </div><div class='q2'>bụ ndị ha kwafuru ọbara ndị aka ha dị ọcha nʼala ha.   </div><div class='q'> 
+Ma Juda ga-abụ ebe mmadụ ga-ebi ruo mgbe ebighị ebi.  </div><div class='q2'>A ga-ebikwa na Jerusalem nʼọgbọ niile.   </div><div class='q'> 
+Aga m ahapụ ịbọ ọbọ ọbara ha?  
 
 
 
@@ -22735,7 +22735,7 @@ Kama, ndị ikom ahụ ji ike nyasie ụgbọ ahụ ichigharị ya laghachi nʼe
 Mgbe ahụ, ha tikuru Onyenwe anyị mkpu akwa sị, “Onyenwe anyị, biko ekwela ka anyị nwụọ nʼihi ọnwụ nwoke a. Biko, atụkwasịkwala ọbara nwoke a na-emeghị ihe ọjọọ nʼisi anyị, nʼihi na gị Onyenwe anyị emeela dịka i si chọọ.”
 Ya mere, ha buliri Jona elu tụnye ya nʼime osimiri ahụ, ebili mmiri ahụ dajụkwara.
 Mgbe nke a mere ndị ikom ahụ tụrụ egwu Onyenwe anyị nke ukwuu. Ha chụụrụ Onyenwe anyị aja, kwekwa ya nkwa dị iche iche.
-
+Ma <span class='nd'>Onyenwe anyị</span> akwadolarị otu azụ buru ibu ka o loo Jona. Ya mere, Jona nọrọ nʼafọ azụ ahụ ụbọchị atọ, ehihie na abalị.   
 Mgbe ahụ, Jona sitere nʼafọ azụ ahụ kpeere Onyenwe anyị Chineke ekpere.
 Ọ sịrị, “Esitere m nʼahụhụ m kpọkuo Onyenwe anyị, ọ zakwara m. Nʼafọ ala mmụọ ka m si tikuo gị, ị nụkwara olu akwa m.
 Ị tụnyere m nʼime mmiri dị omimi, nʼetiti oke osimiri. Osimiri dịkwa m gburugburu, ebili mmiri gị na mmali mmiri gị gabigakwara m nʼisi.
@@ -22837,7 +22837,7 @@ Aga m ala obodo niile dị nʼala unu nʼiyi, dọdasịakwa ebe unu niile e wus
 Aga m ala mgbaasị unu nʼiyi, unu agaghị enwekwa ndị na-ajụ mmụọ ọjọọ ase.
 Aga m ala arụsị a pịrị apị unu niile nʼiyi, ya na nkume nsọ ahụ niile dị nʼetiti unu. Unu agakwaghị akpọ isiala nye ihe unu ji aka unu kpụọ.
 Aga m ehopu ogidi arụsị niile nke dị nʼetiti unu, mgbe m ga-akụdasị obodo unu niile
-
+Aga m esite nʼoke iwe m na ọnụma m bọọrọ onwe m ọbọ  
 Geenụ ntị nʼihe Onyenwe anyị na-ekwu, “Bilienụ ọtọ, ma kwuonụ nʼihu ugwu niile ụzọ m siri mejọọ unu. Ka ugwu nta niile nụkwa ihe i nwere ikwu.
 “Ma ugbu a geenụ ntị, unu ugwu niile, geenụ ntị, unu ntọala ebighị ebi niile nke ụwa, nʼihi na Onyenwe anyị nwere ikpe megide ndị nke ya. Ọ bụkwa Izrel ka ọ ga-arụso ụka.
 “Unu bụ ndị m, gịnị ka m mere unu? Gwanụ m ụzọ m si boo unu ibu arọ? Zaanụ m.
@@ -22888,7 +22888,7 @@ Ha ga-abụ ndị a tụhịkọtara nʼetiti ogwu, ndị mmanya ha ṅụbigara
 Ihe a ka Onyenwe anyị kwuru, “Ọ bụ ezie na ha siri ike, ma bakwaa ụba nʼọnụọgụgụ, ha ga-abụ ndị a ga-egbutu na ndị ga-agabiga. Ọ bụ ezie na m ataala gị bụ Juda ahụhụ, ma agaghị m atakwa gị ahụhụ ọzọ.
 Ugbu a, aga m agbajipụ agbụ yoku ọ nyanyere unu nʼolu, tibikwaa ụdọ igwe e jiri kegide unu.”
 Onyenwe anyị enyela iwu ya banyere gị, Ninive: “Ị gaghị enwekwa ụmụ ụmụ ndị ga-aza aha gị. Aga m ala arụsị unu niile a pịrị apị na ndị a kpụrụ akpụ nʼiyi, bụ arụsị ndị ahụ dị nʼụlọnsọ nke chi unu niile. Aga m akwadokwa ili gị, nʼihi na ị bụrụla onye jọgburu onwe ya na njọ.”
-
+Lee, nʼelu ugwu niile  
 Onye na-ebuso gị agha na-abịakwasị gị. Chee ebe gị niile e wusiri ike nche. Chee ụzọ niile nche, mee ka ụkwụ gị sie ike nʼala. Chịkọtakwa ike gị niile.
 Onyenwe anyị ga-eme ka ịma mma Jekọb laghachi, dịka ịma mma nke Izrel ọ bụ ezie na ndị mbibi ebibiela ha, lakwaa alaka osisi vaịnị ha niile nʼiyi.
 Ọta ndị agha ya na-acha ọbara ọbara, ndị bụ dike nʼagha yikwa uwe na-acha uhie uhie. Igwe e ji wuo ụgbọ agha na-egbu amụma nʼụbọchị ahụ ha na-ejikere agha, otu a kwa, ha na-efegharịkwa ùbe ha eji osisi fịa mee.
@@ -23086,10 +23086,10 @@ Mgbe ahụ, mmụọ ozi ahụ nọ na-agwa m okwu gwara m sị, “Kwusaa ozi a
 ma iwe m dị ukwuu megide ndị mba niile ahụ onwe ha juru afọ. Nʼihi na mgbe iwe m dị nta, ha nyere aka ime ka ahụhụ ahụ karịa njọ.’
 “Nʼihi ya, ihe ndị a ka Onyenwe anyị kwuru, ‘Aga m eji obi ebere lọghachi na Jerusalem. Nʼebe ahụ kwa ka a ga-ewugharị ụlọnsọ ukwuu m. A ga-esetikwa eriri e ji atụ ihe nʼelu Jerusalem.’ Otu a ka Onyenwe anyị, Onye pụrụ ime ihe niile kwubiri.
 “Kwusaakwa ọzọ, otu a ka Onyenwe anyị, Onye pụrụ ime ihe niile kwuru. ‘Ọganihu ga-adịkwa nʼobodo m niile ọzọ.Onyenwe anyị ga-akasị Zayọn obi ọzọ, ma họpụtakwa Jerusalem.’ ”
-
-
-
-
+Mgbe ahụ, eweliri m anya m abụọ elu hụ mpi anọ.   
+Ajụrụ m mmụọ ozi ahụ na-agwa m okwu sị, “Gịnị ka ihe ndị a bụ?”  </div><div class='p'>Ọ sịrị m, “Ndị a bụ mpi ndị ahụ chụsasịrị Juda, na Izrel, na Jerusalem.”   </div><div class='p'> 
+Mgbe ahụ, <span class='nd'>Onyenwe anyị</span> gosiri m ndị ọkpụ ụzụ anọ.   
+Asịrị m, “Gịnị ka ndị na-abịa ime?”  
 Mgbe m weliri anya m, ahụrụ m otu nwoke ji eriri ihe ọtụtụ nʼaka ya.
 Ajụrụ m, “Ebee ka ị na-aga?” Ọ sịrị m, “Ana m aga ịtụ Jerusalem, ịchọta ịdị ogologo ya, na ịdị obosara ya.”
 Mgbe mmụọ ozi na-ekwuru m okwu na-apụ, mmụọ ozi ọzọ bịara izute ya,
@@ -23339,12 +23339,12 @@ Unu ga-ahụ ihe dị iche nʼetiti ndị ezi omume na ndị ajọ omume, hụkw
 
 
 
-
-
-
-
-
-
+“Nʼezie, ụbọchị ahụ na-abịa, ọ ga-erekwa ọkụ dịka ebe a funyere ọkụ buru ibu. Mgbe ndị nganga, ndị na-eme ihe ọjọọ, ga-abụ igbugbo ọka, ụbọchị ahụ na-abịa ga-erechapụ ha,” otu a ka <span class='nd'>Onyenwe anyị</span>, Onye pụrụ ime ihe niile kwuru. “Ọ dịkwaghị mgbọrọgwụ maọbụ alaka ọbụla ga-afọdụrụ ha.   
+Ma unu bụ ndị na-atụ egwu aha m ka anyanwụ nke ezi omume ga-achawapụta wetakwara unu ọgwụgwọ nke si nʼime nku ya. Unu ga-apụkwa, na-awụgharị dịka ụmụ ehi eji nri zujuo afọ.   
+Mgbe ahụ, unu ga-azọpịakwa ndị ajọ omume. Ha ga-aghọkwa ntụ nʼokpuru ọbụ ụkwụ unu, nʼụbọchị ahụ m ga-eme ihe ndị a,” otu a ka <span class='nd'>Onyenwe anyị</span>, Onye pụrụ ime ihe niile kwuru.   </div><div class='p'> 
+“Chetanụ iwu Mosis, bụ odibo m, ya bụ iwu na ụkpụrụ ndị ahụ dị iche iche m nyere ya na Horeb, maka Izrel niile.   </div><div class='p'> 
+“Lee, aga m ezitere unu Ịlaịja onye amụma, tupu ụbọchị ukwu ahụ dị oke egwu bụ ụbọchị <span class='nd'>Onyenwe anyị</span> abịa.   
+Ọ ga-eme ka obi ndị bụ nna chigharịkwute ụmụ ha, meekwa ka obi ndị bụ ụmụ chigharịkwutekwa nna ha; ka m ghara ịbịa ma jiri ịbụ ọnụ laa ala ahụ nʼiyi.”   
 Nke a bụ ndekọ usoro ọmụmụ Jisọs onye bụ Kraịst, nwa Devid, nwa Ebraham.
 Ebraham mụrụ Aịzik, Aịzik amụọ Jekọb, Jekọb amụọ Juda na ụmụnne ya.
 Juda mụtara Perez na Zera site na Tama, Perez mụrụ Hezrọn, Hezrọn amụọ Aram.
@@ -27826,7 +27826,7 @@ Lee ugbu a, ndị a unu kpọtara nʼebe a abụghị ndị ohi, ndị na-ezuru 
 Ọ bụrụ na Dimitriọs na ndị ọkpụ ụzụ ibe ya nwere ihe ọbụla megide ha, ha gaa nʼụlọikpe. Ndị na-ekpe ikpe ga-eleba okwu ha anya. Kama ha mee ya nʼusoro iwu kwadoro.
 Ma ọ bụrụ na o nwere ihe ọzọ dị iche unu chọrọ ka e mee, a ga-edozi ya na nzukọ nke ndị obodo na-eme nʼụzọ ziri ezi.
 Nʼihi na egwu dị, na-eleghị anya a ga-eji ihe nke mere taa boo anyị ebubo na anyị na-ebute ọgbaaghara. Anyị enweghị ọsịsa ziri ezi banyere ọgbaaghara nke a.”
-
+Mgbe o kwuchara nke a, ọ gbasara ha.   
 Mgbe ọgbaaghara ndị a kwụsịrị, Pọl kpọkwara ndị na-eso ụzọ ahụ, gbaa ha ume, gwa ha ka ha nọdụ nke ọma, ọ pụrụ gawa Masidonia.
 Mgbe ọ gagharịchara nʼakụkụ ala ahụ niile, werekwa okwu nkasiobi gbaa ndị ụmụnna ume, ọ bịaruru ala Griis.
 Ọ nọrọ ọnwa atọ nʼebe ahụ. Mgbe ọ chọpụtara na ndị Juu agbaala ajọ izu megide ya dịka ọ na-ejikere iso ụgbọ mmiri gaa Siria, o kpebiri ka ya si ụzọ Masidonia laghachi.

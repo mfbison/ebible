@@ -926,7 +926,7 @@ Labán dijo a Jacob: “Mira este montón y mira la columna que he puesto entre 
 Que este montón sea testigo, y la columna sea testigo, de que yo no pasaré por encima de este montón para ti, y de que tú no pasarás por encima de este montón y de esta columna para mí, para hacer daño.
 El Dios de Abraham y el Dios de Nacor, el Dios de su padre, juzguen entre nosotros”. Entonces Jacob juró por el temor de su padre, Isaac.
 Jacob ofreció un sacrificio en el monte, y llamó a sus parientes para que comieran pan. Comieron pan y se quedaron toda la noche en el monte.
-
+Y se levantó Labán de mañana, y besó sus hijos y sus hijas, y los bendijo; y regresó y se volvió a su lugar.   
 Jacob siguió su camino, y los ángeles de Dios salieron a su encuentro.
 Al verlos, Jacob dijo: “Este es el ejército de Dios”. Llamó el nombre de aquel lugar Mahanaim.
 Jacob envió mensajeros delante de él a Esaú, su hermano, a la tierra de Seir, el campo de Edom.
@@ -1742,10 +1742,10 @@ El faraón llamó a Moisés y a Aarón y les dijo: “¡Vayan a sacrificar a su 
 Moisés dijo: “No es conveniente hacerlo, porque vamos a sacrificar la abominación de los egipcios a Yahvé, nuestro Dios. He aquí que si sacrificamos la abominación de los egipcios ante sus ojos, ¿no nos apedrearán?
 Iremos tres días de camino al desierto y sacrificaremos a Yahvé, nuestro Dios, como él nos mande.”
 El faraón dijo: “Te dejaré ir para que ofrezcas sacrificios a Yahvé, tu Dios, en el desierto, sólo que no te irás muy lejos. Reza por mí”.
-
-
-
-
+Moisés dijo: “He aquí que yo salgo de tu presencia. Oraré a Yahvé para que los enjambres de moscas se alejen mañana del faraón, de sus siervos y de su pueblo; pero que el faraón no vuelva a engañarnos negándose a dejar ir al pueblo para ofrecer sacrificios a Yahvé.”   
+Moisés salió de la presencia del faraón y oró a Yahvé.   
+Yahvé hizo conforme a la palabra de Moisés, y apartó los enjambres de moscas del faraón, de sus siervos y de su pueblo. No quedó ni una sola.   
+Pero el faraón también endureció su corazón esta vez y no dejó ir al pueblo.   
 Entonces Yahvé dijo a Moisés: “Ve a Faraón y dile: ‘Esto es lo que dice Yahvé, el Dios de los hebreos: “Deja ir a mi pueblo para que me sirva.
 Porque si te niegas a dejarlos ir y los retienes,
 he aquí que la mano de Yahvé está sobre tu ganado que está en el campo, sobre los caballos, sobre los asnos, sobre los camellos, sobre los rebaños y sobre las manadas con una peste muy grave.
@@ -2148,7 +2148,7 @@ porque es su única cobertura, es su vestido para su piel. ¿Con qué va a dormi
 “No blasfemarás a Dios, ni maldecirás a un gobernante de tu pueblo.
 “No te demorarás en ofrecer de tu cosecha y de la salida de tus lagares. “Me darás el primogénito de tus hijos.
 Lo mismo harás con tu ganado y con tus ovejas. Estará con su madre siete días, y al octavo día me lo darás.
-
+“Seréis hombres santos para mí. Por tanto, no comeréis ninguna carne de animal despedazado por las fieras en el campo; se la echaréis a los perros.   
 “No difundirás una noticia falsa. No juntes tu mano con la del malvado para ser un testigo malicioso.
 “No seguirás a una multitud para hacer el mal. No testificarás en la corte para ponerte del lado de una multitud para pervertir la justicia.
 No favorecerás al pobre en su causa.
@@ -2884,13 +2884,13 @@ Yahvé habló a Moisés diciendo:
 Se hará con aceite en una plancha. Cuando esté empapado, lo traerás. Ofrecerás la ofrenda de comida en trozos cocidos como aroma agradable a Yahvé.
 La ofrecerá el sacerdote ungido que estará en su lugar de entre sus hijos. Como estatuto para siempre, será quemada en su totalidad a Yahvé.
 Toda ofrenda de un sacerdote será quemada por completo. No se comerá”.
-
-
-
-
-
-
-
+Yahvé habló a Moisés, diciendo:   
+“Habla a Aarón y a sus hijos, diciendo: ‘Esta es la ley del sacrificio por el pecado: en el lugar donde se mata el holocausto, se matará la víctima por el pecado delante de Yahvé. Es santísima.   
+El sacerdote que la ofrezca por el pecado la comerá. Se comerá en un lugar sagrado, en el atrio de la Tienda del Encuentro.   
+Todo lo que toque su carne quedará consagrado. Si su sangre salpica sobre una prenda de vestir, lavarás la prenda salpicada en un lugar santo.   
+La vasija de barro en que se haya cocido se romperá; pero si se ha cocido en una vasija de bronce, se fregará y se enjuagará con agua.   
+Todo varón de entre los sacerdotes comerá de ella. Es santísima.   
+Pero no se comerá ninguna ofrenda por el pecado cuya sangre se introduzca en la Tienda del Encuentro para hacer expiación en el santuario. Se quemará al fuego.   
 “‘Esta es la ley de la ofrenda por la culpa: Es santísima.
 En el lugar donde se mata el holocausto, se matará la ofrenda por la culpa, y su sangre se esparcirá alrededor del altar.
 Ofrecerá toda su grasa: el rabo gordo y la grasa que cubre las vísceras,
@@ -4241,21 +4241,21 @@ La tierra abrió su boca y se los tragó con sus familias, todos los hombres de 
 Ellos y todo lo que les pertenecía descendieron vivos al Seol. La tierra se cerró sobre ellos, y perecieron de entre la asamblea.
 Todo Israel que estaba alrededor de ellos huyó ante su grito, pues dijeron: “¡No sea que la tierra nos trague!”
 Salió fuego del Señor y devoró a los doscientos cincuenta hombres que ofrecían el incienso.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Yahvé habló a Moisés, diciendo:   
+«Habla a Eleazar, hijo de Aarón, el sacerdote, para que saque los incensarios de entre el fuego, y esparza el fuego lejos del campamento; porque son sagrados,   
+incluso los incensarios de los que pecaron contra su propia vida. Que los conviertan en láminas batidas para recubrir el altar, pues los ofrecieron ante Yahvé. Por eso son santos. Serán una señal para los hijos de Israel».   </div><div class='p'> 
+El sacerdote Eleazar tomó los incensarios de bronce que habían ofrecido los quemados, y los batieron para recubrir el altar,   
+para que sirvieran de recuerdo a los hijos de Israel, a fin de que ningún extranjero que no sea de la descendencia de Aarón se acerque a quemar incienso delante de Yahvé, para que no perezca como Coré y su compañía, tal como le habló Yahvé por medio de Moisés.   </div><div class='p'> 
+Pero al día siguiente toda la congregación de los hijos de Israel se quejó contra Moisés y contra Aarón, diciendo: «¡Habéis matado al pueblo de Yahvé!»   </div><div class='p'> 
+Cuando la congregación se reunió contra Moisés y contra Aarón, miraron hacia la Tienda del Encuentro. He aquí que la nube la cubría, y la gloria de Yahvé aparecía.   
+Moisés y Aarón llegaron al frente de la Tienda del Encuentro.   
+Yahvé habló a Moisés, diciendo:   
+«¡Apartaos de entre esta congregación, para que los consuma en un momento!» Ellos cayeron sobre sus rostros.   </div><div class='p'> 
+Moisés dijo a Aarón: «¡Toma tu incensario, pon en él fuego del altar, ponle incienso, llévalo rápidamente a la congregación y haz expiación por ellos, porque la ira ha salido de Yahvé! La mortandad ha comenzado».   </div><div class='p'> 
+Aarón hizo lo que dijo Moisés y corrió al centro de la asamblea. La mortandad ya había comenzado entre el pueblo. Puso el incienso e hizo expiación por el pueblo.   
+Se puso entre los muertos y los vivos, y la plaga se detuvo.   
+Los que murieron por la plaga fueron catorce mil setecientos, además de los que murieron por el asunto de Coré.   
+Aarón volvió a Moisés a la puerta de la Tienda del Encuentro, y la plaga se detuvo.   
 Yahvé habló a Moisés diciendo:
 “Habla a los hijos de Israel y toma varas de ellos, una por cada casa paterna, de todos sus príncipes según sus casas paternas, doce varas. Escribe el nombre de cada uno en su vara.
 Escribirás el nombre de Aarón en la vara de Leví. Habrá una vara por cada jefe de sus casas paternas.
@@ -4675,7 +4675,7 @@ sino que ofrecerás un holocausto, una ofrenda encendida, un aroma agradable a Y
 su ofrenda y su libación por el becerro, por el carnero y por los corderos, serán según su número, conforme a la ordenanza,
 y un macho cabrío como ofrenda por el pecado, además del holocausto continuo, con su ofrenda y su libación.
 “‘Ofrecerás esto a Yahvé en tus fiestas establecidas — además de tus votos y tus ofrendas voluntarias — para tus holocaustos, tus ofrendas de comida, tus ofrendas de bebida y tus ofrendas de paz’”.
-
+Moisés dijo a los hijos de Israel todo lo que Yahvé le había ordenado.   
 Moisés habló a los jefes de las tribus de los hijos de Israel, diciendo: “Esto es lo que Yahvé ha ordenado.
 Cuando un hombre haga un voto a Yahvé, o haga un juramento para atar su alma con un vínculo, no deberá faltar a su palabra. Hará conforme a todo lo que salga de su boca.
 “Además, cuando una mujer hace un voto a Yahvé y se compromete con una promesa, estando en la casa de su padre, en su juventud,
@@ -5300,7 +5300,7 @@ Observa y escucha todas estas palabras que te mando, para que te vaya bien a ti 
 Cuando Yahvé, tu Dios, elimine a las naciones de delante de ti donde entras para despojarlas, y las despojes y habites en su tierra,
 ten cuidado de no caer en la trampa de seguirlas después de que sean destruidas de delante de ti, y de no indagar en sus dioses, diciendo: “¿Cómo sirven estas naciones a sus dioses? Yo haré lo mismo”.
 No harás así con Yahvé, tu Dios, porque toda abominación a Yahvé, que él odia, la han hecho con sus dioses; pues incluso queman a sus hijos y a sus hijas en el fuego a sus dioses.
-
+Todo lo que yo te mande, eso cuidaréis de hacerlo. No le añadirás ni le quitarás nada.   
 Si se levanta entre vosotros un profeta o un soñador de sueños, y os da una señal o un prodigio,
 y se realiza la señal o el prodigio del que os ha hablado, diciendo: “Vayamos en pos de otros dioses” (que no habéis conocido) “y sirvámosles”,
 no escucharéis las palabras de ese profeta, ni de ese soñador de sueños, porque Yahvé vuestro Dios os está probando, para saber si amáis a Yahvé vuestro Dios con todo vuestro corazón y con toda vuestra alma.
@@ -5529,7 +5529,7 @@ pero a la dama no le haréis nada. No hay en la dama ningún pecado digno de mue
 pues la encontró en el campo, la dama prometida para casarse lloró, y no hubo quien la salvara.
 Si un hombre encuentra a una dama virgen, que no está comprometida para casarse, la agarra y se acuesta con ella, y son encontrados,
 entonces el hombre que se acostó con ella dará al padre de la dama cincuenta siclos de plata. Ella será su esposa, porque la ha humillado. No podrá repudiarla en todos sus días.
-
+El hombre no tomará la mujer de su padre, y no descubrirá la falda de su padre.   
 El castrado por aplastamiento o corte no entrará en la asamblea de Yahvé.
 El nacido de una unión prohibida no entrará en la asamblea de Yahvé; hasta la décima generación nadie de él entrará en la asamblea de Yahvé.
 El amonita o el moabita no entrarán en la asamblea de Yahvé; hasta la décima generación nadie de ellos entrará en la asamblea de Yahvé para siempre,
@@ -5739,7 +5739,7 @@ Entonces los hombres dirán: “Porque abandonaron la alianza de Yahvé, el Dios
 y fueron a servir a otros dioses y los adoraron, dioses que no conocían y que él no les había dado.
 Por lo tanto, la ira del Señor se encendió contra esta tierra, para traer sobre ella todas las maldiciones que están escritas en este libro.
 Yahvé los desarraigó de su tierra con ira, con enojo y con gran indignación, y los arrojó a otra tierra, como sucede hoy.”
-
+Las cosas secretas pertenecen a Yahvé, nuestro Dios; pero las cosas reveladas nos pertenecen a nosotros y a nuestros hijos para siempre, para que cumplamos todas las palabras de esta ley.   
 Ocurrirá que, cuando hayan caído sobre ti todas estas cosas, la bendición y la maldición, que he puesto delante de ti, y las recuerdes entre todas las naciones a las que Yahvé vuestro Dios te ha expulsado,
 y vuelvas a Yahvé vuestro Dios y obedezcas su voz según todo lo que hoy te ordeno, tú y tus hijos, con todo tu corazón y con toda tu alma,
 que entonces Yahvé vuestro Dios te liberará del cautiverio, tendrá compasión de ti, y volverá y te reunirá de todos los pueblos donde Yahvé vuestro Dios te ha dispersado.
@@ -7871,7 +7871,7 @@ Saúl y sus hombres fueron a buscarlo. Cuando le avisaron a David, bajó a la ro
 Saúl iba por este lado de la montaña, y David y sus hombres por aquel lado; y David se apresuraba a huir por miedo a Saúl, pues éste y sus hombres rodeaban a David y a los suyos para apresarlos.
 Pero llegó un mensajero a Saúl, diciendo: “¡Apúrate y ven, porque los filisteos han hecho una incursión en la tierra!”
 Así que Saúl regresó de perseguir a David y fue contra los filisteos. Por eso llamaron a ese lugar Sela Hammahlekoth.
-
+David subió de allí y habitó en los parajes fuertes de En-gadi.   
 Cuando Saúl volvió de seguir a los filisteos, le dijeron: “He aquí que David está en el desierto de En Gedi”.
 Entonces Saúl tomó a tres mil hombres escogidos de todo Israel y fue a buscar a David y a sus hombres a las rocas de las cabras salvajes.
 Llegó a los corrales de las ovejas junto al camino, donde había una cueva, y Saúl entró a hacer sus necesidades. David y sus hombres se encontraban en lo más recóndito de la cueva.
@@ -8544,7 +8544,7 @@ El rey dijo: “¿Está bien el joven Absalón?” Ahimaas respondió: “Cuando
 El rey le dijo: “Ven y párate aquí”. Vino y se quedó quieto.
 He aquí que vino el cusita. El cusita dijo: “Buenas noticias para mi señor el rey, porque Yahvé te ha vengado hoy de todos los que se levantaron contra ti.”
 El rey dijo al cusita: “¿Está bien el joven Absalón?” El cusita respondió: “Que los enemigos de mi señor el rey, y todos los que se levanten contra ti para hacerte daño, sean como ese joven”.
-
+Entonces el rey se turbó, y subió a la sala de la puerta y lloró; e iba diciendo: ¡Hijo mío Absalón, hijo mío, hijo mío Absalón! ¡Quién me diera que muriera yo en tu lugar, Absalón, hijo mío, hijo mío!   
 Le dijeron a Joab: “He aquí que el rey llora y se lamenta por Absalón”.
 La victoria de ese día se convirtió en luto en todo el pueblo, pues el pueblo oyó decir ese día: “El rey llora por su hijo.”
 Aquel día el pueblo se escabulló en la ciudad, como se escabulle la gente avergonzada cuando huye en la batalla.
@@ -8899,20 +8899,20 @@ Josafat hijo de Parúa, en Isacar;
 Simei hijo de Ela, en Benjamín;
 Geber hijo de Uri, en la tierra de Galaad, país de Sehón, rey de los amorreos, y de Og, rey de Basán.
 Judá e Israel eran numerosos como la arena que está junto al mar, en multitud, comiendo y bebiendo y alegrándose.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Y Salomón señoreaba sobre todos los reinos desde el Río hasta la tierra de los filisteos y hasta la frontera de Egipto; y traían presentes y sirvieron a Salomón todos los días de su vida.   
+La provisión de Salomón para cada día era de treinta coros de flor de harina y sesenta coros de harina,   
+diez bueyes gordos, veinte bueyes de pasto y cien ovejas; sin contar los ciervos, gacelas, corzos y aves engordadas.   
+Porque él dominaba en toda la región de este lado del Río, desde Tifsa hasta Gaza, sobre todos los reyes de este lado del Río; y tuvo paz por todos lados en derredor suyo.   
+Y Judá e Israel vivieron seguros, cada uno debajo de su parra y debajo de su higuera, desde Dan hasta Beerseba, todos los días de Salomón.   
+Tenía además Salomón cuarenta mil caballerizas de caballos para sus carros, y doce mil jinetes.   
+Y aquellos oficiales abastecían al rey Salomón y a todos los que a la mesa del rey Salomón venían, cada uno en su mes; hacían que no faltase nada.   
+Llevaban también la cebada y la paja para los caballos y para las bestias de carga al lugar donde estaba el rey, cada uno conforme al turno que le correspondía.   
+Y dio Dios a Salomón sabiduría y prudencia muy grandes, y anchura de corazón como la arena que está a la orilla del mar.   
+Era la sabiduría de Salomón mayor que la de todos los orientales, y mayor que toda la sabiduría de los egipcios.   
+Aun fue más sabio que todos los hombres: más que Etán ezraíta, y que Hemán, Calcol y Darda, hijos de Mahol; y fue conocido entre todas las naciones de alrededor.   
+Y compuso tres mil proverbios, y sus cantares fueron mil cinco.   
+También disertó sobre los árboles, desde el cedro del Líbano hasta el hisopo que nace en la pared. Asimismo disertó sobre los animales, sobre las aves, sobre los reptiles y sobre los peces.   
+Y para oír la sabiduría de Salomón venían de todos los pueblos y de parte de todos los reyes de la tierra, donde se había oído de su sabiduría.   
 Hiram, rey de Tiro, envió a sus servidores a Salomón, pues había oído que lo habían ungido rey en lugar de su padre, y Hiram siempre había amado a David.
 Salomón envió a decir a Hiram:
 “Sabes que mi padre David no pudo construir una casa para el nombre de Yahvé, su Dios, a causa de las guerras que lo rodeaban por todas partes, hasta que Yahvé puso a sus enemigos bajo la planta de sus pies.
@@ -9899,7 +9899,7 @@ Joiada hizo un pacto entre Yahvé y el rey y el pueblo, para que fueran pueblo d
 Todo el pueblo del país fue a la casa de Baal y la derribó. Rompieron a fondo sus altares y sus imágenes, y mataron a Matán, el sacerdote de Baal, delante de los altares. El sacerdote nombró oficiales sobre la casa de Yahvé.
 Tomó a los capitanes de centenas, a los caritas, a la guardia y a todo el pueblo del país, y bajaron al rey de la casa de Yahvé, y llegaron por el camino de la puerta de la guardia a la casa del rey. Él se sentó en el trono de los reyes.
 Entonces todo el pueblo del país se alegró, y la ciudad se tranquilizó. Habían matado a Atalía con la espada en la casa del rey.
-
+De siete años era Joás cuando comenzó a reinar.   
 Joás comenzó a reinar en el séptimo año de Jehú, y reinó cuarenta años en Jerusalén. Su madre se llamaba Sibías de Beerseba.
 Joás hizo lo que era justo a los ojos de Yahvé durante todos sus días, en lo que le instruyó el sacerdote Joiada.
 Sin embargo, los lugares altos no fueron quitados. El pueblo seguía sacrificando y quemando incienso en los lugares altos.
@@ -10586,21 +10586,21 @@ A los hijos de Merari se les dio por sorteo, según sus familias, de la tribu de
 Los hijos de Israel dieron a los levitas las ciudades con sus tierras de pastoreo.
 De la tribu de los hijos de Judá, de la tribu de los hijos de Simeón y de la tribu de los hijos de Benjamín, dieron por sorteo estas ciudades que se mencionan por su nombre.
 Algunas de las familias de los hijos de Coat tenían ciudades de sus fronteras fuera de la tribu de Efraín.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Les dieron las ciudades de refugio, Siquem en la región montañosa de Efraín con sus tierras de pastoreo y Gezer con sus tierras de pastoreo,   
+Jocmeam con sus tierras de pastoreo, Bet Horón con sus tierras de pastoreo,   
+Ajalón con sus tierras de pastoreo, Gat Rimón con sus tierras de pastoreo;   
+y de la media tribu de Manasés, Aner con sus tierras de pastoreo y Bileam con sus tierras de pastoreo, para el resto de la familia de los hijos de Coat.   </div><div class='p'> 
+A los hijos de Gersón se les dio, de la familia de la media tribu de Manasés, Golán en Basán con sus tierras de pastoreo, y Astarot con sus tierras de pastoreo;   
+y de la tribu de Isacar, Cedes con sus tierras de pastoreo, Daberat con sus tierras de pastoreo,   
+Ramot con sus tierras de pastoreo, y Anem con sus tierras de pastoreo;   
+y de la tribu de Aser, Masal con sus tierras de pastoreo, Abdón con sus tierras de pastoreo,   
+Hucoc con sus tierras de pastoreo, y Rehob con sus tierras de pastoreo;   
+y de la tribu de Neftalí, Cedes en Galilea con sus tierras de pastoreo, Hamón con sus tierras de pastoreo, y Quiriatáim con sus tierras de pastoreo.   </div><div class='p'> 
+Al resto de los levitas, hijos de Merari, se les dio, de la tribu de Zabulón, Rimón con sus tierras de pastoreo, y Tabor con sus tierras de pastoreo;   
+y al otro lado del Jordán, en Jericó, al lado oriental del Jordán, se les dio de la tribu de Rubén: Beser en el desierto con sus tierras de pastoreo, Jahaza con sus tierras de pastoreo,   
+Cedemot con sus tierras de pastoreo y Mefaat con sus tierras de pastoreo;   
+y de la tribu de Gad, Ramot en Galaad con sus tierras de pastoreo, Mahanaim con sus tierras de pastoreo,   
+Hesbón con sus tierras de pastoreo y Jazer con sus tierras de pastoreo.   
 De los hijos de Isacar: Tola, Puah, Jasub y Simrón, cuatro.
 Los hijos de Tola: Uzzi, Refaías, Jeriel, Jahmai, Ibsam y Semuel, jefes de las casas paternas de Tola; hombres valientes en sus generaciones. Su número en los días de David era de veintidós mil seiscientos.
 El hijo de Uzí: Izrahías. Los hijos de Izrahía: Miguel, Obadías, Joel e Isías, cinco; todos ellos hombres principales.
@@ -11296,7 +11296,7 @@ hijo de una mujer de las hijas de Dan; y su padre era un hombre de Tiro. Él es 
 “Ahora, pues, el trigo, la cebada, el aceite y el vino de que ha hablado mi señor, envíenlo a sus siervos;
 y cortaremos madera del Líbano, toda la que necesites. Te la llevaremos en balsas por mar hasta Jope; luego la subirás a Jerusalén”.
 Salomón contó a todos los extranjeros que estaban en la tierra de Israel, según el censo con que los había contado su padre David, y hallaron ciento cincuenta y tres mil seiscientos.
-
+Puso a setenta mil de ellos para llevar cargas, a ochenta mil como canteros en los montes, y a tres mil seiscientos como capataces para asignar al pueblo su trabajo.   
 Salomón comenzó a edificar la Casa de Yahvé en Jerusalén, en el monte Moriah, donde Yahvé se había aparecido a David su padre, la cual preparó en el lugar que David había designado, en la era de Ornán el jebuseo.
 Comenzó a construir en el segundo día del segundo mes, en el cuarto año de su reinado.
 Estos son los cimientos que Salomón puso para el edificio de la casa de Dios: la longitud por codos después de la primera medida era de sesenta codos, y la anchura de veinte codos.
@@ -11558,7 +11558,7 @@ Asá clamó a su Dios, y dijo: “Señor, no hay nadie más que tú para ayudar,
 El Señor hirió a los etíopes ante Asa y ante Judá, y los etíopes huyeron.
 Asá y el pueblo que estaba con él los persiguieron hasta Gerar. Fueron tantos los etíopes que cayeron que no pudieron recuperarse, pues fueron destruidos ante el Señor y ante su ejército. El ejército de Judá se llevó mucho botín.
 Atacaron todas las ciudades alrededor de Gerar, porque el temor de Yahvé se apoderó de ellas. Saquearon todas las ciudades, pues había mucho botín en ellas.
-
+También atacaron los campamentos de los ganaderos, y se llevaron ovejas y camellos en abundancia; después regresaron a Jerusalén.   
 El Espíritu de Dios vino sobre Azarías, hijo de Oded.
 Salió al encuentro de Asá y le dijo: “¡Escúchame, Asá, y todo Judá y Benjamín! Yahvé está con vosotros mientras estéis con él; y si lo buscáis, será encontrado por vosotros; pero si lo abandonáis, él os abandonará.
 Durante mucho tiempo Israel estuvo sin el Dios verdadero, sin sacerdote que enseñara y sin ley.
@@ -12451,12 +12451,12 @@ Miré, me levanté y dije a los nobles, a los gobernantes y al resto del pueblo:
 Cuando nuestros enemigos se enteraron de que habíamos sido informados, y de que Dios había hecho fracasar su consejo, todos nosotros volvimos al muro, cada uno a su trabajo.
 Desde entonces, la mitad de mis siervos hacía el trabajo, y la otra mitad tenía las lanzas, los escudos, los arcos y las cotas de malla; y los jefes estaban detrás de toda la casa de Judá.
 Los que construían el muro y los que llevaban cargas se cargaban; cada uno con una de sus manos hacía el trabajo y con la otra sostenía su arma.
-
-
-
-
-
-
+Porque los que edificaban, cada uno tenía su espada ceñida a sus lomos, y así edificaban; y el que tocaba la trompeta estaba junto a mí.   
+Y dije a los nobles, y a los magistrados y al resto del pueblo: «La obra es grande y extensa, y nosotros estamos apartados en el muro, lejos los unos de los otros.   
+En el lugar donde oyereis el sonido de la trompeta, reuníos allí con nosotros; nuestro Dios peleará por nosotros».   </div><div class='p'> 
+Nosotros, pues, trabajábamos en la obra; y la mitad de ellos tenían lanzas desde la subida del alba hasta la salida de las estrellas.   
+También dije entonces al pueblo: «Cada uno con su criado permanezca dentro de Jerusalén, y de noche nos sirvan de guardia y de día de obreros».   
+Y ni yo ni mis hermanos, ni mis jóvenes ni la gente de guardia que me seguía, nos quitamos nuestro vestido; cada uno se desnudaba solamente para lavarse.   
 Entonces se levantó un gran clamor del pueblo y de sus mujeres contra sus hermanos los judíos.
 Porque había algunos que decían: “Nosotros, nuestros hijos y nuestras hijas, somos muchos. Consigamos grano, para comer y vivir”.
 También había algunos que decían: “Estamos hipotecando nuestros campos, nuestras viñas y nuestras casas. Consigamos grano, a causa del hambre”.
@@ -12567,7 +12567,7 @@ sus camellos, cuatrocientos treinta y cinco; sus asnos, seis mil setecientos vei
 Algunos de entre los jefes de familia dieron para la obra. El gobernador dio para el tesoro mil dáricos de oro, cincuenta cuencas, y quinientos treinta vestidos sacerdotales.
 Algunos de los jefes de familia dieron para el tesoro de la obra veinte mil dáricos de oro, y dos mil doscientas minas de plata.
 Lo que dio el resto del pueblo fue veinte mil dáricos de oro, más dos mil minas de plata, y sesenta y siete vestiduras sacerdotales.
-
+Y habitaron los sacerdotes, los levitas, los porteros, los cantores, parte del pueblo, los sirvientes del templo y todo Israel en sus ciudades.  
 Todo el pueblo se reunió como un solo hombre en el lugar amplio que estaba frente a la puerta de las aguas, y hablaron a Esdras el escriba para que trajera el libro de la ley de Moisés, que Yahvé había ordenado a Israel.
 El sacerdote Esdras trajo la ley ante la asamblea, tanto de hombres como de mujeres, y de todos los que podían oír con entendimiento, el primer día del mes séptimo.
 Leyó de ella ante el lugar amplio que estaba frente a la puerta de las aguas, desde la mañana hasta el mediodía, en presencia de los hombres y de las mujeres, y de los que podían entender. Los oídos de todo el pueblo estaban atentos al libro de la ley.
@@ -12623,7 +12623,7 @@ También nuestros reyes, nuestros príncipes, nuestros sacerdotes y nuestros pad
 Porque no te han servido en su reino y en tu gran bondad que les diste, y en la tierra grande y rica que les diste. No se convirtieron de sus obras malvadas.
 “He aquí que hoy somos siervos, y en cuanto a la tierra que diste a nuestros padres para comer su fruto y su bien, he aquí que somos siervos en ella.
 La tierra da muchos frutos a los reyes que has puesto sobre nosotros a causa de nuestros pecados. También tienen poder sobre nuestros cuerpos y sobre nuestro ganado, a su antojo, y estamos en gran aflicción.
-
+A causa, pues, de todo esto, nosotros hacemos fiel promesa, y la escribimos, sellada por nuestros príncipes, por nuestros levitas y por nuestros sacerdotes.   
 Los que sellaron fueron: Nehemías, el gobernador, hijo de Hacalías, y Sedequías,
 Seraías, Azarías, Jeremías,
 Pashur, Amarías, Malquías,
@@ -13998,14 +13998,14 @@ Las escamas de su carne están unidas. Son firmes con él. No se pueden mover.
 Su corazón es firme como una piedra, sí, firme como la piedra de molino inferior.
 Cuando se levanta, los poderosos tienen miedo. Se retiran ante su paliza.
 Si uno lo ataca con la espada, no puede prevalecer; ni la lanza, ni el dardo, ni el asta puntiaguda.
-
-
-
-
-
-
-
-
+Estima el hierro como paja,  </div><div class='q2'>y el bronce como madera podrida.   </div><div class='q'> 
+Saeta no le hace huir;  </div><div class='q2'>las piedras de honda se le vuelven como tamo.   </div><div class='q'> 
+Tiene las maza por hojarasca,  </div><div class='q2'>y del blandir de la jabalina se burla.   </div><div class='q'> 
+Por debajo tiene tiestos aguzados;  </div><div class='q2'>esparce cosas punzantes sobre el lodo.   </div><div class='q'> 
+Hace hervir como una olla las aguas profundas,  </div><div class='q2'>y torna el mar como una vasija de ungüento.   </div><div class='q'> 
+En pos de sí deja una estela resplandeciente,  </div><div class='q2'>que parece que el abismo es cano.   </div><div class='q'> 
+No hay sobre la tierra quien se le parezca;  </div><div class='q2'>animal hecho exento de temor.   </div><div class='q'> 
+Menosprecia toda cosa alta;  
 Entonces Job respondió a Yahvé:
 “Sé que todo lo puedes hacer, y que ningún propósito tuyo puede ser frenado.
 Preguntasteis: “¿Quién es ese que esconde el consejo sin conocimiento?”. por lo que he pronunciado lo que no entendía, cosas demasiado maravillosas para mí, que no conocía.
@@ -17567,7 +17567,7 @@ Esto también es un mal grave, que en todo como vino, así se irá. ¿Y qué pro
 Además, todos sus días come en las tinieblas, se frustra, y tiene enfermedad e ira.
 He aquí, lo que he visto que es bueno y apropiado es que uno coma y beba, y que disfrute del bien en todo su trabajo, en el que se esfuerza bajo el sol, todos los días de su vida que Dios le ha dado; porque ésta es su porción.
 También todo hombre a quien Dios le ha dado riquezas y bienes, y le ha dado el poder de comer de ellos, y de tomar su porción, y de alegrarse en su trabajo: éste es el don de Dios.
-
+Porque no se acordará mucho de los días de su vida; pues Dios le llenará de alegría el corazón.   
 Hay un mal que he visto bajo el sol, y que pesa sobre los hombres:
 un hombre al que Dios le da riquezas, riqueza y honor, de modo que no le falta nada para su alma de todo lo que desea, pero Dios no le da poder para comer de ello, sino que lo come un extranjero. Esto es vanidad, y es una mala enfermedad.
 Si un hombre engendra cien hijos, y vive muchos años, de modo que los días de sus años son muchos, pero su alma no se llena de bien, y además no tiene sepultura, yo digo que un niño que nace muerto es mejor que él;
@@ -17777,7 +17777,7 @@ Mi paloma, mi perfecta, es única. Es la única hija de su madre. Es la favorita
 ¿Quién es la que mira hacia fuera como la mañana, hermosa como la luna, claro como el sol, e impresionante como un ejército con estandartes?
 Bajé al bosquecillo de nogales, para ver las plantas verdes del valle, para ver si la vid brotó, y las granadas estaban en flor.
 Sin darse cuenta, mi deseo me puso con los carros de mi pueblo real.
-
+¡Vuelve, vuelve, oh sulamita!  
 ¡Qué hermosos son tus pies en sandalias, hija del príncipe! Tus muslos redondeados son como joyas, el trabajo de las manos de un hábil obrero.
 Tu cuerpo es como una copa redonda, no falta ningún vino mezclado. Tu cintura es como un montón de trigo, con lirios.
 Tus dos pechos son como dos cervatillos, que son gemelos de una corza.
@@ -18002,7 +18002,7 @@ Por eso el Señor no se alegrará de sus jóvenes, ni tendrá compasión de sus 
 Porque la maldad arde como el fuego. Devora las zarzas y las espinas; sí, se enciende en la espesura del bosque, y ruedan hacia arriba en una columna de humo.
 Por la ira de Yahvé de los Ejércitos, la tierra es quemada; y la gente es el combustible para el fuego. Nadie perdona a su hermano.
 Uno devorará a la derecha y tendrá hambre; y comerá a la izquierda, y no quedarán satisfechos. Cada uno comerá la carne de su propio brazo:
-
+Manasés a Efraín, y Efraín a Manasés, y ambos contra Judá.  
 ¡Ay de los que decretan decretos injustos, y de los escritores que escriben decretos opresivos
 para privar a los necesitados de la justicia, y para despojar a los pobres de mi pueblo de sus derechos, para que las viudas sean su botín, y para que hagan del huérfano su presa!
 ¿Qué harás en el día de la visitación y en la desolación que vendrá de lejos? ¿A quién huirás en busca de ayuda? ¿Dónde dejarás tus riquezas?
@@ -19049,7 +19049,7 @@ Pero ahora, Yahvé, tú eres nuestro Padre. Nosotros somos la arcilla y tú nues
 No te enfades, Yahvé. No te acuerdes de la iniquidad para siempre. Mire y vea, se lo rogamos, todos somos tu gente.
 Tus ciudades sagradas se han convertido en un desierto. Sión se ha convertido en un desierto, Jerusalén una desolación.
 Nuestra santa y hermosa casa donde nuestros padres te alabaron se quema con fuego. Todos nuestros lugares placenteros están despojados.
-
+¿Te estarás quieto, oh Yahvé, sobre estas cosas?  
 “Me preguntan los que no preguntaron. Me encuentran los que no me buscaron. Dije: “Vedme, vedme”, a una nación que no se llamaba por mi nombre.
 He extendido mis manos todo el día a un pueblo rebelde, que andan por un camino que no es bueno, tras sus propios pensamientos;
 un pueblo que me provoca en la cara continuamente, sacrificando en los jardines, y quemando incienso en ladrillos;
@@ -19354,7 +19354,7 @@ Habla: “Dice Yahvé, “‘Los cadáveres de los hombres caerán como estiérc
 Yahvé dice, “No dejes que el sabio se gloríe en su sabiduría. No dejes que el poderoso se gloríe en su poder. No dejes que el rico se gloríe en sus riquezas.
 Pero el que se gloríe, que se gloríe en esto, que tiene entendimiento, y me conoce, que yo soy Yahvé, que ejerzo la bondad amorosa, la justicia y la rectitud en la tierra, porque yo me deleito en estas cosas”, dice Yahvé.
 “He aquí que vienen días — dice Yahvé — en que castigaré a todos los que se circuncidan sólo en su carne:
-
+a Egipto y a Judá, a Edom y a los hijos de Amón y de Moab, y a todos los que se rapan las sienes y habitan en el desierto; porque todas las naciones son incircuncisas, y toda la casa de Israel es incircuncisa de corazón».   
 ¡Escuchen la palabra que Yahvé les dice, casa de Israel!
 Dice el Señor, “No aprendas el camino de las naciones, y no te asustes por las señales del cielo; porque las naciones están consternadas por ellos.
 Porque las costumbres de los pueblos son una vanidad; porque uno corta un árbol del bosque, el trabajo de las manos del obrero con el hacha.
@@ -21093,11 +21093,11 @@ Los aceptaré como un aroma agradable cuando los saque de los pueblos y los reú
 Sabrás que yo soy Yahvé cuando te lleve a la tierra de Israel, al país que juré dar a tus padres.
 Allí os acordaréis de vuestros caminos y de todas vuestras obras en las que os habéis contaminado. Entonces os aborreceréis ante vuestros propios ojos por todos vuestros males que habéis cometido.
 Sabréis que yo soy Yahvé, cuando os haya tratado por amor a mi nombre, no según vuestros malos caminos, ni según vuestras corruptas acciones, casa de Israel”, dice el Señor Yahvé”.
-
-
-
-
-
+Vino a mí palabra de Yahvé, diciendo:   
+“Hijo de hombre, pon tu rostro hacia el sur, y derrama tu palabra hacia la parte austral, y profetiza contra el bosque del campo del sur.   
+Y dirás al bosque del sur: ‘Oye palabra de Yahvé: Así dice el Señor Yahvé: He aquí que yo enciendo en ti fuego, el cual consumirá en ti todo árbol verde y todo árbol seco; no se apagará la llama del fuego, y serán quemados en ella todos los rostros desde el sur hasta el norte.   
+Y verá toda carne que yo, Yahvé, lo encendí; no se apagará’ ”.   </div><div class='p'> 
+Y dije: “¡Ah, Señor Yahvé! Ellos dicen de mí: ‘¿No profiere este parábolas?’ ”.   
 La palabra de Yahvé vino a mí, diciendo:
 “Hijo de hombre, pon tu rostro hacia Jerusalén, y predica hacia los santuarios, y profetiza contra la tierra de Israel.
 Di a la tierra de Israel: “He aquí que yo estoy contra ti, y sacaré mi espada de su vaina, y cortaré de ti al justo y al impío.
@@ -22033,9 +22033,9 @@ Mientras la palabra estaba en la boca del rey, una voz vino del cielo, diciendo:
 Serás expulsado de los hombres y tu morada será con los animales del campo. Se te hará comer hierba como a los bueyes. Siete tiempos pasarán sobre ti, hasta que sepas que el Altísimo gobierna en el reino de los hombres, y lo da a quien él quiere’”.
 Esto se cumplió en la misma hora sobre Nabucodonosor. Fue expulsado de los hombres y comió hierba como los bueyes; y su cuerpo se mojó con el rocío del cielo hasta que su pelo creció como las plumas de las águilas, y sus uñas como las garras de las aves.
 Al final de los días yo, Nabucodonosor, levanté mis ojos al cielo, y mi entendimiento volvió a mí; y bendije al Altísimo, y alabé y honré al que vive para siempre, porque su dominio es un dominio eterno, y su reino de generación en generación.
-
-
-
+Todos los habitantes de la tierra son considerados como nada;  </div><div class='q2'>y él hace según su voluntad en el ejército del cielo,  </div><div class='q2'>y entre los habitantes de la tierra.  </div><div class='q'>Nadie puede detener su mano,  </div><div class='q2'>ni decirle: «¿Qué haces?»   </div><div class='mi'> 
+En ese mismo tiempo me fue devuelto el sentido; y la majestad de mi reino, mi dignidad y mi grandeza volvieron a mí. Mis consejeros y mis nobles me buscaron; y fui restablecido en mi reino, y se me añadió una mayor grandeza.   
+Ahora yo, Nabucodonosor, alabo, engrandezco y glorifico al Rey del cielo; porque todas sus obras son verdaderas, y sus caminos justos; y él puede humillar a los que andan con soberbia.   
 El rey Belsasar hizo un gran banquete a mil de sus señores, y bebió vino ante los mil.
 Belsasar, mientras probaba el vino, mandó que le trajeran los vasos de oro y de plata que Nabucodonosor, su padre, había sacado del templo que estaba en Jerusalén, para que el rey y sus señores, sus mujeres y sus concubinas bebieran de ellos.
 Entonces trajeron los vasos de oro que habían sido sacados del templo de la casa de Dios que estaba en Jerusalén, y el rey y sus señores, sus esposas y sus concubinas, bebieron de ellos.
@@ -22066,7 +22066,7 @@ TEKEL: se os pesa en la balanza y se os encuentra faltos.
 PERES: tu reino está dividido y entregado a los medos y a los persas”.
 Entonces Belsasar ordenó que vistieran a Daniel de púrpura y le pusieran un collar de oro al cuello, e hicieron proclamar sobre él que sería el tercer gobernante del reino.
 Aquella noche fue asesinado Belsasar, el rey caldeo.
-
+Y Darío el medo tomó el reino, siendo de unos sesenta y dos años de edad.   
 Quiso Darío poner sobre el reino a ciento veinte gobernadores locales, que debían estar en todo el reino;
 y sobre ellos a tres presidentes, de los cuales Daniel era uno, para que estos gobernadores locales les dieran cuenta, y el rey no sufriera ninguna pérdida.
 Entonces este Daniel se distinguió por encima de los presidentes y de los gobernadores locales, porque había en él un espíritu excelente; y el rey pensó en ponerlo sobre todo el reino.
@@ -22266,8 +22266,8 @@ Concibió de nuevo y dio a luz una hija. Y le dijo: “Llámala Lo-Ruhamah, porq
 Pero me apiadaré de la casa de Judá y la salvaré por Yahvé, su Dios, y no la salvaré con arco, espada, batalla, caballos o jinetes.”
 Cuando destetó a Lo-Ruhamah, concibió y dio a luz un hijo.
 Dijo: “Llámalo Lo-Ammi, porque no eres mi pueblo, y yo no seré el tuyo.
-
-
+Con todo, será el número de los hijos de Israel como la arena del mar, que no se puede medir ni contar. Y sucederá que, en el lugar donde se les dijo: ‘Vosotros no sois mi pueblo’, se les dirá: ‘Hijos del Dios viviente’.   
+Y se congregarán los hijos de Judá y los hijos de Israel, y nombrarán un solo jefe, y subirán de la tierra; porque el día de Jezreel será grande”.   
 “Di a tus hermanos: “¡Pueblo mío!” y a tus hermanas: “¡Mi amada!”
 ¡Discute con tu madre! Contad, porque no es mi mujer, tampoco soy su marido; y deja que aleje su prostitución de su rostro, y sus adulterios de entre sus pechos;
 para que no la desnude, y hacerla desnuda como en el día en que nació, y hacerla como un desierto, y la puso como tierra firme, y matarla de sed.
@@ -22416,7 +22416,7 @@ Mi pueblo está decidido a alejarse de mí. Aunque llamen al Altísimo, ciertame
 No ejecutaré el ardor de mi ira. No volveré para destruir a Efraín, porque yo soy Dios, y no un hombre, el Santo entre vosotros. No vendré con ira.
 Caminarán en pos de Yahvé, que rugirá como un león; porque rugirá, y los niños vendrán temblando desde el oeste.
 Vendrán temblando como un pájaro fuera de Egipto, y como una paloma de la tierra de Asiria; y los asentaré en sus casas”, dice Yahvé.
-
+Efraín me ha rodeado de mentira,  
 Efraín se alimenta del viento, y persigue el viento del este. Multiplica continuamente la mentira y la desolación. Hacen un pacto con Asiria, y el aceite se lleva a Egipto.
 Yahvé también tiene una controversia con Judá, y castigará a Jacob según sus caminos; según sus obras le pagará.
 En el vientre tomó a su hermano por el talón, y en su madurez contendió con Dios.
@@ -22447,7 +22447,7 @@ La culpa de Efraín está acumulada. Su pecado está almacenado.
 Los dolores de una mujer de parto caerán sobre él. Es un hijo imprudente, porque cuando es el momento, no viene a la apertura del vientre.
 Los rescataré del poder del Seol. ¡Los redimiré de la muerte! Muerte, ¿dónde están tus plagas? Sheol, ¿dónde está tu destrucción? “La compasión estará oculta a mis ojos.
 Aunque sea fructífero entre sus hermanos, vendrá un viento del este, el aliento de Yahvé subiendo desde el desierto; y su manantial se secará, y su fuente se secará. Saqueará el almacén del tesoro.
-
+Samaria será declarada culpable,  
 Israel, vuelve a Yahvé, tu Dios; porque has caído por tu pecado.
 Toma las palabras contigo y vuelve a Yahvé. Dile: “Perdona todos nuestros pecados, y aceptar lo que es bueno; por lo que ofrecemos toros como juramos de nuestros labios.
 Asiria no puede salvarnos. No vamos a montar a caballo; ni diremos nunca más a la obra de nuestras manos: “¡Dioses nuestros!”. porque en ti el huérfano encuentra misericordia”.
@@ -22505,32 +22505,32 @@ Las eras estarán llenas de trigo, y las cubas rebosarán de vino nuevo y aceite
 Te devolveré los años que se ha comido la langosta, la gran langosta, el saltamontes y la oruga, mi gran ejército, que envié entre vosotros.
 Tendrás mucho que comer y estarás satisfecho, y alabarán el nombre de Yahvé, su Dios, que ha tratado maravillosamente contigo; y mi pueblo nunca más será decepcionado.
 Sabrás que estoy en medio de Israel, y que yo soy Yahvé, tu Dios, y no hay otro; y mi pueblo nunca más será decepcionado.
-
-
-
-
-
+“Y después de esto derramaré mi Espíritu sobre toda carne;  </div><div class='q2'>y profetizarán vuestros hijos y vuestras hijas;  </div><div class='q2'>vuestros ancianos soñarán sueños,  </div><div class='q2'>y vuestros jóvenes verán visiones.   </div><div class='q'> 
+Y también sobre los siervos y sobre las siervas derramaré mi Espíritu  </div><div class='q2'>en aquellos días.   </div><div class='q'> 
+Y daré prodigios en el cielo y en la tierra:  </div><div class='q2'>sangre, fuego y columnas de humo.   </div><div class='q'> 
+El sol se convertirá en tinieblas,  </div><div class='q2'>y la luna en sangre,  </div><div class='q2'>antes que venga el día grande y espantoso de Yahvé.   </div><div class='q'> 
+Y todo aquel que invoque el nombre de Yahvé será salvo;  
 “Porque, he aquí, en aquellos días, y en ese tiempo, cuando restaure la fortuna de Judá y Jerusalén,
 Reuniré a todas las naciones, y los hará descender al valle de Josafat; y allí ejecutaré el juicio de mi pueblo sobre ellos, y por mi herencia, Israel, a quien han dispersado entre las naciones. Han dividido mi tierra,
 y han echado suertes para mi pueblo, y han dado a un niño por una prostituta, y vendieron una muchacha por vino, para que bebieran.
 “Sí, y qué sois para mí, Tiro y Sidón, y todas las regiones de Filistea? ¿Me pagarás? Y si me pagas, Te devolveré rápida y velozmente el pago en tu propia cabeza.
 Porque has tomado mi plata y mi oro, y han llevado mis mejores tesoros a sus templos,
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+y habéis vendido los hijos de Judá y los hijos de Jerusalén a los hijos de los griegos,  </div><div class='q2'>para alejarlos de sus fronteras.   </div><div class='q'> 
+He aquí, yo los levantaré del lugar donde los habéis vendido,  </div><div class='q2'>y haré recaer la paga sobre vuestra cabeza;   </div><div class='q'> 
+y venderé vuestros hijos y vuestras hijas en manos de los hijos de Judá,  </div><div class='q2'>y ellos los venderán a los sabeos,  </div><div class='q2'>a una nación lejana;  </div><div class='q2'>porque Yahvé lo ha dicho».   </div><div class='b'> &#160; </div> <div class='q'> 
+Proclamad esto entre las naciones:  </div><div class='q2'>“¡Preparaos para la guerra!  </div><div class='q2'>Despertad a los valientes.  </div><div class='q'>Que se acerquen todos los hombres de guerra.  </div><div class='q2'>Que suban.   
+Forjad espadas de vuestros azadones,  </div><div class='q2'>y lanzas de vuestras hoces.  </div><div class='q2'>Diga el débil: «Fuerte soy».   </div><div class='q'> 
+Juntaos y venid, todas las naciones de alrededor,  </div><div class='q2'>y congregaos”.  </div><div class='q'>Haz descender allí, oh Yahvé, a tus valientes.   </div><div class='q'> 
+«Despiértense las naciones,  </div><div class='q2'>y suban al valle de Josafat;  </div><div class='q2'>porque allí me sentaré para juzgar a todas las naciones de alrededor.   </div><div class='q'> 
+Meted la hoz,  </div><div class='q2'>porque la mies está madura.  </div><div class='q2'>Venid, pisad, porque el lagar está lleno;  </div><div class='q2'>las cubas rebosan, porque grande es la maldad de ellos».   </div><div class='q'> 
+¡Multitudes, multitudes en el valle de la decisión!  </div><div class='q2'>Porque cercano está el día de Yahvé en el valle de la decisión.   </div><div class='q'> 
+El sol y la luna se oscurecen,  </div><div class='q2'>y las estrellas retiran su resplandor.   </div><div class='q'> 
+Y Yahvé rugirá desde Sión,  </div><div class='q2'>y dará su voz desde Jerusalén;  </div><div class='q2'>y los cielos y la tierra temblarán.  </div><div class='q2'>Pero Yahvé será el refugio de su pueblo,  </div><div class='q2'>y la fortaleza de los hijos de Israel.   </div><div class='q'> 
+«Y sabréis que yo soy Yahvé vuestro Dios,  </div><div class='q2'>que habito en Sión, mi santo monte.  </div><div class='q'>Entonces Jerusalén será santa,  </div><div class='q2'>y los extraños no volverán a pasar por ella.   </div><div class='q'> 
+Y sucederá en aquel día,  </div><div class='q2'>que los montes destilarán mosto,  </div><div class='q2'>los collados fluirán con leche,  </div><div class='q2'>y por todos los arroyos de Judá correrán las aguas;  </div><div class='q2'>y saldrá un manantial de la casa de Yahvé,  </div><div class='q2'>y regará el valle de Sitim.   </div><div class='q'> 
+Egipto será una desolación,  </div><div class='q2'>y Edom será un desierto desolado,  </div><div class='q2'>por la violencia hecha a los hijos de Judá,  </div><div class='q2'>porque derramaron sangre inocente en su tierra.   </div><div class='q'> 
+Pero Judá será habitada para siempre,  </div><div class='q2'>y Jerusalén de generación en generación.   </div><div class='q'> 
+Y limpiaré la sangre de ellos,  
 
 
 
@@ -22735,7 +22735,7 @@ Sin embargo, los hombres remaron con ahínco para devolverlos a tierra, pero no 
 Entonces clamaron a Yahvé y dijeron: “Te rogamos, Yahvé, te rogamos que no nos dejes morir por la vida de este hombre, y que no hagas recaer sobre nosotros la sangre inocente; porque tú, Yahvé, has hecho lo que te ha parecido.”
 Entonces tomaron a Jonás y lo arrojaron al mar; y el mar cesó su furia.
 Entonces los hombres temieron mucho a Yahvé, ofrecieron un sacrificio a Yahvé e hicieron votos.
-
+Yahvé preparó un gran pez para que se tragara a Jonás; y Jonás estuvo en el vientre del pez tres días y tres noches.   
 Entonces Jonás oró a Yahvé, su Dios, desde el vientre del pez.
 Dijo, “Llamé a causa de mi aflicción a Yahvé. Me respondió. Desde el vientre del Seol lloré. Has oído mi voz.
 Porque me arrojaste a las profundidades, en el corazón de los mares. El diluvio estaba a mi alrededor. Todas tus olas y tus olas pasaron sobre mí.
@@ -22837,7 +22837,7 @@ Cortaré las ciudades de tu tierra y derribará todas sus fortalezas.
 Destruiré la brujería de tu mano. No tendrás adivinos.
 Cortaré de entre vosotros vuestras imágenes grabadas y vuestras columnas; y no adorarás más la obra de tus manos.
 Arrancaré de entre ustedes sus postes de Asera; y destruiré sus ciudades.
-
+Y con ira y con furor ejecutaré venganza  
 Escucha ahora lo que dice Yahvé: “Levántate, alega tu caso ante las montañas, y deja que las colinas escuchen lo que tienes que decir.
 Oíd, montañas, la acusación de Yahvé, y vosotros, cimientos perdurables de la tierra; porque Yahvé tiene un caso contra su pueblo, y se enfrentará a Israel.
 Pueblo mío, ¿qué te he hecho? ¿Cómo te he agobiado? ¡Respóndeme!
@@ -22888,7 +22888,7 @@ Ha salido de ti uno que trama el mal contra Yahvé, que aconseja la maldad.
 Dice el Señor: “Aunque estén en plenitud de facultades y sean igualmente numerosos, así serán cortados y pasarán. Aunque te he afligido, no te afligiré más.
 Ahora romperé su yugo de encima de ti, y romperé sus ataduras”.
 Yahvé ha ordenado con respecto a ti: “No habrá más descendientes que lleven tu nombre. De la casa de tus dioses, cortaré la imagen grabada y la imagen fundida. Haré tu tumba, porque eres vil”.
-
+¡He aquí sobre los montes los pies del que trae buenas nuevas, del que anuncia la paz! Celebra, Judá, tus fiestas, cumple tus votos; porque nunca más pasará por ti el malvado; ha sido totalmente exterminado.   
 El que destroza ha subido contra ti. ¡Guarda la fortaleza! ¡Vigila el camino! ¡Fortalece tu cintura! ¡Fortalece tu poder con fuerza!
 Porque Yahvé restablece la excelencia de Jacob como la excelencia de Israel, pues los destructores los han destruido y han arruinado sus sarmientos.
 El escudo de sus valientes es de color rojo. Los valientes van de escarlata. Los carros brillan con acero en el día de su preparación, y las lanzas de pino se blanden.
@@ -23086,10 +23086,10 @@ El ángel que hablaba conmigo me dijo: “Proclama, diciendo: El Señor de los E
 Estoy muy enojado con las naciones que están tranquilas; porque me disgusté un poco, pero ellas aumentaron la calamidad.”
 Por eso dice Yahvé: “He vuelto a Jerusalén con misericordia. Mi casa será edificada en ella — dice el Señor de los Ejércitos — y una línea se extenderá sobre Jerusalén”.
 “Proclamad además, diciendo: “El Señor de los Ejércitos dice: “Mis ciudades volverán a rebosar de prosperidad, y el Señor volverá a consolar a Sión, y volverá a elegir a Jerusalén””.
-
-
-
-
+Levanté los ojos y vi, y he aquí cuatro cuernos.   
+Le pregunté al ángel que hablaba conmigo: «¿Qué son estos?».  </div><div class='p'>Me respondió: «Estos son los cuernos que han dispersado a Judá, Israel y Jerusalén».   </div><div class='p'> 
+El Señor me mostró cuatro artesanos.   
+Entonces pregunté: «¿Qué vienen a hacer estos?».  
 Levanté los ojos y vi, y he aquí, un hombre con un cordel de medir en la mano.
 Entonces pregunté: “¿Adónde vas?” Me dijo: “Para medir Jerusalén, para ver cuál es su anchura y cuál su longitud”.
 He aquí que el ángel que hablaba conmigo salió, y otro ángel salió a su encuentro,
@@ -23339,12 +23339,12 @@ Entonces volverás y discernirás entre el justo y el impío, entre el que sirve
 
 
 
-
-
-
-
-
-
+«Porque he aquí que llega el día, ardiente como un horno, en que todos los soberbios y todos los que obran la maldad serán como rastrojo. El día que viene los quemará», dice el Señor de los Ejércitos, «de modo que no les dejará ni raíz ni rama.   
+Pero para vosotros, los que teméis mi nombre, nacerá el sol de justicia con la sanidad en sus alas. Saldréis y saltaréis como terneros del establo.   
+Aplastaréis a los impíos, porque serán ceniza bajo las plantas de vuestros pies en el día en que yo actúe», dice el Señor de los Ejércitos.   </div><div class='p'> 
+«Acordaos de la ley de Moisés, mi siervo, la cual le ordené en Horeb para todo Israel, con sus estatutos y ordenanzas.   </div><div class='p'> 
+He aquí que yo os envío al profeta Elías antes de que llegue el día grande y terrible de Yahvé.   
+Él hará volver el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres, no sea que yo venga y hiera la tierra con maldición».   
 El libro de la genealogía de Jesucristo, hijo de David, hijo de Abraham.
 Abraham fue el padre de Isaac. Isaac fue el padre de Jacob. Jacob fue el padre de Judá y sus hermanos.
 Judá fue el padre de Fares y Zara por Tamar. Fares fue el padre de Esrom. Esrom fue el padre de Aram.
@@ -27826,7 +27826,7 @@ Pues habéis traído aquí a estos hombres, que no son ni ladrones de templos ni
 Por tanto, si Demetrio y los artesanos que están con él tienen algún asunto contra alguien, los tribunales están abiertos y hay procónsules. Que se acusen unos a otros.
 Pero si buscan algo sobre otros asuntos, se resolverá en la asamblea ordinaria.
 Porque, en efecto, corremos el peligro de ser acusados en relación con el motín de hoy, sin que haya ninguna causa. Con respecto a ella, no podríamos dar cuenta de este alboroto”.
-
+Y habiendo dicho esto, despidió la asamblea.   
 Cuando cesó el alboroto, Pablo mandó llamar a los discípulos, se despidió de ellos y partió para ir a Macedonia.
 Después de recorrer aquellas tierras y de animarles con muchas palabras, llegó a Grecia.
 Después de haber pasado tres meses allí, y cuando estaba a punto de embarcarse para Siria, los judíos tramaron un complot contra él, por lo que decidió volver por Macedonia.
