@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ísu Káráísitini akúníꞌo uráan-aai. Ísun-aíwáꞌná Téfítin-iye. Téfítin-aíwáꞌná Émbaramun-iye.
 Émbaramu Áísáakimba maꞌankówana Áísáaki Yékopumba maꞌankówana Yékopu Yúndaa-iyai afarawainonda matinkówana
 Yúndaa Pérésinte Sáraante matínkaraimba tinówa Témaan-iye. Pérési Éséronimba maꞌankówana Éséroni Árámumba maꞌankówana
@@ -27825,8 +27691,7 @@ Minááí ímba kanaaꞌá taraisónááfo seyaafá aseréꞌa ímba sáwíꞌan
 Mindárai ámáán-daumpakemba ímba umémbá ésarai kentáásí maníꞌ-íníntáfésarai ímba símai sáwíꞌa urááyaꞌa úwoi tíꞌmaeꞌa maankáꞌá tiyáawe.
 Témítiriyasiye wení kísau-waasiye aaí simátinkanae sésamo ésa aaimó simátinkai-kanaa úwoi wéraiye. Óraaꞌ-waasi méraamba pósa aaí símai kaweꞌá uwátinkanaawe.
 Énifo kembiwímó fíꞌon-aaimo wérainaꞌo éꞌa seyaafáꞌ-wáásímó túwaandu ompímbá símai kaweꞌá uwásuwanaawe.
-Kesáámó aaifintáámó méraandasa káféꞌo tíyáananasaamo Rómu-kamani-waasi tésamo tasísai ésasaamo nóin-aaiyakena tiyááomo síyata kesáámó senda-ááísá ímba wéraiye.
-Aúfáímo agaún-kwaasigo simátimena túwaandu urón-kwaasi tiꞌmátuwowasa kóuraawe.   
+Kesáámó aaifintáámó méraandasa káféꞌo tíyáananasaamo Rómu-kamani-waasi tésamo tasísai ésasaamo nóin-aaiyakena tiyááomo síyata kesáámó senda-ááísá ímba wéraiye. Aúfáímo agaún-kwaasigo simátimena túwaandu urón-kwaasi tiꞌmátuwowasa kóuraawe.
 Miwí táái taiꞌówana Póro Ísuni aampaꞌó kun-kwáásí táántowasa tuwaná miwítí imáyáa símai kaweꞌá uwátinkena séna Ísun-aai aantemba maimái tirumpimbá máráaro séna énifo méwaro séna tiyuwéna Máséndóniyaa-marafaꞌa wémena
 mifáꞌá naaóꞌ-naoꞌa wénena Ísuni aampaꞌó kun-kwáásísáféna áfááraumai simátímaꞌmaena núwasa tirunkó kaweꞌá úwana tiyuwéna Kíríki-marafaꞌa wémena
 koména kaumbo-wíyómbá maisuwéna nompín-táómpimba Síriyaa-marafaꞌa kónae séna úwasa Yúndaa-waasi wembó tufuwónae sumbá iséna ifátuwena Máséndóniyaa-marafaꞌa marapáꞌá kónaumne súwasa
@@ -29257,7 +29122,6 @@ Kentópaꞌo kondá sáwíꞌo ontáféꞌa fasiꞌaén-ááí kosimátimunafo s
 Kesí waásisono. Kaweꞌ-úmai méꞌa kaweꞌ-ámbá arááíwaeꞌa súndantemba éꞌa mimbórá-ímáyáá úmai méꞌa faru úmai méraaro. Miyámó íyanamo éna Maníkó arumbá tiména farumó uwátínkáíwai kembiwíséꞌa méíniye.
 Maníkóní akúníꞌo ontáféꞌa moórá-mora tiyáámba tíméro.
 Maníkóní waási maankáꞌó méraawi kembiwísáfésa kaweꞌ-úmai méraaro wésewe.
-Fasiꞌaénkó Ísu Káráísiti úwoi túwaꞌnai isaná Maníkó arumbá tímísana wení Ufaen-ámútánkó kembiwíséꞌa méraisaꞌa mimbóráíꞌa úmai méraantafeꞌa inaí súne.  
 Kemá Póro maanáúfáí agai-timúmpo Fasiꞌaénkóní waási Kárésíyaa-marafaꞌa méraawi ísáaro. Kesétaamo Fasiꞌaénkóní waásimo keséꞌo méraawiye kembiwísáféta séta kaweꞌ-úmai méraaro wésune. Ísu Káráísitiye Maníkó kentáásifowama Ísumbo pukáimpinkembo íyáfasinankaraiwaiye kentáfésarai sésarai aantá-waasi-iꞌa éma kesáái kosimátímaꞌmae núwo sésarai siꞌmákaayamba ímba waási miwítí imáyáafinkemba siꞌmákaafo Maníkó wení imáyáafinkemba siꞌmákaifo ísáaro.
 <range>
 Maníkó kentáásifowawe Fasiꞌaénkó Ísu Káráísitiye úwoi túwaꞌnai esarai faru wéuwatinkaayantafeꞌa inaimá wésune.

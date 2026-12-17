@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dzoobe Qesamane Name: Dzesu Kiristui Abarahamu ma Tabitiho sooro ma sainata biranatetaho ttari erani.
 Oi Abarahamui Isakaho mai ma Isakaho khatai Dzakopo. Qate Dzakopoho khametoi apene bahe Dzuta ma nomamane noho (nokoi tupu 12 naateta).
 Ma Dzutai Ttamarake naatemi nopoho khameto biranateta oi Pare ma Dzara. Qate Pareho khata noi Esiromu ma Esiromuho khataio Aramu.
@@ -27825,8 +27691,7 @@ Oonita haba minarata apei oke ruume naataqu? Oonomai baamuhe, qupa nikeho kebara
 Abiho obera hiibaino. Nokoi neemi guhu napahota teqaha quba teeke aima dzukubara ma neemi Attemi Ttianake te ngiingi eetara.
 Mae Temettero ma abi noho nokoi abi teehoke nookami qanga naatoraiqako noo ma kahosa hiibaqu bodza dzamonatemi Kiape oorai nokoho torota hiibare.
 Mae nikemaeho noo teei ooraiqako bosa qobaqobaho garubata aima tuumare.
-Oonihe nikei poike ikoiko eesuhimi sepeke qaa biranatare eete oho noo qubake abi qiba napaho qaru hiiremi napa tuumaqi tee ma teeke hiimi nookami baamu isanataqu.
-Qateqa qetaqeta abi oke hiiremi garuba nookaqi sakabata.   
+Oonihe nikei poike ikoiko eesuhimi sepeke qaa biranatare eete oho noo qubake abi qiba napaho qaru hiiremi napa tuumaqi tee ma teeke hiimi nookami baamu isanataqu. Qateqa qetaqeta abi oke hiiremi garuba nookaqi sakabata.
 Noo ma nooaga oi baamu naasumi Pauroi sobasoba tupuho quba hiiremi baami qogo ma saga hiireqi Maketonia habata tuumata.
 Haba oke dzongobete tuusuqi sobasoba tupu qaata nokoke qogo hiire tatangaiteqi tuuma qaaramuti Girisi habata biranateta.
 Ota dzasidza taparike qaaramuti besata qura sisima aima Siria habata tuumare hiiremi Dzuta abi ota qaa mootomi tete mainake aimare hiireqi Maketonia habata tuumata.
@@ -29257,7 +29122,6 @@ Nanai nikeho neseta isanataama naatemi nike beedzae aimaqu oke nana nookami bamu
 Oonita Dzairamane name nike keba ma dzapata ooqa qupa teenaite qesa kokora eetemi Ohonga dzasa ma hasuho maikhatai nikeke tuuhoro qaarakoi.
 Qate Kiristuho okoma boto tupu erana oorai nokoi nikeho dzoobe hiire. Oonita nike qaheuba baura napameke qupadzomaqi qesa kanabete oorare. Oionita Dzesu Kiristu Soopara napemeho baruna heena ma Ohonga Maiho dzasa ma Qaheuba Sumasaho ttaiqa oi gama nikeke bakena geema qaarare, aipo. Anaio Pauro
 <range>
-
 Dzoobe Dzairamane: Anai Pauro, Qaru abi. Oonihe, anai abiho qaru khata oonidzara. Ma abi teqaha anake dzoobiremi baabara, baamu. Ohonga Mai noi Dzesu Kiristuke baata neta ai tukutomi noi hiiremi anai noqaho qaru abi naate oorai. Dzairamane qesa ma nanai noorake qeeteqi Garata habaho oko ma boto tupu nikeho toro dzoobiremi tuusubi.
 <range>
 Ohonga Mai ma Dzesu Kiristu Sopara napaho nopoi hiiremi keba ma dzapa nikeho torota biranatare.

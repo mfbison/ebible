@@ -926,7 +926,7 @@ Et Laban dit à Jacob: Voici ce monceau de pierres; et voici le monument que j'a
 Ce monceau est témoin, et ce monument est témoin, que je ne passerai point ce monceau, en allant vers toi, et que tu ne passeras point ce monceau et ce monument, en venant vers moi, pour nous nuire l'un à l'autre.
 Que le Dieu d'Abraham et le Dieu de Nachor, le Dieu de leur père, juge entre nous! Et Jacob jura par Celui que craignait Isaac, son père.
 Et Jacob offrit un sacrifice sur la montagne; et il invita ses frères à manger le pain. Ils mangèrent donc le pain, et passèrent la nuit sur la montagne.
-Et Laban se leva de bon matin, baisa ses fils et ses filles, et les bénit, et s'en alla. Ainsi Laban retourna chez lui.   
+Et Laban se leva de bon matin, baisa ses fils et ses filles, et les bénit, et s'en alla. Ainsi Laban retourna chez lui.
 Et Jacob continua son chemin, et des anges de Dieu le rencontrèrent.
 Et Jacob dit, quand il les eut vus: C'est le camp de Dieu! Et il appela ce lieu-là, Mahanaïm (les deux camps).
 Et Jacob envoya des messagers devant lui vers Ésaü, son frère, au pays de Séir, aux champs d'Édom.
@@ -959,7 +959,6 @@ Et Jacob l'interrogea, et dit: Apprends-moi ton nom, je te prie. Et il répondit
 Et Jacob nomma le lieu, Péniel (face de Dieu); car, dit-il, j'ai vu Dieu face à face et mon âme a été délivrée.
 Et le soleil se leva pour lui, dés qu'il eut passé Péniel; et il boitait de la hanche.
 C'est pourquoi, jusqu'à ce jour, les enfants d'Israël ne mangent point le muscle de la cuisse, qui est à l'emboîture de la hanche, parce que cet homme toucha l'emboîture de la hanche de Jacob, au muscle de la cuisse.
-
 Et Jacob leva les yeux et regarda. Et voici, Ésaü venait, et quatre cents hommes avec lui. Alors il répartit les enfants entre Léa, Rachel, et les deux servantes.
 Et il plaça en tête les servantes et leurs enfants; Léa et ses enfants ensuite, et Rachel et Joseph au dernier rang.
 Quant à lui, il passa devant eux, et se prosterna en terre sept fois, jusqu'à ce qu'il se fût approché de son frère.
@@ -1710,10 +1709,6 @@ Mais les magiciens d'Égypte firent la même chose par leurs enchantements. Et l
 Et Pharaon s'en retourna et vint en sa maison, et ne rendit pas même son cœur attentif à tout cela.
 Or, tous les Égyptiens creusèrent autour du fleuve pour trouver de l'eau à boire, car ils ne pouvaient pas boire de l'eau du fleuve.
 Et il se passa sept jours, après que l'Éternel eut frappé le fleuve.
-
-
-
-
 Puis l'Éternel dit à Moïse: Va vers Pharaon, et dis-lui: Ainsi a dit l'Éternel: Laisse aller mon peuple, afin qu'il me serve.
 Si tu refuses de le laisser aller, voici, je vais frapper du fléau des grenouilles tout ton territoire.
 Et le fleuve foisonnera de grenouilles, qui monteront et entreront dans ta maison, et dans la chambre où tu couches, et sur ton lit, et dans la maison de tes serviteurs, et parmi ton peuple, et dans tes fours, et dans tes huches.
@@ -1742,10 +1737,10 @@ Alors Pharaon appela Moïse et Aaron, et dit: Allez, sacrifiez à votre Dieu dan
 Mais Moïse dit: Il n'est pas convenable de faire ainsi; car ce que nous sacrifierions à l'Éternel notre Dieu, serait en abomination aux Égyptiens. Voici, si nous offrions, sous leurs yeux, des sacrifices qui sont en abomination aux Égyptiens, ne nous lapideraient-ils pas?
 Nous irons le chemin de trois jours dans le désert, et nous sacrifierons à l'Éternel notre Dieu, comme il nous dira.
 Alors Pharaon dit: Je vous laisserai aller pour sacrifier à l'Éternel votre Dieu dans le désert, seulement vous n'irez pas plus loin. Intercédez pour moi.
-Et Moïse dit: Voici, je sors d'auprès de toi, et j'intercéderai auprès de l'Éternel; et demain les insectes s'éloigneront de Pharaon, de ses serviteurs, et de son peuple. Seulement que Pharaon ne continue point à tromper, en ne laissant point aller le peuple pour sacrifier à l'Éternel.   
-Alors Moïse sortit d'auprès de Pharaon, et intercéda auprès de l'Éternel.   
-Et l'Éternel fit selon la parole de Moïse, et les insectes s'éloignèrent de Pharaon, de ses serviteurs, et de son peuple; il n'en resta pas un seul.   
-Mais Pharaon appesantit son cœur encore cette fois, et ne laissa point aller le peuple.   
+Et Moïse dit: Voici, je sors d'auprès de toi, et j'intercéderai auprès de l'Éternel; et demain les insectes s'éloigneront de Pharaon, de ses serviteurs, et de son peuple. Seulement que Pharaon ne continue point à tromper, en ne laissant point aller le peuple pour sacrifier à l'Éternel.
+Alors Moïse sortit d'auprès de Pharaon, et intercéda auprès de l'Éternel.
+Et l'Éternel fit selon la parole de Moïse, et les insectes s'éloignèrent de Pharaon, de ses serviteurs, et de son peuple; il n'en resta pas un seul.
+Mais Pharaon appesantit son cœur encore cette fois, et ne laissa point aller le peuple.
 Alors l'Éternel dit à Moïse: Va vers Pharaon, et dis-lui: Ainsi a dit l'Éternel, le Dieu des Hébreux: Laisse aller mon peuple, afin qu'il me serve;
 Car si tu refuses de les laisser aller, et si tu les retiens encore,
 Voici, la main de l'Éternel sera sur ton bétail qui est aux champs, sur les chevaux, sur les ânes, sur les chameaux, sur les bœufs et sur les brebis: il y aura une très grande mortalité.
@@ -2117,7 +2112,6 @@ Si quelqu'un ouvre une fosse ou si quelqu'un creuse une fosse, et ne la couvre p
 Le maître de la fosse fera restitution; il rendra de l'argent à leur maître; mais ce qui est mort sera à lui.
 Et si le bœuf de quelqu'un blesse le bœuf de son prochain, et qu'il en meure, ils vendront le bœuf vivant et en partageront l'argent, et ils partageront aussi le bœuf mort.
 S'il est notoire qu'auparavant le bœuf avait accoutumé de heurter de sa corne, et que son maître ne l'ait point gardé, il devra rendre bœuf pour bœuf; mais le bœuf mort sera à lui.
-
 Si un homme dérobe un bœuf, ou un agneau, et le tue ou le vend, il restituera cinq bœufs pour le bœuf, et quatre agneaux pour l'agneau.
 Si le larron est trouvé faisant effraction, et est frappé à mort, celui qui l'aura frappé ne sera point coupable de meurtre.
 Mais si le soleil était levé sur lui, il sera coupable de meurtre. Le voleur fera donc restitution; s'il n'a pas de quoi, il sera vendu pour son vol.
@@ -2148,7 +2142,7 @@ Car c'est sa seule couverture, c'est son vêtement pour couvrir sa peau. Dans qu
 Tu ne blasphémeras point Dieu, et tu ne maudiras point le prince de ton peuple.
 Tu ne différeras point le tribut de ce qui remplit ton grenier et de ce qui découle de ton pressoir. Tu me donneras le premier-né de tes fils.
 Tu en feras de même de ton bœuf, de tes brebis; leur premier-né sera sept jours avec sa mère, au huitième jour tu me le donneras.
-Vous me serez des hommes saints, et vous ne mangerez point de chair déchirée aux champs par les bêtes sauvages, vous la jetterez aux chiens.   
+Vous me serez des hommes saints, et vous ne mangerez point de chair déchirée aux champs par les bêtes sauvages, vous la jetterez aux chiens.
 Tu ne sèmeras point de faux bruit; ne prête point la main au méchant pour être faux témoin.
 Tu ne suivras point la multitude pour faire le mal; et lorsque tu témoigneras dans un procès, tu ne te détourneras point pour suivre le plus grand nombre et pervertir le droit.
 Tu ne favoriseras point le pauvre en son procès.
@@ -2854,13 +2848,6 @@ Il restituera ce en quoi il aura péché à l'égard du sanctuaire, en y ajoutan
 Et lorsque quelqu'un péchera, en faisant, sans le savoir, contre l'un des commandements de l'Éternel, ce qui ne doit pas se faire, il sera coupable et portera son iniquité.
 Il amènera donc au sacrificateur, en sacrifice pour le délit, un bélier sans défaut, pris du troupeau, d'après ton estimation; et le sacrificateur fera pour lui expiation de la faute qu'il a commise par erreur, et sans le savoir, et il lui sera pardonné.
 C'est un sacrifice pour le délit: il s'est rendu coupable envers l'Éternel.
-
-
-
-
-
-
-
 L'Éternel parla aussi à Moïse, en disant:
 Lorsque quelqu'un péchera et commettra une prévarication envers l'Éternel, en mentant à son prochain au sujet d'un dépôt, d'une chose qu'on lui a confiée, d'un vol, ou en agissant injustement envers son prochain;
 Ou s'il a trouvé une chose perdue, et qu'il mente à ce sujet; ou s'il jure faussement, concernant quelqu'une des choses dans lesquelles l'homme pèche en les faisant;
@@ -2884,13 +2871,13 @@ Voici l'offrande d'Aaron et de ses fils, qu'ils offriront à l'Éternel, au jour
 Elle sera apprêtée sur une plaque avec de l'huile; tu l'apporteras mélangée; tu offriras les pièces cuites de l'offrande divisée en morceaux, en agréable odeur à l'Éternel.
 Et celui de ses fils qui sera oint sacrificateur à sa place, fera cette offrande; c'est une ordonnance perpétuelle devant l'Éternel: on la fera fumer tout entière.
 Et toute offrande de sacrificateur sera consumée entièrement; on n'en mangera pas.
-L'Éternel parla aussi à Moïse, en disant:   
-Parle à Aaron et à ses fils, en disant: Voici la loi du sacrifice pour le péché: Le sacrifice pour le péché sera égorgé devant l'Éternel dans le lieu où l'on égorge l'holocauste; c'est une chose très sainte.   
-Le sacrificateur qui offrira le sacrifice pour le péché, le mangera; il sera mangé dans un lieu saint, dans le parvis du tabernacle d'assignation.   
-Quiconque en touchera la chair, sera sanctifié, et s'il en rejaillit du sang sur un vêtement, tu laveras dans un lieu saint ce vêtement sur lequel il aura rejailli.   
-Le vase de terre dans lequel il aura cuit sera brisé; mais s'il a cuit dans un vase d'airain, il sera écuré et lavé dans l'eau.   
-Tout mâle parmi les sacrificateurs en mangera:   
-C'est une chose très sainte. Mais nul sacrifice pour le péché, dont il sera porté du sang dans le tabernacle d'assignation, pour faire expiation dans le sanctuaire, ne sera mangé: il sera brûlé au feu.   
+L'Éternel parla aussi à Moïse, en disant:
+Parle à Aaron et à ses fils, en disant: Voici la loi du sacrifice pour le péché: Le sacrifice pour le péché sera égorgé devant l'Éternel dans le lieu où l'on égorge l'holocauste; c'est une chose très sainte.
+Le sacrificateur qui offrira le sacrifice pour le péché, le mangera; il sera mangé dans un lieu saint, dans le parvis du tabernacle d'assignation.
+Quiconque en touchera la chair, sera sanctifié, et s'il en rejaillit du sang sur un vêtement, tu laveras dans un lieu saint ce vêtement sur lequel il aura rejailli.
+Le vase de terre dans lequel il aura cuit sera brisé; mais s'il a cuit dans un vase d'airain, il sera écuré et lavé dans l'eau.
+Tout mâle parmi les sacrificateurs en mangera:
+C'est une chose très sainte. Mais nul sacrifice pour le péché, dont il sera porté du sang dans le tabernacle d'assignation, pour faire expiation dans le sanctuaire, ne sera mangé: il sera brûlé au feu.
 Voici la loi du sacrifice pour le délit; c'est une chose très sainte.
 Dans le lieu où l'on égorge l'holocauste, on égorgera la victime du sacrifice pour le délit; et l'on en répandra le sang sur l'autel tout autour.
 Puis on en offrira toute la graisse, la queue, la graisse qui couvre les entrailles,
@@ -4241,21 +4228,21 @@ Et la terre ouvrit sa bouche, et les engloutit avec leurs familles, et tous les 
 Ils descendirent, eux et tout ce qui leur appartenait, vivants au Sépulcre, et la terre les couvrit; et ils périrent du milieu de l'assemblée.
 Et tout Israël, qui était autour d'eux, s'enfuit à leur cri; car ils disaient: Prenons garde que la terre ne nous engloutisse!
 Et un feu sortit, de la part de l'Éternel, et dévora les deux cent cinquante hommes qui offraient le parfum.
-Puis l'Éternel parla à Moïse, en disant:   
-Dis à Éléazar, fils d'Aaron, le sacrificateur, qu'il ramasse les encensoirs du milieu de l'embrasement, et répands-en le feu au loin; car ils ont été consacrés.   
-Quant aux encensoirs de ceux qui ont péché contre leurs âmes, qu'on en fasse de larges plaques pour couvrir l'autel. Puisqu'ils les ont présentés devant l'Éternel, ils ont été consacrés; et ils serviront de signe aux enfants d'Israël.   
-Éléazar, le sacrificateur, prit donc les encensoirs d'airain qu'avaient présentés ceux qui avaient été brûlés, et l'on en fit des plaques pour couvrir l'autel,   
-En mémorial aux enfants d'Israël, afin qu'un étranger, qui n'est point de la race d'Aaron, ne s'approche point pour faire fumer le parfum devant l'Éternel, et qu'il ne soit comme Coré et comme ceux qui s'assemblèrent avec lui, ainsi que l'Éternel le lui avait dit par Moïse.   
-Or le lendemain, toute l'assemblée des enfants d'Israël murmura contre Moïse et contre Aaron, en disant: Vous avez fait mourir le peuple de l'Éternel.   
-Et il arriva, comme l'assemblée se formait contre Moïse et contre Aaron, qu'ils regardèrent vers le tabernacle d'assignation, et voici, la nuée le couvrit, et la gloire de l'Éternel apparut.   
-Et Moïse et Aaron vinrent devant le tabernacle d'assignation.   
-Et l'Éternel parla à Moïse, en disant:   
-Otez-vous du milieu de cette assemblée, et je les consumerai en un moment. Mais ils tombèrent sur leurs visages,   
-Et Moïse dit à Aaron: Prends l'encensoir, mets-y du feu de dessus l'autel et déposes-y du parfum, et va promptement vers l'assemblée, et fais l'expiation pour eux; car l'indignation est sortie de devant l'Éternel; la plaie a commencé.   
-Et Aaron prit l'encensoir, comme Moïse le lui avait dit, et il courut au milieu de l'assemblée; et voici, la plaie avait déjà commencé parmi le peuple. Alors il mit le parfum, et fit l'expiation pour le peuple.   
-Et il se tint entre les morts et les vivants, et la plaie fut arrêtée.   
-Et il y en eut quatorze mille sept cents qui moururent de la plaie, outre ceux qui étaient morts à cause de Coré.   
-Puis Aaron retourna vers Moïse, à l'entrée du tabernacle d'assignation, et la plaie fut arrêtée.   
+Puis l'Éternel parla à Moïse, en disant:
+Dis à Éléazar, fils d'Aaron, le sacrificateur, qu'il ramasse les encensoirs du milieu de l'embrasement, et répands-en le feu au loin; car ils ont été consacrés.
+Quant aux encensoirs de ceux qui ont péché contre leurs âmes, qu'on en fasse de larges plaques pour couvrir l'autel. Puisqu'ils les ont présentés devant l'Éternel, ils ont été consacrés; et ils serviront de signe aux enfants d'Israël.
+Éléazar, le sacrificateur, prit donc les encensoirs d'airain qu'avaient présentés ceux qui avaient été brûlés, et l'on en fit des plaques pour couvrir l'autel,
+En mémorial aux enfants d'Israël, afin qu'un étranger, qui n'est point de la race d'Aaron, ne s'approche point pour faire fumer le parfum devant l'Éternel, et qu'il ne soit comme Coré et comme ceux qui s'assemblèrent avec lui, ainsi que l'Éternel le lui avait dit par Moïse.
+Or le lendemain, toute l'assemblée des enfants d'Israël murmura contre Moïse et contre Aaron, en disant: Vous avez fait mourir le peuple de l'Éternel.
+Et il arriva, comme l'assemblée se formait contre Moïse et contre Aaron, qu'ils regardèrent vers le tabernacle d'assignation, et voici, la nuée le couvrit, et la gloire de l'Éternel apparut.
+Et Moïse et Aaron vinrent devant le tabernacle d'assignation.
+Et l'Éternel parla à Moïse, en disant:
+Otez-vous du milieu de cette assemblée, et je les consumerai en un moment. Mais ils tombèrent sur leurs visages,
+Et Moïse dit à Aaron: Prends l'encensoir, mets-y du feu de dessus l'autel et déposes-y du parfum, et va promptement vers l'assemblée, et fais l'expiation pour eux; car l'indignation est sortie de devant l'Éternel; la plaie a commencé.
+Et Aaron prit l'encensoir, comme Moïse le lui avait dit, et il courut au milieu de l'assemblée; et voici, la plaie avait déjà commencé parmi le peuple. Alors il mit le parfum, et fit l'expiation pour le peuple.
+Et il se tint entre les morts et les vivants, et la plaie fut arrêtée.
+Et il y en eut quatorze mille sept cents qui moururent de la plaie, outre ceux qui étaient morts à cause de Coré.
+Puis Aaron retourna vers Moïse, à l'entrée du tabernacle d'assignation, et la plaie fut arrêtée.
 Puis l'Éternel parla à Moïse, en disant:
 Parle aux enfants d'Israël, et prends d'eux une verge selon les maisons de leurs pères, c'est-à-dire douze verges, de tous leurs princes, selon les maisons de leurs pères; tu écriras le nom de chacun sur sa verge.
 Et tu écriras le nom d'Aaron sur la verge de Lévi; car il y aura une verge pour chaque chef des maisons de leurs pères.
@@ -4269,21 +4256,6 @@ Et l'Éternel dit à Moïse: Reporte la verge d'Aaron devant le Témoignage, pou
 Et Moïse le fit; il fit comme l'Éternel le lui avait commandé.
 Et les enfants d'Israël dirent à Moïse: Voici, nous expirons, nous sommes perdus, nous sommes tous perdus!
 Quiconque s'approche de la Demeure de l'Éternel, meurt. Expirerons-nous donc entièrement?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Alors l'Éternel dit à Aaron: Toi et tes fils, et la maison de ton père avec toi, vous porterez l'iniquité du sanctuaire; et toi, et tes fils avec toi, vous porterez l'iniquité de votre sacerdoce.
 Fais aussi approcher avec toi tes frères, la tribu de Lévi, la tribu de ton père, qu'ils se joignent à toi et qu'ils te servent; et toi et tes fils avec toi, vous serez devant le tabernacle du Témoignage.
 Ils observeront ce que tu leur ordonneras, et ce qui concerne tout le tabernacle; seulement ils n'approcheront point des objets sacrés, ni de l'autel, de peur qu'ils ne meurent et vous avec eux.
@@ -4675,7 +4647,7 @@ Et vous offrirez en holocauste, en sacrifice fait par le feu, d'agréable odeur 
 Avec l'oblation et les libations pour le taureau, pour le bélier et pour les agneaux, d'après leur nombre, selon les prescriptions;
 Et un bouc en sacrifice pour le péché; outre l'holocauste continuel, son oblation et sa libation.
 Tels sont les sacrifices que vous offrirez à l'Éternel, dans vos solennités, outre vos vœux et vos offrandes volontaires, pour vos holocaustes, vos oblations, vos libations, et pour vos sacrifices de prospérités.
-Or Moïse dit aux enfants d'Israël tout ce que l'Éternel lui avait commandé.   
+Or Moïse dit aux enfants d'Israël tout ce que l'Éternel lui avait commandé.
 Moïse parla aussi aux chefs des tribus des enfants d'Israël, en disant: Voici ce que l'Éternel a commandé:
 Quand un homme aura fait un vœu à l'Éternel, ou se sera par serment imposé une obligation à lui-même, il ne violera point sa parole; il fera selon tout ce qui est sorti de sa bouche.
 Mais quand une femme aura fait un vœu à l'Éternel, et qu'elle se sera imposé une obligation, en sa jeunesse, dans la maison de son père;
@@ -4692,7 +4664,6 @@ Son mari pourra ratifier et son mari pourra annuler tout vœu et tout serment pa
 Si son mari ne lui en a rien dit, d'un jour à l'autre, il aura ratifié tous ses vœux ou toutes ses obligations; il les aura ratifiés, parce qu'il ne lui en a rien dit au jour qu'il les a entendus.
 Mais s'il les annule quelque temps après les avoir entendus, il portera la peine du péché de sa femme.
 Telles sont les ordonnances que l'Éternel commanda à Moïse, entre un mari et sa femme, entre un père et sa fille, quand elle est encore dans la maison de son père, en sa jeunesse.
-
 L'Éternel parla encore à Moïse, en disant:
 Venge les enfants d'Israël des Madianites; puis tu seras recueilli vers tes peuples.
 Moïse parla donc au peuple, en disant: Équipez d'entre vous des hommes pour la guerre; et qu'ils attaquent Madian, pour exécuter la vengeance de l'Éternel sur Madian.
@@ -5300,7 +5271,7 @@ Garde et écoute toutes ces choses que je te commande, afin que tu sois heureux,
 Quand l'Éternel ton Dieu aura exterminé de devant toi les nations, vers lesquelles tu vas pour les déposséder, et que tu les auras dépossédées, et que tu habiteras dans leur pays,
 Prends garde à toi, de peur que tu ne tombes dans le piège en les suivant, quand elles auront été détruites de devant toi, et que tu ne recherches leurs dieux, en disant: Comment ces nations servaient-elles leurs dieux? que je fasse de même, moi aussi.
 Tu n'agiras point ainsi à l'égard de l'Éternel ton Dieu; car elles ont fait à leurs dieux tout ce qui est en abomination à l'Éternel, et qu'il déteste; et même elles ont brûlé au feu leurs fils et leurs filles en l'honneur de leurs dieux.
-Vous aurez soin de faire tout ce que je vous commande: Tu n'y ajouteras rien, et tu n'en retrancheras rien.   
+Vous aurez soin de faire tout ce que je vous commande: Tu n'y ajouteras rien, et tu n'en retrancheras rien.
 S'il s'élève au milieu de toi un prophète ou un songeur, qui te donne un signe ou un miracle,
 Et que ce signe ou ce miracle, dont il t'aura parlé, arrive, et qu'il te dise: Allons après d'autres dieux que tu n'as point connus, et servons-les;
 Tu n'écouteras point les paroles de ce prophète, ni de ce songeur; car l'Éternel, votre Dieu, vous éprouve, pour savoir si vous aimez l'Éternel votre Dieu, de tout votre cœur et de toute votre âme.
@@ -5319,7 +5290,6 @@ Tu feras passer les habitants de cette ville au fil de l'épée; tu la voueras �
 Puis tu rassembleras au milieu de la place tout son butin, et tu brûleras entièrement cette ville et tout son butin, devant l'Éternel ton Dieu, et elle sera à toujours un monceau de ruines; elle ne sera plus rebâtie.
 Et il ne demeurera rien de l'interdit en ta main, afin que l'Éternel revienne de l'ardeur de sa colère, et qu'il te fasse miséricorde, et qu'il ait pitié de toi, et qu'il te multiplie, comme il l'a juré à tes pères,
 Parce que tu auras obéi à la voix de l'Éternel ton Dieu, pour garder ses commandements que je te prescris aujourd'hui, pour faire ce qui est droit aux yeux de l'Éternel ton Dieu.
-
 Vous êtes les enfants de l'Éternel votre Dieu. Ne vous faites point d'incision, et ne vous rasez point entre les yeux pour un mort;
 Car tu es un peuple consacré à l'Éternel ton Dieu, et l'Éternel t'a choisi d'entre tous les peuples qui sont sur la face de la terre, pour que tu lui sois un peuple particulier.
 Tu ne mangeras aucune chose abominable.
@@ -5529,7 +5499,7 @@ Et tu ne feras rien à la jeune fille; la jeune fille n'a point commis de péch�
 Car il l'a trouvée aux champs: la jeune fille fiancée a pu crier, sans que personne l'ait délivrée.
 Si un homme trouve une jeune fille vierge, qui ne soit point fiancée, et que, la saisissant, il couche avec elle, et qu'ils soient trouvés;
 L'homme qui a couché avec elle donnera au père de la jeune fille cinquante pièces d'argent, et elle sera sa femme, parce qu'il l'a humiliée. Il ne pourra pas la renvoyer tant qu'il vivra.
-Nul ne prendra la femme de son père, ni ne lèvera le bord de la couverture de son père.   
+Nul ne prendra la femme de son père, ni ne lèvera le bord de la couverture de son père.
 Celui qui est eunuque pour avoir été écrasé, ou pour avoir été taillé, n'entrera point dans l'assemblée de l'Éternel.
 Le bâtard n'entrera point dans l'assemblée de l'Éternel; même sa dixième génération n'entrera point dans l'assemblée de l'Éternel.
 L'Ammonite et le Moabite n'entreront point dans l'assemblée de l'Éternel; même leur dixième génération n'entrera point dans l'assemblée de l'Éternel, à jamais;
@@ -5555,7 +5525,6 @@ Mais quand tu t'abstiendras de faire des vœux, il n'y aura point de péché en 
 Tu prendras garde de faire ce qui sera sorti de tes lèvres, lorsque tu auras fait à l'Éternel ton Dieu un vœu volontaire, que tu auras prononcé de ta bouche.
 Quand tu entreras dans la vigne de ton prochain, tu pourras manger des raisins selon ton appétit, pour te rassasier, mais tu n'en mettras point dans ton panier.
 Quand tu entreras dans les blés de ton prochain, tu pourras arracher des épis avec ta main; mais tu ne mettras point la faucille dans les blés de ton prochain.
-
 Quand un homme aura pris une femme et l'aura épousée, si elle ne trouve pas grâce à ses yeux, parce qu'il aura trouvé en elle quelque chose de honteux, il lui écrira une lettre de divorce, la lui mettra dans la main, et la renverra de sa maison.
 Et si, étant sortie de sa maison, elle s'en va et devient la femme d'un autre homme,
 Si ce dernier mari la hait, lui écrit une lettre de divorce, la lui met dans la main, et la renvoie de sa maison; ou si ce dernier mari, qui l'avait prise pour femme, meurt,
@@ -5710,7 +5679,6 @@ Et tu ne seras point tranquille parmi ces nations, et la plante de ton pied n'au
 Et ta vie sera en suspens devant toi; tu seras dans l'effroi nuit et jour, et tu ne seras point assuré de ta vie.
 Le matin tu diras: Que n'est-ce le soir? et le soir tu diras: Que n'est-ce le matin? à cause de l'effroi dont ton cœur sera effrayé, et à cause du spectacle que tu verras de tes yeux.
 Et l'Éternel te fera retourner en Égypte, sur des navires, par le chemin dont je t'ai dit: Tu ne le reverras plus; et là vous vous vendrez à vos ennemis pour être esclaves et servantes, et il n'y aura personne qui vous achète.
-
 Ce sont ici les paroles de l'alliance que l'Éternel commanda à Moïse de traiter avec les enfants d'Israël, au pays de Moab, outre l'alliance qu'il avait traitée avec eux en Horeb.
 Moïse appela donc tout Israël et leur dit: Vous avez vu tout ce que l'Éternel a fait sous vos yeux, dans le pays d'Égypte, à Pharaon, et à tous ses serviteurs, et à tout son pays,
 Les grandes épreuves que tes yeux ont vues, ces grands signes et miracles;
@@ -5739,7 +5707,7 @@ Et on répondra: C'est parce qu'ils ont abandonné l'alliance de l'Éternel, le 
 Et qu'ils sont allés et ont servi d'autres dieux, et se sont prosternés devant eux; des dieux qu'ils n'avaient point connus, et qu'il ne leur avait point donnés en partage.
 Et la colère de l'Éternel s'est embrasée contre ce pays, pour faire venir sur lui toutes les malédictions écrites dans ce livre;
 Et l'Éternel les a arrachés de leur sol, dans sa colère, dans son courroux et dans sa grande indignation, et il les a jetés dans un autre pays, comme cela se voit aujourd'hui.
-Les choses cachées appartiennent à l'Éternel notre Dieu, mais les choses révélées sont pour nous et pour nos enfants à jamais, afin que nous mettions en pratique toutes les paroles de cette loi.   
+Les choses cachées appartiennent à l'Éternel notre Dieu, mais les choses révélées sont pour nous et pour nos enfants à jamais, afin que nous mettions en pratique toutes les paroles de cette loi.
 Or, quand toutes ces choses, que je t'ai représentées, seront venues sur toi, soit la bénédiction, soit la malédiction, et que tu les rappelleras à ton cœur, parmi toutes les nations où l'Éternel ton Dieu t'aura chassé;
 Et que tu te convertiras à l'Éternel ton Dieu, et que tu obéiras à sa voix, de tout ton cœur et de toute ton âme, toi et tes enfants, selon tout ce que je te commande aujourd'hui;
 Alors l'Éternel ton Dieu ramènera tes captifs et aura compassion de toi, et il te rassemblera de nouveau d'entre tous les peuples parmi lesquels l'Éternel ton Dieu t'aura dispersé.
@@ -7803,6 +7771,7 @@ Et Jonathan cria après le garçon: Vite, hâte-toi, ne t'arrête pas! Et le gar
 Mais le garçon ne savait rien; il n'y avait que David et Jonathan qui connussent l'affaire.
 Et Jonathan donna ses armes au garçon qu'il avait avec lui, et lui dit: Va, porte-les à la ville.
 Le garçon partit; et David se leva du côté du Midi, se jeta le visage contre terre, et se prosterna trois fois; puis ils s'embrassèrent l'un l'autre, et pleurèrent tous deux, et même David pleura extrêmement.
+
 Et Jonathan dit David: Va en paix, selon ce que nous avons juré tous deux, au nom de l'Éternel, en disant: L'Éternel sera entre moi et toi, et entre ma postérité et ta postérité, à jamais. David se leva donc et s'en alla, et Jonathan rentra dans la ville.
 Et David vint à Nob vers Achimélec, le sacrificateur; et Achimélec, tout effrayé, courut au-devant de David, et lui dit: D'où vient que tu es seul, et qu'il n'y a personne avec toi?
 Alors David dit à Achimélec, le sacrificateur: Le roi m'a donné un ordre, et m'a dit: Que personne ne sache rien de l'affaire pour laquelle je t'envoie, et que je t'ai commandée. Et j'ai donné rendez-vous à mes gens à tel endroit.
@@ -7819,7 +7788,6 @@ Et David fut frappé de ces paroles, et il eut une fort grande peur d'Akish, roi
 Et il dissimula sa raison à leurs yeux, et fit l'insensé entre leurs mains; il faisait des marques sur les portes, et laissait couler sa salive sur sa barbe.
 Alors Akish dit à ses serviteurs: Vous voyez bien que cet homme est fou? Pourquoi me l'avez-vous amené?
 Manquais-je de gens insensés, que vous m'ayez amené celui-ci, pour faire l'insensé devant moi? Cet homme entrerait-il dans ma maison?
-
 Or, David partit de là, et se sauva dans la caverne d'Adullam; et ses frères et toute la maison de son père l'apprirent, et descendirent là vers lui.
 Et tous ceux aussi qui étaient mal dans leurs affaires, et tous ceux qui avaient des créanciers, et tous ceux qui avaient le cœur plein d'amertume, s'assemblèrent vers lui, et il fut leur chef; il y eut ainsi avec lui environ quatre cents hommes.
 Puis David s'en alla de là à Mitspé de Moab. Et il dit au roi de Moab: Je te prie, que mon père et ma mère se retirent chez vous, jusqu'à ce que je sache ce que Dieu fera de moi.
@@ -7871,7 +7839,7 @@ Ainsi Saül et ses gens allèrent à la recherche; mais on le rapporta à David,
 Et Saül marchait d'un côté de la montagne, et David et ses gens allaient de l'autre côté de la montagne; et David se hâtait de s'en aller de devant Saül. Mais comme Saül et ses gens environnaient David et les siens pour les prendre,
 Un messager vint vers Saül, et lui dit: Hâte-toi, et viens; car les Philistins se sont jetés sur le pays.
 Alors Saül s'en retourna de la poursuite de David, et s'en alla à la rencontre des Philistins. C'est pourquoi l'on a appelé ce lieu-là, Séla-Hammachlékoth (Rocher des Évasions).
-Puis David monta de là, et demeura dans les lieux forts d'En-Guédi.   
+Puis David monta de là, et demeura dans les lieux forts d'En-Guédi.
 Et quand Saül fut revenu de la poursuite des Philistins, on lui fit ce rapport, en disant: Voilà David qui est au désert d'En-Guédi.
 Alors Saül prit trois mille hommes, choisis de tout Israël, et s'en alla chercher David et ses gens, jusque sur les rochers des chamois.
 Et il vint aux parcs des brebis, auprès du chemin, et il y avait là une caverne, dans laquelle Saül entra pour ses nécessités; et David et ses gens se tenaient au fond de la caverne.
@@ -7894,7 +7862,6 @@ Or, quand un homme trouve son ennemi, le laisse-t-il aller sain et sauf? Que l'�
 Et maintenant, voici, je sais que certainement tu régneras, et que le royaume d'Israël sera ferme entre tes mains.
 Jure-moi donc maintenant, par l'Éternel, que tu ne détruiras point ma race après moi, et que tu n'extermineras point mon nom de la maison de mon père.
 Et David le jura à Saül. Alors Saül s'en alla en sa maison, et David et ses gens montèrent au lieu fort.
-
 Or, Samuel mourut; et tout Israël s'assembla et le pleura; et on l'ensevelit dans sa maison à Rama. Et David se leva, et descendit au désert de Paran.
 Or, il y avait à Maon un homme qui avait ses biens à Carmel, et cet homme était fort riche; il avait trois mille brebis et mille chèvres; et il était à Carmel quand on tondait ses brebis.
 Cet homme s'appelait Nabal, et sa femme s'appelait Abigaïl; c'était une femme de bon sens, et belle de visage, mais l'homme était dur, et méchant dans ses actions. Et il était de la race de Caleb.
@@ -8544,7 +8511,7 @@ Mais le roi dit: Le jeune homme, Absalom, se porte-t-il bien? Achimaats répondi
 Et le roi dit: Mets-toi là de côté. Il se mit de côté, et se tint là.
 Alors Cushi parut, et dit: Que le roi, mon seigneur, ait cette bonne nouvelle; c'est que l'Éternel t'a fait justice aujourd'hui de la main de tous ceux qui s'élevaient contre toi.
 Et le roi dit à Cushi: Le jeune homme, Absalom, est-il bien portant? Et Cushi répondit: Que les ennemis du roi mon seigneur, et tous ceux qui se sont élevés contre toi pour te faire du mal, deviennent tels que ce jeune homme!
-Alors le roi fut fort ému; il monta à la chambre haute de la porte, et pleura; et, en marchant, il disait ainsi: Mon fils Absalom! mon fils! mon fils Absalom! Que ne suis-je mort moi-même à ta place! Absalom, mon fils! mon fils!   
+Alors le roi fut fort ému; il monta à la chambre haute de la porte, et pleura; et, en marchant, il disait ainsi: Mon fils Absalom! mon fils! mon fils Absalom! Que ne suis-je mort moi-même à ta place! Absalom, mon fils! mon fils!
 Et on fit ce rapport à Joab: Voilà le roi qui pleure et qui s'afflige à cause d'Absalom.
 Ainsi la victoire fut ce jour-là changée en deuil pour tout le peuple, parce que le peuple avait entendu qu'on disait: Le roi est fort affligé à cause de son fils.
 Ainsi en ce jour-là le peuple revint dans la ville à la dérobée, comme ferait un peuple honteux d'avoir fui dans la bataille.
@@ -8588,7 +8555,6 @@ De là le roi passa à Guilgal, et Kimham passa avec lui. Ainsi tout le peuple d
 Mais voici, tous les hommes d'Israël vinrent vers le roi, et lui dirent: Pourquoi nos frères, les hommes de Juda, t'ont-ils enlevé, et ont-ils fait passer le Jourdain, au roi, à sa famille, à tous les gens de David avec lui?
 Alors tous les hommes de Juda répondirent aux hommes d'Israël: Parce que le roi nous tient de plus près. Et pourquoi vous fâchez-vous de cela? Avons-nous rien mangé de ce qui est du roi? Ou en avons-nous reçu quelque présent?
 Mais les hommes d'Israël répondirent aux hommes de Juda, et dirent: Nous avons dix parts au roi, et nous sommes pour David plus que vous; pourquoi donc nous avez-vous méprisés? N'avons-nous pas parlé les premiers de ramener notre roi? Mais les hommes de Juda parlèrent plus rudement que les hommes d'Israël.
-
 Alors il se trouva là un méchant homme, nommé Shéba, fils de Bicri, Benjamite, qui sonna de la trompette et dit: Nous n'avons point de part avec David, ni d'héritage avec le fils d'Isaï. Israël, chacun à ses tentes!
 Alors tous les hommes d'Israël se séparèrent de David et suivirent Shéba, fils de Bicri; mais les hommes de Juda s'attachèrent à leur roi, depuis le Jourdain jusqu'à Jérusalem.
 Et quand David fut venu dans sa maison à Jérusalem, il prit les dix concubines qu'il avait laissées pour garder la maison; et il les mit en un lieu où elles furent gardées. Il les y nourrit, mais il n'alla point vers elles. Ainsi elles furent enfermées jusqu'au jour de leur mort, pour vivre dans le veuvage.
@@ -8899,20 +8865,20 @@ Jéhoshaphat, fils de Paruach, en Issacar;
 Shimeï, fils d'Éla, en Benjamin;
 Guéber, fils d'Uri, au pays de Galaad, le pays de Sihon, roi des Amoréens et d'Og, roi de Bassan; et il était seul intendant de ce pays-là.
 Juda et Israël étaient comme le sable qui est sur le bord de la mer, tant ils étaient en grand nombre; ils mangeaient, buvaient et se réjouissaient.
-Et Salomon dominait sur tous les royaumes, depuis le fleuve jusqu'au pays des Philistins et à la frontière d'Égypte; ils apportaient des présents, et furent assujettis à Salomon tout le temps de sa vie.   
-Or les vivres de Salomon étaient, pour chaque jour: trente cores de fleur de farine et soixante cores de farine;   
-Dix bœufs gras et vingt bœufs des pâturages, et cent moutons, sans les cerfs, les gazelles, les daims et les volailles engraissées.   
-Car il dominait sur tous les pays de ce côté-ci du fleuve, depuis Thiphsach jusqu'à Gaza, sur tous les rois de ce côté-ci du fleuve; et il avait la paix avec tous ses alentours, de tous côtés.   
-Et Juda et Israël habitaient en sécurité, chacun sous sa vigne et sous son figuier, depuis Dan jusqu'à Béer-Shéba, pendant toute la vie de Salomon.   
-Salomon avait aussi quarante mille attelages de chevaux pour ses chars et douze mille cavaliers.   
-Or les intendants pourvoyaient de vivres, chacun durant son mois, le roi Salomon et tous ceux qui s'approchaient de la table du roi Salomon; ils ne laissaient rien manquer.   
-Ils faisaient aussi venir de l'orge et de la paille pour les chevaux de trait et les coursiers, chacun selon sa charge, au lieu où ils étaient.   
-Et Dieu donna à Salomon de la sagesse, une fort grande intelligence, et un esprit aussi vaste que le sable qui est sur le bord de la mer.   
-Et la sagesse de Salomon surpassait la sagesse de tous les Orientaux, et toute la sagesse des Égyptiens.   
-Il était plus sage qu'aucun homme; plus qu'Éthan l'Ézrachite, et Héman, Calcol et Darda, les fils de Machol; et sa réputation se répandit parmi toutes les nations d'alentour.   
-Il prononça trois mille sentences, et ses cantiques furent au nombre de mille et cinq.   
-Il a aussi parlé des arbres, depuis le cèdre qui est au Liban jusqu'à l'hysope qui sort de la muraille; il a aussi parlé des animaux, des oiseaux, des reptiles et des poissons.   
-Et, de tous les peuples, on venait pour entendre la sagesse de Salomon, de la part de tous les rois de la terre, qui avaient entendu parler de sa sagesse.   
+Et Salomon dominait sur tous les royaumes, depuis le fleuve jusqu'au pays des Philistins et à la frontière d'Égypte; ils apportaient des présents, et furent assujettis à Salomon tout le temps de sa vie.
+Or les vivres de Salomon étaient, pour chaque jour: trente cores de fleur de farine et soixante cores de farine;
+Dix bœufs gras et vingt bœufs des pâturages, et cent moutons, sans les cerfs, les gazelles, les daims et les volailles engraissées.
+Car il dominait sur tous les pays de ce côté-ci du fleuve, depuis Thiphsach jusqu'à Gaza, sur tous les rois de ce côté-ci du fleuve; et il avait la paix avec tous ses alentours, de tous côtés.
+Et Juda et Israël habitaient en sécurité, chacun sous sa vigne et sous son figuier, depuis Dan jusqu'à Béer-Shéba, pendant toute la vie de Salomon.
+Salomon avait aussi quarante mille attelages de chevaux pour ses chars et douze mille cavaliers.
+Or les intendants pourvoyaient de vivres, chacun durant son mois, le roi Salomon et tous ceux qui s'approchaient de la table du roi Salomon; ils ne laissaient rien manquer.
+Ils faisaient aussi venir de l'orge et de la paille pour les chevaux de trait et les coursiers, chacun selon sa charge, au lieu où ils étaient.
+Et Dieu donna à Salomon de la sagesse, une fort grande intelligence, et un esprit aussi vaste que le sable qui est sur le bord de la mer.
+Et la sagesse de Salomon surpassait la sagesse de tous les Orientaux, et toute la sagesse des Égyptiens.
+Il était plus sage qu'aucun homme; plus qu'Éthan l'Ézrachite, et Héman, Calcol et Darda, les fils de Machol; et sa réputation se répandit parmi toutes les nations d'alentour.
+Il prononça trois mille sentences, et ses cantiques furent au nombre de mille et cinq.
+Il a aussi parlé des arbres, depuis le cèdre qui est au Liban jusqu'à l'hysope qui sort de la muraille; il a aussi parlé des animaux, des oiseaux, des reptiles et des poissons.
+Et, de tous les peuples, on venait pour entendre la sagesse de Salomon, de la part de tous les rois de la terre, qui avaient entendu parler de sa sagesse.
 Hiram, roi de Tyr, envoya de ses serviteurs vers Salomon, quand il eut appris qu'on l'avait oint pour roi à la place de son père; car Hiram avait toujours aimé David.
 Et Salomon envoya vers Hiram, pour lui dire:
 Tu sais que David, mon père, n'a pu bâtir une maison au nom de l'Éternel son Dieu, à cause de la guerre dont ses ennemis l'environnaient, jusqu'à ce que l'Éternel les eût mis sous ses pieds.
@@ -8931,20 +8897,6 @@ Salomon eut aussi soixante et dix mille hommes qui portaient les fardeaux, et qu
 Outre les chefs préposés par Salomon, qui avaient la direction de l'ouvrage, au nombre de trois mille trois cents, et qui commandaient le peuple qui travaillait.
 Et le roi commanda d'extraire de grandes pierres, des pierres de prix, pour faire de pierres de taille les fondements de la maison.
 Et les ouvriers de Salomon, et les ouvriers de Hiram, et les Guibliens taillèrent et préparèrent le bois et les pierres pour bâtir la maison.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Or Salomon bâtit la maison de l'Éternel, la quatre cent quatre-vingtième année après que les enfants d'Israël furent sortis du pays d'Égypte, la quatrième année de son règne sur Israël, au mois de Ziv, qui est le second mois.
 Et la maison que le roi Salomon bâtit à l'Éternel avait soixante coudées de long, vingt de large, et trente coudées de haut.
 Le portique devant le temple de la maison avait vingt coudées de long, selon la largeur de la maison, et dix coudées de large devant la maison.
@@ -9571,6 +9523,7 @@ Le reste des actions d'Achab, et tout ce qu'il fit, et la maison d'ivoire qu'il 
 Et Achab s'endormit avec ses pères; et Achazia, son fils, régna à sa place.
 Josaphat, fils d'Asa, avait commencé à régner sur Juda la quatrième année d'Achab, roi d'Israël.
 Josaphat était âgé de trente-cinq ans quand il commença à régner, et il régna vingt-cinq ans à Jérusalem. Le nom de sa mère était Asuba, et elle était fille de Shilchi.
+
 Il suivit entièrement la voie d'Asa, son père, et il ne s'en détourna point, faisant ce qui est droit aux yeux de l'Éternel. Seulement, les hauts lieux ne furent point détruits; le peuple y sacrifiait encore, et y offrait de l'encens.
 Josaphat fut en paix avec le roi d'Israël.
 Le reste des actions de Josaphat, les exploits qu'il fit et les guerres qu'il soutint, cela n'est-il pas écrit au livre des Chroniques des rois de Juda?
@@ -9582,7 +9535,6 @@ Et Josaphat s'endormit avec ses pères, et fut enseveli avec eux dans la cité d
 Achazia, fils d'Achab, commença à régner sur Israël, à Samarie, la dix-septième année de Josaphat, roi de Juda; et il régna deux ans sur Israël.
 Il fit ce qui est mal aux yeux de l'Éternel, et il marcha dans la voie de son père, et dans la voie de sa mère, et dans la voie de Jéroboam, fils de Nébat, qui avait fait pécher Israël.
 Il servit Baal et se prosterna devant lui; et il irrita l'Éternel, le Dieu d'Israël, comme l'avait fait son père.
-
 Après la mort d'Achab, les Moabites se révoltèrent contre Israël.
 Or Achazia tomba par le treillis de sa chambre haute, à Samarie, et il en fut malade; et il envoya des messagers, auxquels il dit: Allez, consultez Baal-Zébub, dieu d'Ékron, pour savoir si je relèverai de cette maladie.
 Mais l'ange de l'Éternel dit à Élie, le Thishbite: Lève-toi, monte au-devant des messagers du roi de Samarie, et dis-leur: N'y a-t-il point de Dieu en Israël, que vous alliez consulter Baal-Zébub, dieu d'Ékron?
@@ -9899,7 +9851,7 @@ Et Jéhojada traita cette alliance, entre l'Éternel, le roi et le peuple, qu'il
 Alors tout le peuple du pays entra dans la maison de Baal; et ils la démolirent avec ses autels, et ils brisèrent entièrement ses images. Ils tuèrent aussi devant les autels Matthan, sacrificateur de Baal. Ensuite le sacrificateur établit des surveillants dans la maison de l'Éternel.
 Il prit aussi les centeniers, les gardes, les coureurs et tout le peuple du pays, qui firent descendre le roi de la maison de l'Éternel, et ils entrèrent dans la maison du roi par le chemin de la porte des coureurs; et il s'assit sur le trône des rois.
 Tout le peuple du pays se réjouit, et la ville fut en repos, après qu'on eut mis à mort Athalie, par l'épée, dans la maison du roi.
-Joas était âgé de sept ans, quand il devint roi.   
+Joas était âgé de sept ans, quand il devint roi.
 La septième année de Jéhu, Joas devint roi, et il régna quarante ans à Jérusalem. Sa mère s'appelait Tsibia, et elle était de Béer-Shéba.
 Joas fit ce qui est droit aux yeux de l'Éternel, tout le temps que Jéhojada, le sacrificateur, l'instruisit.
 Toutefois, les hauts lieux ne furent point ôtés; le peuple sacrifiait encore et faisait des encensements dans les hauts lieux.
@@ -9921,7 +9873,6 @@ Et Joas, roi de Juda, prit tout ce qui était consacré, ce que Josaphat, Joram 
 Le reste des actions de Joas, tout ce qu'il fit, n'est-il pas écrit au livre des Chroniques des rois de Juda?
 Or ses serviteurs se soulevèrent et, ayant fait une conspiration, ils frappèrent Joas dans la maison de Millo, à la descente de Silla.
 Jozakar, fils de Shimeath, et Jozabad, fils de Shomer, ses serviteurs, le frappèrent, et il mourut; et on l'ensevelit avec ses pères, dans la cité de David; et Amatsia, son fils, régna à sa place.
-
 La vingt-troisième année de Joas, fils d'Achazia, roi de Juda, Joachaz, fils de Jéhu, devint roi sur Israël à Samarie, et il régna dix-sept ans.
 Il fit ce qui est mauvais aux yeux de l'Éternel; car il suivit les péchés de Jéroboam, fils de Nébat, par lesquels il avait fait pécher Israël. Il ne s'en détourna point.
 La colère de l'Éternel s'alluma donc contre Israël; et il les livra entre les mains de Hazaël, roi de Syrie, et entre les mains de Ben-Hadad, fils de Hazaël, durant tout ce temps-là.
@@ -10505,21 +10456,6 @@ Les enfants de la demi-tribu de Manassé habitèrent dans le pays, depuis Bassan
 Et voici les chefs des maisons de leurs pères: Épher, Jishéï, Éliel, Azriel, Jérémie, Hodavia et Jachdiel, vaillants hommes, gens de renom, chefs des maisons de leurs pères.
 Mais ils péchèrent contre le Dieu de leurs pères, et ils se prostituèrent après les dieux des peuples du pays, que l'Éternel avait détruits devant eux.
 Et le Dieu d'Israël excita l'esprit de Pul, roi d'Assyrie, et l'esprit de Thilgath-Pilnéser, roi d'Assyrie, qui transporta les Rubénites, les Gadites et la demi-tribu de Manassé, et les emmena à Chalach, à Chabor, à Hara, et au fleuve de Gozan, où ils sont demeurés jusqu'à ce jour.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Fils de Lévi: Guershon, Kéhath et Mérari.
 Fils de Kéhath: Amram, Jitsehar, Hébron et Uziel.
 Enfants d'Amram: Aaron, Moïse et Marie. Fils d'Aaron: Nadab, Abihu, Éléazar et Ithamar.
@@ -10586,21 +10522,21 @@ Aux enfants de Mérari, d'après leurs familles, on donna, par le sort, douze vi
 Les enfants d'Israël donnèrent aux Lévites ces villes et leurs banlieues.
 Ils donnèrent par le sort, de la tribu des enfants de Juda, de la tribu des enfants de Siméon, et de la tribu des enfants de Benjamin, ces villes qu'ils désignèrent par leurs noms.
 Et pour les autres familles des enfants de Kéhath, les villes de leur territoire furent de la tribu d'Éphraïm.
-On leur donna les villes de refuge, Sichem et sa banlieue, dans la montagne d'Éphraïm, Guézer et sa banlieue,   
-Jokméam et sa banlieue, Beth-Horon et sa banlieue,   
-Ajalon et sa banlieue, et Gath-Rimmon et sa banlieue;   
-Et de la demi-tribu de Manassé, Aner et sa banlieue, et Bileam et sa banlieue. On donna ces villes aux enfants des familles de Kéhath qui restaient.   
-Aux enfants de Guershom, on donna de la famille de la demi-tribu de Manassé, Golan en Bassan et sa banlieue, et Ashtharoth et sa banlieue;   
-De la tribu d'Issacar, Kédès et sa banlieue, Dobrath et sa banlieue,   
-Ramoth et sa banlieue, et Anem et sa banlieue;   
-De la tribu d'Asser, Mashal et sa banlieue, Abdon et sa banlieue,   
-Hukok et sa banlieue, Réhob et sa banlieue;   
-Et de la tribu de Nephthali, Kédès en Galilée et sa banlieue, Hammon et sa banlieue, et Kirjathaïm et sa banlieue.   
-Aux enfants de Mérari qui restaient, on donna, de la tribu de Zabulon, Rimmono et sa banlieue, et Thabor et sa banlieue;   
-Et au delà du Jourdain de Jérico, vers l'orient du Jourdain, de la tribu de Ruben, Betser au désert et sa banlieue, Jahtsa et sa banlieue,   
-Kédémoth et sa banlieue, et Méphaath et sa banlieue;   
-Et de la tribu de Gad, Ramoth en Galaad et sa banlieue, Mahanaïm et sa banlieue,   
-Hesbon et sa banlieue, et Jaezer et sa banlieue.   
+On leur donna les villes de refuge, Sichem et sa banlieue, dans la montagne d'Éphraïm, Guézer et sa banlieue,
+Jokméam et sa banlieue, Beth-Horon et sa banlieue,
+Ajalon et sa banlieue, et Gath-Rimmon et sa banlieue;
+Et de la demi-tribu de Manassé, Aner et sa banlieue, et Bileam et sa banlieue. On donna ces villes aux enfants des familles de Kéhath qui restaient.
+Aux enfants de Guershom, on donna de la famille de la demi-tribu de Manassé, Golan en Bassan et sa banlieue, et Ashtharoth et sa banlieue;
+De la tribu d'Issacar, Kédès et sa banlieue, Dobrath et sa banlieue,
+Ramoth et sa banlieue, et Anem et sa banlieue;
+De la tribu d'Asser, Mashal et sa banlieue, Abdon et sa banlieue,
+Hukok et sa banlieue, Réhob et sa banlieue;
+Et de la tribu de Nephthali, Kédès en Galilée et sa banlieue, Hammon et sa banlieue, et Kirjathaïm et sa banlieue.
+Aux enfants de Mérari qui restaient, on donna, de la tribu de Zabulon, Rimmono et sa banlieue, et Thabor et sa banlieue;
+Et au delà du Jourdain de Jérico, vers l'orient du Jourdain, de la tribu de Ruben, Betser au désert et sa banlieue, Jahtsa et sa banlieue,
+Kédémoth et sa banlieue, et Méphaath et sa banlieue;
+Et de la tribu de Gad, Ramoth en Galaad et sa banlieue, Mahanaïm et sa banlieue,
+Hesbon et sa banlieue, et Jaezer et sa banlieue.
 Fils d'Issacar: Thola, Pua, Jashub et Shimron, quatre.
 Fils de Thola: Uzzi, Réphaja, Jériel, Jachmaï, Jibsam et Samuel, chefs des maisons de leurs pères, de Thola, vaillants guerriers. Ils furent inscrits selon leur naissance; leur nombre au temps de David était de vingt-deux mille six cents.
 Fils d'Uzzi: Jizrachia. Fils de Jizrachia: Micaël, Obadia, Joël et Jishija, en tout cinq chefs;
@@ -10789,6 +10725,7 @@ Jédiaël, fils de Shimri; Jocha son frère, le Thitsite;
 Voici ceux qui allèrent à Tsiklag, vers David, lorsqu'il était encore éloigné de la présence de Saül, fils de Kis. Ils faisaient partie des hommes vaillants qui l'aidaient à la guerre,
 Armés de l'arc, lançant des pierres de la main droite et de la main gauche, et tirant des flèches avec l'arc. Ils étaient de Benjamin, d'entre les frères de Saül.
 Le chef Achiézer et Joas, enfants de Shémaa, de Guibea; Jéziel et Pélet, enfants d'Azmaveth; Béraca; Jéhu, d'Anathoth;
+
 Jishmaeja, Gabaonite, vaillant entre les trente, et au-dessus des trente; Jérémie; Jachaziel; Jochanan; Jozabad, Guédérothite;
 Éluzaï; Jérimoth; Béalia; Shémaria; Shéphatia, Haruphien;
 Elkana; Jishija; Azaréel; Joézer et Jashobeam, Corites;
@@ -10826,7 +10763,6 @@ Et d'au delà du Jourdain: des Rubénites, des Gadites, et de la demi-tribu de M
 Tous ceux-là, gens de guerre, rangés en bataille, vinrent avec un cœur sincère à Hébron, pour établir David roi sur tout Israël. Or, tout le reste d'Israël était unanime aussi pour établir David roi.
 Et ils furent là, avec David, mangeant et buvant pendant trois jours; car leurs frères leur avaient préparé des vivres;
 Et même ceux qui étaient les plus près d'eux, jusqu'à Issacar, à Zabulon et à Nephthali, apportaient des vivres sur des ânes, sur des chameaux, sur des mulets et sur des bœufs; des aliments de farine, des masses de figues sèches et de raisins secs, du vin, de l'huile, des bœufs et des brebis en abondance; car il y avait de la joie en Israël.
-
 Or David tint conseil avec les chefs de milliers et de centaines, avec tous les conducteurs du peuple.
 Et David dit à toute l'assemblée d'Israël: S'il vous semble bon, et que cela vienne de l'Éternel, notre Dieu, envoyons de tous côtés vers nos autres frères qui restent dans toutes les contrées d'Israël, et aussi vers les sacrificateurs et les Lévites, dans leurs villes à banlieues, afin qu'ils se réunissent à nous,
 Et ramenons auprès de nous l'arche de notre Dieu; car nous ne l'avons point recherchée du temps de Saül.
@@ -11278,7 +11214,6 @@ Salomon rassembla des chars et des cavaliers; il avait quatorze cents chars et d
 Et le roi fit que l'argent et l'or étaient aussi communs à Jérusalem que les pierres, et les cèdres, que les sycomores de la plaine.
 Le lieu d'où l'on tirait les chevaux pour Salomon était l'Égypte; une troupe de marchands du roi allaient en chercher un convoi pour un prix convenu.
 On faisait monter et sortir d'Égypte un char pour six cents sicles d'argent, et un cheval pour cent cinquante. On en amenait de même par eux pour tous les rois des Héthiens, et pour les rois de Syrie.
-
 Or Salomon ordonna de bâtir une maison au nom de l'Éternel, et pour lui une maison royale.
 Et Salomon compta soixante et dix mille hommes pour porter les fardeaux, et quatre-vingt mille pour tailler les pierres dans la montagne, et trois mille six cents préposés sur eux.
 Puis Salomon envoya vers Huram, roi de Tyr, pour lui dire: Fais pour moi comme tu as fait pour David, mon père, à qui tu as envoyé des cèdres, pour se bâtir une maison afin d'y habiter.
@@ -11296,7 +11231,7 @@ Fils d'une femme d'entre les filles de Dan, et d'un père tyrien. Il sait travai
 Et maintenant, que mon seigneur envoie à ses serviteurs le froment, l'orge, l'huile et le vin qu'il a dit.
 Et nous couperons des bois du Liban autant qu'il t'en faudra, et nous te les amènerons en radeaux, par mer, jusqu'à Japho, et tu les feras monter à Jérusalem.
 Alors Salomon compta tous les étrangers qui étaient au pays d'Israël, après le dénombrement que David, son père, en avait fait; on en trouva cent cinquante-trois mille six cents.
-Et il en établit soixante et dix mille qui portaient des fardeaux, quatre-vingt mille qui taillaient les pierres dans la montagne, et trois mille six cents préposés pour faire travailler le peuple.   
+Et il en établit soixante et dix mille qui portaient des fardeaux, quatre-vingt mille qui taillaient les pierres dans la montagne, et trois mille six cents préposés pour faire travailler le peuple.
 Salomon commença donc à bâtir la maison de l'Éternel à Jérusalem, sur la montagne de Morija, qui avait été indiquée à David, son père, au lieu même que David avait préparé dans l'aire d'Ornan, le Jébusien.
 Il commença à bâtir, le second jour du second mois, la quatrième année de son règne.
 Or voici la base fixée par Salomon pour bâtir la maison de Dieu: La longueur, en coudées de l'ancienne mesure, était de soixante coudées, et la largeur de vingt coudées.
@@ -11543,7 +11478,6 @@ Or Abija poursuivit Jéroboam, et lui prit ces villes: Béthel et les villes de 
 Jéroboam n'eut plus de force pendant le temps d'Abija; et l'Éternel le frappa, et il mourut.
 Mais Abija devint puissant. Il prit quatorze femmes, et engendra vingt-deux fils et seize filles.
 Le reste des actions d'Abija, et sa conduite, et ses paroles sont écrites dans les mémoires du prophète Iddo.
-
 Abija s'endormit avec ses pères, et on l'ensevelit dans la cité de David; et Asa son fils régna à sa place. De son temps, le pays fut en repos pendant dix ans.
 Asa fit ce qui est bon et droit aux yeux de l'Éternel, son Dieu.
 Il ôta les autels étrangers et les hauts lieux; il brisa les statues et mit en pièces les emblèmes d'Ashéra.
@@ -11558,7 +11492,7 @@ Alors Asa cria à l'Éternel son Dieu, et dit: Éternel! Tu ne fais point de dif
 Et l'Éternel frappa les Éthiopiens devant Asa et devant Juda; et les Éthiopiens s'enfuirent.
 Asa et le peuple qui était avec lui, les poursuivirent jusqu'à Guérar, et il tomba tant d'Éthiopiens, qu'ils ne purent se remettre; car ils furent écrasés devant l'Éternel et son armée, et on emporta un fort grand butin.
 Ils frappèrent toutes les villes autour de Guérar, car la terreur de l'Éternel était sur elles; et ils pillèrent toutes ces villes, car il s'y trouvait beaucoup de butin.
-Ils frappèrent aussi les tentes des troupeaux, et emmenèrent des brebis et des chameaux en abondance; puis ils retournèrent à Jérusalem.   
+Ils frappèrent aussi les tentes des troupeaux, et emmenèrent des brebis et des chameaux en abondance; puis ils retournèrent à Jérusalem.
 Alors l'Esprit de Dieu fut sur Azaria, fils d'Oded.
 Et il sortit au-devant d'Asa, et lui dit: Asa, et tout Juda et Benjamin, écoutez-moi! L'Éternel est avec vous quand vous êtes avec lui. Si vous le cherchez, vous le trouverez; mais si vous l'abandonnez, il vous abandonnera.
 Pendant longtemps Israël a été sans vrai Dieu, sans sacrificateur qui enseignât, et sans loi;
@@ -12428,12 +12362,6 @@ Après eux, Tsadok, fils d'Immer, travailla vis-à-vis de sa maison. Après lui,
 Après lui, Hanania, fils de Shélémia, et Hanun, le sixième fils de Tsalaph, réparèrent une seconde section. Après eux, Méshullam, fils de Bérékia, travailla vis-à-vis de sa chambre.
 Après lui, Malkija, fils de l'orfèvre, travailla jusqu'à la maison des Néthiniens et des marchands, vis-à-vis de la porte de Miphkad, et jusqu'à la montée du coin.
 Et les orfèvres et les marchands travaillèrent entre la montée du coin et la porte des brebis.
-
-
-
-
-
-
 Mais il arriva que Samballat, ayant appris que nous rebâtissions la muraille, fut fort indigné et fort irrité. Et il se moqua des Juifs,
 Et dit, en la présence de ses frères et des gens de guerre de Samarie: Que font ces Juifs languissants? Les laissera-t-on faire? Sacrifieront-ils? Achèveront-ils maintenant? De ces monceaux de décombres feront-ils renaître les pierres, quand elles sont brûlées?
 Et Tobija, Ammonite, qui était auprès de lui, dit: Quoi qu'ils bâtissent, si un renard montait, il romprait leur muraille de pierre.
@@ -12451,12 +12379,12 @@ Puis je regardai; et je me levai, et je dis aux principaux, aux magistrats, et a
 Or, après que nos ennemis eurent appris que nous avions été avertis, Dieu dissipa leur conseil; et nous retournâmes tous aux murailles, chacun à son travail.
 Depuis ce jour-là une moitié de mes gens travaillait à l'œuvre et l'autre moitié était armée de lances, de boucliers, d'arcs et de cuirasses; et les chefs suivaient chaque famille de Juda.
 Ceux qui bâtissaient la muraille, et ceux qui portaient ou chargeaient les fardeaux, travaillaient d'une main, et de l'autre ils tenaient une arme.
-Car chacun de ceux qui bâtissaient, avait les reins ceints d'une épée; c'est ainsi qu'ils bâtissaient; et celui qui sonnait de la trompette était près de moi.   
-Je dis aux principaux, aux magistrats, et au reste du peuple: L'ouvrage est considérable et étendu, et nous sommes dispersés sur la muraille, loin l'un de l'autre;   
-En quelque lieu donc que vous entendiez le son de la trompette, rassemblez-vous-y vers nous; notre Dieu combattra pour nous.   
-C'est ainsi que nous travaillions; et la moitié des gens tenait des javelines depuis le point du jour, jusqu'à ce que les étoiles parussent.   
-En ce temps-là je dis aussi au peuple: Que chacun passe la nuit dans Jérusalem, avec son serviteur, afin qu'ils nous servent la nuit pour faire le guet, et le jour pour travailler.   
-Et pour moi, mes frères, mes serviteurs et les gens de la garde qui me suivent, nous ne quitterons point nos habits, chacun aura son épée et de l'eau.   
+Car chacun de ceux qui bâtissaient, avait les reins ceints d'une épée; c'est ainsi qu'ils bâtissaient; et celui qui sonnait de la trompette était près de moi.
+Je dis aux principaux, aux magistrats, et au reste du peuple: L'ouvrage est considérable et étendu, et nous sommes dispersés sur la muraille, loin l'un de l'autre;
+En quelque lieu donc que vous entendiez le son de la trompette, rassemblez-vous-y vers nous; notre Dieu combattra pour nous.
+C'est ainsi que nous travaillions; et la moitié des gens tenait des javelines depuis le point du jour, jusqu'à ce que les étoiles parussent.
+En ce temps-là je dis aussi au peuple: Que chacun passe la nuit dans Jérusalem, avec son serviteur, afin qu'ils nous servent la nuit pour faire le guet, et le jour pour travailler.
+Et pour moi, mes frères, mes serviteurs et les gens de la garde qui me suivent, nous ne quitterons point nos habits, chacun aura son épée et de l'eau.
 Or, il y eut une grande clameur du peuple et de leurs femmes contre les Juifs, leurs frères.
 Il y en avait qui disaient: Nous, nos fils et nos filles, nous sommes nombreux; qu'on nous donne du blé, afin que nous mangions et que nous vivions.
 Et il y en avait d'autres qui disaient: Nous engageons nos champs, et nos vignes, et nos maisons, afin d'avoir du blé pendant la famine.
@@ -12562,12 +12490,11 @@ Ils cherchèrent leur inscription parmi les généalogies; mais elle n'y fut poi
 Le gouverneur leur dit donc qu'ils ne mangeassent point des choses très saintes, jusqu'à ce que le sacrificateur fût là, pour consulter avec l'Urim et le Thummim.
 L'assemblée tout entière était de quarante-deux mille trois cent soixante,
 Sans leurs serviteurs et leurs servantes, qui étaient au nombre de sept mille trois cent trente-sept; ils avaient deux cent quarante-cinq chantres ou chanteuses.
-Ils avaient sept cent trente-six chevaux, deux cent quarante-cinq mulets,
-Quatre cent trente-cinq chameaux, et six mille sept cent vingt ânes.
+Ils avaient sept cent trente-six chevaux, deux cent quarante-cinq mulets, Quatre cent trente-cinq chameaux, et six mille sept cent vingt ânes.
 Quelques-uns des chefs des pères contribuèrent pour l'ouvrage. Le gouverneur donna au trésor mille dariques d'or, cinquante bassins, cinq cent trente tuniques de sacrificateurs.
 Et d'entre les chefs des pères, plusieurs donnèrent pour le trésor de l'ouvrage, vingt mille dariques d'or, et deux mille deux cents mines d'argent.
 Et ce que le reste du peuple donna fut vingt mille dariques d'or, deux mille mines d'argent, et soixante-sept tuniques de sacrificateurs.
-Et les sacrificateurs, les Lévites, les portiers, les chantres, les gens du peuple, les Néthiniens, et tous ceux d'Israël, habitèrent dans leurs villes. Ainsi, quand arriva le septième mois, les enfants d'Israël étaient dans leurs villes.   
+Et les sacrificateurs, les Lévites, les portiers, les chantres, les gens du peuple, les Néthiniens, et tous ceux d'Israël, habitèrent dans leurs villes. Ainsi, quand arriva le septième mois, les enfants d'Israël étaient dans leurs villes.
 Or, tout le peuple s'assembla comme un seul homme, sur la place qui est devant la porte des eaux; et ils dirent à Esdras, le scribe, d'apporter le livre de la loi de Moïse, prescrite par l'Éternel à Israël.
 Et le premier jour du septième mois, Esdras, le sacrificateur, apporta la loi devant l'assemblée, composée d'hommes et de femmes, et de tous ceux qui étaient capables de l'entendre.
 Alors il lut au livre, sur la place qui est devant la porte des eaux, depuis le matin jusqu'au milieu du jour, en présence des hommes et des femmes, et de ceux qui étaient capables de l'entendre; et les oreilles de tout le peuple furent attentives à la lecture du livre de la loi.
@@ -12623,7 +12550,7 @@ Nos rois, nos chefs, nos sacrificateurs et nos pères, n'ont point pratiqué ta 
 Ils ne t'ont point servi durant leur règne, au milieu des grands biens que tu leur accordais, dans le pays spacieux et gras que tu avais mis à leur disposition, et ils ne se sont point détournés de leurs œuvres mauvaises.
 Voici, nous sommes aujourd'hui esclaves! Dans le pays que tu as donné à nos pères, pour en manger le fruit et les biens, voici, nous sommes esclaves!
 Et il rapporte en abondance pour les rois que tu as établis sur nous, à cause de nos péchés, et qui dominent sur nos corps et sur nos bêtes, à leur volonté, en sorte que nous sommes dans une grande détresse!
-A cause de tout cela, nous contractâmes une alliance, nous l'écrivîmes, et nos chefs, nos Lévites et nos sacrificateurs, y apposèrent leur sceau.   
+A cause de tout cela, nous contractâmes une alliance, nous l'écrivîmes, et nos chefs, nos Lévites et nos sacrificateurs, y apposèrent leur sceau.
 Or, ceux qui apposèrent leur sceau furent: Néhémie, le gouverneur, fils de Hacalia, et Sédécias,
 Séraja, Azaria, Jérémie,
 Pashur, Amaria, Malkija,
@@ -12663,7 +12590,6 @@ Et les premiers-nés de nos fils et de nos bêtes, comme il est écrit dans la l
 Et les prémices de notre pâte, nos offrandes, les fruits de tous les arbres, le vin et l'huile, nous les apporterons aux sacrificateurs, dans les chambres de la maison de notre Dieu, ainsi que la dîme de notre terre aux Lévites, qui eux-mêmes en paient la dîme dans toutes nos villes agricoles.
 Le sacrificateur, fils d'Aaron, sera avec les Lévites, lorsque les Lévites paieront la dîme; et les Lévites apporteront la dîme de la dîme à la maison de notre Dieu, dans les chambres de la maison du trésor.
 Car les enfants d'Israël et les enfants de Lévi doivent apporter dans ces chambres l'offrande du blé, du vin et de l'huile; là sont les ustensiles du sanctuaire, les sacrificateurs qui font le service, les portiers et les chantres. Et nous n'abandonnerons point la maison de notre Dieu.
-
 Les principaux du peuple s'établirent à Jérusalem; mais le reste du peuple tira au sort, afin qu'un sur dix vînt s'établir à Jérusalem, la sainte cité, et que les neuf autres dixièmes demeurassent dans les autres villes.
 Et le peuple bénit tous ceux qui se présentèrent volontairement pour s'établir à Jérusalem.
 Voici les principaux de la province qui s'établirent à Jérusalem, les autres s'étant établis dans les villes de Juda, chacun dans sa possession, dans sa ville, Israélites, sacrificateurs, Lévites, Néthiniens et enfants des serviteurs de Salomon.
@@ -13964,14 +13890,6 @@ Il se couche sous les lotus, dans l'ombre des roseaux et dans le limon.
 Les lotus le couvrent de leur ombre, et les saules du torrent l'environnent.
 Vois, le fleuve déborde avec violence, il n'a point peur; il serait tranquille quand le Jourdain monterait à sa gueule.
 Qu'on le prenne à force ouverte! Ou qu'à l'aide de filets on lui perce le nez!
-
-
-
-
-
-
-
-
 Tu tireras le Léviathan avec un hameçon? et tu serreras sa langue avec une corde?
 Mettras-tu un jonc dans ses narines, perceras-tu sa joue avec un crochet?
 T'adressera-t-il beaucoup de prières, et te dira-t-il de douces paroles?
@@ -13998,14 +13916,14 @@ Les fanons de sa chair sont adhérents; ils sont massifs, inébranlables.
 Son cœur est massif comme une pierre, massif comme la meule de dessous.
 Quand il se lève, les plus forts tremblent, ils défaillent d'effroi.
 Quand on l'approche, l'épée ne sert à rien, ni la lance, ni le dard, ni la cuirasse.
-Il regarde le fer comme de la paille, et l'airain comme du bois pourri.   
-La flèche ne le fait pas fuir, les pierres de la fronde sont pour lui comme du chaume;   
-Comme du chaume, la massue; il se rit du frémissement des javelots.   
-Son ventre a des tessons pointus: il étend une herse sur le limon.   
-Il fait bouillonner le gouffre comme une chaudière, il rend la mer semblable à un vase de parfumeur.   
-Il laisse après lui une trace brillante, on dirait sur l'abîme une blanche chevelure.   
-Il n'a pas son pareil sur la terre; il a été fait pour ne rien craindre.   
-Il regarde tout ce qui est élevé; il est roi des plus fiers animaux.   
+Il regarde le fer comme de la paille, et l'airain comme du bois pourri.
+La flèche ne le fait pas fuir, les pierres de la fronde sont pour lui comme du chaume;
+Comme du chaume, la massue; il se rit du frémissement des javelots.
+Son ventre a des tessons pointus: il étend une herse sur le limon.
+Il fait bouillonner le gouffre comme une chaudière, il rend la mer semblable à un vase de parfumeur.
+Il laisse après lui une trace brillante, on dirait sur l'abîme une blanche chevelure.
+Il n'a pas son pareil sur la terre; il a été fait pour ne rien craindre.
+Il regarde tout ce qui est élevé; il est roi des plus fiers animaux.
 Alors Job répondit à l'Éternel, et dit:
 Je sais que tu peux tout, et qu'on ne saurait t'empêcher d'accomplir un dessein.
 “Qui obscurcit mes plans sans science? “ J'ai parlé et je ne comprenais pas; ce sont des choses trop merveilleuses pour moi, et je ne les connais point.
@@ -14041,6 +13959,7 @@ Tu les briseras avec un sceptre de fer, tu les mettras en pièces comme un vase 
 Maintenant donc, ô rois, ayez de l'intelligence; recevez instruction, juges de la terre.
 Servez l'Éternel avec crainte, et réjouissez-vous avec tremblement.
 Rendez hommage au Fils, de peur qu'il ne s'irrite, et que vous ne périssiez dans votre voie, quand sa colère s'enflammera tout à coup. Heureux tous ceux qui se confient en lui!
+
 Éternel, que mes ennemis sont nombreux! Combien de gens se lèvent contre moi!
 Combien, qui disent de mon âme: Point de salut pour lui auprès de Dieu! Sélah (pause).
 Mais toi, Éternel, tu es mon bouclier, ma gloire, et celui qui me fait lever la tête.
@@ -14131,7 +14050,6 @@ Les méchants reculeront jusqu'aux enfers, et toutes les nations qui oublient Di
 Car le pauvre ne sera pas oublié pour toujours; et l'attente des affligés ne périra pas à perpétuité!
 Lève-toi, Éternel! Que l'homme ne prévale point, que les peuples soient jugés devant ta face!
 Éternel, répands sur eux la terreur; que les peuples sachent qu'ils ne sont que des hommes! (Sélah.)
-
 Pourquoi, ô Éternel, te tiens-tu loin, et te caches-tu au temps de la détresse?
 Le méchant, dans son orgueil, poursuit les malheureux. Ils sont pris par les artifices qu'il a médités.
 Car le méchant se glorifie du désir de son âme; le ravisseur blasphème contre l'Éternel, et l'outrage.
@@ -14157,6 +14075,7 @@ L'Éternel est dans le temple de sa sainteté; l'Éternel a son trône dans les 
 L'Éternel sonde le juste; mais son âme hait le méchant et celui qui aime la violence.
 Il fera pleuvoir sur les méchants des filets, du feu et du soufre, et le vent embrasé sera leur partage.
 Car l'Éternel juste aime la justice; les hommes droits contempleront sa face.
+
 Délivre-nous, ô Éternel! Car il n'y a plus d'hommes de bien; les fidèles ont disparu d'entre les fils des hommes.
 Ils se parlent faussement l'un à l'autre; ils parlent avec des lèvres flatteuses, avec un cœur double.
 L'Éternel veuille retrancher toutes les lèvres flatteuses, et la langue qui parle avec orgueil,
@@ -14170,8 +14089,7 @@ Au maître-chantre. Psaume de David.
 Jusques à quand, ô Éternel, m'oublieras-tu toujours? Jusques à quand me cacheras-tu ta face?
 Jusques à quand formerai-je des projets dans mon âme, et aurai-je le chagrin au cœur tout le jour? Jusques à quand mon ennemi s'élèvera-t-il contre moi?
 Éternel, mon Dieu, regarde, exauce-moi; éclaire mes yeux, de peur que je ne m'endorme du sommeil de la mort;
-De peur que mon ennemi ne dise: J'ai eu le dessus; que mes adversaires ne se réjouissent, si j'étais ébranlé.
-Pour moi, je me confie en ta bonté; mon cœur se réjouira de ton salut; je chanterai à l'Éternel, parce qu'il m'aura fait du bien.
+De peur que mon ennemi ne dise: J'ai eu le dessus; que mes adversaires ne se réjouissent, si j'étais ébranlé. Pour moi, je me confie en ta bonté; mon cœur se réjouira de ton salut; je chanterai à l'Éternel, parce qu'il m'aura fait du bien.
 Au maître chantre. Psaume de David. L'insensé a dit en son cœur: Il n'y a point de Dieu. Ils se sont corrompus, ils ont commis des actions abominables, il n'y a personne qui fasse le bien.
 L'Éternel abaisse des cieux son regard sur les fils des hommes, pour voir s'il y a quelqu'un qui soit intelligent, qui recherche Dieu.
 Ils se sont tous égarés, ils se sont corrompus tous ensemble; il n'y en a point qui fasse le bien, non pas même un seul.
@@ -14210,6 +14128,7 @@ Ils ressemblent au lion qui ne demande qu'à déchirer, au lionceau qui se tient
 Lève-toi, Éternel! préviens-le, renverse-le; délivre mon âme du méchant par ton épée!
 Par ta main, ô Éternel, délivre-la des hommes, des hommes de ce monde, dont le partage est dans cette vie, dont tu remplis le ventre de tes biens; leurs fils sont rassasiés, et ils laissent leurs restes à leurs petits enfants.
 Mais moi, dans la justice je verrai ta face; je serai rassasié de ton image, quand je me réveillerai.
+
 Il dit donc: Je t'aimerai, ô Éternel, qui es ma force!
 Éternel, mon rocher, ma forteresse et mon libérateur! Mon Dieu, mon rocher où je me réfugie! Mon bouclier, la force qui me délivre, ma haute retraite!
 Je m'écrie: Loué soit l'Éternel! et je suis délivré de mes ennemis.
@@ -14331,7 +14250,6 @@ Car le règne appartient à l'Éternel, et il domine sur les nations.
 Tous les riches de la terre mangeront aussi et se prosterneront; tous ceux qui descendent vers la poussière et celui qui ne peut conserver sa vie, s'inclineront devant lui.
 La postérité le servira; on parlera de l'Éternel à la génération future.
 Ils viendront, et raconteront sa justice au peuple qui naîtra, parce qu'il aura fait ces choses.
-
 Psaume de David. L'Éternel est mon berger; je n'aurai point de disette.
 Il me fait reposer dans des pâturages herbeux; il me mène le long des eaux tranquilles.
 Il restaure mon âme, il me conduit dans les sentiers de la justice, à cause de son nom.
@@ -14416,6 +14334,7 @@ La voix de l'Éternel fait trembler le désert; l'Éternel fait trembler le dés
 La voix de l'Éternel fait enfanter les biches; elle dépouille les forêts; et dans son temple chacun s'écrie: Gloire!
 L'Éternel régnait au déluge; l'Éternel siégera en roi éternellement.
 L'Éternel donnera force à son peuple; l'Éternel bénira son peuple par la paix.
+
 Je t'exalte, ô Éternel! Car tu m'as relevé, et tu n'as pas permis que mes ennemis se réjouissent à mon sujet.
 Éternel, mon Dieu, j'ai crié à toi, et tu m'as guéri.
 Éternel, tu as fait remonter mon âme du Sépulcre; tu m'as rappelé à la vie, d'entre ceux qui descendent vers la fosse.
@@ -14427,8 +14346,8 @@ Et moi, je disais dans ma prospérité: Je ne serai jamais ébranlé!
 Quel profit retireras-tu de mon sang, si je descends dans la fosse? La poussière te célébrera-t-elle? Annoncera-t-elle ta vérité?
 Éternel, écoute, aie pitié de moi! Éternel, sois-moi en aide!
 Tu as changé mon deuil en allégresse, tu as délié le sac dont j'étais couvert, tu m'as ceint de joie,
-Afin que ma gloire chante ta louange, et ne se taise point.
-Éternel, mon Dieu, je te célébrerai à toujours.
+Afin que ma gloire chante ta louange, et ne se taise point. Éternel, mon Dieu, je te célébrerai à toujours.
+
 Éternel, je me suis retiré vers toi; que je ne sois jamais confus! Délivre-moi par ta justice!
 Incline ton oreille vers moi; hâte-toi de me délivrer; sois mon rocher, ma retraite, ma forteresse où je puisse me sauver!
 Car tu es mon rocher et ma forteresse; pour l'amour de ton nom, tu me guideras et me conduiras.
@@ -14453,7 +14372,6 @@ Béni soit l'Éternel! Car il a signalé sa bonté envers moi, et m'a mis comme 
 Je disais dans ma précipitation: Je suis retranché de devant tes yeux; mais tu as exaucé la voix de mes supplications, quand j'ai crié à toi.
 Aimez l'Éternel, vous tous ses bien-aimés! L'Éternel garde les fidèles, mais il rend à celui qui agit avec orgueil tout ce qu'il a mérité.
 Demeurez fermes, et que votre cœur se fortifie, vous tous qui vous attendez à l'Éternel!
-
 Maskil (cantique) de David. Heureux celui dont la transgression est pardonnée, et dont le péché est couvert!
 Heureux l'homme à qui l'Éternel n'impute pas l'iniquité, et dans l'esprit duquel il n'y a point de fraude!
 Quand je me suis tu, mes os se sont consumés, et je gémissais tout le jour.
@@ -14487,6 +14405,7 @@ Pour délivrer leur âme de la mort, et pour les faire vivre durant la famine.
 Notre âme s'attend à l'Éternel; il est notre aide et notre bouclier.
 Car notre cœur se réjouit en lui; car nous nous confions en son saint nom.
 Que ta bonté soit sur nous, ô Éternel! comme nous nous attendons à toi.
+
 Je bénirai l'Éternel en tout temps; sa louange sera continuellement dans ma bouche.
 Mon âme se glorifiera en l'Éternel; les débonnaires l'entendront et se réjouiront.
 Magnifiez l'Éternel avec moi; exaltons son nom tous ensemble!
@@ -14509,7 +14428,6 @@ Le juste a des maux en grand nombre; mais l'Éternel le délivre de tous.
 Il garde tous ses os; aucun d'eux n'est rompu.
 Le mal fera mourir le méchant, et ceux qui haïssent le juste seront détruits.
 L'Éternel rachète l'âme de ses serviteurs, et aucun de ceux qui se retirent vers lui ne sera détruit.
-
 Psaume de David. Éternel, défends-moi contre mes adversaires; combats ceux qui me combattent!
 Prends l'écu et le bouclier, et lève-toi pour me secourir!
 Saisis la lance, barre le passage à ceux qui me poursuivent; dis à mon âme: Je suis ton salut.
@@ -14538,6 +14456,7 @@ Qu'ils ne disent pas en leur cœur: Ah! notre âme est contente! Qu'ils ne disen
 Qu'ils soient honteux et confus, tous ceux qui se réjouissent de mon mal! Qu'ils soient revêtus de honte et de confusion, ceux qui s'élèvent fièrement contre moi!
 Que ceux qui prennent plaisir à ma justice chantent et se réjouissent! Et que sans cesse ils disent: Magnifié soit l'Éternel, qui se plaît à la prospérité de son serviteur!
 Alors ma langue racontera ta justice, et tous les jours elle dira tes louanges.
+
 L'impiété du méchant me dit au fond de mon cœur, que la crainte de Dieu n'est point devant ses yeux.
 Car il se flatte lui-même à ses propres yeux, pour accomplir son péché, pour exercer sa haine.
 Les paroles de sa bouche ne sont qu'iniquité et que fraude; il renonce à être intelligent, à bien faire.
@@ -14550,7 +14469,6 @@ Car la source de la vie est auprès de toi; c'est par ta lumière que nous voyon
 Continue ta faveur à ceux qui te connaissent, et ta justice aux hommes droits de cœur.
 Que le pied de l'orgueilleux n'approche pas de moi, et que la main du méchant ne m'ébranle pas!
 Là sont tombés les ouvriers d'iniquité; ils ont été renversés et n'ont pu se relever.
-
 Psaume de David. Ne t'irrite pas contre les méchants; ne porte pas envie à ceux qui font le mal.
 Car ils seront bientôt fauchés comme l'herbe; ils se faneront comme l'herbe verte.
 Confie-toi en l'Éternel, et fais le bien; habite la terre, et fais de la vérité ta pâture.
@@ -14591,6 +14509,7 @@ Observe l'homme intègre, et considère l'homme droit; car il y a un avenir pour
 Mais les rebelles sont entièrement détruits; l'avenir des méchants est retranché.
 La délivrance des justes vient de l'Éternel; il est leur force au temps de la détresse.
 L'Éternel les aide et les délivre; il les délivre des méchants et les sauve, parce qu'ils se sont confiés en lui.
+
 Éternel, ne me châtie pas dans ta colère, et ne me punis pas dans ton courroux!
 Car tes flèches sont entrées en moi, et ta main s'est appesantie sur moi.
 Il n'y a rien d'entier dans ma chair, à cause de ton courroux, ni aucun repos dans mes os, à cause de mon péché.
@@ -14671,12 +14590,12 @@ De jour, l'Éternel enverra sa grâce, et de nuit son cantique sera dans ma bouc
 Je dirai à Dieu, mon rocher: Pourquoi m'as-tu oublié? Pourquoi marcherai-je en deuil, sous l'oppression de l'ennemi?
 Mes os se brisent, quand mes ennemis m'outragent, disant chaque jour: Où est ton Dieu?
 Pourquoi t'abats-tu, mon âme, et pourquoi frémis-tu en moi? Attends-toi à Dieu, car je le louerai encore; il est mon salut et mon Dieu!
-
 Fais-moi justice, ô Dieu, et défends ma cause contre une nation infidèle! Délivre-moi de l'homme trompeur et pervers!
 Car tu es le Dieu de ma force. Pourquoi m'as-tu rejeté? Pourquoi marcherai-je en deuil, sous l'oppression de l'ennemi?
 Envoie ta lumière et ta vérité; qu'elles me conduisent, qu'elles m'amènent sur ta montagne sainte, vers tes tabernacles!
 Et j'entrerai vers l'autel de Dieu, vers Dieu, ma joie et mon allégresse; et je te louerai avec la harpe, ô Dieu, mon Dieu!
 Pourquoi t'abats-tu, mon âme, et pourquoi frémis-tu en moi? Attends-toi à Dieu, car je le louerai encore; il est mon salut et mon Dieu!
+
 O Dieu! nous avons entendu de nos oreilles, nos pères nous ont raconté l'œuvre que tu as faite en leur temps, aux jours d'autrefois.
 Par ta main tu as chassé les nations et tu as établi nos pères; tu as brisé les peuples pour leur faire place.
 Car ce n'est pas par leur épée qu'ils ont conquis le pays, et ce n'est pas leur bras qui les a sauvés; c'est ta droite, et ton bras, et la lumière de ta face, car tu les aimais.
@@ -14779,7 +14698,6 @@ Car, en mourant, il n'emportera rien; sa gloire ne descendra pas après lui.
 Que dans sa vie il rende son âme heureuse, qu'on te loue parce que tu te fais du bien,
 Tu iras pourtant vers la génération de tes pères, qui ne reverront jamais la lumière.
 L'homme qui est en honneur et qui n'a pas d'intelligence, devient semblable aux bêtes qui périssent.
-
 Psaume d'Asaph. Dieu, l'Éternel Dieu, a parlé; et il a appelé la terre, du soleil levant au soleil couchant.
 De Sion, parfaite en beauté, Dieu a resplendi.
 Notre Dieu vient, et ne demeure plus dans le silence; devant lui est un feu dévorant; autour de lui, une violente tempête.
@@ -14803,6 +14721,8 @@ Quand tu t'assieds, tu parles contre ton frère; tu diffames le fils de ta mère
 Voilà ce que tu as fait, et je me suis tu. Tu as cru que j'étais vraiment comme toi. Je te reprendrai, et je mettrai le tout devant tes yeux.
 Comprenez donc cela, vous qui oubliez Dieu, de peur que je ne déchire et que personne ne délivre!
 Celui qui offre pour sacrifice la louange, m'honore; et à celui qui règle sa voie, je ferai voir le salut de Dieu.
+
+
 Lorsque Nathan le prophète vint à lui, après que David fut allé vers Bath-Shéba.
 O Dieu, aie pitié de moi, selon ta miséricorde! Selon la grandeur de tes compassions, efface mes forfaits!
 Lave-moi parfaitement de mon iniquité, et nettoie-moi de mon péché!
@@ -14820,9 +14740,9 @@ J'enseignerai tes voies aux transgresseurs, et les pécheurs se convertiront à 
 Délivre-moi du sang versé, ô Dieu, Dieu de mon salut! Ma langue chantera hautement ta justice.
 Seigneur, ouvre mes lèvres, et ma bouche publiera ta louange.
 Car tu ne prends pas plaisir aux sacrifices, autrement j'en donnerais; l'holocauste ne t'est point agréable.
-Le sacrifice agréable à Dieu, c'est un esprit brisé; ô Dieu, tu ne méprises pas le cœur contrit et brisé.
+Le sacrifice agréable à Dieu, c'est un esprit brisé; ô Dieu, tu ne méprises pas le cœur contrit et brisé. Alors tu prendras plaisir aux sacrifices de justice, à l'holocauste et à la victime entière; alors on offrira de jeunes taureaux sur ton autel.
 Fais du bien à Sion dans ta bienveillance; édifie les murs de Jérusalem.
-Alors tu prendras plaisir aux sacrifices de justice, à l'holocauste et à la victime entière; alors on offrira de jeunes taureaux sur ton autel.
+
 
 Lorsque Doëg, l'Iduméen, vint avertir Saül, et lui dit que David s'était rendu dans la maison d'Achimélec.
 Pourquoi te glorifies-tu de la malice, homme puissant? La bonté de Dieu dure toujours.
@@ -14831,9 +14751,8 @@ Tu aimes le mal plus que le bien, le mensonge plus que les paroles justes. Séla
 Tu n'aimes que les paroles de destruction, langue perfide!
 Aussi Dieu te détruira pour toujours; il te saisira et t'arrachera de ta tente; il te déracinera de la terre des vivants. (Sélah.)
 Les justes le verront, et ils craindront; et ils se riront de lui:
-Le voilà, cet homme qui n'avait point pris Dieu pour mettait sa force dans sa méchanceté!
+Le voilà, cet homme qui n'avait point pris Dieu pour mettait sa force dans sa méchanceté! Je te louerai toujours, parce que tu auras fait cela; et j'espérerai en ton nom, car il est propice, en faveur de tes fidèles.
 Mais moi, comme un olivier verdoyant dans la maison à perpétuité.
-Je te louerai toujours, parce que tu auras fait cela; et j'espérerai en ton nom, car il est propice, en faveur de tes fidèles.
 
 L'insensé dit en son cœur: Il n'y a point de Dieu. Ils se sont corrompus, ils ont commis des iniquités abominables; il n'y a personne qui fasse le bien.
 Dieu, du haut des cieux, jette ses regards sur les fils des hommes, pour voir s'il en est un qui ait de l'intelligence, qui recherche Dieu.
@@ -14842,14 +14761,14 @@ N'ont-ils point de connaissance, ceux qui pratiquent l'iniquité? Ils dévorent 
 Là où il n'y avait point de frayeur, ils vont être saisis de frayeur; car Dieu dispersera les os de ceux qui campent contre toi; tu les rendras confus, car Dieu les a rejetés.
 Qui fera sortir de Sion la délivrance d'Israël? Quand Dieu ramènera son peuple captif, Jacob sera dans l'allégresse, Israël se réjouira.
 
+
 Lorsque les Ziphiens vinrent dire à Saül: David n'est-il pas caché parmi nous?
 O Dieu, sauve-moi par ton nom, et fais-moi justice par ta puissance!
 O Dieu, écoute ma prière, prête l'oreille aux paroles de ma bouche!
 Car des étrangers se sont élevés contre moi, et des hommes violents cherchent ma vie; ils n'ont point mis Dieu devant leurs yeux. Sélah (pause).
 Voici, Dieu est mon aide, le Seigneur est parmi ceux
-Il fera retomber le mal sur mes ennemis. Selon ta fidélité, détruis-les.
+Il fera retomber le mal sur mes ennemis. Selon ta fidélité, détruis-les. Car il m'a délivré de toutes mes détresses, et mon œil a contemplé avec joie mes ennemis.
 Je t'offrirai des sacrifices volontaires. Je célébrerai ton nom, ô Éternel! car il est bon.
-Car il m'a délivré de toutes mes détresses, et mon œil a contemplé avec joie mes ennemis.
 
 O Dieu, prête l'oreille à ma prière, et ne te cache pas loin de ma supplication!
 Écoute-moi et réponds-moi; je m'agite dans ma plainte, et je gémis,
@@ -14931,6 +14850,7 @@ Qu'ils aillent çà et là, cherchant à manger, et qu'ils passent la nuit sans 
 Mais moi, je chanterai ta force; je célébrerai dès le matin ta bonté; car tu as été ma haute retraite et mon refuge au jour de la détresse.
 Toi, ma force, je te psalmodierai. Car Dieu est ma haute retraite et le Dieu qui me fait voir sa bonté.
 
+
 Lorsqu'il fit la guerre avec les Syriens de Mésopotamie et avec les Syriens de Tsoba, et que Joab revint et défit douze mille Édomites dans la vallée du Sel.
 O Dieu, tu nous as rejetés, tu nous as dispersés, tu t'es irrité; rétablis-nous!
 Tu as fait trembler la terre, tu l'as déchirée; répare ses brèches, car elle est ébranlée.
@@ -14941,9 +14861,8 @@ Dieu a parlé dans son sanctuaire; je me réjouirai; je partagerai Sichem, et je
 Galaad est à moi; à moi Manassé; Éphraïm est le rempart de ma tête; Juda mon législateur;
 Moab est le bassin où je me lave; je jette mon soulier sur Édom; terre des Philistins, pousse des acclamations à mon honneur!
 Qui me conduira vers la ville forte? Qui me mènera jusqu'en Édom?
-N'est-ce pas toi, ô Dieu, qui nous avais rejetés, qui ne sortais plus, ô Dieu, avec nos armées?
+N'est-ce pas toi, ô Dieu, qui nous avais rejetés, qui ne sortais plus, ô Dieu, avec nos armées? En Dieu nous combattrons avec vaillance, et c'est lui qui foulera nos adversaires.
 Donne-nous du secours pour sortir de détresse; car
-En Dieu nous combattrons avec vaillance, et c'est lui qui foulera nos adversaires.
 
 O Dieu, écoute mon cri, sois attentif à ma prière!
 Du bout de la terre, je crie à toi, quand le cœur me manque; conduis-moi sur ce rocher, qui est trop élevé pour moi.
@@ -15003,7 +14922,6 @@ Tu abreuves ses sillons; tu aplanis ses mottes; tu l'amollis par la pluie menue;
 Tu couronnes l'année de tes biens, et les roues de ton char distillent l'abondance.
 Elles la répandent sur les pâturages du désert, et les coteaux sont parés de joie.
 Les campagnes sont revêtues de troupeaux, et les vallées sont couvertes de froment; elles en triomphent, et elles en chantent.
-
 Chantez la gloire de son nom; louez-le, et lui rendez gloire!
 Dites à Dieu: Que tes œuvres sont redoutables! A cause de la grandeur de ta force, tes ennemis viendront se soumettre à toi.
 Toute la terre se prosternera devant toi; elle chantera en ton honneur, elle chantera ton nom. (Sélah.)
@@ -15023,6 +14941,7 @@ Je l'ai invoqué de ma bouche; aussi ma langue l'exaltera.
 Si j'eusse pensé quelque iniquité dans mon cœur, le Seigneur ne m'eût point écouté.
 Mais certainement Dieu m'a écouté; il a prêté l'oreille à la voix de ma prière.
 Béni soit Dieu qui n'a point rejeté ma prière, ni retiré de moi sa bonté!
+
 
 Que Dieu ait pitié de nous et nous bénisse; qu'il fasse luire sa face sur nous! (Sélah.)
 Afin que ta voie soit connue sur la terre, et ton salut parmi toutes les nations.
@@ -15110,7 +15029,6 @@ Qu'ils soient honteux et qu'ils rougissent, ceux qui cherchent ma vie; qu'ils re
 Qu'ils retournent en arrière, à cause de leur honte, ceux qui disent: Ah! ah!
 Que tous ceux qui te cherchent, se réjouissent et s'égaient en toi, et que ceux qui aiment ta délivrance disent toujours: Dieu soit magnifié!
 Pour moi, je suis affligé et misérable: ô Dieu, hâte-toi de venir à moi! Tu es mon aide et mon libérateur; Éternel, ne tarde point!
-
 Éternel, je me suis retiré vers toi; que je ne sois jamais confus!
 Délivre-moi par ta justice et me fais échapper; incline ton oreille vers moi et sauve-moi!
 Sois pour moi un rocher de retraite, où je puisse toujours me retirer; tu as ordonné que je sois sauvé; car tu es mon rocher et ma forteresse.
@@ -15206,6 +15124,7 @@ Regarde à ton alliance; car les lieux ténébreux de la terre sont pleins de re
 Que l'opprimé ne retourne pas confus; que l'affligé et le pauvre louent ton nom!
 Lève-toi, ô Dieu, défends ta cause! Souviens-toi de l'opprobre qui t'est fait tous les jours par l'insensé.
 N'oublie pas les cris de tes adversaires, le bruit toujours grandissant de ceux qui s'élèvent contre toi!
+
 Nous te louons, ô Dieu, nous te louons, et ton nom est près de nous; on raconte tes merveilles.
 Au terme que j'ai fixé, je jugerai avec droiture.
 La terre tremblait avec tous ses habitants; moi j'ai affermi ses colonnes. (Sélah.)
@@ -15250,7 +15169,6 @@ Les nues se répandirent en eaux; les nuages tonnèrent; tes traits aussi volèr
 Ton tonnerre gronda dans le tourbillon; les éclairs brillèrent sur le monde; la terre s'émut et trembla.
 Tu as fait ton chemin dans la mer, tes sentiers dans les grandes eaux; et tes traces n'ont point été connues.
 Tu as conduit ton peuple comme un troupeau, par la main de Moïse et d'Aaron.
-
 Maskil (cantique) d'Asaph. Écoute ma loi, ô mon peuple! Prêtez l'oreille aux paroles de ma bouche.
 J'ouvrirai ma bouche pour prononcer des discours sententieux; je publierai les secrets des temps anciens,
 Que nous avons entendus et connus, et que nos pères nous ont racontés.
@@ -15336,6 +15254,7 @@ Pourquoi les nations diraient-elles: Où est leur Dieu? Qu'elle se montre à nos
 Que le gémissement du captif parvienne en ta présence! conserve, selon la grandeur de ta force, ceux qui sont voués à la mort!
 Et rends à nos voisins, par sept fois, dans leur sein, l'outrage qu'ils t'ont fait, Seigneur!
 Mais nous, ton peuple, le troupeau que tu conduis, nous te célébrerons à jamais. D'âge en âge nous redirons ta louange.
+
 Pasteur d'Israël, prête l'oreille; toi qui mènes Joseph comme un troupeau, toi qui sièges entre les chérubins, fais briller ta splendeur!
 Devant Éphraïm, Benjamin et Manassé, réveille ta puissance et viens nous sauver.
 O Dieu! rétablis-nous; fais luire ta face, et nous serons sauvés!
@@ -15372,7 +15291,6 @@ Oh! si mon peuple voulait m'écouter, qu'Israël marchât dans mes voies!
 J'eusse en un instant fait ployer leurs ennemis, j'aurais tourné ma main contre leurs adversaires.
 Ceux qui haïssent l'Éternel eussent flatté Israël, et son temps heureux eût toujours duré.
 Dieu les eût nourris de la mœlle du froment. Je t'eusse rassasié du miel du rocher.
-
 Psaume d'Asaph. Dieu se tient dans l'assemblée de Dieu; il juge au milieu des dieux.
 Jusques à quand serez-vous des juges pervers, et aurez-vous égard à la personne des méchants?
 Faites droit au faible et à l'orphelin; rendez justice au misérable et au pauvre.
@@ -15381,6 +15299,7 @@ Ils ne connaissent ni n'entendent rien; ils marchent dans les ténèbres; tous l
 J'ai dit: Vous êtes des dieux, vous êtes tous des fils du Très-Haut;
 Toutefois vous mourrez comme des hommes, et vous tomberez comme l'un des princes.
 Lève-toi, ô Dieu, juge la terre! Car tu posséderas en héritage toutes les nations.
+
 O Dieu, ne garde pas le silence! Ne sois pas sourd et ne reste pas dans le repos, ô Dieu!
 Car voici, tes ennemis s'agitent, et ceux qui te haïssent ont levé la tête.
 Ils font contre ton peuple d'astucieux complots, et se concertent contre ceux que tu protèges.
@@ -15426,7 +15345,6 @@ La bonté et la vérité se sont rencontrées; la justice et la paix se sont ent
 La vérité germera de la terre, et la justice regardera des cieux.
 L'Éternel aussi donnera ses biens, et notre terre donnera ses fruits.
 La justice marchera devant lui, et il la mettra partout où il passera.
-
 Prière de David. Éternel, prête l'oreille, exauce-moi, car je suis affligé et misérable.
 Garde mon âme, car je suis de ceux qui t'aiment; ô toi, mon Dieu, sauve ton serviteur qui se confie en toi!
 Aie pitié de moi, Seigneur; car je crie à toi tout le jour.
@@ -15451,6 +15369,7 @@ Je nomme Rahab et Babel parmi ceux qui me connaissent. Voici le pays des Philist
 Et de Sion il sera dit: Celui-ci et celui-là sont nés en elle; et le Très-Haut lui-même l'affermira.
 En enregistrant les peuples, l'Éternel écrira: C'est là qu'ils sont nés. (Sélah.)
 Et ceux qui chantent comme ceux qui dansent, répètent: Toutes mes sources sont en toi.
+
 Éternel, Dieu de ma délivrance, je crie jour et nuit devant toi.
 Que ma prière parvienne en ta présence; incline ton oreille à mon cri.
 Car mon âme est rassasiée de maux, et ma vie touche au séjour des morts.
@@ -15522,7 +15441,6 @@ Seigneur, où sont tes bontés premières, que tu juras à David sur ta fidélit
 Souviens-toi, Seigneur, de l'opprobre de tes serviteurs; et que je porte en mon sein l'opprobre fait par tous ces grands peuples.
 Car tes ennemis ont outragé, ô Éternel, tes ennemis ont outragé les pas de ton Oint.
 Béni soit l'Éternel à toujours! Amen, oui, amen!
-
 Prière de Moïse, homme de Dieu. Seigneur, tu as été pour nous une retraite d'âge en âge.
 Avant que les montagnes fussent nées et que tu eusses formé la terre et le monde, d'éternité en éternité, tu es Dieu.
 Tu fais retourner l'homme à la poussière; et tu dis: Fils des hommes, retournez!
@@ -15556,6 +15474,7 @@ Tu marcheras sur le lion et sur l'aspic; tu fouleras le lionceau et le dragon.
 Puisqu'il m'aime avec affection, dit le Seigneur, je le délivrerai; je le mettrai en sûreté, car il connaît mon nom.
 Il m'invoquera et je l'exaucerai; je serai avec lui dans la détresse; je l'en retirerai et le glorifierai.
 Je le rassasierai de longs jours, et je lui ferai voir ma délivrance.
+
 II est beau de louer l'Éternel, et de chanter à ton nom, ô Très-Haut!
 D'annoncer le matin ta bonté et ta fidélité durant les nuits;
 Sur la lyre à dix cordes et sur le luth, au son des accords de la harpe!
@@ -15571,7 +15490,6 @@ Le juste croîtra comme le palmier; il s'élèvera comme le cèdre du Liban.
 Plantés dans la maison de l'Éternel, ils fleuriront dans les parvis de notre Dieu.
 Ils porteront encore des fruits dans la blanche vieillesse; ils seront vigoureux et verdoyants,
 Pour annoncer que l'Éternel est juste. Il est mon rocher, et il n'y a point d'injustice en lui.
-
 L'Éternel règne, il est revêtu de majesté; l'Éternel est revêtu de force, il en est ceint; aussi le monde est ferme et ne chancelle point.
 Ton trône est affermi dès les temps anciens; tu es, de toute éternité.
 Les fleuves ont élevé, ô Éternel, les fleuves ont élevé leur voix; les fleuves élèvent leurs flots bruyants.
@@ -15667,6 +15585,7 @@ Je retrancherai celui qui médit en secret de son prochain; je ne supporterai po
 J'aurai les yeux sur les fidèles du pays, afin qu'ils demeurent avec moi; celui qui marche dans l'intégrité, me servira.
 Celui qui use de tromperie, n'habitera point dans ma maison; celui qui profère le mensonge, ne subsistera pas devant mes yeux.
 Chaque matin je retrancherai tous les méchants du pays, pour exterminer de la cité de l'Éternel tous les ouvriers d'iniquité.
+
 Éternel, écoute ma prière, et que mon cri parvienne jusqu'à toi!
 Ne me cache point ta face; au jour de ma détresse, incline vers moi ton oreille; au jour que je t'invoque, hâte-toi, réponds-moi!
 Car mes jours s'en vont comme la fumée, et mes os sont brûlés comme un foyer.
@@ -15695,7 +15614,6 @@ Tu as jadis fondé la terre, et les cieux sont l'ouvrage de tes mains.
 Ils périront, mais toi tu subsisteras; ils vieilliront tous comme un vêtement; tu les changeras comme un habit, et ils seront changés.
 Mais toi, tu es toujours le même, et tes années ne finiront point.
 Les enfants de tes serviteurs habiteront en repos, et leur postérité sera affermie devant toi.
-
 Psaume de David. Mon âme, bénis l'Éternel, et que tout ce qui est en moi bénisse son saint nom!
 Mon âme, bénis l'Éternel, et n'oublie aucun de ses bienfaits!
 C'est lui qui pardonne toutes tes iniquités; qui guérit toutes tes infirmités;
@@ -15889,6 +15807,7 @@ Il répand le mépris sur les grands, et les fait errer dans un désert sans che
 Mais il relève le pauvre de l'affliction, et rend les familles nombreuses comme des troupeaux.
 Les hommes droits le voient et s'en réjouissent; mais tous les injustes ont la bouche fermée.
 Que celui qui est sage prenne garde à ces choses, et considère les bontés de l'Éternel.
+
 Mon cœur est disposé, ô Dieu! je chanterai, je psalmodierai; c'est ma gloire.
 Réveillez-vous, mon luth et ma harpe! Je devancerai l'aurore.
 Je te louerai parmi les peuples, ô Éternel; je te célébrerai parmi les nations.
@@ -15902,7 +15821,6 @@ Qui me conduira dans la ville forte? Qui me mènera jusqu'en Édom?
 N'est-ce pas toi, ô Dieu, qui nous avais rejetés, et qui ne sortais plus, ô Dieu, avec nos armées?
 Donne-nous du secours pour sortir de détresse; car la délivrance qui vient de l'homme n'est que vanité.
 Nous ferons des actions de valeur en Dieu, et il foulera nos ennemis.
-
 Au maître-chantre. Psaume de David.
 O Dieu de ma louange, ne te tais point! Car la bouche du méchant et la bouche du perfide se sont ouvertes contre moi; ils me parlent avec une langue menteuse.
 Ils m'environnent de paroles de haine; ils me font la guerre sans cause.
@@ -16411,6 +16329,7 @@ Ils parlent de toi pour mal faire; tes ennemis jurent faussement par ton nom.
 Je les hais d'une parfaite haine; je les tiens pour mes ennemis.
 Sonde-moi, ô Dieu, et connais mon cœur; éprouve-moi, et connais mes pensées.
 Vois si je suis dans une voie d'injustice, et conduis-moi dans la voie de l'éternité!
+
 Éternel, délivre-moi de l'homme méchant, et garde-moi de l'homme violent,
 Qui méditent le mal dans leur cœur, et suscitent tous les jours des combats;
 Qui affilent leur langue comme un serpent; qui ont un venin d'aspic sous leurs lèvres. Sélah (pause).
@@ -16424,7 +16343,6 @@ Que des charbons embrasés tombent sur eux! Qu'il les précipite dans le feu, da
 L'homme à la langue méchante ne sera point affermi sur la terre; et quant à l'homme violent, le mal le poursuivra et le renversera.
 Je sais que l'Éternel fera droit à l'affligé, qu'il fera justice aux misérables.
 Oui, les justes célébreront ton nom; les hommes droits habiteront devant ta face.
-
 Psaume de David. Éternel, je t'invoque; hâte-toi de venir à moi; prête l'oreille à ma voix, quand je crie à toi!
 Que ma prière vienne devant toi comme le parfum, et l'élévation de mes mains comme l'oblation du soir!
 Éternel, mets une garde à ma bouche; garde l'entrée de mes lèvres.
@@ -16435,6 +16353,7 @@ Comme lorsqu'on laboure et qu'on fend la terre, nos os sont épars à l'entrée 
 Mais c'est vers toi, ô Éternel, Seigneur, que se tournent mes yeux; je me retire vers toi, n'abandonne point mon âme!
 Garde-moi du piège qu'ils m'ont tendu, et des embûches des ouvriers d'iniquité!
 Que les méchants tombent ensemble dans leurs filets, tandis que moi, j'échapperai!
+
 Je crie, de ma voix, à l'Éternel; de ma voix, je supplie l'Éternel.
 Je répands devant lui ma plainte; j'expose ma détresse en sa présence.
 Quand mon esprit est abattu en moi, toi, tu connais mon sentier. Ils m'ont caché un piège dans le chemin où je marchais.
@@ -16442,7 +16361,6 @@ Regarde à ma droite, et vois! Personne ne me reconnaît; tout refuge me manque;
 Éternel! je crie à toi, et je dis: Tu es ma retraite, mon partage dans la terre des vivants.
 Sois attentif à mon cri, car je suis fort misérable; délivre-moi de ceux qui me poursuivent, car ils sont plus forts que moi!
 Retire mon âme de sa prison, afin que je célèbre ton nom. Les justes viendront autour de moi, parce que tu m'auras fait du bien.
-
 Psaume de David. Éternel, écoute ma requête, prête l'oreille à mes supplications; réponds-moi dans ta fidélité, dans ta justice!
 Et n'entre pas en jugement avec ton serviteur; car nul homme vivant ne sera juste devant toi.
 Car l'ennemi poursuit mon âme; il foule à terre ma vie; il me fait habiter dans les ténèbres, comme ceux qui sont morts dès longtemps.
@@ -17547,7 +17465,6 @@ Mieux vaut un enfant pauvre et sage qu'un roi vieux et insensé, qui ne sait pas
 Car tel sort de prison pour régner; et de même, tel étant né roi, devient pauvre.
 J'ai vu tous les vivants qui marchent sous le soleil, entourer l'enfant, le second après le roi, et qui le remplacera.
 Et il n'y avait point de fin à tout le peuple, à tous ceux à la tête desquels il était; cependant ceux qui viendront après ne se réjouiront point à son sujet. Certainement, cela aussi est une vanité et un tourment d'esprit.
-
 Quand tu entreras dans la maison de Dieu, prends garde à ton pied, et approche-toi pour écouter, plutôt que pour offrir le sacrifice des insensés; car ils ne savent pas le mal qu'ils font.
 Ne te presse pas d'ouvrir la bouche, et que ton cœur ne se hâte point de prononcer quelque parole devant Dieu; car Dieu est aux cieux, et toi sur la terre; c'est pourquoi, use de peu de paroles.
 Car, comme le songe naît de la multitude des occupations, ainsi la voix des fous se fait connaître par la multitude des paroles.
@@ -17567,7 +17484,7 @@ C'est encore ici un mal fâcheux; comme il est venu, il s'en va de même; et que
 Il mange aussi, tous les jours de sa vie, dans les ténèbres, et il a beaucoup de chagrin, de maux et d'irritation.
 Voici ce que j'ai vu: c'est pour l'homme une chose bonne et agréable que de manger, de boire, et de jouir du bien-être, au milieu de tout le travail auquel il se livre sous le soleil, pendant les jours de vie que Dieu lui a donnés; car c'est là son partage.
 En effet, ce que Dieu donne à tout homme, de richesses et de biens, ce dont il le fait maître, pour en manger, et pour en prendre sa part, et pour s'en réjouir au milieu de son travail, cela est un don de Dieu.
-Car il ne se souviendra pas beaucoup des jours de sa vie, parce que Dieu lui répond par la joie de son cœur.   
+Car il ne se souviendra pas beaucoup des jours de sa vie, parce que Dieu lui répond par la joie de son cœur.
 Il est un mal que j'ai vu sous le soleil, et qui est fréquent parmi les hommes;
 C'est qu'il y a tel homme à qui Dieu donne des richesses, des biens et des honneurs, et qui ne manque pour son âme de rien de ce qu'il peut souhaiter; mais Dieu ne le laisse pas maître d'en manger, car un étranger le mangera. Cela est une vanité et un mal fâcheux.
 Quand un homme aurait cent enfants, qu'il aurait vécu de nombreuses années, et que les jours de ses années se seraient multipliés; si son âme ne s'est pas rassasiée de bien, et que même il n'ait point de sépulture, je dis qu'un avorton vaut mieux que lui.
@@ -17777,7 +17694,7 @@ Elle est l'unique de sa mère, l'unique de celle qui l'a enfantée; les jeunes f
 Qui est celle qui apparaît comme l'aube du jour, belle comme la lune, pure comme le soleil, redoutable comme les armées qui marchent enseignes déployées?
 Je suis descendu au verger des noyers, pour voir les fruits qui mûrissent dans la vallée; pour voir si la vigne pousse, et si les grenadiers fleurissent.
 Je ne sais, mais mon affection m'a rendu semblable aux chars d'Aminadab.
-Reviens, reviens, ô Sulamithe! Reviens, reviens, et que nous te contemplions! Pourquoi contemplez-vous la Sulamithe comme une danse de deux troupes?   
+Reviens, reviens, ô Sulamithe! Reviens, reviens, et que nous te contemplions! Pourquoi contemplez-vous la Sulamithe comme une danse de deux troupes?
 Fille de prince, que tes pieds sont beaux dans ta chaussure! Le contour de tes hanches est comme un collier travaillé de la main d'un excellent ouvrier.
 Ton sein est une coupe arrondie, pleine d'un vin aromatisé; ton ventre est un tas de blé entouré de lis.
 Tes deux mamelles sont comme deux faons jumeaux d'une gazelle.
@@ -17791,7 +17708,6 @@ Je suis à mon bien-aimé, et son désir tend vers moi.
 Viens, mon bien-aimé, sortons aux champs, passons la nuit aux villages.
 Levons-nous le matin pour aller aux vignes; et voyons si la vigne est avancée, et si la grappe est formée, et si les grenadiers sont fleuris; c'est là que je te donnerai mes amours.
 Les mandragores exhalent leur odeur, et à nos portes il y a de toutes sortes de fruits exquis, des fruits nouveaux et des anciens, que je t'ai gardés, ô mon bien-aimé!
-
 Plût à Dieu que tu fusses comme mon frère, allaité des mamelles de ma mère! J'irais te trouver dehors, je te baiserais, et on ne me mépriserait point.
 Je t'amènerais et t'introduirais dans la maison de ma mère; et tu m'instruirais, et je te ferais boire du vin mixtionné d'aromates et du moût de mon grenadier.
 Que sa main gauche soit sous ma tête, et que sa droite m'embrasse!
@@ -17981,7 +17897,6 @@ Et si l'on vous dit: “Consultez les évocateurs d'esprits et les devins, ceux 
 A la loi et au témoignage! Et si le peuple ne parle pas ainsi, point d'aurore pour lui!
 Il sera errant dans le pays, accablé et affamé; et dans sa faim il s'irritera, et maudira son roi et son Dieu, et tournera les yeux en haut.
 Puis il regardera vers la terre, et voici la détresse et l'obscurité, de sombres angoisses: il sera repoussé dans les ténèbres.
-
 Mais il ne fera pas toujours sombre, là où l'angoisse avait régné. Comme, au premier temps, Dieu a humilié la terre de Zabulon et la terre de Nephthali; ainsi, dans l'avenir, il couvrira de gloire la terre voisine de la mer, au-delà du Jourdain, la contrée des Gentils.
 Le peuple qui marchait dans les ténèbres a vu une grande lumière, et la lumière a resplendi sur ceux qui habitaient le pays de l'ombre de la mort.
 Tu as multiplié la nation; tu as augmenté sa joie; ils se réjouissent devant toi, comme on se réjouit dans la moisson, comme on s'égaie en partageant le butin.
@@ -18002,7 +17917,7 @@ C'est pourquoi l'Éternel ne prendra point plaisir en ses jeunes gens, et n'aura
 Car la méchanceté brûle, comme un feu qui dévore les ronces et les épines; il embrase les taillis de la forêt, qui montent en colonnes de fumée.
 La colère de l'Éternel des armées embrase le pays, et le peuple devient la proie du feu; nul n'épargne son frère.
 On déchire à droite, et l'on a faim; on dévore à gauche, et l'on n'est pas rassasié; chacun mange la chair de son bras.
-Manassé dévore Éphraïm; et Éphraïm, Manassé. Ensemble, ils fondent sur Juda. Malgré tout cela, sa colère ne s'arrête pas, et sa main est toujours étendue!   
+Manassé dévore Éphraïm; et Éphraïm, Manassé. Ensemble, ils fondent sur Juda. Malgré tout cela, sa colère ne s'arrête pas, et sa main est toujours étendue!
 Malheur à ceux qui décrètent des décrets d'iniquité, et qui écrivent pour ordonner la violence;
 Pour refuser justice aux pauvres, et pour ravir le droit aux malheureux de mon peuple; pour faire des veuves leur butin, et pour piller les orphelins!
 Que ferez-vous au jour de la visitation, quand la ruine viendra de loin? Vers qui fuirez-vous pour avoir du secours, et où laisserez-vous votre gloire?
@@ -19038,8 +18953,7 @@ Car c'est toi qui es notre père! Quand Abraham ne nous connaîtrait pas, quand 
 Pourquoi, ô Éternel, nous fais-tu égarer hors de tes voies, et endurcis-tu notre cœur pour ne pas te craindre? Reviens, en faveur de tes serviteurs, des tribus de ton héritage!
 Pour un peu de temps ton peuple saint a possédé le pays; mais nos ennemis ont foulé ton sanctuaire.
 Nous sommes comme ceux sur qui tu n'as jamais dominé, et qui ne sont pas appelés de ton nom!
-Oh! si tu ouvrais les cieux, si tu descendais, les montagnes s'ébranleraient devant toi!
-Comme le feu embrase le bois sec, comme le feu fait bouillir l'eau, tu ferais connaître ton nom à tes ennemis, les nations trembleraient devant toi.
+Oh! si tu ouvrais les cieux, si tu descendais, les montagnes s'ébranleraient devant toi! Comme le feu embrase le bois sec, comme le feu fait bouillir l'eau, tu ferais connaître ton nom à tes ennemis, les nations trembleraient devant toi.
 Quand tu fis des choses terribles, que nous n'attendions point, tu descendis, et les montagnes s'ébranlèrent devant toi.
 Car on n'a jamais entendu, jamais oreille n'a perçu, jamais œil n'a vu, qu'un autre Dieu que toi fît de telles choses, pour celui qui s'attend à lui.
 Tu viens au-devant de celui qui se réjouit en pratiquant la justice, de ceux qui marchent dans tes voies et qui se souviennent de toi. Voici, tu t'es irrité, et nous avions péché; tu t'es irrité longtemps, et cependant nous serons sauvés.
@@ -19049,7 +18963,7 @@ Mais maintenant, Éternel, tu es notre père! Nous sommes l'argile, et tu es cel
 Ne te courrouce pas entièrement, ô Éternel, et ne te souviens pas à toujours de l'iniquité! Voici, regarde: nous sommes tous ton peuple!
 Tes villes saintes sont devenues un désert; Sion est devenue un désert; Jérusalem, une désolation.
 La maison de notre sanctuaire et de notre gloire, où nos pères t'ont loué, a été consumée par le feu; tout ce qui nous était cher a été dévasté.
-Après cela, te contiendras-tu, ô Éternel? Garderas-tu le silence, et nous affligeras-tu entièrement?   
+Après cela, te contiendras-tu, ô Éternel? Garderas-tu le silence, et nous affligeras-tu entièrement?
 J'ai exaucé ceux qui ne demandaient pas, je me suis fait trouver par ceux qui ne me cherchaient point; j'ai dit à la nation qui n'était pas appelée de mon nom: Me voici, me voici!
 J'ai étendu mes mains tout le jour vers un peuple rebelle, vers ceux qui marchent dans la voie qui n'est pas bonne, qui suivent leurs propres sentiers;
 Vers le peuple de ceux qui m'irritent toujours en face, qui sacrifient dans les jardins et font des encensements sur les autels de briques;
@@ -19328,7 +19242,6 @@ Voici la voix de la fille de mon peuple, qui crie d'un pays éloigné: L'Éterne
 La moisson est passée, l'été a pris fin, et nous ne sommes pas délivrés!
 Je suis blessé de la blessure de la fille de mon peuple; j'en suis en deuil, la désolation m'en a saisi.
 N'y a-t-il point de baume en Galaad? N'y a-t-il point de médecin? Pourquoi donc la plaie de la fille de mon peuple n'est-elle pas consolidée?
-
 Oh! que ma tête n'est-elle de l'eau, et mes yeux une fontaine de larmes! Je pleurerais jour et nuit les blessés à mort de la fille de mon peuple.
 Que n'ai-je au désert une cabane de voyageurs! J'abandonnerais mon peuple et m'en irais loin d'eux; car ce sont tous des adultères, c'est une troupe de perfides.
 Ils tendent leur langue comme un arc, pour lancer le mensonge; ce n'est pas pour la vérité qu'ils sont vaillants dans le pays; car ils vont de malice en malice, et ils ne me connaissent point, dit l'Éternel.
@@ -19354,7 +19267,7 @@ Dis: Ainsi a dit l'Éternel: Les cadavres des hommes tomberont comme du fumier s
 Ainsi a dit l'Éternel: Que le sage ne se glorifie pas de sa sagesse; que le fort ne se glorifie pas de sa force, et que le riche ne se glorifie pas de sa richesse.
 Mais que celui qui se glorifie, se glorifie de ce qu'il a de l'intelligence, et qu'il me connaît, et qu'il sait que je suis l'Éternel qui exerce la miséricorde, le droit et la justice sur la terre; car c'est en ces choses que je prends plaisir, dit l'Éternel.
 Voici, les jours viennent, dit l'Éternel, où je punirai tous les circoncis qui ne le sont pas du cœur:
-L'Égypte, Juda, Édom, les enfants d'Ammon, Moab, et tous ceux qui se rasent les coins de la chevelure et qui habitent le désert. Car toutes les nations sont incirconcises, et toute la maison d'Israël est incirconcise de cœur.   
+L'Égypte, Juda, Édom, les enfants d'Ammon, Moab, et tous ceux qui se rasent les coins de la chevelure et qui habitent le désert. Car toutes les nations sont incirconcises, et toute la maison d'Israël est incirconcise de cœur.
 Écoutez la parole que l'Éternel a prononcée pour vous, maison d'Israël.
 Ainsi a dit l'Éternel: N'apprenez pas les façons de faire des nations; et ne craignez pas les signes des cieux, parce que les nations les craignent.
 Car les statuts des peuples ne sont que vanité. On coupe le bois dans la forêt; la main de l'ouvrier le travaille à la hache;
@@ -21093,11 +21006,11 @@ Je prendrai plaisir à vous, comme à un parfum d'agréable odeur, quand je vous
 Et vous saurez que je suis l'Éternel, quand je vous aurai fait revenir sur le sol d'Israël, dans le pays que j'avais promis, en levant la main, de donner à vos pères.
 Là, vous vous souviendrez de vos voies et de toutes vos actions par lesquelles vous vous êtes souillés; vous vous prendrez vous-mêmes en dégoût, à cause de tout ce que vous aurez fait de mal.
 Et vous saurez que je suis l'Éternel, quand j'agirai avec vous pour l'amour de mon nom, et non pas selon votre conduite mauvaise et vos actions corrompues, ô maison d'Israël! dit le Seigneur, l'Éternel.
-La parole de l'Éternel me fut adressée en ces mots:   
-Fils de l'homme, tourne ta face du côté de Théman, et prêche vers le midi, prophétise sur la forêt de la campagne du midi.   
-Dis à la forêt du midi: Écoute la parole de l'Éternel! Ainsi a dit le Seigneur, l'Éternel: Voici, je vais allumer un feu au-dedans de toi; il dévorera dans ton sein tout arbre vert et tout arbre sec; la flamme embrasée ne s'éteindra point, et toute la surface en sera brûlée du midi au septentrion.   
-Et toute chair verra que moi, l'Éternel, je l'ai allumée; elle ne s'éteindra point.   
-Et je dis: Ah! Seigneur, Éternel, ils disent de moi: Cet homme ne fait que parler en énigmes.   
+La parole de l'Éternel me fut adressée en ces mots:
+Fils de l'homme, tourne ta face du côté de Théman, et prêche vers le midi, prophétise sur la forêt de la campagne du midi.
+Dis à la forêt du midi: Écoute la parole de l'Éternel! Ainsi a dit le Seigneur, l'Éternel: Voici, je vais allumer un feu au-dedans de toi; il dévorera dans ton sein tout arbre vert et tout arbre sec; la flamme embrasée ne s'éteindra point, et toute la surface en sera brûlée du midi au septentrion.
+Et toute chair verra que moi, l'Éternel, je l'ai allumée; elle ne s'éteindra point.
+Et je dis: Ah! Seigneur, Éternel, ils disent de moi: Cet homme ne fait que parler en énigmes.
 Puis la parole de l'Éternel me fut adressée en ces mots:
 Fils de l'homme, tourne ta face vers Jérusalem; prêche vers les saints lieux, prophétise contre le pays d'Israël.
 Dis au pays d'Israël: Ainsi a dit l'Éternel: Voici, c'est à toi que j'en veux; je tirerai mon épée de son fourreau, et j'exterminerai du milieu de toi le juste et le méchant.
@@ -21130,11 +21043,6 @@ Au milieu de tes visions trompeuses et de tes présages menteurs, elle te jetter
 Remets ton épée dans le fourreau! C'est dans le lieu où tu as été formée, dans le pays de ta naissance que je te jugerai.
 Et je répandrai sur toi mon indignation; du feu de mon courroux je soufflerai sur toi, et je te livrerai entre les mains d'hommes barbares, artisans de destruction.
 Tu deviendras la proie du feu; ton sang coulera au sein du pays, et on ne se souviendra plus de toi; car moi, l'Éternel, j'ai parlé.
-
-
-
-
-
 La parole de l'Éternel me fut adressée en ces mots:
 Et toi, fils de l'homme, juge; juge la ville sanguinaire, et fais-lui connaître toutes ses abominations.
 Dis: Ainsi a dit le Seigneur, l'Éternel: Ville qui répands le sang dans ton sein, afin que ton jour arrive, et qui te fais des idoles pour en être souillée!
@@ -21996,9 +21904,6 @@ Puis les satrapes, les préfets, les gouverneurs et les conseillers du roi s'ass
 Nébucadnetsar prit la parole et dit: Béni soit le Dieu de Shadrac, de Méshac et d'Abed-Négo, lequel a envoyé son ange et délivré ses serviteurs qui se sont confiés en lui, et qui ont violé l'édit du roi, et ont livré leurs corps, afin de ne servir et de n'adorer aucun autre dieu que leur Dieu!
 De ma part ordre est donc donné que tout homme, de quelque peuple, nation ou langue qu'il soit, qui parlera mal du Dieu de Shadrac, de Méshac et d'Abed-Négo, soit mis en pièces, et que sa maison soit réduite en voirie, parce qu'il n'y a aucun dieu qui puisse délivrer comme lui.
 Alors le roi fit prospérer Shadrac, Méshac et Abed-Négo dans la province de Babylone.
-
-
-
 Nébucadnetsar, roi, à tous les peuples, aux nations et langues qui habitent sur toute la terre. Que votre paix soit multipliée!
 Il m'a semblé bon de faire connaître les signes et les prodiges que le Dieu souverain a faits en ma faveur.
 Que ses signes sont grands! et ses prodiges pleins de force! Son règne est un règne éternel, et sa domination dure de génération en génération!
@@ -22033,9 +21938,9 @@ La parole était encore dans la bouche du roi, qu'une voix descendit du ciel: Ro
 On te chassera du milieu des hommes, et ton habitation sera avec les bêtes des champs: tu seras nourri d'herbe comme les bœufs, et sept temps passeront sur toi, jusqu'à ce que tu reconnaisses que le Souverain domine sur le règne des hommes, et qu'il le donne à qui il lui plaît.
 Au même instant la parole s'accomplit sur Nébucadnetsar; il fut chassé du milieu des hommes, et il mangea l'herbe comme les bœufs; son corps fut trempé de la rosée du ciel, jusqu'à ce que ses cheveux crussent comme les plumes de l'aigle, et ses ongles comme ceux des oiseaux.
 Mais à la fin de ces jours-là, moi, Nébucadnetsar, je levai les yeux vers le ciel; le sens me revint, et je bénis le Souverain, et je magnifiai, et j'honorai Celui qui vit éternellement, dont la puissance est une puissance éternelle, dont le règne dure de génération en génération.
-Devant lui tous les habitants de la terre sont estimés néant; il fait ce qu'il lui plaît, tant de l'armée des cieux que des habitants de la terre, et il n'y a personne qui puisse arrêter sa main et lui dire: Que fais-tu?   
-En ce temps-là, le sens me revint; la gloire de mon royaume, ma majesté et ma splendeur me furent rendues; mes conseillers et mes grands me redemandèrent; je fus rétabli dans mon royaume, et une plus grande puissance me fut donnée.   
-Maintenant, moi, Nébucadnetsar, je loue, j'exalte et je glorifie le Roi des cieux, dont toutes les œuvres sont véritables, et les voies justes; et qui peut abaisser ceux qui marchent avec orgueil.   
+Devant lui tous les habitants de la terre sont estimés néant; il fait ce qu'il lui plaît, tant de l'armée des cieux que des habitants de la terre, et il n'y a personne qui puisse arrêter sa main et lui dire: Que fais-tu?
+En ce temps-là, le sens me revint; la gloire de mon royaume, ma majesté et ma splendeur me furent rendues; mes conseillers et mes grands me redemandèrent; je fus rétabli dans mon royaume, et une plus grande puissance me fut donnée.
+Maintenant, moi, Nébucadnetsar, je loue, j'exalte et je glorifie le Roi des cieux, dont toutes les œuvres sont véritables, et les voies justes; et qui peut abaisser ceux qui marchent avec orgueil.
 Le roi Belshatsar donna un grand festin à ses mille grands seigneurs, et en présence de ces mille il but du vin.
 Belshatsar, animé par le goût du vin, ordonna qu'on apportât les vases d'or et d'argent que Nébucadnetsar, son père, avait enlevés du temple de Jérusalem, afin que le roi et ses grands, ses femmes et ses concubines y bussent.
 Alors on apporta les vases d'or qui avaient été enlevés du temple, de la maison de Dieu, à Jérusalem; et le roi et ses grands, ses femmes et ses concubines y burent.
@@ -22066,7 +21971,7 @@ THEKEL: tu as été pesé dans la balance, et tu as été trouvé léger.
 PERES: ton royaume a été divisé, et donné aux Mèdes et aux Perses.
 Alors, sur l'ordre de Belshatsar, on revêtit Daniel de pourpre, on lui mit au cou un collier d'or, et on publia qu'il serait le troisième dans le gouvernement du royaume.
 Dans cette même nuit Belshatsar, roi des Caldéens, fut tué.
-Et Darius, le Mède, prit possession du royaume, étant âgé de soixante-deux ans.   
+Et Darius, le Mède, prit possession du royaume, étant âgé de soixante-deux ans.
 Il plut à Darius d'établir sur le royaume cent vingt satrapes, qui devaient être répartis dans tout le royaume,
 Et au-dessus d'eux trois ministres, au nombre desquels était Daniel, afin que ces satrapes leur rendissent compte, et que le roi ne souffrît aucun dommage.
 Or Daniel surpassait les ministres et les satrapes, parce qu'il y avait en lui un esprit extraordinaire; et le roi pensait à l'établir sur tout le royaume.
@@ -22095,7 +22000,6 @@ Alors le roi Darius écrivit à tous les peuples, nations et langues, qui habite
 De par moi il est ordonné que dans toute l'étendue de mon royaume on ait de la crainte et de la frayeur devant le Dieu de Daniel. Car c'est le Dieu vivant, et il demeure éternellement; son royaume ne sera point détruit, et sa domination durera jusqu'à la fin.
 Il sauve et il délivre; il fait des signes et des prodiges dans les cieux et sur la terre; c'est lui qui a délivré Daniel de la griffe des lions.
 Et ce Daniel prospéra sous le règne de Darius, et sous le règne de Cyrus, roi de Perse.
-
 La première année de Belshatsar, roi de Babylone, Daniel, étant sur sa couche, eut un songe et des visions en sa tête. Puis il écrivit le songe; il en dit le sommaire.
 Daniel prit la parole, et dit: Je regardais, dans ma vision, pendant la nuit, et voici, les quatre vents des cieux se levèrent avec impétuosité sur la grande mer.
 Et quatre grandes bêtes montèrent de la mer, différentes l'une de l'autre.
@@ -22266,8 +22170,8 @@ Elle conçut encore, et enfanta une fille, et l'Éternel dit à Osée: Appelle-l
 Mais j'aurai pitié de la maison de Juda; je les sauverai par l'Éternel leur Dieu, et je ne les sauverai ni par l'arc, ni par l'épée, ni par les combats, ni par les chevaux, ni par les cavaliers.
 Puis, quand elle eut sevré Lo-Ruchama, elle conçut et enfanta un fils.
 Et l'Éternel dit: Appelle-le du nom de Lo-Ammi (pas mon peuple); car vous n'êtes pas mon peuple, et je ne suis pas votre Dieu.
-Cependant le nombre des enfants d'Israël sera comme le sable de la mer, qui ne peut ni se mesurer, ni se compter; et il arrivera que dans le lieu où il leur est dit: “Vous n'êtes pas mon peuple, “ on leur dira: “Enfants du Dieu vivant! “   
-Et les enfants de Juda et les enfants d'Israël se réuniront ensemble et s'établiront un chef, et ils remonteront du pays; car la journée de Jizréel sera grande.   
+Cependant le nombre des enfants d'Israël sera comme le sable de la mer, qui ne peut ni se mesurer, ni se compter; et il arrivera que dans le lieu où il leur est dit: “Vous n'êtes pas mon peuple, “ on leur dira: “Enfants du Dieu vivant! “
+Et les enfants de Juda et les enfants d'Israël se réuniront ensemble et s'établiront un chef, et ils remonteront du pays; car la journée de Jizréel sera grande.
 Dites à vos frères: Ammi (mon peuple)! et à vos sœurs: Ruchama (dont on a pitié)!
 Plaidez contre votre mère, plaidez! Car elle n'est pas ma femme, et je ne suis point son mari. Qu'elle ôte ses prostitutions de son visage et ses adultères de son sein;
 De peur que je ne la dépouille à nu, et que je ne la mette comme au jour de sa naissance, et que je ne la rende semblable à un désert, à une terre aride, et ne la fasse mourir de soif;
@@ -22291,8 +22195,6 @@ Je t'épouserai en fidélité, et tu connaîtras l'Éternel.
 En ce temps-là je répondrai, dit l'Éternel,
 Je répondrai aux cieux, et ils répondront à la terre, et la terre répondra au froment, au moût et à l'huile, et ils répondront à Jizréel (que Dieu sème).
 Et je la sèmerai pour moi dans la terre, et je ferai miséricorde à Lo-Ruchama; et je dirai à Lo-Ammi: Tu es mon peuple! et il me dira: “Mon Dieu! “
-
-
 Et l'Éternel me dit: Va encore, aime une femme aimée d'un ami, et adultère, comme l'Éternel aime les enfants d'Israël, qui se tournent vers d'autres dieux, et qui aiment les gâteaux de raisins.
 Et je m'acquis cette femme pour quinze pièces d'argent, et un homer et demi d'orge.
 Et je lui dis: Tu m'attendras pendant beaucoup de jours; tu ne te prostitueras pas, et ne seras à personne; et je ferai de même pour toi.
@@ -22416,7 +22318,7 @@ Comment t'abandonnerais-je, Éphraïm? Te livrerais-je, Israël? Te traiterais-j
 Je n'exécuterai point l'ardeur de ma colère, et je ne reviendrai pas pour détruire Éphraïm; car je suis Dieu et non pas un homme; je suis le Saint au milieu de toi; je ne viendrai pas avec irritation.
 Ils marcheront après l'Éternel, qui rugira comme un lion. Car il rugira, et les enfants accourront en hâte de l'occident. Ils accourront de l'Égypte, comme un oiseau,
 Et du pays d'Assyrie, comme une colombe, et je les ferai habiter dans leurs maisons, dit l'Éternel.
-Éphraïm m'a environné de mensonge, et la maison d'Israël de tromperie; et Juda est encore inconstant avec Dieu, avec le Saint, le Fidèle.   
+Éphraïm m'a environné de mensonge, et la maison d'Israël de tromperie; et Juda est encore inconstant avec Dieu, avec le Saint, le Fidèle.
 Éphraïm se repaît de vent, et poursuit le vent d'orient. Chaque jour il multiplie le mensonge et la violence; il traite alliance avec Assur, et on porte l'huile en Égypte.
 L'Éternel est aussi en procès avec Juda, et il punira Jacob à cause de ses voies; il lui rendra selon ses œuvres.
 Dès le sein maternel il supplanta son frère, et dans sa force il lutta avec Dieu.
@@ -22431,7 +22333,6 @@ Si Galaad n'est qu'iniquité, certainement ils seront réduits à néant. Ils on
 Jacob s'enfuit au pays de Syrie, et Israël servit pour une femme, et pour une femme il garda les troupeaux.
 Et par un prophète l'Éternel fit monter Israël hors d'Égypte; et par un prophète Israël fut gardé.
 Éphraïm a provoqué une amère indignation; aussi son Seigneur laissera-t-il peser sur lui le sang qu'il a répandu, et lui rendra ses mépris.
-
 Dès qu'Éphraïm parlait, on tremblait. Il s'était élevé en Israël. Mais il s'est rendu coupable par Baal, et il est mort.
 Et maintenant ils continuent à pécher; ils se font avec leur argent des images de fonte, des idoles de leur invention; et ce ne sont qu'ouvrages d'artisans. A leur sujet ils disent: “Que ceux qui sacrifient baisent les veaux! “
 C'est pourquoi ils seront comme la nuée du matin, comme la rosée du matin qui bientôt se dissipe, comme la balle que le vent chasse de l'aire, comme la fumée qui s'échappe d'une fenêtre! Mais je suis l'Éternel ton Dieu dès le pays d'Égypte, et tu ne connais d'autre dieu que moi;
@@ -22447,7 +22348,7 @@ L'iniquité d'Éphraïm est liée, et son péché est réservé.
 Les douleurs de celle qui enfante lui surviendront. C'est un enfant qui n'est pas sage; car, au terme voulu, il ne se présente pas pour voir le jour.
 Je les rachèterais de la puissance du Sépulcre; je les garantirais de la mort. O mort! je serais ta peste. O Sépulcre! je serais ta destruction. Le repentir se cache à mes yeux!
 Quoiqu'il ait fructifié parmi ses frères, le vent d'orient viendra, le vent de l'Éternel, montant du désert, viendra, desséchera ses sources et tarira ses fontaines. On pillera le trésor de tous ses objets précieux.
-Samarie sera punie, car elle s'est rebellée contre son Dieu. Ils tomberont par l'épée; leurs petits enfants seront écrasés, et l'on fendra le ventre de leurs femmes enceintes.   
+Samarie sera punie, car elle s'est rebellée contre son Dieu. Ils tomberont par l'épée; leurs petits enfants seront écrasés, et l'on fendra le ventre de leurs femmes enceintes.
 Israël, convertis-toi à l'Éternel ton Dieu, car tu es tombé par ton iniquité.
 Apportez avec vous des paroles, et revenez à l'Éternel. Dites-lui: Pardonne toute iniquité, et reçois le bien, et nous t'offrirons pour sacrifices la louange de nos lèvres.
 Assur ne nous délivrera pas; nous ne monterons plus sur les chevaux, et nous ne dirons plus à l'ouvrage de nos mains: Vous êtes nos dieux! Car c'est en toi que l'orphelin trouve compassion.
@@ -22457,7 +22358,6 @@ Ses rameaux s'étendront; sa magnificence sera celle de l'olivier, et il aura le
 Ils reviendront s'asseoir à son ombre; ils feront fructifier le froment; ils fleuriront comme la vigne, et leur renommée sera comme celle du vin du Liban.
 Éphraïm, qu'ai-je à faire encore avec les idoles? - Je l'exaucerai, je le regarderai; je serai pour lui comme un cyprès toujours vert. C'est de moi que viendra ton fruit.
 Qui est sage? qu'il comprenne ces choses! Qui est intelligent? qu'il les connaisse! Car les voies de l'Éternel sont droites; les justes y marcheront, mais les rebelles y tomberont.
-
 La parole de l'Éternel qui fut adressée à Joël, fils de Péthuël.
 Écoutez ceci, vieillards! Et prêtez l'oreille, vous tous les habitants du pays! Est-il rien arrivé de pareil de votre temps, ou du temps de vos pères?
 Faites-en le récit à vos enfants, et vos enfants à leurs enfants, et leurs enfants à la génération suivante.
@@ -22505,53 +22405,32 @@ Les aires se rempliront de froment, et les cuves regorgeront de moût et d'huile
 Et je vous rendrai les années qu'a dévorées la sauterelle, le jélek, le hasil, et le gazam, ma grande armée, que j'avais envoyée contre vous.
 Vous mangerez et vous serez rassasiés, et vous louerez le nom de l'Éternel, votre Dieu, qui vous aura fait des choses merveilleuses; et mon peuple ne sera jamais confus.
 Vous saurez que je suis au milieu d'Israël; que moi, l'Éternel, je suis votre Dieu, et qu'il n'y en a point d'autre; et mon peuple ne sera plus jamais confus.
-Et il arrivera, après ces choses, que je répandrai mon Esprit sur toute chair; vos fils et vos filles prophétiseront; vos vieillards auront des songes, et vos jeunes gens des visions.   
-Et même sur les serviteurs et sur les servantes, en ces jours-là, je répandrai mon Esprit.   
-Et je ferai des prodiges dans les cieux et sur la terre; du sang, du feu, et des colonnes de fumée.   
-Le soleil sera changé en ténèbres, et la lune en sang, avant que le grand et terrible jour de l'Éternel vienne.   
-Et il arrivera que quiconque invoquera le nom de l'Éternel sera sauvé; car le salut sera sur la montagne de Sion et à Jérusalem, comme l'a dit l'Éternel; et parmi les réchappés seront ceux que l'Éternel appellera.   
+Et il arrivera, après ces choses, que je répandrai mon Esprit sur toute chair; vos fils et vos filles prophétiseront; vos vieillards auront des songes, et vos jeunes gens des visions.
+Et même sur les serviteurs et sur les servantes, en ces jours-là, je répandrai mon Esprit.
+Et je ferai des prodiges dans les cieux et sur la terre; du sang, du feu, et des colonnes de fumée.
+Le soleil sera changé en ténèbres, et la lune en sang, avant que le grand et terrible jour de l'Éternel vienne.
+Et il arrivera que quiconque invoquera le nom de l'Éternel sera sauvé; car le salut sera sur la montagne de Sion et à Jérusalem, comme l'a dit l'Éternel; et parmi les réchappés seront ceux que l'Éternel appellera.
 Car voici, en ces jours-là, et dans ce temps où je ramènerai les captifs de Juda et de Jérusalem,
 Je rassemblerai toutes les nations et les ferai descendre dans la vallée de Josaphat; et là j'entrerai en jugement avec eux au sujet de mon peuple et de mon héritage, Israël, qu'ils ont dispersé parmi les nations, en se partageant mon pays.
 Ils ont jeté le sort sur mon peuple; ils ont donné le jeune garçon pour une prostituée, et ils ont vendu la jeune fille pour du vin, et ils ont bu.
 Et vous aussi, Tyr et Sidon, et toutes les contrées des Philistins, que me voulez-vous? Voulez-vous vous venger de moi? Si vous voulez vous venger de moi, je vous rendrai promptement et soudain sur la tête votre salaire.
 Car vous avez pris mon argent et mon or, et vous avez emporté dans vos temples mes joyaux précieux.
-Vous avez vendu les enfants de Juda et les enfants de Jérusalem aux enfants de Javan, afin de les éloigner de leur territoire.   
-Voici, je les ferai revenir du lieu où vous les avez vendus, et je ferai retomber sur votre tête votre salaire.   
-Je vendrai vos fils et vos filles aux enfants de Juda; ils les vendront aux Sabéens, à un peuple lointain; car l'Éternel a parlé.   
-Publiez ceci parmi les nations; préparez la guerre; réveillez les hommes vaillants; que tous les gens de guerre s'approchent, et qu'ils montent!   
-Forgez de vos hoyaux des épées, et de vos serpes, des lances; et que le faible dise: Je suis fort!   
-Hâtez-vous et venez, vous toutes les nations d'alentour, et rassemblez-vous. Là, ô Éternel! fais descendre tes hommes vaillants!   
-Que les nations se réveillent, et qu'elles montent à la vallée de Josaphat; car là je siégerai pour juger toutes les nations d'alentour.   
-Mettez la faucille, car la moisson est mûre. Venez, foulez, car le pressoir est plein; les cuves regorgent, car leur malice est grande.   
-Des multitudes, des multitudes dans la vallée du jugement! Car le jour de l'Éternel est proche, dans la vallée du jugement.   
-Le soleil et la lune s'obscurcissent, et les étoiles retirent leur éclat.   
-L'Éternel rugit de Sion, et de Jérusalem il fait entendre sa voix; les cieux et la terre sont ébranlés; mais l'Éternel est pour son peuple une retraite, et une forteresse pour les enfants d'Israël.   
-Et vous saurez que je suis l'Éternel votre Dieu, qui habite en Sion, la montagne de ma sainteté; et Jérusalem sera sainte, et les étrangers n'y passeront plus.   
-En ce jour-là les montagnes ruisselleront de moût, et le lait coulera des collines; l'eau coulera dans tous les ruisseaux de Juda, et une source sortira de la maison de l'Éternel et arrosera la vallée de Sittim.   
-L'Égypte deviendra une désolation; Édom sera réduit en un désert affreux, à cause de la violence faite aux enfants de Juda, dont ils ont répandu le sang innocent dans leur pays.   
-Mais Juda sera habité éternellement, et Jérusalem d'âge en âge.   
-Et je nettoierai leur sang que je n'avais point encore nettoyé. Et l'Éternel habitera en Sion.   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Vous avez vendu les enfants de Juda et les enfants de Jérusalem aux enfants de Javan, afin de les éloigner de leur territoire.
+Voici, je les ferai revenir du lieu où vous les avez vendus, et je ferai retomber sur votre tête votre salaire.
+Je vendrai vos fils et vos filles aux enfants de Juda; ils les vendront aux Sabéens, à un peuple lointain; car l'Éternel a parlé.
+Publiez ceci parmi les nations; préparez la guerre; réveillez les hommes vaillants; que tous les gens de guerre s'approchent, et qu'ils montent!
+Forgez de vos hoyaux des épées, et de vos serpes, des lances; et que le faible dise: Je suis fort!
+Hâtez-vous et venez, vous toutes les nations d'alentour, et rassemblez-vous. Là, ô Éternel! fais descendre tes hommes vaillants!
+Que les nations se réveillent, et qu'elles montent à la vallée de Josaphat; car là je siégerai pour juger toutes les nations d'alentour.
+Mettez la faucille, car la moisson est mûre. Venez, foulez, car le pressoir est plein; les cuves regorgent, car leur malice est grande.
+Des multitudes, des multitudes dans la vallée du jugement! Car le jour de l'Éternel est proche, dans la vallée du jugement.
+Le soleil et la lune s'obscurcissent, et les étoiles retirent leur éclat.
+L'Éternel rugit de Sion, et de Jérusalem il fait entendre sa voix; les cieux et la terre sont ébranlés; mais l'Éternel est pour son peuple une retraite, et une forteresse pour les enfants d'Israël.
+Et vous saurez que je suis l'Éternel votre Dieu, qui habite en Sion, la montagne de ma sainteté; et Jérusalem sera sainte, et les étrangers n'y passeront plus.
+En ce jour-là les montagnes ruisselleront de moût, et le lait coulera des collines; l'eau coulera dans tous les ruisseaux de Juda, et une source sortira de la maison de l'Éternel et arrosera la vallée de Sittim.
+L'Égypte deviendra une désolation; Édom sera réduit en un désert affreux, à cause de la violence faite aux enfants de Juda, dont ils ont répandu le sang innocent dans leur pays.
+Mais Juda sera habité éternellement, et Jérusalem d'âge en âge.
+Et je nettoierai leur sang que je n'avais point encore nettoyé. Et l'Éternel habitera en Sion.
 Les paroles d'Amos, qui était d'entre les bergers de Thékoa, lesquelles lui furent révélées touchant Israël aux jours d'Ozias, roi de Juda, et de Jéroboam, fils de Joas, roi d'Israël, deux ans avant le tremblement de terre.
 Il dit: L'Éternel rugit de Sion; de Jérusalem il fait entendre sa voix; les pâturages des bergers sont en deuil, et le sommet du Carmel est desséché.
 Ainsi a dit l'Éternel: A cause de trois crimes de Damas et même de quatre, je ne le révoquerai point: parce qu'ils ont foulé Galaad avec des herses de fer;
@@ -22735,7 +22614,7 @@ Et ces hommes ramaient pour gagner la terre, mais ils ne le purent, parce que la
 Alors ils crièrent à l'Éternel, et dirent: O Éternel! que nous ne périssions pas à cause de la vie de cet homme, et ne mets point sur nous le sang innocent! Car toi, ô Éternel, tu fais comme il te plaît.
 Puis ils prirent Jonas, et le jetèrent dans la mer, et la fureur de la mer s'arrêta.
 Et ces hommes furent saisis d'une grande crainte de l'Éternel. Ils offrirent des sacrifices à l'Éternel, et firent des vœux.
-Et l'Éternel prépara un grand poisson pour engloutir Jonas, et Jonas fut dans le ventre du poisson trois jours et trois nuits.   
+Et l'Éternel prépara un grand poisson pour engloutir Jonas, et Jonas fut dans le ventre du poisson trois jours et trois nuits.
 Or, Jonas fit sa prière à l'Éternel son Dieu, dans le ventre du poisson.
 Et il dit: Dans ma détresse j'ai invoqué l'Éternel, et il m'a répondu; du sein du Sépulcre j'ai crié, et tu as entendu ma voix.
 Tu m'as jeté dans l'abîme, au cœur de la mer, et le courant m'a environné. Toutes tes vagues et tous tes flots ont passé sur moi.
@@ -22746,7 +22625,6 @@ Quand mon âme défaillait en moi, je me suis souvenu de l'Éternel, et ma priè
 Ceux qui s'attachent à des vanités trompeuses abandonnent celui qui leur fait miséricorde;
 Mais moi, je t'offrirai des sacrifices avec chant de louange, j'accomplirai les vœux que j'ai faits. Le salut est de l'Éternel!
 Alors l'Éternel commanda au poisson, et le poisson vomit Jonas sur la terre.
-
 Puis la parole de l'Éternel fut adressée à Jonas une seconde fois, en ces mots:
 Lève-toi, va à Ninive, la grande ville, et publies-y le message que je t'ordonne.
 Jonas se leva donc et alla à Ninive, suivant l'ordre de l'Éternel. Or Ninive était une grande ville devant Dieu, de trois journées de marche.
@@ -22822,7 +22700,6 @@ Sois en travail et crie, fille de Sion, comme celle qui enfante! Car maintenant 
 Et maintenant plusieurs nations se rassemblent contre toi, qui disent: “Qu'elle soit profanée, et que notre œil voie en Sion ce qu'il désire! “
 Mais elles ne connaissent pas les pensées de l'Éternel, et elles ne comprennent pas son dessein; car il les a rassemblées comme des gerbes dans l'aire.
 Lève-toi et foule, fille de Sion! Car je te ferai une corne de fer et des ongles d'airain, et tu broieras des peuples nombreux, et je vouerai comme un interdit leur butin à l'Éternel, et leurs richesses au Seigneur de toute la terre.
-
 Maintenant assemble-toi par troupes, fille des troupes! On a mis le siège contre nous. De la verge on frappera sur la joue le juge d'Israël.
 Mais toi, Bethléhem Éphrata, qui es petite entre les milliers de Juda, de toi sortira celui qui doit être dominateur en Israël. Ses origines sont d'ancienneté, dès les jours éternels.
 C'est pourquoi il les livrera jusqu'au temps où celle qui doit enfanter enfantera; et le reste de ses frères reviendra auprès des enfants d'Israël.
@@ -22837,7 +22714,7 @@ Je retrancherai les villes de ton pays, et je renverserai toutes tes forteresses
 Je retrancherai de ta main les enchantements, et tu n'auras plus de devins.
 Je retrancherai du milieu de toi tes images taillées et tes statues, et tu ne te prosterneras plus devant l'ouvrage de tes mains;
 J'arracherai du milieu de toi tes emblèmes d'Ashéra, et je détruirai tes villes.
-Dans ma colère et ma fureur, j'exercerai la vengeance sur les nations qui n'auront point écouté.   
+Dans ma colère et ma fureur, j'exercerai la vengeance sur les nations qui n'auront point écouté.
 Écoutez maintenant ce que dit l'Éternel: Lève-toi, plaide devant les montagnes, et que les collines entendent ta voix
 Écoutez, montagnes, le procès de l'Éternel, et vous, immobiles fondements de la terre! Car l'Éternel a un procès avec son peuple, et il veut plaider avec Israël.
 Mon peuple, que t'ai-je fait, ou en quoi t'ai-je causé de la peine? Réponds-moi.
@@ -22888,7 +22765,7 @@ De toi, Ninive, est sorti celui qui méditait du mal contre l'Éternel, et qui f
 Ainsi a dit l'Éternel: Quoiqu'ils soient intacts et en grand nombre, cependant ils seront fauchés et disparaîtront. Et si je t'ai humilié, Juda, je ne t'humilierai plus.
 Mais maintenant je briserai son joug de dessus toi, et je romprai tes liens.
 Quant à toi, Assyrien, voici ce qu'ordonne l'Éternel: il n'y aura plus de postérité de ton nom; je retrancherai de la maison de ton dieu les images taillées et celles de fonte; je préparerai ta sépulture, car tu es devenu léger.
-Voici sur les montagnes les pieds de celui qui apporte de bonnes nouvelles et qui publie la paix! Célèbre tes fêtes, ô Juda! accomplis tes vœux! Car le méchant ne passera plus au milieu de toi; il est entièrement retranché!   
+Voici sur les montagnes les pieds de celui qui apporte de bonnes nouvelles et qui publie la paix! Célèbre tes fêtes, ô Juda! accomplis tes vœux! Car le méchant ne passera plus au milieu de toi; il est entièrement retranché!
 Le destructeur vient contre toi, Ninive! Garde la forteresse, surveille le chemin, fortifie tes reins, et rassemble toutes tes forces.
 Car l'Éternel rétablit la gloire de Jacob comme la gloire d'Israël, parce que les pillards les ont pillés et qu'ils ont ravagé leurs vignes.
 Le bouclier de ses hommes vaillants est rouge; les guerriers sont vêtus d'écarlate; l'acier des chars étincelle, au jour où il se prépare, et les lances sont agitées.
@@ -22902,7 +22779,6 @@ Pillage, et ravage, et dévastation! Le cœur se fond, les genoux tremblent; la 
 Où est maintenant ce repaire de lions? Où est ce lieu de pâture des lionceaux, où se retiraient le lion, la lionne et les petits du lion, sans que personne y vînt les troubler?
 Le lion déchirait pour ses petits; il étranglait pour ses lionnes; il remplissait de proies ses antres, et ses repaires de dépouilles.
 Voici, j'en veux à toi, dit l'Éternel des armées, je mettrai le feu à tes chars, et je les réduirai en fumée; l'épée dévorera tes lionceaux; j'arracherai du pays ta proie, et l'on n'entendra plus la voix de tes messagers.
-
 Malheur à la ville sanguinaire! Elle est toute pleine de mensonge et de violence, la rapine ne s'en retire point.
 On entend le bruit du fouet, le bruit retentissant des roues, les chevaux qui galopent, les chars qui bondissent.
 Les cavaliers s'élancent, l'épée brille et la lance étincelle. C'est une multitude de blessés! Une foule de cadavres, des corps morts à l'infini! Ils trébuchent sur leurs morts.
@@ -23086,10 +22962,10 @@ Et l'ange qui me parlait me dit: Crie, et dis: Ainsi a dit l'Éternel des armée
 Et je suis courroucé d'un grand courroux contre ces nations tranquilles; car, lorsque j'étais un peu courroucé, elles ont aidé au mal.
 C'est pourquoi, ainsi a dit l'Éternel: Je reviens vers Jérusalem avec compassion; ma maison y sera rebâtie, dit l'Éternel des armées, et le cordeau sera étendu sur Jérusalem.
 Crie encore, et dis: Ainsi a dit l'Éternel des armées: Mes villes regorgeront encore de biens, et l'Éternel consolera encore Sion, et il élèvera encore Jérusalem.
-Puis je levai les yeux et regardai; et je vis quatre cornes.   
-Et je dis à l'ange qui me parlait: Qu'est-ce que ces cornes? Et il me dit: Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem.   
-Puis l'Éternel me fit voir quatre forgerons.   
-Et je dis: Qu'est-ce que ceux-ci viennent faire? Et il répondit: Ce sont là les cornes qui ont dispersé Juda, tellement que personne n'osait lever la tête; mais ceux-ci sont venus pour les effrayer, pour abattre les cornes des nations, qui ont levé la corne contre le pays de Juda pour le disperser.   
+Puis je levai les yeux et regardai; et je vis quatre cornes.
+Et je dis à l'ange qui me parlait: Qu'est-ce que ces cornes? Et il me dit: Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem.
+Puis l'Éternel me fit voir quatre forgerons.
+Et je dis: Qu'est-ce que ceux-ci viennent faire? Et il répondit: Ce sont là les cornes qui ont dispersé Juda, tellement que personne n'osait lever la tête; mais ceux-ci sont venus pour les effrayer, pour abattre les cornes des nations, qui ont levé la corne contre le pays de Juda pour le disperser.
 Puis, je levai les yeux, et regardai; et je vis un homme ayant à la main un cordeau à mesurer.
 Et je dis: Où vas-tu? Et il me répondit: Je vais mesurer Jérusalem, pour voir quelle est sa largeur et quelle est sa longueur.
 Et voici, l'ange qui me parlait sortit, et un autre ange sortit au-devant de lui,
@@ -23103,10 +22979,6 @@ Pousse des cris de joie, et réjouis-toi, fille de Sion! Car voici, je viens, et
 Et plusieurs nations s'attacheront à l'Éternel en ce jour-là, et deviendront mon peuple; et j'habiterai au milieu de toi, et tu sauras que l'Éternel des armées m'a envoyé vers toi.
 Et l'Éternel possédera Juda pour son partage, dans la terre sainte, et il choisira encore Jérusalem.
 Que toute chair fasse silence devant l'Éternel; car il s'est réveillé de sa demeure sainte!
-
-
-
-
 Puis l'Éternel me fit voir Joshua, le grand sacrificateur, debout devant l'ange de l'Éternel, et Satan se tenait à sa droite, pour s'opposer à lui.
 Et l'Éternel dit à Satan: Que l'Éternel te réprime, Satan! Que l'Éternel te réprime, lui qui a choisi Jérusalem! Celui-ci n'est-il pas un tison retiré du feu?
 Or Joshua était vêtu de vêtements sales, et se tenait devant l'ange.
@@ -23333,18 +23205,12 @@ Nous tenons maintenant pour heureux les orgueilleux; ceux qui commettent la méc
 Alors ceux qui craignent l'Éternel se sont parlés l'un à l'autre, et l'Éternel fut attentif et il écouta; et un mémoire fut écrit devant lui, pour ceux qui craignent l'Éternel et qui pensent à son nom.
 Ils seront à moi, a dit l'Éternel des armées, au jour que je prépare; ils seront ma propriété; et je les épargnerai, comme un homme épargne son fils qui le sert.
 Et vous verrez de nouveau la différence qu'il y a entre le juste et le méchant, entre celui qui sert Dieu et celui qui ne le sert pas.
-
-
-
-
-
-
-Car voici, le jour vient, ardent comme un four: tous les orgueilleux et tous ceux qui commettent la méchanceté, seront comme du chaume, et ce jour qui vient les embrasera, a dit l'Éternel des armées, et ne leur laissera ni racine ni rameau.   
-Mais pour vous, qui craignez mon nom, se lèvera le soleil de justice, et la santé sera dans ses rayons, et vous sortirez et bondirez comme les veaux d'une étable.   
-Et vous foulerez les méchants, car ils seront comme de la cendre sous la plante de vos pieds, au jour que je prépare, a dit l'Éternel des armées.   
-Souvenez-vous de la loi de Moïse, mon serviteur, auquel je prescrivis en Horeb, pour tout Israël, des préceptes et des ordonnances.   
-Voici, je vais vous envoyer Élie, le prophète, avant que le jour grand et redoutable de l'Éternel vienne.   
-Il ramènera le cœur des pères vers les enfants, et le cœur des enfants vers leurs pères, de peur que je ne vienne et que je ne frappe la terre d'interdit.   
+Car voici, le jour vient, ardent comme un four: tous les orgueilleux et tous ceux qui commettent la méchanceté, seront comme du chaume, et ce jour qui vient les embrasera, a dit l'Éternel des armées, et ne leur laissera ni racine ni rameau.
+Mais pour vous, qui craignez mon nom, se lèvera le soleil de justice, et la santé sera dans ses rayons, et vous sortirez et bondirez comme les veaux d'une étable.
+Et vous foulerez les méchants, car ils seront comme de la cendre sous la plante de vos pieds, au jour que je prépare, a dit l'Éternel des armées.
+Souvenez-vous de la loi de Moïse, mon serviteur, auquel je prescrivis en Horeb, pour tout Israël, des préceptes et des ordonnances.
+Voici, je vais vous envoyer Élie, le prophète, avant que le jour grand et redoutable de l'Éternel vienne.
+Il ramènera le cœur des pères vers les enfants, et le cœur des enfants vers leurs pères, de peur que je ne vienne et que je ne frappe la terre d'interdit.
 Livre généalogique de JÉSUS-CHRIST, fils de David, fils d'Abraham.
 Abraham fut père d'Isaac. Isaac fut père de Jacob. Jacob fut père de Juda et de ses frères.
 Juda eut de Thamar Pharez et Zara. Pharez fut père d'Esrom. Esrom fut père d'Aram.
@@ -27825,8 +27691,7 @@ Cela étant donc incontestable, vous devez vous apaiser, et ne rien faire avec p
 Car ces gens que vous avez amenés, ne sont ni sacrilèges, ni blasphémateurs de votre déesse.
 Que si Démétrius et les ouvriers qui sont avec lui, ont quelque plainte à faire contre quelqu'un, il y a des jours d'audience et des proconsuls; qu'ils se fassent citer les uns les autres.
 Et si vous avez quelque autre chose à réclamer, on pourra en décider dans une assemblée légale.
-Car nous risquons d'être accusés de sédition pour ce qui s'est passé aujourd'hui, n'ayant aucune raison pour justifier ce rassemblement. Et quand il eut dit cela, il congédia l'assemblée.
-Car nous risquons d'être accusés de sédition pour ce qui s'est passé aujourd'hui, n'ayant aucune raison pour justifier ce rassemblement. Et quand il eut dit cela, il congédia l'assemblée.   
+Car nous risquons d'être accusés de sédition pour ce qui s'est passé aujourd'hui, n'ayant aucune raison pour justifier ce rassemblement. Et quand il eut dit cela, il congédia l'assemblée. Car nous risquons d'être accusés de sédition pour ce qui s'est passé aujourd'hui, n'ayant aucune raison pour justifier ce rassemblement. Et quand il eut dit cela, il congédia l'assemblée.
 Après que le tumulte fut apaisé, Paul fit venir les disciples, et leur ayant dit adieu, partit pour aller en Macédoine.
 Quand il eut parcouru ces quartiers-là, et qu'il eut exhorté les frères par plusieurs discours, il vint en Grèce.
 Et quand il y eut demeuré trois mois, les Juifs lui ayant dressé des embûches, lorsqu'il allait s'embarquer pour la Syrie, on fut d'avis qu'il revînt par la Macédoine.
@@ -29257,7 +29122,6 @@ C'est pourquoi j'écris ces choses étant absent, afin que lorsque je serai pré
 Au reste, frères, réjouissez-vous; tendez à la perfection; consolez-vous; ayez un même sentiment; vivez en paix; et le Dieu de charité et de paix sera avec vous.
 Saluez vous les uns les autres par un saint baiser. Tous les Saints vous saluent.
 La grâce du Seigneur Jésus-Christ, l'amour de Dieu, et la communication du Saint-Esprit soient avec vous tous! Amen!
-
 Paul, apôtre, non de la part des hommes, ni par un homme, mais par Jésus-Christ, et Dieu le Père, qui l'a ressuscité des morts;
 Et tous les frères qui sont avec moi, aux Églises de Galatie.
 La grâce et la paix vous soient données de la part de Dieu le Père, et de notre Seigneur Jésus-Christ,

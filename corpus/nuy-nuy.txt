@@ -7127,38 +7127,6 @@ Baḏag wurru-burri anubagu aḏaba wurrugu. Naagi-yung na-Terah 205 nigawi-nyin
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Anaani ana-lhaawu wu-magina anu…bani-yunggaj ana-Israel-inyung. Anubani-yumbaa warruburru-yung warra-runggu-runggal warra-mayaa “wurru-ragaana-yinyung”. Bagu waḻyinyung ni-burri, Elimelech na-nimuwaj-jung. Nigawi-nyinyung warru-mandag Ephrath. Ni-burri a-Bethlehem-duj a-Judea-rruj. Nga-rangarrina-yung Naomi, marri na-niwiyayung-biiyung Mahlon marri Chilion, na-nimuwaj-baa. Waari ngarraaṉbana angi-warra-rabini nguynju waari ana-marrya amburru-nguni yungguyung, maarmag-galadi. Wudani-yung yamba, wurraanggarra-yanggi Moab, nga wurru-burri bagu.
 <range>
 Anubanila-wala ni-ngawiiyn, nga Naomi waari angunu-waṉagaa naaṉngina-yung. Waangi-waṉagaa ni-marayung-biiyung-bugij.
@@ -22630,95 +22598,6 @@ Nga anaani warrubawi-yung warru-mandag na-Perez-gala nga na-David-guy. Perez, He
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Na-Yawei nu-magaa na-Jonah-wuy nubagi na-niwiyayung na-Amittai-yinyung,
 Ni-yamayn “Ba-ḻaḻagiiyn, ba-yaarri Nineveh-wuy, anubani wu-runggal ana-lhal, marri bamba-magana ngamba-jadugang warruburru, yagu yamba wurraalaaladi warra-wurru-wurruj wugurru.” Dani-yung ni-yamayn na-God.
 Yagu na-Jonah ni-yarramayn nigawi-wala na-Yawei-wala. Nga naagi-yung ni-yanggi Joppa-wuy, nga nima-lhangarrmayn barrawu, ama-yanggi yungguyung arrgaḻinyi a-Spain-guy. Marri naagi-yung nu-yayn wuṉuga nubagi-wuy nima-waṉagaa-yinyung na-waḻyinyung mana-barrawu. Wurru-wayamangi… nga naagi-yung niga ni-yarramayn na-Yawei-wala. Nga naagi-yung na-Jonah ni-yabiyn ama-mangugara-rruj ama-barrawu nga ni-yingayn niga.
@@ -22735,7 +22614,7 @@ Yagu warraawurru-yung wurru-wurrij-galadi-wiiyn. Waari ambunu-barawudangi mana-l
 Anaani wurru-ḏirrngawini-windiyung warraawurru-yung, nga malgadhaadharri wuu-lhayn-janga-yangini, ambunu-barawudangi yungguyung na-Jonah ama-lhagayag-guy. Nga warraawurru-yung wurraaḏangi na-Yawei-wuy. Wurru-yamayn “Yawei, yagi nimba-lhajbu nurru anaani, naagi-yinyung na-mamanunggu-yung na-waḻyinyung, yagu nurru-waj nimba-ngawijgang. Nu-marrbuy anaani, nugawaj yamba nunggu-ngaynbandii.” Dani-yung wurru-yamayn.
 Nga na-Jonah wunu-miyn, nga wunu-barawudiyn ama-lhagayag-guy. Nga mana-lhagayag ma-muḏaḏbiyn magurru, nga ana-wuwalulu, wu-muḏaḏbiyn wugurraayunggaj.
 Nga warraawurru-yung wurru-ḏirrngawiiyn, wunu-yamayn na-Yawei niga. Anubanila-wala, warraawurru-yung wunuuni wujiigurung na-Yawei-wuy, marri wunu-warraarriwaa niga, marri wunu-lhalamayaa ambunu-warraarriwana yungguyung niga.
-Nga na-Yawei ni-lharrgang ngujija runggal-windiyung. Marri ninggu-lharrgang na-Jonah, yagu ni-wiri-wugij niga.  
+Nga na-Yawei ni-lharrgang ngujija runggal-windiyung. Marri ninggu-lharrgang na-Jonah, yagu ni-wiri-wugij niga. Anubanila ni-burri ana-lhirribala a-ngujija-rruj ngi-wulaynbaj ngarraaḻirr marri mana-miyn.nganga.
 Naagi-yung na-Jonah ni-bu-burri ana-lhirribala a-ngujija-rruj. Marri ni-yambini na-Yawei-wuy na-God. Ni-yamaa,
 “Nga-wurrij-galadi-wiiyn anaani Yawei, marri ngaaḏangi nugawi-wuy. Marri nimba-yaynjangani ngaya, amaar-lhirribala-wala a-lhal wubani-rruj wu-ngawina-yinyung, ngaya ngaaḏangi ‘Nimba-maṉmang!’ marri nagang nimba-yaynjangani ngaya.
 Nugawaj numba-barawudiyn amaar-lhirribala-wuy. Nga lhirribala ama-lhagayag-duj, nga mana-lhagayag ngamaambamadhiyn ngaya, nugawi-nyinyung maar-waladhaa ma-wadbarrini, marri ngamaambamadhiyn ngaya.
@@ -22746,7 +22625,6 @@ Ngaya nga-dhirridiyn ama-mangujang-guy ama-ṉuga, wubani-yung a-lhal wudhawang 
 Wugurraayung warruburru-yung wurru-maṉdhangi-yinyung ana-rangag marri aynba-gaynbaj-jinyung wurru-warraarriwana-yinyung, waari ambi-ngaynbandang nagang.
 Yagu ngaya-waj nga-mayana warraarriwana nugawi-wuy, ngaya wiiyn wujiigurung nga ngunu-lhalamayana. Yawei, nagang nimba-wiri-gana-yinyung nurru anaani.” Dani-yung ni-yamaa na-Jonah, ana-lhaawu.
 Anubanila-wala, na-Yawei ni-yamijgayn ana-ngujija, nga ninggu-lhagaliyn na-Jonah ama-madhaḻag-duj.
-
 Anubanila-wala, na-Yawei nu-yamijgayn ngijang na-Jonah.
 Ni-yamayn, “Ba-ḻaḻagiiyn, ba-yaarri Nineveh-wuy, anubani wu-runggal ana-lhal, marri bamba-magana warruburru-yung warra-wurru-wurruj ngayawi-nyinyung ana-lhaawu, ngaya ngunu-yayn-jinyung.” Dani-yung ni-yamayn.
 Nigaayung na-Jonah nu-yandhurrbang na-Yawei. Nga ni-yanggi Nineveh-wuy. Ana-Nineveh wu-lhal-lhabarrj yamba ana-lhal, warrubawi-yung-maynji ambu-yaarri anubani-wuy ana-lhal, ngi-wulaynbaj ngarraaḻirr ambu-walang ana-wagagala. Warruburru-yung wurru-burri warraarrawindi-rruj warra-wurru-wurruj.
@@ -22768,18 +22646,6 @@ Ngarrubagi ngarraaḻirr ngi-waḻirr-adadiyn arrwar. Nga na-God niwu-lharrgang 
 Yagu nigaayung na-God ni-yamayn, “Nagang yagi nuṉḏiyaldhi anaani-yung-jinyung anu-bal, waari anggiij-maṉdhiiyn wugurru,” ni-yamayn. Nigaayung na-Jonah ni-yamayn, “Yii, ngaya wiij-maṉdhina nga-riyaldhii, marri nga-ngawang,” ni-yamayn.
 Nigaayung na-Yawei nu-yamijgayn, “Anaani anu-bal wu-wal-lhangaḏbiyn ngijang aynjaabugij mana-miyn.nganga ngijang amaaynbaj-duj wu-ngawiiyn. Nagang waari baanuynjungaa marri baarradijgaa, nga yigaj nagang numburrij-galadi-wiiyn anaani-yinyung.
 Yagu anaani nga-wurrij-galadi-wina ngaayunggaj, warruburru-yung-jinyung warra-wurru-wurruj ana-Nineveh-yinyung, ngijang warraarrawindi-lhangu warraambaḻaman-jinyung warra-mijburrayung marri wugurraayunggaj, anaarrawindi-lhangu wu-mun-bulal-wulal-inyung. Yii, ngaya nga-wurrij-galadi-wina, anubani yungguyung ana-Nineveh.” Dani-yung ni-yamayn na-God.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -27825,8 +27691,7 @@ Waari nimbi-rrawi anubani ana-runggal ana-lhaawu. Numburru-muḏaḏbang. Yagi n
 Narra-yarrijgini warraawurru warra-waḻya-waḻya, warraawurru-yung waari ambirriiladi-yamawang anaani ana-Temple-Maṉngulg, marri waari ngaadagu ambirringaaladi-yamawang ngarra-Artemis.
 Naadagu na-Demetrius marri nugurru warra-mulung-arrgi-yung nurru-mijgalmina, ari nurru-marrbuy aladi waadurru-yung wurru-waṉbini. Numburru-yaarri wubani-wuy wu-raba-radbidhaa-wuy, numbuu-yaarri buguni, nambarra-magana warruburru wirri-narra-narrii-yinyung, warra-proconsul. Nguynju yungguyung ambarra-nguynju-nguynjijgana, ari ambuu-lhajbiynjina wugurraajbaj.
 Nugurru-maynji nimbirriij-ngaynbandii anaaynbaj, nimbirriij-burryuwina, numburru-muṉḏugana, wudani yaga nurru-waṉbina, nirriij-burryuwina nurru-muṉḏugana.
-Manaama-yung-gala mana-magarrangaynji ana-yimbaj, warra-mulung-arrgi-yung ari ngaambambi-lhajbumana ngagurri-wuy. Manaama-yung mana-magarrangaynji ngirrima-maṉdhangi arrbidi.” Dani-yung ni-yambini na-Town Clerk.
-Anubanila, wani-lharrgang warra-wurru-wurruj, wurru-yanggi.   
+Manaama-yung-gala mana-magarrangaynji ana-yimbaj, warra-mulung-arrgi-yung ari ngaambambi-lhajbumana ngagurri-wuy. Manaama-yung mana-magarrangaynji ngirrima-maṉdhangi arrbidi.” Dani-yung ni-yambini na-Town Clerk. Anubanila, wani-lharrgang warra-wurru-wurruj, wurru-yanggi.
 Anubanila-wala mana-magarrangaynji-wala, na-Paul niwu-lharrgang lhaawu warruburru-wuy wuu-jambarrgini-wuy. Wurru-yanggi, marri wurru-waliynjiyn. Nga bagu wani-magaa, wani-wurrij-baabara-waa. Anubanila waniirruyn, ni-yanggi Macedonia-wuy.
 Ni-yaḻdhangi bagala-yung wubani a-lhal-wurraayung-baj, wani-magaa lhugaaguj warruburru wuu-jambarrgini-yinyung. Wani-maṉmangi naadagi-yung, wani-wurrij-baabara-waa. Anubanila-wala ngijang, ni-waliyn Greece-duj.
 Anubagu ni-burri ni-wulaynbaj na-ḻabama. Anubanila-wala, niwu-ngaynbandangi ani-yanggi Syria-wuy barrawu-mirri, yagu waadurru-yung warra-Jew wirri-maṉdhangi lhaawu bagu, naadagi-yung ambunu-wini yungguyung na-Paul. Wudani-yung-gala, nigaayung ni-wijangani, ngijang aniigina Macedonia-wuy.
@@ -29257,7 +29122,6 @@ Yigaj! Wudani-yung nga ngana-yandharrgina anaani ana-wubiba nugurri-wuy, waari a
 Dani-yunggaj murruyung-gaang, ngaya anaani nga-yambina wiiyaw aḏaba. Yagu nugurru numburru-burraa numburru-dhi-maṉdhina, marri numburru-burraa numburru-maaḻamburrg. Nugurru ngirri-yaynjangayii aadanu ana-lhaawu anubani-yung ngaya ngana-magaa-yinyung nugurru. Yagu nugurru numburru-burraa numburraaḻamin-nguynju. Marri numburru-burraa numburru-lhamaamura. Na-God niga ngarranii-ḏamarr-ngu-burraa-wugij ngagurru, marri ngarrani-lhamaamura-gana-wugij niga. Niga ani-burraa nugurri-rruj aadanu.
 Nugurru aadanu numburru-bilhargaynjina, ana-maṉngulg-mirri. Nurru warra-Christian anaaji, nurru-yandharrgina danu-wuy nugurri-wuy.
 Ngagurri-nyinyung na-Buunggawa na-Jesus Christ nambani-walgaṉmana nugurru. Na-God na-Baba nambanii-ḏamarr-ngu-burraa-wugij. Ana-Maṉngulg Mawurr nambanggaaynjaabu-wana nugurru, anggu-wuguuguni.
-
 Ngaya-waj nga, yaani Paul. Ngaya-waj anaani ngawu-lhaawu-yarrijgina-yinyung. Yagu warrubawi-yung warra-wurru-wurruj waari amburru-wijangani anubani-yung, yagu waari ngambambiini ngaya ana-lhaawu na-God-gala. Niga-waj nga Jesus Christ marri God na-Baba, nubagi-yung nu-ḻaḻagayn-jinyung ana-ngawij-gala, diṉi-yung nga wuguṉi-waj, ngaya ngambi-lharrgang, nguynju yadhu ngaya ngawu-lhaawu-yarrijgina anaani.
 Ngaya-waj marri naa-murruyung-gaang, wurru-burraa-yinyung aani-rruj a-lhal, nurru anaani nirri-lharrganjii anaani ana-lhaawu danu-wuy nugurri-wuy, nuu-jambarrgina-yinyung anubani-rruj ana-Galatia-rruj nugurru.
 Nga-jambarrgiiyn na-God na-Baba marri ngagurri-nyinyung na-Buunggawa na-Jesus Christ, naawiṉi-yung nambambi-walgaṉmana nugurru, marri nambambi-lhamaamura-gana nugurru aadanu.

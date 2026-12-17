@@ -26,7 +26,6 @@ translationsfile=$PROJECTDIRECTORY/../metadata/translations.csv
 mapfile -t bibleindex < $PROJECTDIRECTORY/index.txt
 awkindex=$PROJECTDIRECTORY/fixedindex.txt
 indexmap=("" $(awk '{print $1}' $awkindex|uniq))
-
 bibleindex=("" "${bibleindex[@]}")
 fingerprintcheck=$(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
 #formats=(1 1)

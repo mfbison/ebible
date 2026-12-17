@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Dabíii, Aavaráaa, íjcyámútsiúvúj tsɨɨménémúhaabéhjáa Jetsocríjtó íjcyáábé ɨhdé múnáaúvú ílluúme:
 Diibyéhjáa Aavaráá tsɨ́ɨ́mavá Itsáake. Aabéhjáa Itsáá tsɨ́ɨ́mavá Jacóóboke. Aabéhjáa Jacóóbó tsɨ́ɨ́mavá Jodáake tsíjtyehjɨ íñahbémuma.
 Aabéhjáa Jodáá tsɨ́ɨ́mavá Tamáadívú Pááreé, Tsááraá, íjcyámútsikye. Aabéhjáa Pááre tsɨ́ɨ́mavá Ejróoke. Aabéhjáa Ejróó tsɨ́ɨ́mavá Aráake.
@@ -27825,8 +27691,7 @@ Aane tehdu múha tóónúíyónejɨ́ɨ́vari. Áánéllii ílluréjuco metách�
 Muurá íjtyétsikye ííllevu ámuha metsívamútsí tsá ɨ́ɨ́né imítyúné méénutúne. Áhdure tsá dityétsí méduurúvaja tútávájtsotúne. Aamútsí muurá tsá ɨɨná ímityúné íhjyúvatú mépiivyélledítyu.
 Ahdícyane Deméétrio íwákimyéi múnáama tsaatédítyú ímityúné iíjyácunúhajchíí óvíi péé ténéhjɨ́ ímibájcho múnáa éllevu teene iímíbájchoki. Muurá téénéllii ijcyáné ténéhjɨ́ ímibájchotsɨ́hjɨ.
 Áánetu ávyétá ɨhnáhó nééne íjcyáhajchíí múu ɨ́hvejtsó páñétúéhullévú tene iímíbáávyeki.
-Muurá ícyooca ápíchó nééne máhallúrí téénetu menéétsámeíiyóne. Tsá muurá ɨɨná menééítyuró íñe ícyooca pájtyene páñétúejte meke dílloca.
-Ehdúhjáa iñééne ílluréjuco dibye diityéké tsújaúcúne.   
+Muurá ícyooca ápíchó nééne máhallúrí téénetu menéétsámeíiyóne. Tsá muurá ɨɨná menééítyuró íñe ícyooca pájtyene páñétúejte meke dílloca. Ehdúhjáa iñééne ílluréjuco dibye diityéké tsújaúcúne.
 Aaméhjáa iííbórɨ́nújcatsíñetu ɨ́hvetédú Páávoro cahcújtso múnáake ipíhjyúcúne túkévejtsóhi. Átsihdyúhjáa diityéké ipítyájcóne Matsedóóniá iiñújɨvúréjuco dibye pééneé.
 Aabéhjáa téhullé cahcújtso múnáake ááhɨ́veebe diityéké tsápɨ́tsohíjcyáhi. Átsihdyúhjáa péébe Gréétsiá iiñújɨvu iúújetétsihyi ijcyá pápihchúú nuhbáva.
 Aabéhjáa tsahííyí Tsííriá iiñújɨvu pééíyónáa tsaate imúnaa dííbyedítyú ímityúné pítyájcámeíñé iwáájácúne ɨ́jtsámeííbyé Matsedóóniá iiñújɨvúré tsiiñe ióómiíñé íjchityu.
@@ -29257,7 +29122,6 @@ Ehdu íñe ó caatúnú ámuha meímíbáávye ámúhakye o ááhɨ́vetécooca 
 Aane óvíi ámuha táñahbémú ímí meíjcyame métsúúrámeí Píívyéébema ámuha tsaímíyé meíjcyáíyóneri. Aane óvíi dííbyeréjuco ámúhakye iwájyudu íjcyaabe pɨ́aabóné tsaímíyé ámuha meíjcyaki.
 Áánéllii ámúhakye o néé ámuha ɨ́mɨááméré meíjcyáne medúúrúvájcatsíki.
 Téhdure pámeere íílle íjcyame ménahbémú ámúhakye duurúváhi. Ahdícyane ihdyu óvíi Píívyéébe pámeekéré iwájyudu íjcyaabe Jetsocríjtoj tééveri Íapííchó mépañévú ipícyóóneri meke tehméhi. Áyu tehdújuco.
-
 Oo Páávoro o íjcyáábekée Píívyéébe oke picyóó uwáábóóbedívú Jetsocríjtoke ibóhɨ́ɨ́tsóóbej tééveri. Tsáháa mɨ́amúnaa oke pícyootú téénevu.
 Aabe íñe íílle óóma íjcyámema íhyaamɨ ó caatúnú elle Garáátsiá iiñújɨri ámuha cahcújtso múnaa meíjcyáme éllevu.
 Áámeke óvíi ámúhakye Méécááni Píívyéébe pɨ́aabó Máavyéjuube Jetsocríjtoj tééveri ɨ́búwajɨ́ɨ́ ámuha meíjcyaki.

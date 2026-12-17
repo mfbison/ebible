@@ -7127,38 +7127,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Caŋa ɲii lemu ni Yawutuu pu wo fanha ki bye kiirikɔɔn pu keŋɛ ni ge, xuugo ka ya pa jé fiige ki ni lee caŋa ɲii li ni. A Bɛtilɛhɛmu shɛn ná wa di yìri ni wu shɔ ni wu jalaa shuun ni Zhude fiige ki ni, na shɛ tatɛɛngɛ sha Mowabu fiige ki ni.
 Wee ná wu mɛgɛ ki bye na Elimelɛki, wu shɔ wu mɛgɛ di ɲɛ na Nɔmi, ja wa mɛgɛ di ɲɛ na Makilɔn, wusama mɛgɛ di ɲɛ na Kilijɔn. Efirata shi shɛɛn pu bye pii na foro Zhude fiige ki ni Bɛtilɛhɛmu ni. Ba p’a nɔ Mowabu fiige ki ni wɛ, na diin wà.
 A Nɔmi poo Elimelɛki wu ba xhu, na Nɔmi ni jalaa shuun wu yaha wà.
@@ -22630,95 +22598,6 @@ A Obɛdi di Izayi se. A Izayi di saannaa Dawuda se.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Caŋa ka Tɛhɛnɛ Baa Kilɛ ya Amitayi ja Zhonasi pye:
 «Yìri, m’a shɛ Ninive kugbɔɔ li fɛni! M’a shɛ jo ni kulo li shɛɛn pu ni ni mujuugbɔɔ ni, bani pu kuumɔ p’a pɛlɛ ye nɛ ɲaha tàan.»
 Ga a Zhonasi di yìri, na wu baa gbee Tɛhɛnɛ Baa Kilɛ ɲaha na. Lee funŋɔ ni a wu gari Zhopa suumɔ lɔhɔ ki kɔrɔyɔ yi tayerege ki ni, na shɛ kɔrɔgɔ ka ta wà kemu bi se Tarisisi ni ge. A wu jé jé pɛrɛmɛ pu kan, na jé tiin kɔrɔgɔ ki ni na gaaŋi ni pee ni Tarisi ni, kɔnhɔ wu laha Tɛhɛnɛ Baa Kilɛ tàan.
@@ -22745,11 +22624,10 @@ Suumɔ lɔhɔ k’a fɔ nɛ ɲuŋɔ jɔ fo nɛ na zhaa di xhuu. Suumɔ lɔhɔ k�
 Nɛ bi tigi fo faaboboyo yi nɔhɔdaan. Ɲiŋɛ ki ɲɔ bi tɔ wá nɛ na ma xɔ fo badaa badaa. Ga a mu di nɛ ɲìi wo wu yeege wecogoŋɔ ki ni, Tɛhɛnɛ Baa Kilɛ, na Kafɔɔ we.
 Tuun wemu ni nɛ bi zhaa di xhuu ge, a nɛ funŋɔ di do ni mu Tɛhɛnɛ Baa Kilɛ kaa ni. A mu di nɛ ɲɛrɛgɛ ki logo na ma yaha ma Fɛfɛɛrɛ Pɛɛŋɛ Pugbɔhɔ ki ni.
 Piimu p’a yapɛrɛɛ ki pɛlɛ ge, kee kiimu ki ɲɛ ɲuŋɔ baa ge pee ya pu wo ɲiɲaara takoro li yaha.
-Ga nɛ wi ge, nɛ na ba ma masɔŋɔ yoyo cee, na saraya wolo kan ma mu. Nɛ ɲɔfaaya yemu faa ma mu ge, nɛ na ba yee bɛɛri wolo yi tɛhɛnɛ na, bani mu Tɛhɛnɛ Baa Kilɛ w’a sipya ɲuŋɔ wo.»
-Ayiwa a Tɛhɛnɛ Baa Kilɛ di jo ni fya wu ni, a wu shɛ Zhonasi tɛrɛŋɛ shan kogoŋɔ ki na.
+Ga nɛ wi ge, nɛ na ba ma masɔŋɔ yoyo cee, na saraya wolo kan ma mu. Nɛ ɲɔfaaya yemu faa ma mu ge, nɛ na ba yee bɛɛri wolo yi tɛhɛnɛ na, bani mu Tɛhɛnɛ Baa Kilɛ w’a sipya ɲuŋɔ wo.» Ayiwa a Tɛhɛnɛ Baa Kilɛ di jo ni fya wu ni, a wu shɛ Zhonasi tɛrɛŋɛ shan kogoŋɔ ki na.
 A Tɛhɛnɛ Baa Kilɛ di Zhonasi pye sanha wu tɔɔɲii shuun wuu ni na:
 «Yìri, m’a shɛ Ninive kugbɔɔ li fɛni! Jomɔ pemu n’a jo ma mu ge, m’a shɛ pee yɛrɛ pye ni mujuugbɔɔ ni!»
-Wee tuun wu ni a Zhonasi di yìri, na gari Ninive kulo li ni ba Tɛhɛnɛ Baa Kilɛ ya yi jo wɛ. Kugbɔɔ li bi sii pye Ninive, ma bu jo m’a li ɲaari, cabyaa taanri ma da bye, ma na li círi.
+Wee tuun wu ni a Zhonasi di yìri, na gari Ninive kulo li ni ba Tɛhɛnɛ Baa Kilɛ ya yi jo wɛ. Kugbɔɔ li bi sii pye Ninive, ma bu jo m’a li ɲaari, cabyaa taanri ma da bye, ma na li círi.
 A Zhonasi di caŋa nigin ɲara pye na na mujuu waa na yu: «Cabyaa kɛlɛɛ shishɛɛrɛ (40) niɲaa kadugo na Ninive w’a da gyɛɛgi.»
 A Ninive shɛɛn di dà Kilɛ Kafila wu na. A p’i yi jo waha kulo li shɛɛn pu bɛɛri mu na pu suun le, na co nɔhɔpiire ti na, na shɛ nɔ sipyilɛyɛ yi na, a pu bɛɛri di bɔrɔyɔ fàya le.
 Ba pee jomɔ p’a nɔ Ninive fanhafɔɔ wu na wɛ, a wu yìri laha wu saanra koro li na, na wu saannaa fadegbɔhɔ ki wolo yaha, na bɔrɔyɔ fàya le, na diin shɔɔnrɔ ni.
@@ -22768,18 +22646,6 @@ Ba caŋa k’a pa foro wɛ, a Kilɛ di kafɛɛgɛ nivugo yaha pa na yìri Kilɛ-
 A Kilɛ di Zhonasi pye: «Ta kaɲii wa mu mu mu wu luu yirige ke gbogo tirige ke kaa na gɛ?» A Zhonasi di Kilɛ pye: «Uun! Kaɲii wa nɛ mu nɛ wu luu yirige fo na nɔ xu bɛ na.»
 A Tɛhɛnɛ Baa Kilɛ di jo: «Mu ya ta labye wa shishiin bɛ pye ke tirige ke na kɔnhɔ k’i lɛ wɛ, ga ki ɲiɲaara d’a jé mu ni. Piige ka ni k’a fin, na xhu piige ka ni.
 Wee tuun wu ni ɲaha na mu di giin nɛ ganha bu ɲuŋɔ ɲaari Ninive kugbɔɔ li na-ɛ wɛ? Lee lemu sipyii p’a ɲɛhɛ sipyii kabɔfoŋɔɔ xhuu nigin ni kɛlɛɛ shuun (120.000) na ge, pee piimu pu ɲɛ wa ya wu kanige cɛ wolo wu kamɛnɛ ni-i ge, na fara yapɔrɔyɔ niɲɛhɛyɛ bɛ na.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -27825,8 +27691,7 @@ Wa shishiin da já yee kaala wɛ. Lee na yi loxulo ta, yi ganha ba keree pyi yiy
 Bani yee ya baha pii namaa shuun we na na co na pa naha, na ta pee di ya yaaga yu yapɛrɛgbaha ki ni wɛ, pʼi wa joguumɔ bɛ jo na wá wèe yapɛrɛzhɔ nigbɔhɔŋɔ ki na wɛ.
 Ga wa bu la pye Demecusi ni wu kapyebyeɲii pu na lemu ya bɛ wɛ, kiiri cagɔngɔ wa, fanhafɛɛ pu bɛ di wa. Pu shɛ ni lee kaa li ni pee mu.
 Kelee kaa latii bi ɲɛ, yi na já ba wù cabinnɛgɛ caŋa ke.
-Ni lee kunni bɛ wɛ, tunmɔ pemu wèe ya yirige niɲaa ge, pu na já wèe jaagi pee wuu na na wèe pʼa giin wù sipyiire ti ɲuyɔ kyɛɛgi. Bani pu bu wù yege, wù wa da já sipyiire ti kapinnɛnɛ ɲuŋɔ jo sipya wa shishiin mu wɛ.»
-Ba wʼa yee jo xɔ wɛ, na sipyiire ti bɛɛri pye na tʼa gaaŋi piyɛyɛ.   
+Ni lee kunni bɛ wɛ, tunmɔ pemu wèe ya yirige niɲaa ge, pu na já wèe jaagi pee wuu na na wèe pʼa giin wù sipyiire ti ɲuyɔ kyɛɛgi. Bani pu bu wù yege, wù wa da já sipyiire ti kapinnɛnɛ ɲuŋɔ jo sipya wa shishiin mu wɛ.» Ba wʼa yee jo xɔ wɛ, na sipyiire ti bɛɛri pye na tʼa gaaŋi piyɛyɛ.
 Ayiwa, ba tunmɔ pu kafugo ya pa wo wɛ, a Pɔli di nʼa daa fɛɛ pu yiri pinnɛ; na jo ni pu ni, na pu yɛri, na pu logoo waha, na na koo sha pu mu, na gaaŋi Masedɔni fiige ki ni.
 Pɔli nidorowo kee fiige ki ni, a wu kafila wa taga lowagaa kan wee xuu wu nʼa daa fɛɛ pu mu, na na toro na gaaŋi Girɛkii fiige ki ni.
 A wu yeye taanri pye wà, na ba gbegele caŋa ka na wu kɔɔgbɔhɔ ka lɔ wʼa se Siiri fiige ki ni. Ga, a wu ba logo na Yawutuu pii pʼa woni pye wu mɛgɛ na. A wu kɔɔgbɔhɔ ki wo zhɛ wu fiin, na guri pa doro Masedɔni ni na kari wà tɔɔyɔ na.
@@ -29257,7 +29122,6 @@ Lee wuu na nɛ we sɛmɛ we tun yi mu na li ta nɛ ɲɛ yee yíri wà wɛ, kɔnh
 Ayiwa nimɛ na cebooloo, wù ɲɛ tuun wa ni. Yi funŋɔ taan! Yi da yiyɛ logoo wari yʼa se ɲaha na! Yi da samɔhɔrɔ leni yiyɛ ni! Yi pye ni fungɔngɔ nigin ni! Ɲaɲiŋɛ di bye yi tɛ ni! Lee bu bye, taanɲɛɛgɛ ni ɲaɲiŋɛ fɔɔ Kilɛ na bye ni yi ni.
 Yʼa yiyɛ shaari ni taanɲɛɛgɛ ni! Kilɛ wo fɛfɛɛrɛ sipyii piimu pu ɲɛ naha ge, pee bɛɛri ya yi shaari.
 Wù Kafɔɔ Yesu Kirisa wo niimɛ we, ni Kilɛ wo taanɲɛɛgɛ ke ki pye ni yi ni. Yʼi gori yaha Fɛfɛɛrɛ Munaa li wo kariɲɛɛgɛ ki ni.
-
 Nɛ Pɔli, nɛ ɲɛ Kirisa wo tudunmɔ. Sipyiyawyii ya ta nɛ pye tudunmɔ wɛ. Nɛ di ya nɔhɔ pye bɛ tudunmɔ sipyiyawyii baraga ni wɛ, fo Yesu Kirisa ni To Kilɛ wemu wʼa Yesu ɲɛ na yeege xu ni ge.
 Nɛ ni na cebooloo piimu pu wa naha ge, wèe pʼa sɛmɛ wu tun Galasi fiige ki nʼa daa fɛɛ pu mu. Wèe ya yi shaari:
 Wù To Kilɛ ni wù Kafɔɔ Yesu Kirisa wu niimɛ tirige yi na, pʼi ɲaɲiŋɛ bɛ kan yi mu.

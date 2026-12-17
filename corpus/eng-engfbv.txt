@@ -926,7 +926,7 @@ Then Laban told Jacob, “Look at this pile of stones and this pillar that I hav
 They also act as a witness to our solemn promises to each other: I will not come past them to attack you; and you will not come past them to attack me.
 May the God of Abraham and the God of Nahor—the God of our forefathers—be the one to judge between us in any dispute.” Jacob in turn made his solemn promise in the name of the awesome God of his father Isaac.
 Then he offered a sacrifice on the mountain and invited all his relatives to eat a meal there. They spent the night on the mountain.
-Laban got up early in the morning and kissed his grandchildren and his daughters goodbye. He blessed them, and then left to go back home.   
+Laban got up early in the morning and kissed his grandchildren and his daughters goodbye. He blessed them, and then left to go back home.
 Jacob went on his way and some angels of God came to meet him.
 When he saw them he said, “This must be God's camp!” He named the place “Two Camps.”
 He sent messengers on ahead to meet his brother Esau who was living in the region of Seir in the country of Edom.
@@ -959,7 +959,6 @@ Then the man said, “Let me go because it's almost dawn.” “I won't let you 
 Jacob named the place Peniel, saying, “I saw God face to face and I'm still alive!”
 The sun came up as Jacob left Peniel, limping along because of his damaged hip.
 (That's why, even today, Israelites don't eat the thigh tendon attached to the hip socket, because that's where the man hit Jacob's hip socket.)
-
 Jacob saw Esau in the distance, coming towards him with four hundred men. So he split up the children between Leah, Rachel and the two personal maids.
 He placed the two personal maids with their children first, then Leah and her children, and Rachel and Joseph last.
 Then Jacob went ahead of them and bowed low to the ground seven times before approaching his brother.
@@ -1710,10 +1709,6 @@ But the Egyptian magicians did the same thing using their magic arts. Pharaoh ma
 Pharaoh went back to his palace and didn't pay any attention to what had happened.
 All the Egyptians dug alongside the Nile because they couldn't drink its water.
 Seven days went by after the Lord hit the Nile.
-
-
-
-
 Then the Lord told Moses, “Go and see Pharaoh and say to him, ‘This is what the Lord says: Let my people go, so that they can worship me.
 If you refuse to let them leave, I will send a plague of frogs all over your country.
 They will swarm out of the Nile, and they will enter your palace and get into your bedroom and jump onto your bed. They will get into the houses of your officials and jump around your people—even into your ovens and breadmaking bowls.
@@ -1742,10 +1737,10 @@ Pharaoh called for Moses and Aaron and told them, “Go and offer sacrifices to 
 “No, that wouldn't be the right thing to do,” Moses replied. “The sacrifices we offer to the Lord our God would be offensive to Egyptians. If we went ahead and offered sacrifices offensive to Egyptians, they'd stone us!
 We must make a three-day journey into the wilderness and offer sacrifices there to the Lord our God as he has told us.”
 “I'll let you go and offer sacrifices to the Lord your God in the desert, but don't go very far,” Pharaoh answered. “Now pray for me that this plague ends.”
-“As soon as I leave you, I will pray to the Lord,” Moses replied, “and tomorrow the flies will leave Pharaoh and his officials and his people. But Pharaoh should be sure not to be deceitful again and refuse to let the people go and offer sacrifices to the Lord.”   </div><div class='p'> 
-Moses left Pharaoh and prayed to the Lord,   
-and the Lord did as Moses asked, and removed the swarms of flies from Pharaoh and his officials and his people. Not a single fly remained.   
-But once again Pharaoh chose to be stubbornly hard-hearted and would not let the people leave.   
+“As soon as I leave you, I will pray to the Lord,” Moses replied, “and tomorrow the flies will leave Pharaoh and his officials and his people. But Pharaoh should be sure not to be deceitful again and refuse to let the people go and offer sacrifices to the Lord.”
+Moses left Pharaoh and prayed to the Lord,
+and the Lord did as Moses asked, and removed the swarms of flies from Pharaoh and his officials and his people. Not a single fly remained.
+But once again Pharaoh chose to be stubbornly hard-hearted and would not let the people leave.
 The Lord told Moses, “Go and speak to Pharaoh. Tell him, ‘This is what the Lord says: Let my people go, so that they can worship me.
 If you refuse to let them go and keep holding onto them,
 I will punish you by bringing a very severe plague on your livestock—on your horses, donkeys, camels, herds, and flocks.
@@ -2117,7 +2112,6 @@ If someone removes the cover of a cistern or digs one and doesn't cover it, and 
 the owner of the pit must pay compensation to the animal's owner and keep the dead animal.
 If someone's ox injures another's ox and it dies, they must sell the live one and share money received; they must also share the dead animal.
 But if it was known that the ox had repeatedly hurt people with its horns, and its owner had been warned but still didn't keep it under control, full compensation must be paid, ox for ox, but the owner can keep the dead animal.”
-
 “Anyone who steals an ox or a sheep and kills or sells it, he must pay back five oxen for one ox and four sheep for one sheep.
 If a thief is discovered breaking into someone's house and is beaten to death, no one shall be guilty of murder.
 But if it happens during daylight, then someone is guilty of murder. A thief must pay everything back that's stolen. If he doesn't have anything, then he must be sold to pay for what was stolen.
@@ -2148,7 +2142,7 @@ because it's the only clothing he has for his body. What would he sleep in other
 You must not despise God or curse your people's leader.
 You must not hold onto the required offerings of your produce, olive oil, and wine. You must give me the firstborn of your sons.
 You must also give me the firstborn of your cattle, sheep, and goats. They can stay with their mothers for their first seven days, but give them to me on the eighth day.
-You are to be holy people to me. You must not eat any animal carcass that you find in the countryside that has been killed by wild animals. Throw it to the dogs to eat.”   
+You are to be holy people to me. You must not eat any animal carcass that you find in the countryside that has been killed by wild animals. Throw it to the dogs to eat.”
 “You must not spread stories that are lies. You must not help bad people by giving evidence that's malicious.
 Don't follow the crowd in doing wrong. When you give evidence in a lawsuit, don't corrupt justice by siding with the majority.
 Don't show favoritism to poor people in their legal cases either.
@@ -2854,13 +2848,6 @@ As regards any holy requirement you failed to contribute, you must pay compensat
 If you sin and break any of the Lord's commandments, even if you are unaware of it, you are still guilty and bear responsibility for your guilt.
 You must take to the priest a ram without defects of the appropriate value from the flock as a guilt offering. Then the priest will make right for you the wrong you did in ignorance, and you will be forgiven.
 It is a guilt offering because you were guilty as far as the Lord was concerned.”
-
-
-
-
-
-
-
 The Lord told Moses,
 “If you sin against the Lord, breaking your commitment to him, then this is what must happen. You may have lied to your neighbor about something you were looking after for them, about some deposit paid, about something was stolen, or maybe you were trying to cheat them.
 You may have found property someone lost, and you lied and made false statements about it, or you have sinned in others ways that people do in such situations.
@@ -2884,13 +2871,13 @@ The Lord told Moses,
 Cook it with olive oil on a griddle. Bring it well-kneaded and present it as a grain offering broken into pieces, to be accepted by the Lord.
 It is to be cooked by the priest who is one of Aaron's descendants and who is to be anointed to take his place. In this case since it is permanently allocated to the Lord, it must be burned completely.
 Every grain offering for a priest is to be burned completely. It must not be eaten.”
-The Lord told Moses,   
-“Tell Aaron and his sons that these are the regulations for the sin offering. The sin offering is to be killed where the burnt offering is killed before the Lord, and it is most holy.   
-The priest who offers the sin offering is to eat it. It must be eaten without yeast in a holy place—the courtyard of the Tent of Meeting.   
-Whatever touches it shall become holy and if any of the blood is splashed on clothing, you must wash it in a holy place.   
-The clay pot used to boil the sin offering must be broken. If it's boiled in a bronze pot, the pot must be thoroughly cleaned and washed out with water.   
-Any male among the priests may eat it, it is most holy.   
-But no sin offering may be eaten if its blood has been taken into the Tent of Meeting as a means to make things right in the Holy Place. In that case it must be burned.”   
+The Lord told Moses,
+“Tell Aaron and his sons that these are the regulations for the sin offering. The sin offering is to be killed where the burnt offering is killed before the Lord, and it is most holy.
+The priest who offers the sin offering is to eat it. It must be eaten without yeast in a holy place—the courtyard of the Tent of Meeting.
+Whatever touches it shall become holy and if any of the blood is splashed on clothing, you must wash it in a holy place.
+The clay pot used to boil the sin offering must be broken. If it's boiled in a bronze pot, the pot must be thoroughly cleaned and washed out with water.
+Any male among the priests may eat it, it is most holy.
+But no sin offering may be eaten if its blood has been taken into the Tent of Meeting to as a means to make things right in the Holy Place. In that case it must be burned.”
 “These are the regulations for the guilt offering, it is most holy.
 The guilt offering is to be killed where the burnt offering is killed, and the priest shall sprinkle its blood on all sides of the altar.
 All the fat from it shall be offered: the fat tail, the fat that covers the insides,
@@ -4241,21 +4228,21 @@ and the earth opened up and swallowed them and their households down, as well as
 They went down alive into Sheol with all that they had. The earth closed over them, and they were no more.
 When they heard their cries, all the Israelites nearby ran away, shouting, “Watch out! The earth could swallow us too!”
 Fire burst out from the Lord and burned up the 250 men who were offering incense.
-Then the Lord said to Moses,   
-“Tell Eleazar, son of Aaron the priest, to collect the holy incense burners from among those who have been burned up, and scatter the coals used for the incense well away from the camp.   
-Have the incense burners of those who sinned at the expense of their own lives hammered into metal sheets as a covering for the altar, because they were offered before the Lord, and so have become holy. They will be a reminder to Israelites of what happened.”   </div><div class='p'> 
-So Eleazar the priest collected the bronze incense burners used by those who had been burned up, and had them hammered out as a covering for the altar,   
-following the instructions given to him from the Lord through Moses. This was to remind the Israelites that no one who is not a descendant of Aaron should come and offer incense before the Lord, otherwise they could end up like Korah and those with him.   </div><div class='p'> 
-The next day all the Israelites complained to Moses and Aaron, saying, “You have killed the Lord's people!”   
-But as the people gathered to confront them, Moses and Aaron went over to the Tent of Meeting, and suddenly the cloud covered it and the Lord's glory appeared.   
-Moses and Aaron went and stood at the front of the Tent of Meeting,   
-and the Lord said to Moses,   
-“Get away from these people and I will finish them off immediately.” Moses and Aaron fell facedown on the ground.   </div><div class='p'> 
-Moses told Aaron, “Put some coals from the altar and some incense in your incense burner. Then run to the people and make them right before the Lord, for the Lord is angry with them and a plague has started.”   </div><div class='p'> 
-Aaron took the incense burner just as Moses had told him and ran into the middle of the assembly. He saw that the plague had started to affect the people so he offered the incense and made the people right with the Lord.   
-He stood between those who had died and those who were still alive, and the plague was stopped.   
-However, 14,700 died from the plague in addition to those who'd died because of Korah.   </div><div class='p'> 
-Then Aaron went back to Moses at the entrance to the Tent of Meeting because the plague had been stopped.   
+Then the Lord said to Moses,
+“Tell Eleazar, son of Aaron the priest, to collect the holy incense burners from among those who have been burned up, and scatter the coals used for the incense well away from the camp.
+Have the incense burners of those who sinned at the expense of their own lives hammered into metal sheets as a covering for the altar, because they were offered before the Lord, and so have become holy. They will be a reminder to Israelites of what happened.”
+So Eleazar the priest collected the bronze incense burners used by those who had been burned up, and had them hammered out as a covering for the altar,
+following the instructions given to him from the Lord through Moses. This was to remind the Israelites that no one who is not a descendant of Aaron should come and offer incense before the Lord, otherwise they could end up like Korah and those with him.
+The next day all the Israelites complained to Moses and Aaron, saying, “You have killed the Lord's people!”
+But as the people gathered to confront them, Moses and Aaron went over to the Tent of Meeting, and suddenly the cloud covered it and the Lord's glory appeared.
+Moses and Aaron went and stood at the front of the Tent of Meeting,
+and the Lord said to Moses,
+“Get away from these people and I will finish them off immediately.” Moses and Aaron fell facedown on the ground.
+Moses told Aaron, “Put some coals from the altar and some incense in your incense burner. Then run to the people and make them right before the Lord, for the Lord is angry with them and a plague has started.”
+Aaron took the incense burner just as Moses had told him and ran into the middle of the assembly. He saw that the plague had started to affect the people so he offered the incense and made the people right with the Lord.
+He stood between those who had died and those who were still alive, and the plague was stopped.
+However, 14,700 died from the plague in addition to those who'd died because of Korah.
+Then Aaron went back to Moses at the entrance to the Tent of Meeting because the plague had been stopped.
 The Lord told Moses,
 “Tell the Israelites to bring twelve walking sticks, one from the leader of each tribe. Write the name of each man on the walking stick,
 and write Aaron's name on the walking stick of the tribe of Levi, because there has to be a walking stick for the head of each tribe.
@@ -4269,21 +4256,6 @@ The Lord told Moses, “Put Aaron's walking stick back in front of the Testimony
 Moses did what the Lord ordered him to do.
 Then the Israelites came and told Moses, “Can't you see we're all going to die? We'll be destroyed! We're all going to be killed!
 Anyone who dares to approach the Tabernacle of the Lord will die. Are we all going to be completely wiped out?”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 The Lord told Aaron, “You and your sons and the other Levites bear the responsibility for sins relating to the sanctuary. You and your sons alone bear the responsibility for sins relating to your priesthood.
 Have your brothers from the tribe of Levi, your father's tribe, join you to help you and your sons with your service in the Tent of the Testimony.
 They will take care of your responsibilities and those relating to the Tent, but they must not come too close to the sacred objects of the sanctuary or the altar, otherwise they will die, and you will too.
@@ -4675,7 +4647,7 @@ Present the following as a burnt offering acceptable to the Lord: one bull, two 
 They are to be accompanied by their grain offerings and drink offerings for the bulls, rams, and lambs, all according to the number required.
 Also present a male goat as a sin offering in addition to the continual burnt offering with its grain offering and drink offering.
 Present these offerings to the Lord at the times you are required to do so, in addition to your offerings to fulfill a promise and freewill offerings, whether they are burnt offerings, grain offerings, drink offerings, or peace offerings.”
-Moses repeated all this to the Israelites as the Lord ordered him to do.   
+Moses repeated all this to the Israelites as the Lord ordered him to do.
 Moses told the tribal leaders of Israel, “This is what the Lord commands:
 If a man makes a solemn promise to the Lord, or pledges to do something by swearing an oath, he must not break his promise. He must do everything he said he would.
 If a woman who's young and still living in her father's house makes a solemn promise to the Lord or pledges to do something by swearing an oath
@@ -4692,7 +4664,6 @@ Her husband may also confirm or disallow any solemn promise or pledge the woman 
 But if her husband doesn't ever say a word to her about it, then he is assumed to have confirmed all the solemn promises and pledges she has made.
 However, if he disallows them some time later after finding out about them, then he will bear the responsibility for her breaking them.”
 These are the regulations that the Lord gave to Moses regarding the relationship between a man and his wife, and between a father and a daughter who is young and still living at home.
-
 The Lord told Moses,
 “Punish the Midianites because of what they did to the Israelites. After that you will join your forefathers in death.”
 Moses instructed the people, “Have some of your men get ready for battle, so they can go and attack the Midianites and carry out the Lord's punishment on them.
@@ -5300,7 +5271,7 @@ Make sure you obey everything I'm commanding you, so that it may always go well 
 When the Lord your God destroys the nations ahead of you as you enter the country to possess, and you drive them out and settle down in their land,
 make sure you don't fall into the trap of following their ways after they have been destroyed right in front of you. Don't try and find out about their gods, asking, “I wonder how these people worship their gods? I'll do like they did.”
 You must not worship the Lord your God like this, because when they worship their gods they do every kind of abominable thing that the Lord hates. They even burn their sons and daughters as sacrifices to their gods!
-Be careful to do everything I order you to do. Don't add or take away anything from these instructions.   
+Be careful to do everything I order you to do. Don't add or take away anything from these instructions.
 Maybe a prophet or someone who has dreams about the future comes along and gives you a prediction you about some sign or miracle,
 and the sign or wonder does happens. If after that they tell you, “Let's follow other gods that you don't know, and let's worship them,”
 then you must not listen to what that prophet or dreamer has to say because the Lord your God is trying to find out whether you really love him with all your mind and with all your being.
@@ -5319,7 +5290,6 @@ then you have to kill the people living in that town with the sword. Set apart f
 You must pile up all the people's possessions in the middle of the public square, and completely burn the town and everything in it as a complete burnt offering to the Lord your God. The town must remain a heap of ruins forever. It must never be rebuilt.
 Don't take for yourselves anything that has been set apart for destruction so that the Lord won't be angry any more. He will be merciful to you, showing you compassion, and giving you many descendants as he promised to your forefathers,
 because you are obeying the Lord your God, keeping all his commandments that I'm giving you today, and doing what is right in the sight of the Lord your God.
-
 You are the children of the Lord your God. Don't mutilate yourselves or shave your forehead like pagans do when they mourn the dead,
 because you are a holy people who belong to the Lord your God. The Lord chose you as his special people out of all the nations on earth.
 You must not eat anything repulsive.
@@ -5529,7 +5499,7 @@ Don't do anything to the woman, because she has not committed a sin punishable b
 When the man raped the woman who was engaged out in the countryside, she shouted out, but there wasn't anyone there to rescue her.
 If a man happens to meet a virgin who is not engaged, and he grabs her and rapes her, and someone sees them,
 the man must pay the woman's father fifty shekels of silver, and he must marry her because he has brought shame on her. He is not allowed to divorce her as long as he lives.
-A man must not marry his father's wife, so that he won't bring shame on his father.   
+A man must not marry his father's wife, so that he won't bring shame on his father.
 No man whose genitals have been damaged or cut off is allowed to enter the Lord's sanctuary.
 No one of mixed race is allowed to enter the Lord's sanctuary, and none of his descendants may do so either, up to the tenth generation.
 No Ammonite or Moabite or any of their descendants are allowed to enter the Lord's sanctuary, up to the tenth generation.
@@ -5555,7 +5525,6 @@ If you don't make such promises then you won't be guilty of sin.
 But make sure to carry out what you've said to the Lord your God, because it was you who freely chose to make such a promise.
 When you walk through your neighbor's vineyard, you can eat as many grapes as you want, but you must not collect any to take with you.
 When you walk through your neighbor's grainfield, you may pick the ears of grain with your hand, but you must not use a sickle to harvest it.
-
 Should a man marry a woman, but then isn't pleased with her because he finds out something shameful about her, he is allowed to write out a certificate of divorce for her, give it to her, and send her out of his house.
 Suppose that after leaving his house, she goes marries another man,
 and suppose the second man also ends up hating her, writes out a certificate of divorce for her, gives it to her, and sends her out of his house—or he may happen to die.
@@ -5710,7 +5679,6 @@ You won't find any place to rest among those nations, no place of your own. The 
 You will see your life hanging in the balance as you doubt. You will be afraid day and night, terrified you won't survive.
 In the morning you'll say, “I wish it was evening!” and in the evening you'll say, “I wish it was morning!” because you're so frightened by the terrifying things you see.
 The Lord will send you back to Egypt in ships to a place that I said you weren't ever meant to see again. You will put yourselves on sale there to your enemies as male and female slaves, but nobody will want to buy you.
-
 The following are the terms of the agreement that the Lord ordered Moses to make with the Israelites in the country of Moab This was in addition to the agreement he had made with them at Horeb.
 Moses called all the Israelites together and announced to them, You saw with your own eyes everything the Lord did in Egypt to Pharaoh, to all his officials, and to his whole country.
 You saw with your own eyes the amazing tests, and those great signs and miracles.
@@ -5739,7 +5707,7 @@ The people will answer, “It's because they abandoned the agreement of the Lord
 They went off and worshiped other gods, bowing down to gods they'd never heard of—gods that the Lord had not given to them.
 That's why the Lord was so angry with this land, and he rained down on it every curse written in this book.
 The Lord uprooted them from their country in his anger, rage, and fury, and he threw them out, leaving them in another land, where they are to this day.”
-The Lord our God has secrets that belong to him, but what has been revealed belong to us and to our descendants forever, so that we may follow everything in this law.   
+The Lord our God has secrets that belong to him, but what has been revealed belong to us and to our descendants forever, so that we may follow everything in this law.
 One day after you experience all this, the blessings and curses I've told you about, you'll think about them, living in all the different nations where the Lord your God has exiled you.
 When that happens, and when you and your children come back to the Lord your God, and when you do what he says with all your mind and all your being in accordance with everything I'm telling you today, then the Lord your God will be merciful to you.
 He will bring you back home, gathering you from all the nations where he scattered you.
@@ -7803,6 +7771,7 @@ Hurry up! Do it quickly! Don't wait!” The boy picked up the arrows and took th
 The boy didn't suspect anything—only Jonathan and David knew what it meant.
 Jonathan gave his bow and arrows to the boy and said, “Take these back to town.”
 After the boy had gone, David got up from beside the pile of stones, fell facedown to the ground, and bowed three times. Then he and Jonathan kissed each other and cried together as friends, though David cried the hardest.
+
 Jonathan said to David, “Go in peace, for the two of us have sworn a solemn oath in the name of the Lord. We said, ‘The Lord will be a witness between me and you, and between my descendants and your descendants forever.’” Then David left, and Jonathan went back to town.
 David went to the town of Nob to see Ahimelek the priest. Ahimelek was trembling in fear when he met him, and he asked, “Why are you here alone? Why isn't there anybody with you?”
 “The king has given me an assignment,” David replied. “He told me ‘Nobody must know anything about the assignment I have sent you to do.’ As for my men, I've told them where to meet me.
@@ -7819,7 +7788,6 @@ David listened carefully to what they said and this made him very afraid of Achi
 So he changed the way he acted toward them and pretended to be crazy. He scratched marks on the town gates and let his spit run down his beard.
 Achish told his officials, “Look, you can see the man is completely mad! Why did you bring him to me?
 Is it because I need more mad people that you've brought this man to go crazy right in front of me? Do you think I'm going to let him come into my house?”
-
 David escaped and went to the cave of Adullam. When they heard where he was his brothers and all the rest of his family went and joined him there.
 Everyone who was in trouble or in debt or resentful also came to him and he became their leader. He had around four hundred men with him.
 Then David went to Mizpeh in the country of Moab. He asked the king of Moab, “Please let my father and mother come and stay with you until I find out what God is planning for me.”
@@ -7871,7 +7839,7 @@ Saul and his men started hunting for him. When David found out, he went down to 
 Saul was traveling along one side of the mountain, while David and his men were on the other side, rushing to get away. But just as Saul and his men were closing in on David and his men, about to capture them,
 a messenger arrived to tell Saul, “Come at once! The Philistines have invaded the country!”
 So Saul had to stop chasing David and went to confront the Philistines. That's why the place is called the “Rock of Escape.”
-Then David left and went to live in the strongholds of En-gedi.   
+Then David left and went to live in the strongholds of En-gedi.
 When Saul returned from chasing the Philistines, it was reported to him, “David is in the Desert of En-gedi.”
 So Saul took three thousand specially-picked men from all Israel and went searching for David and his men in the area around Wild Goats' Rocks.
 As Saul passed the sheep pens on the way, there was a cave, and he went in to relieve himself. David and his men were hiding deep inside the cave.
@@ -7894,7 +7862,6 @@ For if a man caught hold of his enemy, would he let him escape unharmed? The Lor
 Listen, I know you definitely will be king, and your rule over the kingdom of Israel will be secure.
 Now swear to me by the Lord that you will not destroy my descendants who follow me, and that you will not wipe out my name from my family line.”
 So David promised this to Saul with an oath. Then Saul went back home, but David and his men returned to the stronghold.
-
 Samuel died. Everyone in Israel gathered to mourn for him, and they buried him at his home in Ramah. David left and went to the Desert of Paran.
 A man from Maon was very wealthy. He had property in Carmel and owned one thousand goats and three thousand sheep. He was in Carmel shearing them.
 The man's name was Nabal, and his wife's name was Abigail. She was a wise and beautiful woman, but her husband was cruel and treated people badly. He was a descendant of Caleb.
@@ -8544,7 +8511,7 @@ Ahimaaz shouted out greetings to the king,. Then he came and he bowed facedown b
 “Stand to one side and wait,” the king told him. So Ahimaaz stood to one side and waited.
 Right then the Ethiopian arrived and said, “Your Majesty, listen to the good news! Today the Lord has defeated all those who rebelled against you!”
 “How is young Absalom? Is he alright?” the king asked. The Ethiopian replied, “May what has happened to the young man happen to Your Majesty's enemies, and to everyone who rebels against you!”
-The king broke down. He went up to the room over the gate and cried. As he walked, he sobbed out, “My son Absalom! My son, my son Absalom! I wish I'd died instead of you, Absalom, my son, my son!”   
+The king broke down. He went up to the room over the gate and cried. As he walked, he sobbed out, “My son Absalom! My son, my son Absalom! I wish I'd died instead of you, Absalom, my son, my son!”
 Soon Joab was told, “The king is crying and mourning for Absalom.”
 Victory that day was turned into mourning for the whole army, because they were told, “The king is grieving for his son.”
 They stole back into town that day like defeated people steal in, ashamed of running away from the battle.
@@ -8588,7 +8555,6 @@ Then the king carried on to Gilgal, and Chimham went with him. The whole army of
 But soon the men of Israel who were there came to the king and asked him, “Why did our brothers, the men of Judah, secretly take Your Majesty away and bring you and your household across the Jordan, together with all your men?”
 The men of Judah explained to the men of Israel, “We did this because the king is one of our relatives. Why are you getting upset about this? When did we ever eat the king's food? When did we ever get anything for yourselves?”
 “We've got ten shares in the king,” the men of Israel replied, “so we have a greater claim on David than you do. So why do you look down us? Weren't we the first ones to talk about bringing back our king?” But the men of Judah argued even more strongly than the men of Israel.
-
 A rabble-rouser called Sheba, son of Bichri, from the tribe of Benjamin, happened to be there. He blew the ram's horn and shouted: “We have no interest in David, no commitment to Jesse's son. Israelites, let's all go home!”
 So all the men of Israel abandoned David to follow Sheba, son of Bichri. But the men of Judah accompanied their king all the way from the Jordan to Jerusalem.
 When David returned to his palace in Jerusalem, he took the ten concubines he had left to look after the palace and put them in a house under guard. He took care of their needs but he didn't sleep with them. They were imprisoned until they died, living like widows.
@@ -8899,20 +8865,20 @@ Jehoshaphat, son of Paruah, in Issachar;
 Shimei, son of Ela, in Benjamin;
 Geber son of Uri in the land of Gilead, (the former country of Sihon, king of the Amorites, and of Og, king of Bashan. There was also a governor who was over the land of Judah).
 Judah and Israel had become as numerous as the sand on the seashore. They ate, they drank, they were happy.
-Solomon ruled over all the kingdoms from the Euphrates River to the land of the Philistines, right up to the border of Egypt. They presented tribute to Solomon and served him during his lifetime.   
-The food required every day for Solomon's court was thirty cors of the best flour and sixty cors of meal;   
-ten fattened cattle, twenty range cattle, one hundred sheep, as well as deer, gazelles, roe deer, and fattened poultry.   
-For Solomon ruled over the whole region west of the Euphrates, from Tiphsah to Gaza—over all the kingdoms west of the Euphrates. And he had peace on all sides around him. He had peace on every border.   
-During Solomon's lifetime, everyone in Judah and Israel lived in safety, from Dan to Beersheba. Each one had their own vine and fig tree.   
-Solomon had 40,000 stalls for his chariot horses, and 12,000 charioteers.   
-Every month the area governors provided in turn food for King Solomon and all who ate at his table. They made sure that nothing was missing.   
-They also delivered barley and straw where they were needed for the chariot horses and cart horses.   </div><div class='p'> 
-God gave to Solomon wisdom, very great discernment, and understanding as extensive as the sand on the seashore.   
-Solomon's wisdom was greater than that of all the Eastern wise men, greater than all of Egypt's wisdom.   
-He was wiser than anyone, wiser than Ethan the Ezrahite, wiser than Heman, Calcol, and Darda, sons of Mahol. His reputation spread through the nations around.   
-Solomon composed three thousand proverbs and one thousand and five songs.   
-He was able to discuss knowledge of trees, from the cedar in Lebanon to the hyssop that grows in the wall. He taught about animals, birds, reptiles, and fish.   
-People from all nations came to hear Solomon's wisdom. They were sent by all the kings of the earth, who had heard about his wisdom.   
+Solomon ruled over all the kingdoms from the Euphrates River to the land of the Philistines, right up to the border of Egypt. They presented tribute to Solomon and served him during his lifetime.
+The food required every day for Solomon's court was thirty cors of the best flour and sixty cors of meal;
+ten fattened cattle, twenty range cattle, one hundred sheep, as well as deer, gazelles, roe deer, and fattened poultry.
+For Solomon ruled over the whole region west of the Euphrates, from Tiphsah to Gaza—over all the kingdoms west of the Euphrates. And he had peace on all sides around him. He had peace on every border.
+During Solomon's lifetime, everyone in Judah and Israel lived in safety, from Dan to Beersheba. Each one had their own vine and fig tree.
+Solomon had 40,000 stalls for his chariot horses, and 12,000 charioteers.
+Every month the area governors provided in turn food for King Solomon and all who ate at his table. They made sure that nothing was missing.
+They also delivered barley and straw where they were needed for the chariot horses and cart-horses.
+God gave to Solomon wisdom, very great discernment, and understanding as extensive as the sand on the seashore.
+Solomon's wisdom was greater than that of all the Eastern wise men, greater than all of Egypt's wisdom.
+He was wiser than anyone, wiser than Ethan the Ezrahite, wiser than Heman, Calcol, and Darda, sons of Mahol. His reputation spread through the nations around.
+Solomon composed three thousand proverbs and one thousand and five songs.
+He was able to discuss knowledge of trees, from the cedar in Lebanon to the hyssop that grows in the wall. He taught about animals, birds, reptiles, and fish.
+People from all nations came to hear Solomon's wisdom. They were sent by all the kings of the earth, who had heard about his wisdom.
 When Hiram king of Tyre heard that Solomon had been anointed king to succeed his father, he sent ambassadors to Solomon because Hiram had always been David's friend.
 So Solomon sent this message back to Hiram,
 “As you know, my father David was not able to build a Temple to honor the Lord his God because of the wars fought against him from every direction, until the Lord had conquered his enemies.
@@ -8931,20 +8897,6 @@ Solomon had 70,000 porters and 80,000 stonecutters in the hill country,
 as well as 3,300 foremen he placed in charge of the workers.
 Following the king's orders, they quarried large blocks of stone that were expensive to produce, and laid these dressed stones as the foundation for the Temple.
 So Solomon's and Hiram's builders, together with the Gebalites, cut the stone. They prepared the timber and stone to build the Temple.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Four hundred and eighty years after the Israelites left Egypt, in the fourth year of King Solomon's reign, in the month of Ziv, Solomon began building the Temple of the Lord.
 The Temple King Solomon built for the Lord measured sixty cubits long by twenty cubits wide by thirty cubits high.
 The entrance room at the front of the Temple was twenty cubits wide. It ran the whole width of the Temple and projected out ten cubits in front of the Temple.
@@ -9571,6 +9523,7 @@ The rest of what happened in Ahab's reign, all that he did, the ivory palace he 
 Ahab died and his son Ahaziah succeeded him as king.
 Jehoshaphat, son of Asa, became king of Judah in the fourth year of the reign of Ahab, king of Israel.
 Jehoshaphat was thirty-five when he became king, and he reigned in Jerusalem for twenty-five years. His mother's name was Azubah, daughter of Shilhi.
+
 He followed all the ways of his father; he did not depart from them, and he did what was right in the Lord's sight. However, the high places were not removed and the people still sacrificed and presented offerings there.
 Jehoshaphat also made peace with the king of Israel.
 The rest of what happened in Jehoshaphat's reign, his great achievements and the wars he fought are recorded in the Book of Chronicles of the Kings of Judah.
@@ -9582,7 +9535,6 @@ Jehoshaphat died and was buried with his forefathers in the City of David. His s
 Ahaziah, son of Ahab, became king of Israel in Samaria in the seventeenth year of Jehoshaphat, king of Judah, and he reigned over Israel for two years.
 He did what was evil in the Lord's sight and followed the ways of his father and mother, and of Jeroboam, son of Nebat, who had made Israel sin.
 He served Baal and worshiped him, and angered the Lord, the God of Israel, just as his father had.
-
 After Ahab died, Moab rebelled against Israel.
 Ahaziah had fallen through the lattice-work of his upper room in Samaria and had hurt himself badly. So he sent out messengers, telling them: “Go and ask Baal-zebub, the god of Ekron, whether I will get better from this injury.”
 But the angel of the Lord told Elijah the Tishbite, “Go and meet the messengers of the king of Samaria and ask them, ‘Is it because there's no God in Israel that you're going to ask advice from Baal-Zebub, the god of Ekron?’
@@ -9899,7 +9851,7 @@ Then Jehoiada made a solemn agreement between the Lord, the king, and the people
 Everyone went to the Temple of Baal and tore down its altars and smashed the idols to pieces. They killed Mattan, the priest of Baal, right in front of the altar. Then Jehoiada the priest had guards posted at the Lord's Temple.
 Along with the commanders, the nobles, the governors of the people, and all the people, he led the king in a procession down from the Lord's Temple, entering through the upper gate to the royal palace. There they set the king on the royal throne.
 All throughout the land people celebrated, and Jerusalem was at peace, because Athaliah had been killed by the sword at the palace.
-Joash was seven when he became king.   
+Joash was seven when he became king.
 Joash became king in the seventh year of the reign of Jehu, and he reigned in Jerusalem for forty years. His mother's name was Zibiah of Beersheba.
 Joash did what was right in the Lord's sight during the years that Jehoiada the priest advised him.
 Even so, the high places were not removed—the people went on sacrificing and presenting burnt offerings at these places.
@@ -9921,7 +9873,6 @@ So King Joash of Judah took all the holy objects dedicated by his forefathers Je
 The rest of what happened in Joash's reign and all that he did are recorded in the Book of Chronicles of the Kings of Judah.
 His officials plotted against him and murdered him at Beth Millo, on the road that goes down to Silla.
 The officials who attacked and killed him were Jozacar, son of Shimeath, and Jehozabad, son of Shomer. They buried him with his forefathers in the City of David. His son Amaziah succeeded him as king.
-
 Jehoahaz, son of Jehu, became king of Israel in the twenty-third year of the reign of Joash, son of Ahaziah, king of Judah. He reigned in Samaria for seventeen years.
 He did what was evil in the Lord's sight, and followed the sins that Jeroboam son of Nebat, had made Israel commit; he did not end them.
 So the Lord was angry with Israel, and he repeatedly allowed them to be defeated by Hazael, king of Aram, and his son Ben-hadad.
@@ -10505,21 +10456,6 @@ The half-tribe of Manasseh had grown very large. They lived in the land from Bas
 These were the family heads: Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel. They were strong warriors, famous men, heads of their families.
 But they were unfaithful to the God of their forefathers. They prostituted themselves by following the gods of the peoples of the land, those that God had destroyed before them.
 So the God of Israel encouraged of Pul, king of Assyria, (otherwise known as Tiglath-Pileser king of Assyria), to invade the land. He took into exile the Reubenites, the Gadites and the half-tribe of Manasseh. He brought them to Halah, Habor, Hara, and the river of Gozan, where they remain to this very day.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 The sons of Levi: Gershon, Kohath, and Merari.
 The sons of Kohath: Amram, Izhar, Hebron, and Uzziel.
 The children of Amram: Aaron, Moses, and Miriam. The sons of Aaron: Nadab, Abihu, Eleazar and Ithamar.
@@ -10586,21 +10522,21 @@ The descendants of Merari, by family, received twelve towns from the tribes of R
 So the people of Israel gave the Levites these towns and their pasturelands.
 They allotted the towns already mentioned by name from the tribes of Judah, Simeon, and Benjamin.
 Some of the Kohathite families received as their territory towns from the tribe of Ephraim.
-They were given Shechem, a town of refuge, in the hill country of Ephraim, Gezer,<a href="#FN5" class="notemark">*<span class="popup">Here Gezer is also included as a town of refuge, but see Joshua 21:21.</span></a>   
-Jokmeam, Beth Horon,   
-Aijalon, and Gath Rimmon, together with their pasturelands.   </div><div class='p'> 
-From half the tribe of Manasseh the people of Israel gave Aner and Bileam, together with their pasturelands, to the rest of the Kohathite families.   </div><div class='p'> 
-The descendants of Gershon received the following. From the family of the half-tribe of Manasseh: Golan in Bashan, and Ashtaroth, together with their pasturelands;   </div><div class='p'> 
-from the tribe of Issachar: Kedesh, Daberath,   
-Ramoth, and Anem, together with their pasturelands;   </div><div class='p'> 
-from the tribe of Asher: Mashal, Abdon,   
-Hukok, and Rehob, together with their pasturelands;   </div><div class='p'> 
-and from the tribe of Naphtali: Kedesh in Galilee, Hammon, and Kiriathaim, together with their pasturelands.   </div><div class='p'> 
-The rest of the descendants of Merari received the following. From the tribe of Zebulun: Jokneam, Kartah,<a href="#FN6" class="notemark">†<span class="popup">Jokneah and Kartah are not included in the list here, but see Joshua 21:34.</span></a> Rimmono, and Tabor, together with their pasturelands;   </div><div class='p'> 
-from the tribe of Reuben on the east side of the Jordan opposite Jericho: Bezer (in the desert), Jahzah,   
-Kedemoth, and Mephaath, together with their pasturelands;   </div><div class='p'> 
-and from the tribe of Gad: Ramoth in Gilead, Mahanaim,   
-Heshbon, and Jazer, together with their pasturelands.   
+They were given Shechem, a town of refuge, in the hill country of Ephraim, Gezer,
+Jokmeam, Beth Horon,
+Aijalon, and Gath Rimmon, together with their pasturelands.
+From half the tribe of Manasseh the people of Israel gave Aner and Bileam, together with their pasturelands, to the rest of the Kohathite families.
+The descendants of Gershon received the following. From the family of the half-tribe of Manasseh: Golan in Bashan, and Ashtaroth, together with their pasturelands;
+from the tribe of Issachar: Kedesh, Daberath,
+Ramoth, and Anem, together with their pasturelands;
+from the tribe of Asher: Mashal, Abdon,
+Hukok, and Rehob, together with their pasturelands;
+and from the tribe of Naphtali: Kedesh in Galilee, Hammon, and Kiriathaim, together with their pasturelands.
+The rest of the descendants of Merari received the following. From the tribe of Zebulun: Jokneam, Kartah, Rimmono, and Tabor, together with their pasturelands;
+from the tribe of Reuben on the east side of the Jordan opposite Jericho: Bezer (in the desert), Jahzah,
+Kedemoth, and Mephaath, together with their pasturelands;
+and from the tribe of Gad: Ramoth in Gilead, Mahanaim,
+Heshbon, and Jazer, together with their pasturelands.
 The sons of Issachar: Tola, Puah, Jashub and Shimron—a total of four.
 The sons of Tola: Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Samuel—leaders of their families. In the time of David, the descendants of Tola listed in their genealogy a total of 22,600 warriors.
 The son of Uzzi: Izrahiah. The sons of Izrahiah: Michael, Obadiah, Joel, and Isshiah. All five were family heads.
@@ -10789,6 +10725,7 @@ Eliel; Obed; and Jaasiel the Mezobaite.
 The following is a list of the men who joined David when he was at Ziklag, still hiding from Saul, son of Kish. They were some of the leading warriors who fought on David's side.
 They were all skilled archers, and could shoot arrows or slingshots with their right or their left hands. They were relatives of Saul from the tribe of Benjamin.
 Ahiezer was their leader, then Joash; the sons of Shemaah the Gibeathite; Jeziel and Pelet the sons of Azmaveth; Beracah; Jehu the Anathothite;
+
 Ishmaiah the Gibeonite, (a strong warrior among the Thirty, and leader over the Thirty); Jeremiah; Jahaziel; Johanan; Jozabad the Gederathite;
 Eluzai; Jerimoth; Bealiah; Shemariah; Shephatiah the Haruphite;
 Elkanah, Isshiah, Azarel, Joezer, and Jashobeam (they were Korahites);
@@ -10826,7 +10763,6 @@ From the east side of the Jordan River, from the tribes of Reuben, Gad, and the 
 All these men came to Hebron dressed for battle, completely committed to making David king. All of Israel agreed that David should become king.
 They stayed three days there, eating and drinking together, for their relatives had provided them with supplies.
 Their neighbors, even as far away as Issachar, Zebulun, and Naphtali, arrived bringing food on donkeys, camels, mules, and oxen. They had plenty of flour, fig cakes, bunches of raisins, wine, olive oil, cattle, and sheep, for Israel was so happy.
-
 David had discussions with all his leaders, including the army commanders of thousands and hundreds.
 Then he addressed the whole assembly of Israel, saying, “If you agree, and if God approves, let us send an invitation to every Israelite in the land, including the priests and Levites in their towns and pastures, to come and join us.
 Let us bring the Ark of our God back to us, because we forgot about it during the time of Saul.”
@@ -11278,7 +11214,6 @@ Solomon built up an army of chariots and horses. He had 1,400 chariots and 12,00
 The king made silver and gold as plentiful in Jerusalem as stones, and cedar wood as plentiful as sycamore-figs trees in the foothills.
 Solomon imported horses for himself from Egypt and Kue; the king's traders bought them in Kue.
 A chariot could be imported from Egypt for six hundred silver shekels, and a horse for a hundred and fifty. In the same way they exported them to all the Hittite kings and the Aramean kings.
-
 Solomon ordered the building of a Temple to honor the Lord and a royal palace for himself.
 He allocated 70,000 men as laborers, 80,000 as stone cutters in the mountains, and 3,600 as foremen.
 Solomon sent a message to Hiram, king of Tyre, telling him,
@@ -11296,7 +11231,7 @@ His mother is from the tribe of Dan and his father is from Tyre. He's an expert 
 Now my lord, please send to us his servants the wheat, barley, olive oil, and wine he spoke about.
 We will cut all timber you need from Lebanon and take it to you by sea in rafts to Joppa. From there you can transport it to Jerusalem.”
 Solomon had a census taken of all the foreigners in the land of Israel, like the census his father David had conducted, and found there were 153,600.
-He allocated 70,000 as laborers, 80,000 as stonecutters in the mountains, and 3,600 as foremen.   
+He allocated 70,000 as laborers, 80,000 as stonecutters in the mountains, and 3,600 as foremen.
 Then Solomon began building the Temple of the Lord in Jerusalem on Mount Moriah, where the Lord appeared to his father David. This was the place that David had provided—the former threshing floor of Ornan the Jebusite.
 Solomon began construction on the second day of the second month in his fourth year as king.
 The size of the foundation Solomon laid for the Temple of God was sixty cubits long and twenty cubits wide, (according to the old cubit measurement).
@@ -11543,7 +11478,6 @@ Abijah chased Jeroboam and captured some towns from him: Bethel, Jeshanah, and E
 Jereboam never regained his power during Abijah's reign. Eventually the Lord struck him down and he died.
 But Abijah grew stronger and stronger. He married fourteen wives and had twenty-two sons and sixteen daughters.
 The rest of what Abijah did—what he said and what he accomplished—is recorded in the history written by Iddo the Prophet.
-
 Abijah died and was buried in the City of David. His son Asa took over as king. For ten years of his reign the country was at peace.
 Asa did what was good and right in the Lord's sight.
 He took down the foreign altars and high places, smashed their sacred pillars, and cut down the Asherah poles.
@@ -11558,7 +11492,7 @@ Asa called out for help to the Lord his God: “Lord, there is no one apart from
 The Lord struck the Ethiopians in front of Asa and Judah, and the Ethiopians ran away.
 Asa and his army chased them as far as Gerar. The Ethiopians were killed—there were none who survived, for they were caught between the Lord and his army. The men of Judah carried off a large amount of plunder.
 They also attacked all the towns around Gerar, because the inhabitants were terrified of the Lord. The men of Judah took a large amount of plunder from all the towns.
-Then they attacked the camps of the herdsmen and took many sheep and camels. Then they went back to Jerusalem.   
+Then they attacked the camps of the herdsmen and took many sheep and camels. Then they went back to Jerusalem.
 The Spirit of God came upon Azariah the son of Oded.
 He went out to meet Asa and said to him, “Listen to me, Asa and all of Judah and Benjamin. The Lord is with you while you are with him. If you look for him, you will find him; but if you abandon him, he will abandon you.
 For many years Israel was without the true God, without a priest to teach them, and without the law.
@@ -12428,12 +12362,6 @@ Next was Zadok, son of Immer, who worked opposite his house, and next was Shemai
 Next were Hananiah, son of Shelemiah, as well as Hanun, the sixth son of Zalaph, who repaired. Next was Meshullam, son of Berechiah, who made repairs opposite where he lived.
 Next was Malchijah, one of the goldsmiths, made repairs as far as the house of the Temple servants and the merchants, opposite the Inspection Gate, and as far as the room above the corner.
 The goldsmiths and merchants made repairs between the room above the corner and the Sheep Gate,
-
-
-
-
-
-
 When Sanballat found out that we were rebuilding the wall, he was furious—really mad! He made fun of the Jews
 in front of his colleagues and the army of Samaria, saying, “What are these useless Jews trying to achieve? Do they think they can rebuild the wall? Are they going to offer sacrifices? Are they going to finish it in a day? Do they think they can re-use stones from piles of rubble and dirt, especially since they've all been burned?”
 Tobiah the Ammonite, standing beside him, commented, “Even a fox walking on what they're building would knock down their wall of stones!”
@@ -12451,12 +12379,12 @@ After inspecting our defenses, I stood up and addressed the nobles, the official
 When our enemies discovered that we knew about their plan, and that God had foiled it, we all went back to our work on the wall.
 From then on, half of my men were doing the work while the other half were ready to fight, holding their spears, shields, bows, and armor. The leaders stood behind all the people of Judah
 who were building the wall. Those carrying materials worked with one hand, holding a weapon in the other.
-All the builders carried a sword strapped to their side, and the trumpeter stood beside me.<a href="#FN3" class="notemark">‡<span class="popup">To provide warning on an attack.</span></a>   </div><div class='p'> 
-Then I told the nobles, the officials, and the rest of the people: “We have a lot to do everywhere, so we're very spread out along the wall.   
-Wherever you are and you hear the sound of the trumpet, run to join us there. Our God will fight for us!”   </div><div class='p'> 
-We went on working, with half of the men holding spears from dawn until the stars came out.   
-I also told the people, “Everyone including servants must spend the night inside Jerusalem, so they can be on guard duty at night and work during the day.”   
-During that time none of us changed our clothes—not me or my brothers or my men or the guards with me. Everyone carried their weapons at all times, even to go for water.<a href="#FN4" class="notemark">§<span class="popup">“Everyone carried their weapons at all times, even to go for water.” The Hebrew is unclear. Literally it reads “each his weapon the water.”</span></a>   
+All the builders carried a sword strapped to their side, and the trumpeter stood beside me.
+Then I told the nobles, the officials, and the rest of the people: “We have a lot to do everywhere, so we're very spread out along the wall.
+Wherever you are and you hear the sound of the trumpet, run to join us there. Our God will fight for us!”
+We went on working, with half of the men holding spears from dawn until the stars came out.
+I also told the people, “Everyone including servants must spend the night inside Jerusalem, so they can be on guard duty at night and work during the day.”
+During that time none of us changed our clothes—not me or my brothers or my men or the guards with me. Everyone carried their weapons at all times, even to go for water.
 Around this time some people and their wives started a tremendous argument with the other Jews.
 They were complaining, “Our families are so large we need more food so we can eat and live.”
 Others added, “We've had to mortgage our fields, our vineyards, and our homes to buy food during the famine.”
@@ -12562,12 +12490,11 @@ They searched for a record of them in the genealogies, but their names weren't f
 The governor instructed them not to eat anything from the sanctuary sacrifices until a priest could ask the Lord about the issue by using the Urim and Thummim.
 The total of number of people returning was 42,360.
 In addition there were 7,337 servants and 245 male and female singers.
-They had 736 horses, 245 mules,
-435 camels, and 6,720 donkeys.
+They had 736 horses, 245 mules, 435 camels, and 6,720 donkeys.
 Some of the family leaders made voluntary contributions toward the work. The governor presented to the treasury 1,000 gold darics, 50 bowls and 530 sets of clothes for the priests.
 Some of the family leaders donated to the treasury for the work 20,000 darics of gold and 2,200 minas of silver.
 The rest of the people donated 20,000 gold darics, 2,000 minas of silver, and 67 sets of clothes for the priests.
-The priests, Levites, gatekeepers, singers, and Temple servants, as well as some of the people and the rest of the Israelites, went back to live in their specific towns. By the seventh month the Israelites were living in their towns,   
+The priests, Levites, gatekeepers, singers, and Temple servants, as well as some of the people and the rest of the Israelites, went back to live in their specific towns. By the seventh month the Israelites were living in their towns,
 and the people gathered together as one in the square beside the Water Gate. They told Ezra the scribe to bring out the Book of the Law of Moses, which the Lord had ordered Israel to follow.
 On the first day of the seventh month, Ezra the priest brought the Law before the assembly—men and women, and all those children who could listen and understand.
 He read from it in front of the square before the Water Gate from early morning till noon to everyone there, the men and the women and those who could understand. All the people listened carefully to the Book of the Law.
@@ -12623,7 +12550,7 @@ Our kings, our leaders, our priests, and our forefathers did not follow your Law
 But they, even during the time they had their own kingdom, with so many blessings you had given them in the wide and fertile land you had provided for them, even then they refused to serve you and would not turn from their evil ways.
 Look at us now, slaves in the land you gave our forefathers to enjoy its fruit and all its good things. Look at us slaves here!
 The rich harvests of this land go to the kings you have placed over us because of our sins. They rule over our bodies and our cattle, doing whatever they want. We are suffering so much!”
-In response the people declared,<a href="#FN7" class="notemark">‡<span class="popup">“In response the people declared”: supplied for clarity.</span></a> “Considering all this, we are making a solemn agreement, putting it in writing. It is sealed by our leaders, Levites, and priests.”   
+In response the people declared, “Considering all this, we are making a solemn agreement, putting it in writing. It is sealed by our leaders, Levites, and priests.”
 The document was sealed by: Nehemiah the governor, son of Hacaliah.
 Zedekiah, Seraiah, Azariah, Jeremiah,
 Pashhur, Amariah, Malchijah,
@@ -12663,7 +12590,6 @@ We will bring the firstborn of our sons and of our livestock and of our herds an
 We will bring to the storerooms of the Temple of our God, to the priests, the first part of our coarse-ground flour, of our grain offerings, of the fruit of all our trees, and of our new wine and olive oil. We will also bring a tithe of our produce to the Levites, for the Levites are the ones who collect the tithes in all the farming towns.
 A priest descended from Aaron will accompany the Levites when they collect the tithe, and the Levites are to bring a tithe of these tithes to the rooms of the storehouse in the Temple of our God.
 The people of Israel and the Levites are to bring the offerings of grain, new wine, and olive oil to the storerooms where the sanctuary objects are kept, where the ministering priests, the gatekeepers, and the singers are. We will not forget the Temple of our God.”
-
 The leaders of the people were already living in Jerusalem. The rest of the people cast lots to bring one out of ten to come and live in Jerusalem, the holy city, while the other nine would stay in their own cities.
 Everyone praised those who were willing to move to Jerusalem.
 This is a list of the leaders of the province who came to live in Jerusalem. (Most of the Israelites lived on their own property in the towns of Judah. This included the priests, the Levites, the Temple servants, and the descendants of Solomon's servants who lived in their home towns.
@@ -13964,14 +13890,6 @@ It lies under the lotus; it hides in the reeds of the marsh.
 The lotus covers it with shade; the willow trees of the valley surround it.
 Even if the river is in flood, it is not concerned; it remains calm when the Jordan river surges against it.
 No one can catch it while it is watching, or pierce its nose with a noose.
-
-
-
-
-
-
-
-
 Can you pull out Leviathan with a hook? Can you tie its mouth shut?
 Can you thread a rope through its nose? Can you pass a hook through its jaw?
 Will it beg you to let it go? Or will it talk softly to you?
@@ -13998,14 +13916,14 @@ Its body is dense and solid, as if it is made from cast metal.
 Its heart is rock-hard, like a millstone.
 When it rises, even the powerful are terrified; they retreat as it thrashes about.
 Swords just bounce off it, as do spears, darts, and javelins.
-It brushes aside iron like straw, and bronze like rotten wood.   
-Arrows cannot make it run away; stones from slingshots are like pieces of stubble.   
-Clubs are also treated like stubble; it laughs at the sound made by flying spears.   
-Its underparts are covered with points as sharp as broken pots; when it drags itself through the mud it leaves marks like a threshing sledge.<a href="#FN4" class="notemark">§<span class="popup">Threshing sledge: a board with sharp spikes for threshing grain. </span></a>   
-It churns up the sea like water in a boiling pot, like a steaming bowl when ointment is mixed.   
-It leaves a glistening wake behind it as if the sea had white hair.   
-There is nothing on earth like it: a creature that has no fear.   
-It looks down on all other creatures. It is the proudest of all.”   
+It brushes aside iron like straw, and bronze like rotten wood.
+Arrows cannot make it run away; stones from slingshots are like pieces of stubble.
+Clubs are also treated like stubble; it laughs at the sound made by flying spears.
+Its underparts are covered with points as sharp as broken pots; when it drags itself through the mud it leaves marks like a threshing sledge.
+It churns up the sea like water in a boiling pot, like a steaming bowl when ointment is mixed.
+It leaves a glistening wake behind it as if the sea had white hair.
+There is nothing on earth like it: a creature that has no fear.
+It looks down on all other creatures. It is the proudest of all.”
 Then Job answered the Lord.
 “I know you can do anything. No one can prevent you doing what you want.
 You asked, ‘Who is this who questions my wisdom by talking so ignorantly?’ I was speaking about things I didn't understand—things too wonderful for me to know.
@@ -14041,6 +13959,7 @@ You will break them with a rod of iron, smashing them like pottery.’”
 So then you kings, be wise! Be warned, you rulers of the world!
 Serve the Lord in reverence, celebrate with trembling!
 Submit to his son so that he will not become angry and you die suddenly. His anger flares up quickly, but how happy are all those who go to him for protection.
+
 Lord, my enemies have become so many; so many are rebelling against me.
 So many are telling me, “God can't save you!” Selah.
 But you, Lord, are a shield protecting me. You give me victory; you hold my head high.
@@ -14131,7 +14050,6 @@ The wicked depart, going to the grave—all nations who turn their backs on God.
 But the needy will not be ignored forever, the hope of those who suffer will not always be dashed.
 Stand up, Lord! Don't let human beings win! Let the nations be brought before you for judgment!
 Lord, terrify them! Let them know they are only human! Selah.
-
 Lord, why are you so distant? Why do you hide from me in times of trouble?
 The wicked chase down the poor with impunity. May they be trapped by the evil schemes they themselves invented.
 For the wicked boast about what they want to do. They praise the greedy, but treat the Lord with contempt.
@@ -14157,6 +14075,7 @@ The Lord is in his Temple; the Lord's throne is in heaven. He keeps a close eye 
 The Lord examines both those who do right and those who do evil, but he hates those who love violence.
 He will make blazing coals and sulfur rain down on the wicked; a scorching wind is what's coming on them.
 The Lord does what is right, and he loves those who live right. Those who do good will see him face to face.
+
 Help, Lord, for all the good people have gone! Those who trust in you have disappeared from among the people on earth.
 Everyone lies to their neighbors. They flatter with nice talk, but they don't mean what they say.
 Stop their flattery, Lord, and silence their boasts—
@@ -14170,8 +14089,7 @@ How long, Lord, are you going to forget me? Forever? How long will you turn away
 How long must I be in inner turmoil, feeling sad all day long? How long will my enemy be victorious over me?
 Think about this, and answer me, Lord my God. Give me back my strength, otherwise I'm going to die,
 and my enemy will say, “I defeated him!” and my opponents will celebrate my downfall.
-But I trust in your never-failing love, I will be happy because you save me.
-I will sing to the Lord because he has treated me with such generosity!
+But I trust in your never-failing love, I will be happy because you save me. I will sing to the Lord because he has treated me with such generosity!
 Only fools tell themselves, “God doesn't exist.” They are completely immoral; they commit terrible sins; not a single one of them does anything good.
 The Lord watches from heaven to see whether anyone understands—if there's anyone who wants to come to God.
 They have all gone their own way, they are totally depraved; none of them does anything good, not even one.
@@ -14210,6 +14128,7 @@ They are like lions, longing to tear their prey apart; like fierce lions crouchi
 Lord, stand up and confront them! Force them to back down! By your sword rescue me from the wicked!
 Lord, by your power, save me from people whose only thought is for this world. May they be filled with what you have in store for them, their children too, with left-overs for their grandchildren!
 As for me, I shall see your face in all its goodness. When I awake, I will be so pleased to see you face to face.
+
 I love you, Lord. You are my strength.
 The Lord is my rock, my fortress, and my Savior. He is my God, my rock who protects me. He shields me from harm, his power protects me, he keeps me safe.
 I call for help from the Lord who should be praised, and he saves me from those who hate me.
@@ -14331,7 +14250,6 @@ For kingly power belongs to the Lord; he is the one who rules over the nations.
 All who prosper come to feast and worship. Bow down before him, all those destined for the grave—for none can keep themselves alive.
 Our descendants will serve him; they will tell the next generation about the Lord.
 They will come and tell those yet to be born how good the Lord is, and all that he has done!
-
 Since the Lord is my shepherd, I have everything I need.
 He gives me rest in green fields. He leads me towards quietly flowing streams.
 He revives me. He guides me along the right paths because that's the kind of person he is.
@@ -14416,6 +14334,7 @@ The Lord's voice causes an earthquake in the desert; the desert of Kadesh shakes
 The Lord's voice makes the pregnant deer go into labor; it strips bare the forests. In his Temple all the worshipers shout, “Glory!”
 The Lord sits on his throne above the floodwaters; the Lord is the eternal King.
 The Lord gives strength to his people; the Lord blesses them with peace.
+
 I want to tell everyone how good you are, Lord, for you saved me, and you didn't let my enemies triumph over me.
 Lord, my God, I called out to you for help, and you have healed me.
 Lord, you rescued me from the grave, you brought me back to life, saving me from going down into the pit of death.
@@ -14453,7 +14372,6 @@ Bless the Lord, for he has shown me his wonderful trustworthy love when my city 
 Terrified I cried out, “I am being destroyed right in front of you!” But you heard my cry when I called out for you to help me.
 Love the Lord, all you who trust in him! The Lord takes care of those who trust him, but he pays back in full those who are arrogant.
 Be strong and be confident, all you who put your hope in the Lord.
-
 How happy are those whose wrongs are forgiven, whose sins are covered.
 How happy are those whose sins the Lord does not count against them, those who do not act deceptively.
 When I kept quiet, my body fell apart as I groaned in distress all day long.
@@ -14487,6 +14405,7 @@ to save them from death and to keep them alive when famine strikes.
 We place our confidence in the Lord; he is our help and our defender.
 We are so happy about him, for we trust in his holy character.
 Lord, let your trustworthy love rest upon us as we hope in you.
+
 I will always bless the Lord; my mouth will continually praise him.
 From the bottom of my heart I am proud of the Lord; those who are humble will hear and be happy.
 Glorify God with me; together let's honor his reputation.
@@ -14509,7 +14428,6 @@ Those who do right have many problems, but the Lord solves all of them.
 He keeps them safe—not a single one of their bones will be broken.
 Evil kills the wicked. Those who hate good people will suffer for their wrongdoing.
 The Lord saves the lives of his servants. Those who trust in his protection will not suffer for their wrongdoings.
-
 Oppose my opponents, Lord; fight those who are fighting against me.
 Put your armor on, and pick up your shield. Get ready, come and help me.
 Draw your spear and your javelin, confront those who are chasing me. Tell me, “I am your salvation!”
@@ -14538,6 +14456,7 @@ Don't let them say to themselves, “Look! We got what we wanted!” Don't let t
 Make them totally ashamed, all those who are happy for the trouble I'm in. Let those who are celebrating over me be covered with shame and dishonor.
 Instead let those who are pleased I've been vindicated celebrate and shout for joy. Let them always say, “How great is the Lord! He is happy when his servants live in peace and have what they need.”
 I will tell others about your character of truth and right, praising you all day long!
+
 Evil speaks to the wicked, deep down in their minds, for in their eyes they have no need to respect God.
 In their own eyes they're so wonderful that they can't even see their sin and do something about it.
 Whatever they say is deceptive and deceitful. They no longer do anything wisely or for good.
@@ -14550,7 +14469,6 @@ You are the source of life; you are the light by which we see.
 Extend your trustworthy love to those who know you, and your goodness to those who truly live right.
 Don't let the arrogant trample me down; don't let the wicked drive me out.
 Now look! See how those who do evil have fallen—thrown down, unable to get up.
-
 Don't be upset over wicked people, or be jealous of those who do wrong.
 For like grass, they will quickly dry up; like plants, they will soon wither away.
 Trust in the Lord, and do good. Live in the land and feed on faithfulness.
@@ -14591,6 +14509,7 @@ Observe the innocent, look at those who do right! Those who love peace have a fu
 But those who are rebellious will be altogether destroyed; the wicked have no future.
 The Lord saves those who live right; he is their protection in times of trouble.
 The Lord helps them and rescues them from the wicked. He saves them because they go to him for protection.
+
 Lord, please don't condemn me because you're angry with me; don't punish me because you're furious with me!
 Your arrows have pierced me deeply, your hand has come down hard on me.
 Because you're so upset with me, not a single part of my body is healthy; I am completely sick because of my sins.
@@ -14671,12 +14590,12 @@ But every day the Lord shows me his trustworthy love; every night he gives me so
 I cry out, “My God, my rock, why have you forgotten me? Why must I go around weeping because of the attacks of my enemies?”
 The mocking of my attackers crushes my bones. They're always asking me, “Where is your God?”
 Why am I so discouraged? Why do I feel so sad? I will hope in God; I will praise him because he is the one who saves me—my God!
-
 God, please vindicate me! Plead my case against an unfaithful nation; save me from these wicked and dishonest people.
 For you, God, are my protection—so why have you turned your back on me? Why must I go around weeping because of the attacks of my enemies?
 Send your light and your truth so they can guide me; let them lead me to your holy mountain, to the place where you live.
 I will go to God's altar, to God who makes me truly happy. I will praise you on the harp, God, my God.
 Why am I so discouraged? Why do I feel so sad? I will hope in God; I will praise him because he is the one who saves me—my God!
+
 God, we have heard with our own ears—our forefathers have told us—all you did in their times, long ago.
 Through your power you drove out the other nations so you could settle our ancestors there; you defeated the nations and you sent our ancestors to occupy the land.
 They did not conquer the land using their swords; it was not through their own strength that the victory was won—it was by your strength, your power, and your presence with them, because you loved them.
@@ -14779,7 +14698,6 @@ For they won't take anything with them when they die; their wealth will not go d
 They congratulate themselves for all they possess—people always praise you when you do well—
 but their destiny is the same as their forefathers: they will never again see the light of day.
 Human beings, for all their fame, don't understand, and they die, just like the animals.
-
 The Lord, the Almighty God, speaks! He summons everyone on earth, from the east to the west.
 God shines out of Mount Zion, perfect in beauty.
 Our God arrives, and does not stay quiet. Fire flames before him, burning everything up; a violent storm rages around him.
@@ -14803,6 +14721,8 @@ You sit there and speak against your brother, slandering your own mother's son.
 I kept quiet when you did these things. You thought I was someone just like you. But now I confront you, and bring my charges against you.
 Think again, you people who dismiss God, or I will tear you apart, and no-one will be able to save you.
 But those who give an offering of thanks honor me, and to those who follow the right I will show them the salvation of God.”
+
+
 God, please be gracious to me, because of your trustworthy love, because of your infinite kindness please wipe away my sins.
 Wash away all my guilt; cleanse me from my sin.
 I admit my rebellion; my sin always stares me in my face.
@@ -14834,13 +14754,13 @@ Those who do right will see all this. They will be astonished and laugh, saying,
 But I'm like an olive tree growing strongly in God's house. I trust in God's unfailing love forever and ever.
 I will praise you forever, God, for all you have done. In the presence of your trustworthy people, I will place my hope in the kind of person you are, for you are good.
 
-
 Only fools tell themselves, “God doesn't exist.” They are completely immoral, they commit terrible sins, not a single one of them does anything good.
 God watches from heaven to see if anyone understands, if anyone wants to come to God.
 They have all fallen away, they are totally depraved; none of them does anything good, not even one.
 “Won't these people who do evil ever learn? They consume my people as if they were eating bread, and refuse to pray to me.”
 They will become completely terrified, more frightened than they have ever been. God will scatter the bones of those who fight against you; you will defeat them because God has rejected them.
 If only God's salvation would come from Zion! When God restores his people, the people of Jacob will celebrate, and the people of Israel will be glad.
+
 
 God, because of your very nature, please save me! Vindicate me by your power!
 God, please hear my prayer; listen to what I'm saying.
@@ -14849,7 +14769,6 @@ But God helps me; the Lord saves my life!
 The evil my enemies have done will come back upon them. I depend on you to destroy them.
 I will happily offer a sacrifice to you; I will praise the kind of person you are, Lord, for you are good.
 For he has saved me from all my troubles; and I have seen those who hated me defeated.
-
 
 God, please hear my prayer; don't ignore my cry for help!
 Please listen, and give me an answer. I'm terribly troubled by my problems! I'm frantic!
@@ -14931,6 +14850,7 @@ They wander around, looking for things to eat, and howl when they're not satisfi
 But I will sing of your strength; in the morning I will sing for joy about your trustworthy love. For you have been my protection; my place of safety in my time of trouble.
 You are my strength, I sing praises to you, for you are the one who protects me—the God who shows me his trustworthy love!
 
+
 You, God, have rejected us! You have broken us; you have been angry with us; but now you have to welcome us back!
 You have sent earthquakes on our land and split it apart. Now heal the cracks, for the land is still having tremors.
 You have been very hard on your people; you gave us wine that made us stagger around.
@@ -14943,7 +14863,6 @@ Who will bring me into the fortified city? Who will lead me into Edom?
 Have you rejected us, God? Won't you lead our armies?
 Please give us help against our enemies, for human help is worthless.
 Our strength is in God, and he will crush our enemies.
-
 
 God, please hear my cry for help; please listen to my prayer.
 From this distant place, far from home, I cry out to you as my courage fails. Take me to a rock high above me where I will be safe,
@@ -15003,7 +14922,6 @@ You fill the ploughed furrows with water, you soften the ridges; you bless the g
 You make the high point of the year a wonderful harvest, filling the wagons with good things.
 The pastures in the wilderness grow lush; the hillsides are clothed in bright flowers.
 The meadows are covered with flocks of sheep, and the valleys with fields of grain. Everything triumphantly sings for joy.
-
 Everyone on earth, shout for joy to God!
 Sing about his marvelous reputation; praise him for his goodness!
 Tell God, “What you do is awesome! Your enemies are forced to bow before you because of your power.
@@ -15024,6 +14942,7 @@ I called out to him, and praised him with my voice.
 If my thinking had been sinful, the Lord would not have listened to me.
 But God did hear me! He listened to what I had to say in my prayer!
 Praise God, who did not disregard my prayer or take his trustworthy love from me.
+
 May God be gracious to us and bless us. May he look favorably on us. Selah.
 May everyone on earth come to know your ways, your salvation among all people.
 May the people praise you, God; may all the people praise you.
@@ -15110,7 +15029,6 @@ Please defeat and humiliate the people who are trying to kill me; turn back in d
 May they be shocked at their defeat, those who taunted me.
 But may everyone who comes to you be happy and glad; may those who love your salvation always say, “God is great!”
 As for me, I am poor and needy. Hurry, God, help me! Save me! Lord, don't wait!
-
 Lord, you are the one who keeps me safe; please don't disappoint me.
 Save me, rescue me, because you always do what is right.
 Please listen to me, and save me. Be my rock of protection where I can always go and hide. You gave the command to save me; for you are my rock and fortress.
@@ -15206,6 +15124,7 @@ Remember your promises in the agreement, because the land is full of dark places
 Don't let those who suffer be mistreated again. Let the poor and needy praise you for you who are.
 Stand up, God, and plead your case. Don't forget how these foolish people insulted you all the time.
 Don't ignore what your enemies have said, for their loud accusations against you are getting worse and worse!
+
 We thank you, God, we thank you because you are close beside us. People tell about the wonderful things you have done.
 God says, “When the time I have decided comes, I will judge fairly.
 When the earth quakes, and all its inhabitants tremble, I am the one who holds it steady. Selah.
@@ -15250,7 +15169,6 @@ The clouds poured rain down; the skies crashed with thunder; your lightning flew
 Your thunder rumbled from the whirlwind; lightning flashes lit up the world; the earth quaked and shook.
 Your way led through the sea; your path passed through the deep sea; yet your footprints were invisible.
 You led your people like a flock, shepherded by Moses and Aaron.
-
 Listen to what I have to teach you, my people; hear what I have to say.
 I will tell you wise sayings; I will explain mysteries from the past
 that we have heard before and reflected on; stories our forefathers passed down to us.
@@ -15336,6 +15254,7 @@ Why should the heathen nations be able to say, “Where is their God?” May the
 Listen to the groans of the prisoners; with your great power save those condemned to die.
 Pay each of these neighbors back seven times for the scorn and ridicule they directed against you, Lord.
 Then we your people, the flock of your pasture, will praise you forever. We will thank you for all generations to come.
+
 Please hear us, Shepherd of Israel, you who lead the descendants of Joseph like a flock. You who sit on your throne above the cherubim, shine out
 in the presence of Ephraim, Benjamin, and Manasseh. Gather together your power and come to save us!
 God, please restore us! Let your face shine on us so we can be saved.
@@ -15372,7 +15291,6 @@ If only my people would listen to me; if only Israel would follow my ways!
 It wouldn't take me long to conquer their enemies, to strike down their foes.
 Those who hate the Lord would cringe before him, forever doomed.
 But I would feed you the best wheat and satisfy you with honey from the rock.”
-
 God stands in the midst of his great assembly to judge among the gods.
 How long will you make unfair judgments and show favoritism to the wicked? Selah.
 Defend the poor and orphans; support the rights of those who are oppressed and suffering.
@@ -15381,6 +15299,7 @@ They don't have any wisdom; they live in the dark; the foundations of the earth 
 I say, “You are gods; all of you are children of the Most High.
 But you will die like any human being, you will fall like any other leader.”
 Stand up, Lord, and judge the earth, for all the nations belong to you.
+
 God, please do not stay silent! You can't remain unmoved! God, you must not keep quiet!
 Can't you hear the roars of your enemies? Can't you see how those who hate you are defiantly lifting up their heads?
 They invent cunning plans to conspire against your people; they plot against those you treasure.
@@ -15426,7 +15345,6 @@ Trustworthiness and faithful love join together; goodness and peace have kissed 
 What is true grows up from the earth; what is right looks down from heaven.
 The Lord will certainly give us all that is good, and our land will produce fine crops.
 Truth and right go ahead of him to prepare a path for him to walk on.
-
 Please listen to me, Lord! Please answer me, for I am weak and really need your help!
 Don't let me die, for I am faithful to you. Save me, for I am your servant and I trust in you. You are my God.
 Be kind to me, Lord, for I call out to you all day long.
@@ -15451,6 +15369,7 @@ I mention Egypt and Babylon as those who know me, and in addition Philistia, Tyr
 It will be said concerning Jerusalem, “Everyone was born there,” and the Most High will make it secure.
 When the Lord registers the nations, he will write, “They were born there.” Selah.
 Singers and dancers alike say, “Living here I am at home.”
+
 Lord, God of my salvation, I cry out to you day and night.
 Please listen to my prayer; hear my words as I plead with you.
 My life is full of troubles, and my death is approaching.
@@ -15522,7 +15441,6 @@ Where is the trustworthy love you used to have, Lord, that you faithfully promis
 Don't forget, Lord, how your servants are being humiliated! I'm burdened down with the insults of so many nations!
 Your enemies taunt me, Lord, mocking your king wherever he goes.
 May the Lord be blessed for ever. Amen and amen.
-
 Lord, through every generation, you have been “home” for us!
 Before the mountains were born, before you gave birth to the earth and the universe, from eternity past to eternity future, you are God.
 You turn people back into dust, saying, “Return to dust, human beings.”
@@ -15556,6 +15474,7 @@ You will trample lions and snakes; you will tread young lions and serpents under
 I will save anyone who loves me; I will protect anyone who accepts me.
 When they call out to me for help, I will answer; when they are in trouble, I will be with them. I will save and honor them.
 I will grant them long lives, and show them my salvation.
+
 How good it is to thank the Lord, to sing praises to you, Most High,
 to tell of your trustworthy love in the morning, and your faithfulness in the night,
 to the music of a ten-stringed harp and the melody of a lyre.
@@ -15571,7 +15490,6 @@ Those who live right flourish like a palm tree; they grow tall like a cedar tree
 They are planted in the house of the Lord; they thrive in the courts of our God.
 Even when they are old they will still produce fruit, staying fresh and green.
 They will declare, “The Lord does what is right! He is my rock! There is no wrong in him!”
-
 The Lord reigns, clothed in majesty! He wears his royal robes, with his power worn like a belt. The world is held together firmly—it cannot be broken apart.
 Your throne has existed from ages past; you are from eternity.
 The floods have raised up, Lord; the floods have raised their voices; the floods have raised up their crashing waves.
@@ -15667,6 +15585,7 @@ I will silence anyone who secretly slanders their neighbor. I won't tolerate any
 I look for faithful people to live with me; only those who are trustworthy will serve me.
 No one who is dishonest will live in my house; no liars will be allowed in my presence.
 I work every day to silence the wicked in the land, to rid the city of the Lord of all who do evil.
+
 Lord please hear my prayer, my cry for help!
 Don't hide your face from me in my time of trouble! Turn and listen to me, and answer me quickly when I call.
 My life is disappearing like smoke; my body feels like it's on fire!
@@ -15695,7 +15614,6 @@ Long ago you created the earth; you made the heavens.
 They will come to an end, but you will not. They will all wear out, like clothes—you will change them, and throw them away.
 But you are the one who always is; your years never come to an end.
 Our children will live with you, and our children's children will grow in your presence.”
-
 Let every part of me praise the Lord; let my whole being praise his holy character.
 Let every part of me praise the Lord; don't let me forget the wonderful things he's done for me.
 He forgives my sins, and he heals all my diseases.
@@ -15889,6 +15807,7 @@ He pours out his contempt on their leaders, making them wander, lost in the wild
 But he lifts the poor out of their troubles, and makes their families as big as flocks.
 Those who live right will observe what is happening and be glad, but the wicked will be silenced.
 Those who are wise will pay attention to all this, and thoughtfully reflect on the Lord's trustworthy love.
+
 God, I have complete confidence in you! My whole being sings praises to you!
 Wake up, harp and lyre! I will wake up the dawn!
 I will thank you among the peoples, Lord, I will sing your praises among the nations.
@@ -15902,7 +15821,6 @@ Who will bring me into the fortified city? Who will lead me into Edom?
 Have you rejected us, God? Won't you go out with our armies?
 Please give us help against our enemies, for human help is worthless.
 Our strength is in God, and he will crush our enemies.
-
 God, the one I praise, please don't remain silent,
 because wicked and deceitful people are attacking me, telling lies about me.
 They surround me with words of hate, fighting against me for no reason.
@@ -16411,6 +16329,7 @@ Lord, don't I hate those who hate you? I despise those who rebel against you!
 I hate them with absolute hatred—they have become my enemies!
 Examine me carefully, God, so you can be sure of my true feelings. Check me out so you can know what I really think.
 Please show me if I'm following any kind of idol, and lead me along the path of eternal life.
+
 Lord, please save me from those who do evil; protect me especially from those who are violent!
 Their minds are busy plotting evil things, stirring up trouble all day long.
 Their tongues are as sharp as those of snakes; viper's venom is on their lips. Selah.
@@ -16424,7 +16343,6 @@ Let burning coals rain down on them! Let them be thrown into the fire, or into b
 Don't let people who slander others live in our land. May disaster strike down violent people.
 Yet I know the Lord defends the rights of those who are persecuted, and gives justice to the poor.
 Truly those who live right are thankful for the kind of person you are, and those who are honest will live in your presence.
-
 Lord, I'm calling out to you! Please hurry up and help me! Please listen to me when I cry out to you!
 May my prayer be like incense before you, my uplifted hands like an evening offering.
 Lord, make sure I don't say anything I shouldn't—keep a watch over my conversations.
@@ -16435,6 +16353,7 @@ Just as the earth is broken up by the plough, so shall their bones be scattered 
 But I'm looking to you, Lord God, for I find protection in you. Don't let me die!
 Keep me safe from the traps they have set to catch me, from the snares of evil people.
 Let them fall into their own traps while I pass by unharmed.
+
 I call out to the Lord for help; pleading with the Lord for mercy.
 I pour out my complaints before him; I tell him what's troubling me.
 When I'm totally discouraged, you know the direction I should take. But whichever way I go, people set traps for me.
@@ -16442,7 +16361,6 @@ I look to my right for someone to support me—but no one pays me any attention.
 I cry out to you, Lord, for help, saying, “You are the one who keeps me safe; you are all I need in life.
 Please listen to my sad cry, for I'm feeling very low. Please save me from those who are after me, for they're too strong for me.
 Release me from my prison so I can praise you for the person you are! Those who live right will gather round me because you have treated me so well.”
-
 Lord, please hear my prayer. Because you are faithful, please listen to my appeal for mercy. Answer me because you do what is right!
 Please don't place me, your servant, on trial, because nobody is innocent in your sight.
 The enemy has chased me down. He crushes me to the ground. He makes me live in darkness like those who died a long time ago.
@@ -17547,7 +17465,6 @@ A poor young person who's wise is better than an old and foolish king who no lon
 He may even come out of prison to reign over his kingdom, even though he was born poor.
 I observed everyone here on earth following the youth who takes his place.
 He is surrounded by crowds of supporters, but the next generation isn't happy with him. This also illustrates the passing nature of life whose meaning is elusive, like pursuing the wind for understanding.
-
 Be careful when you go into God's house. It's better to listen and respond rather than offer meaningless sacrifices. People who do that don't even know they are doing wrong.
 Don't say rash things, and think before you speak to God. For God is in heaven, and you are on earth, so keep it short.
 When you worry too much, you get nightmares; when you talk too much, you say foolish things.
@@ -17567,7 +17484,7 @@ This also makes me sick! What do people gain, working for the wind?
 They live their lives in darkness, very frustrated, sick, and resentful.
 But I observed that what is good and right is to eat, drink, and to find enjoyment in the work God gives us here in this life. This is God's gift to us.
 In addition, everyone to whom God gives wealth and possessions he also gives the ability to enjoy these gifts, to be grateful for what they are given, and to enjoy the work they do. This is also God's gift to us.
-In fact such people have little time to think about life because God keeps them busy with all that makes them happy.<a href="#FN11" class="notemark">‡<span class="popup">Whether this is a good thing or not is not indicated.</span></a>   
+In fact such people have little time to think about life because God keeps them busy with all that makes them happy.
 I have observed another evil here on earth, and it has a great impact on humanity.
 God gives wealth, possessions, and honor to someone. They have everything they want. But God doesn't let them enjoy what they have. Instead somebody else does! This is hard to fathom, and is truly evil.
 A man could have one hundred children, and grow old, but it wouldn't matter how long his life was if he couldn't enjoy it and at the end receive a decent burial. I would say that a stillborn child would be better off than him.
@@ -17777,7 +17694,7 @@ but my love, my perfect love, she's the only one! She's her mother's favorite, s
 Who is this who is like the dawn shining down from above, beautiful as the moon, bright as the shining sun? You look stunning!
 I went down to the walnut orchard to see if the trees were in leaf in the valley, to find out whether the grapevines had budded or the pomegranates were in bloom.
 I was so excited it was like I was riding in a royal chariot.
-Come back, come back, Shulammite woman; come back, come back, so we can look at you!<a href="#FN6" class="notemark">†<span class="popup">Some see this line as spoken by the women of Jerusalem.</span></a>  
+Come back, come back, Shulammite woman; come back, come back, so we can look at you! Why do you want to look at the Shulammite dancing the dance of two camps?
 How beautiful are your sandaled feet, princess! Your curved thighs are like ornaments made by a master craftsman.
 Your navel is like a round bowl—may it never lack spiced wine! Your abdomen is like a mound of wheat surrounded by lilies.
 Your breasts are like two fawns, twins of a gazelle.
@@ -17791,7 +17708,6 @@ My love is mine, and I am the one he desires!
 Come, my love, let's go out into the countryside, and spend the night among the henna flowers.
 Let's go early to the vineyards and see if the vines have budded and are in flower, and if the pomegranates are blossoming. There I will give my love to you.
 The mandrakes give off their fragrant scent; we are surrounded by all kinds of delights, new as well as old, which I have saved up for you, my love.
-
 How I wish you were like a brother to me, one who nursed at my mother's breasts! Then if I met you on the street I could kiss you and no one would tell me off.
 Then I could take you home to my mother's house, where she used to teach me. I would give you spiced wine to drink from the juice of my pomegranate.
 He supports my head with his left hand, and holds me close with his right.
@@ -17981,7 +17897,6 @@ When someone suggests to you, “Go and ask mediums and spiritists who whisper a
 Go and examine God's law and his instructions! If what they say doesn't correspond with God's word, there will be no dawn for them.
 They will wander round the country, depressed and hungry. When they are starving they will become furious, and looking up they will curse their king and their God.
 Then they will look towards the earth and see only misery and gloom and agonizing depression, and they will be thrown out into the darkness.
-
 Even so, there will be no more darkness for those who suffered. In the past he humiliated the land of Zebulun and the land of Naphtali, but in the future he will bring honor to Galilee of the foreigners that is on the route that leads from Jordan to the sea.
 People walking in the dark will see a bright light; a light will shine on those living in a land of total darkness.
 You will make the nation grow enormously, and will make it extremely happy. The people will celebrate before you as people celebrate at harvest time, as soldiers celebrate when dividing up what has been looted.
@@ -18002,7 +17917,7 @@ As a result the Lord isn't pleased with their young men, he has no compassion fo
 For wickedness blazes like a fire, burning up brambles and thorns, setting the forest on fire, sending a column of smoke swirling upwards.
 The anger of the Lord Almighty burns the land. People are like fuel for the fire, and nobody tries to help anyone else.
 People destroy others on the right, yet they're still hungry for more; people destroy others on the left, but they're still not satisfied. In the end they even destroy themselves!
-Manasseh destroys Ephraim, and Ephraim destroys Manasseh. Together they turn to destroy Judah. In all of this he is still angry and his hand is still raised.   
+Manasseh destroys Ephraim, and Ephraim destroys Manasseh. Together they turn to destroy Judah. In all of this he is still angry and his hand is still raised.
 Tragedy is coming to those who pass evil decrees and who write laws to harm people.
 They pervert the legal rights of the needy, and rob justice from the poor of my people. They steal from widows and cheat orphans.
 What are you going to do on the day you're punished, when disaster falls on you from far away? Who are you going to run to so you can get help? Where are you going to leave all your wealth?
@@ -19038,8 +18953,7 @@ But you are still our Father, even though Abraham wouldn't know us and Israel wo
 Lord, why do you make us wander from your ways, and make us stubborn so we don't respect you? Come back to us for the sake of your servants, the tribes that belong to you.
 Your Temple belonged to us for a little while, but then our enemies invaded and destroyed it.
 We were yours from ancient times, but we've ended up like people you've never ruled, never identified as yours.
-If only you would rip the heavens apart and come down! The mountains would tremble in your presence!
-In the same way that fire burns wood and makes the water boil, make your reputation known to your enemies, so that nations will tremble in your presence!
+If only you would rip the heavens apart and come down! The mountains would tremble in your presence! In the same way that fire burns wood and makes the water boil, make your reputation known to your enemies, so that nations will tremble in your presence!
 In the past you did things we weren't anticipating. You came down and the mountains trembled in your presence!
 Since the beginning, no one has heard about, no one has paid attention to, and no one has seen any God except you, the one who helps those who place their confidence in you.
 You join with those who are glad, and with those who do what's right and remember to follow your ways. But when we went on sinning, you became angry. How can we be saved if we go on like this?
@@ -19049,7 +18963,7 @@ But you, Lord, are our Father. We're the clay, you're the potter. You made us al
 Please limit your anger, Lord, and don't remember our sins forever. Look at us, and see that we are all your people.
 Your holy cities have been turned into a wilderness; Zion has become a desert; yes, even Jerusalem is an abandoned ruin.
 Our beautiful, holy Temple where our forefathers praised you has been burned down, and all that we treasured has been destroyed.
-In view of all this, are you still going to refuse to help us? Are you going to stay quiet and punish us so severely?   
+In view of all this, are you still going to refuse to help us? Are you going to stay quiet and punish us so severely?
 I let myself be consulted by people who weren't even asking me questions; I let myself be found by people who weren't even looking for me. To a nation that wasn't even calling for me, I said, “I'm here, I'm here!”
 I spread out my hands all day long, pleading with a stubborn people who follow bad ways, doing whatever they choose.
 These people are always making me angry, because they present sacrifices to idols in their sacred gardens, and offer incense on pagan altars made of brick.
@@ -19328,7 +19242,6 @@ Listen to my people crying out for help from a distant land, asking “Isn't the
 “The harvest is over, the summer is finished, but we're not saved,” say the people.
 I'm crushed by the injuries suffered by my people; I mourn for them. I'm horrified at what's happened!
 Isn't there any ointment from Gilead to help heal them? Aren't there any doctors there? So why haven't my people been healed from their wounds?
-
 How I wish my head was a spring of water, and my eyes a fountain of tears! Then I would weep day and night over all my people who have been killed.
 I wish I had a temporary shelter in the desert—I would give up on my people and leave them, because they're all adulterers, a bunch of traitors!
 Their words are like arrows shot from a bow. Lies win out over the truth throughout the country. They go from one evil thing to the next, forgetting all about me, declares the Lord.
@@ -19354,7 +19267,7 @@ Tell everyone this is what the Lord says: Dead bodies will be left where they fa
 This is what the Lord says: The wise shouldn't boast about their wisdom. The strong shouldn't boast about their strength. The rich shouldn't boast about their riches.
 Anyone who wants to boast should boast that they really know and understand me, recognizing that I am the Lord who acts with trustworthy love, who shows fairness, and who does what is right everywhere on earth, because these mean the most to me, declares the Lord.
 Watch out, for the time is coming, declares the Lord, when I will punish all who are only physically circumcised.
-Egypt, Judah, Edom, Ammon, Moab, and all the desert people who trim their hair on the sides of their heads—all these nations are uncircumcised, and all the Israelites are spiritually uncircumcised.   
+Egypt, Judah, Edom, Ammon, Moab, and all the desert people who trim their hair on the sides of their heads—all these nations are uncircumcised, and all the Israelites are spiritually uncircumcised.
 Listen to the message the Lord is sending to you, people of Israel.
 This is what the Lord says: Don't adopt the practices of other nations. Don't be terrified as they are by signs in the heavens that they interpret as predicting disaster.
 The religious beliefs of the peoples are pointless. They chop down a tree in the forest and a craftsman carves the wood with a tool to make an idol.
@@ -21093,11 +21006,11 @@ When I bring you back from the nations and gather you from countries where you w
 Then you will acknowledge that I am the Lord when I bring you back to the country of Israel, the land that I promised to give your forefathers.
 That's where you will remember your bad ways and everything you've done to make yourselves unclean, and you will hate yourselves for the evil things you did.
 Then you people of Israel will acknowledge that I am the Lord, because I have treated you well because of who I am, and not because of your evil ways and terrible things you've done, declares the Lord God.”
-Another message from the Lord came to me, saying,   
-“Son of man, face towards the south and preach against it. Prophesy against the forest of the Negev.   
-Tell the forest of the Negev: Listen to the word of the Lord! This is what the Lord God says: I am going to set you on fire, and it will burn up all your trees, both those that are living and those that are dead. The blaze won't be put out, and everything from the north to the south will be burned.   
-Then everyone will recognize that it was me, the Lord, who started the fire, and it won't be put out.”   </div><div class='p'> 
-But then I said, “Oh no, Lord God! People already say, ‘He's just telling stories!’ ”   
+Another message from the Lord came to me, saying,
+“Son of man, face towards the south and preach against it. Prophesy against the forest of the Negev.
+Tell the forest of the Negev: Listen to the word of the Lord! This is what the Lord God says: I am going to set you on fire, and it will burn up all your trees, both those that are living and those that are dead. The blaze won't be put out, and everything from the north to the south will be burned.
+Then everyone will recognize that it was me, the Lord, who started the fire, and it won't be put out.”
+But then I said, “Oh no, Lord God! People already say, ‘He's just telling stories!’”
 A message from the Lord came to me, saying,
 “Son of man, face towards Jerusalem and condemn their places of worship. Prophesy against the people living in Israel
 and tell them that this is what the Lord says: Watch out, because I'm going to attack you! I'm going to take out my sword and destroy you, both the good and the bad.
@@ -21130,11 +21043,6 @@ even as your prophets give you false visions and prophecies that are lies. This 
 Sword, go back to where you came from! I'm going to judge you right where you were created, in your homeland.
 I will deal with you in my anger; I will breathe my fire of anger on you; I will hand you over to cruel men who are experts in destruction.
 You will be burned up like firewood. Your blood will be shed where you live. You will be forgotten, for I, the Lord, have spoken.”
-
-
-
-
-
 A message from the Lord came to me, saying,
 “So, son of man, are you ready to judge them? Are you ready to judge the people of this city that have caused so much bloodshed? Make them face all the disgusting things they've done,
 and tell them that this is what the Lord God says: You are a city who has caused your own doom by murdering people within your walls, and by making idols to worship that made you unclean.
@@ -21996,9 +21904,6 @@ The provincial governors, prefects, local governors, and the king's advisors gat
 Then Nebuchadnezzar said, “Praise the God of Shadrach, Meshach, and Abednego! He sent his angel and he rescued his servants who trusted in him! They disobeyed my royal command, putting their lives on the line, and refused to worship any other gods except their God.
 Consequently I am issuing a decree that if anyone of any nation or language speaks disrespectfully about the God of Shadrach, Meshach, and Abednego they will be torn to pieces and their houses will be destroyed. There is no other God who is able to save like this!”
 Then Nebuchadnezzar promoted Shadrach, Meshach, and Abednego, giving them even greater responsibilities in the province of Babylon.
-
-
-
 King Nebuchadnezzar, to people of every nation and language in the whole world: I wish you well!
 It is my pleasure to share with you an account of the signs and wonders the Most High God has done for me.
 His signs are incredible. His wonders are amazing! His kingdom is an eternal kingdom, and his rule will last for all generations!
@@ -22033,9 +21938,9 @@ The words were still on the king's lips when a voice came from heaven, “King N
 You will be driven away from human society and you will live with the wild animals. You will eat grass like the cattle, and you will become soaked with the dew of heaven. You will be like this for seven times until you acknowledge that the Most High rules over human kingdoms, and that he gives them to whoever he chooses.”
 Immediately the decree was fulfilled, and Nebuchadnezzar was driven away from human society. He ate grass like the cattle, and his body was soaked with the dew of heaven. His hair grew matted like a vulture, and his nails like bird claws.)
 Once the time had passed, I, Nebuchadnezzar, looked up to heaven and my sanity returned to me. I blessed and praised the Most High and worshiped the One who lives forever. His rule is an eternal rule, and his kingdom lasts for all generations.
-Everyone who lives on earth is as nothing compared to him. He does whatever he chooses among the heavenly host and among those who live on earth. No one can hold him back from what he does, or ask him, “What are you doing?”   </div><div class='p'> 
-When my sanity returned, then my kingdom, majesty, and splendor also returned to me. My advisors and nobles came looking for me, and I was restored as ruler over my kingdom, even greater than before.   </div><div class='p'> 
-So now I, Nebuchadnezzar, praise, honor, and glorify the King of Heaven, for everything he does is right, and his ways are true. He is able to humble those who are proud.   
+Everyone who lives on earth are as nothing compared to him. He does whatever he chooses among the heavenly host and among those who live on earth. No one can hold him back from what he does, or ask him, “What are you doing?”
+When my sanity returned, then my kingdom, majesty, and splendor also returned to me. My advisors and nobles came looking for me, and I was restored as ruler over my kingdom, even greater than before.
+So now I, Nebuchadnezzar, praise, honor, and glorify the King of Heaven, for everything he does is right, and his ways are true. He is able to humble those who are proud.
 King Belshazzar held a great feast for one thousand of his nobles, and he was drinking wine with them.
 Under the wine's influence Belshazzar ordered his servants to bring in the cups and bowls of gold and silver his father Nebuchadnezzar had taken from the Temple in Jerusalem so that he and his nobles, his wives and concubines, could drink from them.
 So they brought in the gold cups and bowls that had been taken from the Temple of God in Jerusalem. The king and his nobles, his wives and concubines, drank from them.
@@ -22066,7 +21971,7 @@ Weighed—you have been weighed on the balances and you were found lacking.
 Divided—your kingdom has been divided and given to the Medes and the Persians.”
 Then Belshazzar gave the order and Daniel was clothed in purple and had a gold chain placed around his neck. He was proclaimed the third highest ruler in the kingdom.
 On that very night Belshazzar, king of the Babylonians, was killed
-and Darius the Mede was given<a href="#FN7" class="notemark">‡<span class="popup">“Was given,” literally, “received.” The translation “took over” is inadequate, in that the whole point of the narrative in Daniel is that God is in control of the kingdoms.</span></a> the kingdom at the age of sixty-two.   
+and Darius the Mede was given the kingdom at the age of sixty-two.
 Darius decided it would be good to place the kingdom under the control of one hundred and twenty provincial governors.
 Three chief ministers were placed over them to look after the king's interests. Daniel was one of the three.
 Soon Daniel was shown to be a far better administrator than the other chief ministers and provincial governors. Because of his exceptional ability, the king planned to put him in charge of the whole kingdom.
@@ -22095,7 +22000,6 @@ Then Darius wrote to all the people of the world, the different nations and lang
 I decree that throughout my entire kingdom everyone should respect and honor the God of Daniel, for he is the living God. He is everlasting and his kingdom will never be destroyed. His reign will never end.
 He is the one who rescues and saves; he does miracles and wonders in the heavens and on earth. He saved Daniel from death in the lions' den.”
 Daniel experienced good success during the reigns of Darius and Cyrus the Persian.
-
 In the first year of Belshazzar's reign as king of Babylon, Daniel had a dream in which visions passed through his mind as he lay in bed. Afterwards he wrote down the dream, describing it in summary form.
 In my vision that I had that night I saw a tremendous storm, blowing from every direction, stirring up a great sea.
 Four very large beasts were coming up from the sea, every one of them different.
@@ -22266,8 +22170,8 @@ Gomer became pregnant again and gave birth to a daughter. The Lord told Hosea, �
 But I will have pity on the house of Judah, and I will save them—but I will not save them by bow or sword or war or horses and riders.”
 After Gomer had weaned Lo-ruhamah she became pregnant again and gave birth to a son.
 The Lord told Hosea, “Call him Lo-ammi, because you are not my people and I am not your God.
-Even so<a href="#FN7" class="notemark">‡<span class="popup">“Even so”—transition supplied. The Hebrew simply says “and.”</span></a> the number of the people of Israel will be like the sand on the seashore that cannot be measured or counted. Then right there at the place where they were told ‘you are not my people’ they will be called ‘the children of the living God.’   
-The people of Israel and the people of Judah will be gathered together and they will choose one leader for themselves and they will take possession of the land, and the day of Jezreel will be great.”   
+Even so the number of the people of Israel will be like the sand on the seashore that cannot be measured or counted. Then right there at the place where they were told ‘you are not my people’ they will be called ‘the children of the living God.’
+The people of Israel and the people of Judah will be gathered together and they will choose one leader for themselves and they will take possession of the land, and the day of Jezreel will be great.”
 “On that day you will call your brothers Ammi, and you will call your sisters Ruhamah.
 Condemn your mother, condemn her because she is not my wife and I am not her husband. Tell her to stop looking like a prostitute—get rid of the makeup and the provocative clothing.
 Otherwise I will strip her naked as the day she was born, and make her like a desert, a barren land, and let her die of thirst.
@@ -22291,8 +22195,6 @@ I will be faithful to you, my wife, and you will know me as the Lord.
 On that day, declares the Lord, I will answer the heavens and they will answer the earth.
 The earth will answer the grain, and the new wine, and the olive oil, and they shall answer, ‘Jezreel’ (God sows).
 I will ‘sow’ her for myself in the earth. I will love Lo-ruhamah (unloved) and I will say ‘you are my people’ to Lo-ammi (not my people), and they will say ‘You are my God.’”
-
-
 The Lord told me, “Go again and love a woman who is loved by another and who is committing adultery, just as the Lord loves the children of Israel, even though they turn to other gods and love their sensual worship.”
 So I bought her back for fifteen shekels of silver and one and half homer of barley.
 I told her, “You must remain with me for many days and you shall stop your prostitution. You shall not be intimate with any man, and then I shall be yours.”
@@ -22416,7 +22318,7 @@ How can I give you up, Ephraim? How can I let you go, Israel? How can I make you
 I will not execute the fierceness of my anger, I will not destroy Ephraim again. For I am God, not a human being. I am the Holy One living among you. I will not enter your cities.
 The people will follow me, the Lord. He will roar like a lion. When he roars like a lion then his children will come trembling from the west.
 Like a flock of frightened birds they will come from Egypt, like doves they will come from Assyria, and I will bring them back home, declares the Lord.
-Ephraim surrounds me with lies and Israel with deceit, and Judah still wanders with some deity, faithful to some “Holy One.”<a href="#FN10" class="notemark">†<span class="popup">It seems that Judah was merging ideas from pagan worship with that of the true God, and using the term “el” which was the name of the highest Canaanite god but could also be applied to Yahweh. So what is being said here seems to be that Judah too is wavering in its allegiance to the true God.</span></a>   
+Ephraim surrounds me with lies and Israel with deceit, and Judah still wanders with some deity, faithful to some “Holy One.”
 Ephraim tries to herd the wind, chasing after the east wind all day long. Their lies and violence keep on increasing. They make a treaty with Assyria, and send olive oil to Egypt.
 The Lord also has an accusation against Judah, and will punish Jacob for the way the people act; he will repay them for what they have done.
 Even in the womb he fought with his brother; when he became a man he fought with God.
@@ -22431,7 +22333,6 @@ If Gilead is idolatrous, they will surely come to nothing. In Gilgal they sacrif
 Jacob fled to the land of Aram; Israel worked there to gain a wife, earning a wife by looking after sheep.
 Through a prophet the Lord brought Israel up from Egypt, and by a prophet they were cared for.
 Ephraim has really upset the Lord, and the Lord will let them have the consequences of their bloodshed and pay them back for their contempt.
-
 When Ephraim spoke, they were feared, for they were the leading tribe in Israel. But when they were guilty of Baal worship, they died.
 Now they constantly sin, making for themselves idols from molten metal. All of these idols are skillfully made from silver by their craftsmen. “Offer sacrifices to these idols,” say the people. “Kiss the bull calf idols.”
 Consequently they will be like the morning mist, like early morning dew, like chaff blowing away from the threshing floor, like smoke from a chimney.
@@ -22447,7 +22348,7 @@ Ephraim's guilt is packed up; their sin will be eradicated.
 The pain of childbirth has come to them, trying to give birth to a son who is not “wise” because he is not in the right position when the time comes.
 I shall redeem them from the power of Sheol; I shall deliver them from death. Where, death, are your plagues? Where, Sheol, is your destruction? Compassion is hidden from my sight.
 Even though they flourish among the reeds, an east wind will come, a wind from the Lord that rises in the desert will dry up their springs and their wells will fail. It will rob from their treasury everything of value.
-The people of Samaria will have to bear the consequences of their guilt, because they rebelled against their God. They will be slaughtered by the sword; their children will be dashed to the ground; their pregnant women will be ripped open.   
+Samaria will have to bear the consequences of their guilt, because they rebelled against her God. They will be slaughtered by the sword; their children will be dashed to the ground; their pregnant women will be ripped open.
 Return, Israel, to the Lord your God, because your sins have brought you down.
 Take words like these with you and come back to the Lord, saying to him, “Please take away all our guilt, accept what is good, and we will repay you with praise from our lips.
 Assyria can't save us; we will not ride our warhorses; we will never again say ‘You are our gods’ to the idols we have made. For in you orphans find mercy.”
@@ -22457,7 +22358,6 @@ They shall send out new shoots, their splendor will be like the olive tree, thei
 Those who live under their shade shall return, they will flourish like grain, they will blossom like the vine, and they will be as famous as the wine of Lebanon.
 Ephraim, how much more do I have to warn you about idols? I have answered and now I am watching. I am like a tree that is evergreen; your fruit is found in me.
 Who is wise to understand these things? Who has discernment in understanding them? The Lord's paths are right—the good follow them, but rebels trip and fall along the way.
-
 The Lord sent a message through Joel, son of Pethuel.
 Listen to this, elders; pay attention, everyone who lives in the land. Has anything ever happened like this before in your experience, or that of your forefathers?
 Tell your children about it, and have your children tell it to their children, and their children tell the next generation.
@@ -22505,53 +22405,32 @@ The threshing floors will be full of grain, the vats will overflow with new wine
 “I will give back to you what you lost over the years to the swarming, hopping, destroying, and cutting locusts, this great army that I sent against you.
 You will have plenty to eat, and you will be satisfied, and you will praise the name of the Lord your God who has done miracles for you. My people will never again be ashamed.
 You will know that I am in the midst of my people Israel, that I am the Lord your God, and that there is no other. My people will never again be ashamed.
-After this I will pour out my Spirit on everyone. Your sons and daughters will be my prophets, your old men will dream dreams, and your young men will see visions.   
-In those days I will also pour out my Spirit on male slaves and female slaves.   
-I will place wonders in the heavens and on earth: blood, and fire, and columns of smoke.   
-The sun will turn dark, and the moon will turn red like blood at the coming of the great and fearful day of the Lord.”   
-Then everyone who calls on the name of the Lord will be saved, rescued from Mount Zion and Jerusalem, as the Lord has said—these are among the survivors the Lord has called.   
+After this I will pour out my spirit on everyone. Your sons and daughters will be my prophets, your old men will dream dreams, and your young men will see visions.
+In those days I will also pour out my spirit on male slaves and female slaves.
+I will place wonders in the heavens and on earth: blood, and fire, and columns of smoke.
+The sun will turn dark, and the moon will turn red like blood at the coming of the great and fearful day of the Lord.”
+Then everyone who calls on the name of the Lord will be saved, rescued from Mount Zion and Jerusalem, as the Lord has said—these are among the survivors the Lord has called.
 At that time when this happens, when I bring back the exiles to Judah and Jerusalem,
 I will gather together all the nations in the valley of Jehoshaphat and I will judge them there over my people Israel, my inheritance, whom they have scattered among the nations, and have divided up my land.
 They cast lots for my people; they traded boys in payment for prostitutes and girls to buy wine to drink.
 Also, what have you got to do with me, Tyre and Sidon, and all the regions of Philistia? Are you trying to get back at me? If you are trying to pay me back, I will quickly pay you back what you deserve for what you've done.
 You stole my silver and my gold and my best treasures, and you put them in your temples.
-You sold the people of Judah and Jerusalem to the Greeks so they could be sent far away from their land.   
-But watch out! I will get them moving from the places you sold them to, and bring them back, and I will pay you back what you deserve for what you've done.   
-I will sell your sons and daughters to the people of Judah, and they will sell them to the Sabeans, a distant nation. I the Lord have spoken.   </div><div class='p'> 
-Proclaim this among the nations: “Prepare for war!<a href="#FN3" class="notemark">‡<span class="popup">Literally, “Sanctify a battle.” Joel is presumably being ironic here. The same word is used in 1:14 for calling a sacred assembly. </span></a> Call up the mighty warriors! Let all the soldiers get ready and advance!   
-Hammer your plow blades and turn them into swords. Turn your pruning hooks into spears. Even the weak should say ‘I am a strong fighter!’   
-Hurry up and come, all nations from everywhere, and gather there.<a href="#FN4" class="notemark">§<span class="popup">In the valley of Jehoshaphat, 3:2.</span></a> Bring down your warriors, Lord!   
-Let the nations get ready, let them come to the valley of Jehoshaphat for there I will sit in judgment on all the nations.   </div><div class='p'> 
-Start swinging the sickle, for the harvest is ripe. Come and tread the grapes for the winepress is full and the vats are overflowing because their wickedness has become so great.   
-Huge mobs are in the valley of the Lord's verdict.<a href="#FN5" class="notemark">*<span class="popup">The usual translation “in the valley of decision” suggests that these “multitudes” still are making their decision. However, this decision is that of God, and is the execution of that decision—in other words the verdict or sentence. </span></a> For the day of the Lord is near in the valley of his verdict.   
-The sun and moon will become dark, and the stars will stop shining.   
-The Lord will roar from Zion, shouting in a loud voice from Jerusalem, shaking the heavens and the earth. But the Lord will shelter his people, protecting the people of Israel.   
-Then you will know that I, the Lord your God, dwell in Zion, my holy mountain, and Jerusalem will be a holy place forever, and no foreigners will ever march through her again.<a href="#FN6" class="notemark">†<span class="popup">Referring to conquest by other nations.</span></a>   </div><div class='p'> 
-At that time new wine will pour down the mountains, and the hills will flow with milk, and all the riverbeds of Judah will run with water. A spring will flow out of the Temple and will water the valley of Shittim.<a href="#FN7" class="notemark">‡<span class="popup">Shittim means “acacia trees,” usually found in arid areas.</span></a>   
-But Egypt will become desolate, and Edom a desert wasteland, because of the violence they did against Judah, for in their land they shed innocent blood.   
-Judah will be lived in forever, and Jerusalem for all generations.   
-Will I pardon and leave unpunished the shedding of innocent blood? The Lord lives in Zion!”   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+You sold the people of Judah and Jerusalem to the Greeks so they could be sent far away from their land.
+But watch out! I will get them moving from the places you sold them to, and bring them back, and I will pay you back what you deserve for what you've done.
+I will sell your sons and daughters to the people of Judah, and they will sell them to the Sabeans, a distant nation. I the Lord have spoken.
+Proclaim this among the nations: “Prepare for war! Call up the mighty warriors! Let all the soldiers get ready and advance!
+Hammer your plough blades and turn them into swords. Turn your pruning hooks into spears. Even the weak should say ‘I am a strong fighter!’
+Hurry up and come, all nations from everywhere, and gather there. Bring down your warriors, Lord!
+Let the nations get ready, let them come to the valley of Jehoshaphat for there I will sit in judgment on all the nations.
+Start swinging the sickle, for the harvest is ripe. Come and tread the grapes for the winepress is full and the vats are overflowing because their wickedness has become so great.
+Huge mobs are in the valley of the Lord's verdict. For the day of the Lord is near in the valley of his verdict.
+The sun and moon will become dark, and the stars will stop shining.
+The Lord will roar from Zion, shouting in a loud voice from Jerusalem, shaking the heavens and the earth. But the Lord will shelter his people, protecting the people of Israel.
+Then you will know that I, the Lord your God, dwell in Zion, my holy mountain, and Jerusalem will be a holy place forever, and no foreigners will ever march through her again.
+At that time new wine will pour down the mountains, and the hills will flow with milk, and all the riverbeds of Judah will run with water. A spring will flow out of the Temple and will water the valley of Shittim.
+But Egypt will become desolate, and Edom a desert wasteland, because of the violence they did against Judah, for in their land they shed innocent blood.
+Judah will be lived in forever, and Jerusalem for all generations.
+Will I pardon and leave unpunished the shedding of innocent blood? The Lord lives in Zion!”
 Here is the message that was given to Amos, a shepherd from Tekoa in Judah. This is what he saw concerning Israel when Uzziah was king of Judah and Jeroboam, son of Jehoash, was king of Israel, two years before the earthquake.
 And he said, The Lord roars from Zion, he shouts from Jerusalem. The shepherds' pastures wither, the top of Mount Carmel dries up.
 This is what the Lord says: The people of Damascus have repeatedly sinned and so I will not hesitate to punish them, for they beat the people of Gilead with sharp iron threshing tools.
@@ -22735,7 +22614,7 @@ Instead the sailors tried to row to get back to the shore, but they couldn't bec
 Then they called out to the Lord, “Lord! Please don't kill us for sacrificing this man's life or for spilling innocent blood, for you, Lord, made it happen.”
 So they picked Jonah up and threw him into the sea, and it became calm.
 The sailors were overcome with fear. They offered a sacrifice to the Lord and made many promises to him.
-The Lord sent a huge fish<a href="#FN9" class="notemark">*<span class="popup">Note that a whale is not mentioned.</span></a> to swallow Jonah. Jonah spent three days and nights in the belly of the fish.   
+The Lord sent a huge fish to swallow Jonah. Jonah spent three days and nights in the belly of the fish.
 Then Jonah prayed to the Lord his God from the belly of the fish.
 He began, “In my agony I cried out to the Lord and he answered me; from the depths of Sheol I pleaded for help and you answered me.
 You threw me into the deep, all the way down to the bottom of the sea. Water flooded all around me; your crashing waves rolled over me.
@@ -22746,7 +22625,6 @@ As my life ebbed away, I remembered the Lord; my prayer came to you in your holy
 Those who worship worthless idols give up their trust in God's goodness.
 But I will offer you sacrifices, shouting out my thanks. I will keep my promises to you, for salvation comes from the Lord.”
 Then the Lord told the fish to spit out Jonah onto the shore.
-
 Then the Lord spoke to Jonah for a second time.
 “Go immediately to the great city of Nineveh and announce the message I'm giving you.”
 Jonah did what God told him. He set out and went to Nineveh, a city that was so big it took three days to walk through it.
@@ -22822,7 +22700,6 @@ Thrash around in agony like a woman giving birth, people of Zion—for you will 
 Right now many enemies are gathered against you, saying, “Let us attack and violate her, so we can look with gloating over Zion!”
 But they don't know what the Lord is thinking, and don't understand what he is planning. He has brought them together like bundles of grain to the threshing floor.
 People of Zion, get up and start threshing, for I will make for you iron horns and bronze hooves so you can break many nations into pieces. You will present their stolen plunder to the Lord, their wealth to the Lord of all the earth.
-
 Gather your troops together, Jerusalem! An enemy is besieging us. They will strike Israel's leader on the cheek with a rod.
 But from you, Bethlehem Ephrathah, (though you are only a small place in Judah), will come a ruler of Israel to do my will. His existence is from the ages of eternity past.
 So the Lord will give up on them until the woman in labor has given birth. Then the rest of his brothers will return to the people of Israel.
@@ -22837,7 +22714,7 @@ I will tear down your city walls and demolish your fortresses.
 I will stop the witchcraft you practice; there will be no more fortune-tellers for you.
 I will smash down the idols and stone pillars that stand among you: you shall not bow down and worship idols that you make with your own hands any more.
 I will pull up the Asherah poles that you have and destroy your pagan places.
-In anger and fury I will execute vengeance on those nations that do not obey me.   
+In anger and fury I will execute vengeance on those nations that do not obey me.
 Listen to what the Lord is saying. Stand up and plead your case. Let the mountains and the hills hear your voice.
 And now, mountains, hear the Lord's argument. Listen, everlasting foundations of the earth, for the Lord has a case against his people. He will bring charges against Israel.
 My people, what have I done to you? What is it that I have done to make you tired of me?
@@ -22888,7 +22765,7 @@ One of you is plotting evil against the Lord, someone who is planning wickedness
 This is what the Lord says: Even though they are strong and numerous, they will be cut down and they will pass away. Though I have caused you trouble, I will not do so anymore.
 Now I will break their yoke from your necks and tear away the chains which bind you.
 This is what the Lord has ordered concerning you. You will have no descendants to carry on your name. I will destroy the gods in your temples, all the wooden and metal idols. I am digging your grave, for you are depraved.
-Look! A messenger is coming over the mountains, bringing good news and proclaiming peace. Judah, celebrate your religious festivals and keep your vows, for never again will wicked enemies invade your land—they will be completely destroyed.   
+Look! A messenger is coming over the mountains, bringing good news and proclaiming peace. Judah, celebrate your religious festivals and keep your vows, for never again will wicked enemies invade your land—they will be completely destroyed.
 The one who scatters has come to attack you! Guard the fortresses! Watch the roads! Get yourselves ready! Call every soldier out!
 (For the Lord will restore the splendor of the people of Jacob as he will restore the splendor of Israel, for invaders have plundered them, and destroyed their land.)
 The shields of his chief soldiers are red; the warriors wear scarlet. His chariots flash like fire in the sunlight as he prepares for battle. Spears with their wooden shafts are held up and shaken.
@@ -22902,7 +22779,6 @@ Deserted, destroyed, devastated! Hearts faint, knees tremble, stomachs ache. Eve
 Where now is the lion's den? Where is the place where the young lions used to feed? Where is the lion, and the lioness, and the lion cub that were afraid of no one?
 The lion tears apart meat for his cubs, and strangles prey for his lionesses. He fills his den with prey, his lair with carcasses.
 Watch out! For I am against you, declares the Lord Almighty. I will set fire to your chariots and they will go up in smoke. Your strong young men will be killed by the sword. I will stop you plundering other peoples. The demands of your ambassadors will no longer be heard.
-
 What a disaster is coming upon this murderous city with all its treachery! It is full of wealth it has robbed, and always has plenty of victims.
 Listen to the noise: whips crack, wheels clatter, horses gallop, chariots rattle!
 Horsemen charge, swords flash, spears glitter! Many dead, piles of corpses, countless bodies—so many that people stumble over them.
@@ -23086,10 +22962,10 @@ Then the angel I was talking with told me, This is what you are to announce. The
 and I am extremely angry with the arrogant nations who think they are secure. I was only a little angry with my people, but they made the punishment far worse.
 Therefore this is what the Lord says: I have returned to be merciful to Jerusalem. My Temple shall be rebuilt there, as well as the city, declares the Lord Almighty.
 Announce this as well, says the Lord Almighty: Prosperity will flood out of my cities. I the Lord will comfort Zion, and Jerusalem will be my chosen city.
-Then I looked and saw four animal horns.<a href="#FN12" class="notemark">§<span class="popup">Horns in prophetic writings are symbolic of powers. </span></a>   
-“What are these?” I asked the angel I was talking to.  </div><div class='p'>“These are the horns that scattered Judah, Israel, and Jerusalem,” he replied.   </div><div class='p'> 
-Then the Lord showed me four craftsmen.<a href="#FN13" class="notemark">*<span class="popup">Probably blacksmiths or metal-workers. </span></a>   
-“What are these men coming to do?” I asked.  
+Then I looked and saw four animal horns.
+“What are these?” I asked the angel I was talking to. “These are the horns that scattered Judah, Israel, and Jerusalem,” he replied.
+Then the Lord showed me four craftsmen.
+“What are these men coming to do?” I asked. The angel replied, “The four horns—these nations—scattered Judah, humbling the people so that they could not lift up their heads. These craftsmen have to come to terrify these nations, and to destroy them—those who used their power against the land of Judah, scattering the people.”
 Then I looked again and I saw a man with a measuring line in his hand.
 “Where are you going?” I asked him. “I'm going to Jerusalem to measure its width and length,” he replied.
 The angel I was talking to came forward and another angel came to meet him
@@ -23103,10 +22979,6 @@ Sing in celebration, people of Zion, for I am coming to live with you, declares 
 Many nations will become believers in Lord on that day, and they shall be my people. I will live among you, and you will know the Lord Almighty has sent me to you.
 The people of Judah will be the Lord's special people in the holy land, and he will once again choose Jerusalem as his special city.
 Be silent before the Lord, everyone, for he has risen from the holy place where he lives.
-
-
-
-
 Then the Lord showed me Joshua the high priest standing before the angel of the Lord, and Satan standing on his right accusing him.
 And the Lord said to Satan, “The Lord rebukes you Satan. I, the Lord who has chosen Jerusalem, rebuke you. Isn't he like a half-burned stick snatched from the fire?”
 Joshua was wearing filthy clothes as he stood in front of the angel.
@@ -23333,18 +23205,12 @@ From now on we'll say that the proud are blessed. Evil people do well, and nothi
 Then those who truly respected the Lord spoke to each other, and the Lord heard what they said. A scroll of remembrance was written in his presence of those who respected the Lord and paid attention to him.
 They shall be mine, says the Lord Almighty, my prized possession on the day when I take action. I will treat them kindly, as a father treats an obedient son.
 Then you will once again be able to distinguish those who do right from those who do wrong, between those who serve him and those who don't.
-
-
-
-
-
-
-Watch out! The day is coming—it burns like an oven—when the proud and the wicked will be burned like straw. When that day comes they will be completely burned up, root and branch, says the Lord Almighty.   
-But for those who have reverence for me, the sun of God's salvation will rise with healing in its wings, and you will be set free, leaping like calves released from their stalls.   
-You will trample the wicked as ashes under your feet on the day when I take action, says the Lord Almighty.   
-Remember the law of Moses my servant that I commanded him and all Israel to follow—all the instructions and ceremonies I gave on Mount Sinai.<a href="#FN1" class="notemark">*<span class="popup">Literally, “Horeb.”</span></a>   
-Look! I am going to send Elijah the prophet before the day of the Lord arrives, the great and terrifying day.   
-He will restore harmony between parents and children, and if that does not happen, I will come and strike the land with a curse.   
+Watch out! The day is coming—it burns like an oven—when the proud and the wicked will be burned like straw. When that day comes they will be completely burned up, root and branch, says the Lord Almighty.
+But for those who have reverence for me, the sun of God's salvation will rise with healing in its wings, and you will be set free, leaping like calves released from their stalls.
+You will trample the wicked as ashes under your feet on the day when I take action, says the Lord Almighty.
+Remember the law of Moses my servant that I commanded him and all Israel to follow—all the instructions and ceremonies I gave on Mount Sinai.
+Look! I am going to send Elijah the prophet before the day of the Lord arrives, the great and terrifying day.
+He will restore harmony between parents and children, and if that does not happen, I will come and strike the land with a curse.
 This book is the record of Jesus the Messiah, the son of David, the son of Abraham, beginning with the family line:
 Abraham was the father of Isaac; and Isaac the father of Jacob; and Jacob the father of Judah and his brothers;
 and Judah the father of Perez and Zerah (their mother was Tamar); and Perez the father of Hezron; and Hezron the father of Ram;
@@ -27825,8 +27691,7 @@ Since these facts can't be denied, you should stay calm—don't do anything rash
 You have brought these men here, but they haven't robbed any temples or blasphemed against our goddess.
 So if Demetrius and the other craftsmen have a complaint against anyone, then go to the authorities and the courts. They can press charges there.
 If there's anything else, it can be taken to the legal assembly.
-In fact we ourselves are in danger of being accused of being responsible for this riot today, since there was no reason for it, and we can't justify why it happened.”
-When he had finished speaking, he dismissed the crowd.   
+In fact we ourselves are in danger of being accused of being responsible for this riot today, since there was no reason for it, and we can't justify why it happened.” When he had finished speaking, he dismissed the crowd.
 Once the uproar had died down, Paul called the believers together and encouraged them. Then he said goodbye, and left for Macedonia.
 He passed through the area, sharing many words of encouragement with the believers there, and then traveled on to Greece.
 After he had spent three months there and just as he was about to sail to Syria, it was discovered that the Jews were plotting against him. So he decided to return through Macedonia.
@@ -29257,7 +29122,6 @@ That is why I write about this while I'm not with you, so that when I am with yo
 Finally, brothers and sisters, I say goodbye. Continue to improve spiritually. Encourage one another. Be in agreement. Live in peace, and the God of love and peace will be with you.
 Greet each other with Christian affection.
 All the believers here send their greetings.
-May the grace of the Lord Jesus Christ, the love of God, and the communion of the Holy Spirit be with you all.   
 This letter comes from Paul, an apostle not appointed by any human organization or human authority. Quite the contrary: I was appointed by Jesus Christ and God the Father who raised Jesus from the dead.
 All the brothers and sisters here with me join in sending this letter to the churches in Galatia.
 May the grace and peace of God the Father and our Lord Jesus Christ be with you!

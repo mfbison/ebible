@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Paerani ijeekawitani Jesokirishito jaka kipatsikika. Tekirani ijeekini jaka, ijeekini itakaantaworini ichariniiteni Iraviirini eejatzi Awaraamani. Iroñaaka nojankinateeyemironi iwaeropaeni riraga ichariniiteni riraga Jesokirishito.
 Eenironi ijeekini paerani rirori Awaraama, iinani otzimiri itomini iitachari Ijaaka. Itomini irira rirotaki Jakoowo. Itomipaenini rirotaki Joraa eejatzi rirentzipaeni.
 Itomini riraga Joraa rirotaki riraga Paareshi eejatzi Shaari. Rinironi irirapaeni owaero Tamaara. Itomini riraga Paareshi iwaero Eshiroomo. Itomini irira rirotaki Araami.
@@ -27825,8 +27691,7 @@ tekatsi kantatsini tee kyaaryoopero iroka nokantakiri. Kameetha iroñaaka pimaer
 Irika pamakiri, tekatsi ikantero opanko, eejatzi tee ikantzimatziro atajorentsite.
 Eeniro eejatzi irika Rimiiteyo, ikaateeyirini paashini antzirori peraata. Ikowakirika ikantakotante apaani, kameetha raaneeri janta kantakotantatsiriki, roojatzi riyotaawakagaeyani janta. Intsipaete riyaatanaki janta ikantakowentawakaya.
 Eenitatsirika paashini pikowakiri piyoteri, ari pikanteri iinja riraga iyotaawakaachari, ipiyoteeyakanira.
-Jaka iroñaaka apiyoteeyakani, akijathatawakagaeyakani. Ikantakotashiteekari akijeeyakirini awinkatharite, roojatzi tekatsi akantya akantakowenteeya aaka.
-Ikanantawori iroka, rotyaanteeyeerini maawaeni piyoteencharipaeni:  
+Jaka iroñaaka apiyoteeyakani, akijathatawakagaeyakani. Ikantakotashiteekari akijeeyakirini awinkatharite, roojatzi tekatsi akantya akantakowenteeya aaka. Ikanantawori iroka, rotyaanteeyeerini maawaeni piyoteencharipaeni: —Iroñaaka, pipitsimaryagaeyaneeni, piyaateeyeni pipankokipaeni.
 Ari imaeriiyanakini ejeesojatzi. Roojatzi rirori Paaworo ikaemaeyirini aapatziyeeyaririni Jesoshi, riyotaaperoeyirini. Roojatzi riyaatanee, rowaaganaa Masherooniyaki.
 Janta osheki ikinakinayitanakini, osheki riyotaantayitanakini. Roojatzi rareetantanaka Kireeshiyaki.
 Ikaatzi 3 kashiri ijeekapaaki. Rooteentsi rotetyaawomi pitotsi riyaatantyaarimi Shiiryaki. Roojatzi riyotakotantakariri joriiyo rajaryaawitakari rowamaerimi. Roojatzi ikenkithashiryaantanaka: —Nopiyaneeta janta Masherooniyaki.
@@ -29257,7 +29122,6 @@ Rootaki noshintsithateeyantzimirini nojankinatakimiro iroñaaka, roojatzi aririk
 Noweyaantaneemiro, noyemijantzinkarite, niwethateeyaneemini, nokowaki piweshiryaawenteeyaarini Jesokirishito. Pikenkithashireeyani, eero papiiteero eejatzi kaari kameethatatsi. Piweshiryaakaawakagaeyaani, paakameethatawakagaeyaani, roojatzi kijokiro rowaemi Tajorentsi. Tema osheki inintaperoeyakaeni, kameetha ijeekakagaeyakaeni.
 Piwethatawakaeya, paakameethataperotawakagaeyaani.
 Riwethateeyimini maawaeni ayemijantzinkarite jaka.
-Nokowaki iroñaaka ineshironkaeyemini Awinkatharite Jesokirishito, inintashireeyakimini Pawa Tajorentsi, eejatzi ikithaatakaakimiro Ishire pijeekanteeyaarini kameetha.  
 Nokoyi nowethatemi noyemijantzinkarite tsikarika pikanta pijeeki janta Karaashiyaki. Naaka jaka Paaworo jankinatzimirori iroka. Tee naaka rotyaantanewo atziri, tee ikantana atziri: “Pikenkithatakoteri Jesoshi”, inta otyaantakinari rirotaki Jesokirishito, nokenkithatakaapiintziriri atziri. Eejatzi Ashitariri rotyaantakina: riraga piriinteeriri. Nokaateeyakirini jaka aapatziyariripaeni, notyaanteeyakimironi iroka jankinarentsi eerokapaeni.
 <range>
 Nokantapiintziri Pawa Tajorentsi: “Pineshironkaeyerini karaashiyajatzi, pijeekakagaeyerini kameetha”; eejatzi rirori nokantapiintziri Awinkatharite Jesokirishito.

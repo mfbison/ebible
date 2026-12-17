@@ -7127,38 +7127,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Akeyaꞌvilagamo agoti gemo neꞌafiya vayaꞌmogimo Isaleli vayaꞌaiteꞌmo yagaiꞌa apateꞌnae. Ani afinaꞌmo lusi kava huꞌa neꞌyafeꞌmo kafu huꞌnaya afinaꞌmo afole aiꞌnigeno mago vekamo Metelehamu taonimo hanetegeno Yuta kotegamo maiꞌniya vekamo ataleno aꞌaꞌe mafaꞌneꞌalaꞌeꞌmo apavaleteno hageꞌa uꞌa Movapu kotegamo maiꞌnae.
 Ani vekamo agiꞌamo Elimelekiꞌae, aꞌamo agiꞌamo Neyomiꞌae, mafaꞌneꞌalaꞌmogani anakiꞌanimo Maloniꞌe Kiliyoniꞌene. Ani afamo anagaꞌmo Efalata nofi afamo anagane.
 Apakaemo Movapu kotegamo uꞌa maiꞌneꞌapaeꞌmo Elimelekiꞌa ago falitegeꞌapaeꞌmo Neyomiꞌa agaiꞌageꞌmo mafaꞌneꞌalaꞌeꞌmo magokepi lokaeꞌa maiꞌnae.
@@ -7244,48 +7212,6 @@ Pelesi aginago vayaꞌmogi apakiꞌapimo haneꞌniye. Ani vayaꞌai apakiꞌapim
 <range>
 <range>
 <range>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -14015,14 +13941,6 @@ Inagi Yu vekamo Motekaiꞌa kini vekamo Sekisi napa tuꞌamo maiꞌnigeꞌapae�
 
 
 
-
-
-
-
-
-
-
-
 Gotifeꞌmo mono nosaya vayaꞌmogimo apakesamo afiteꞌapaeꞌmo, ina kateꞌmo viyo, huꞌa nehaya kateꞌmo umenitata osuge hosu kavaꞌmo nehaya vayaꞌmo neꞌvaya kateꞌmo uꞌa he tiꞌa oꞌmaige mono katefeꞌmo, afa kane, huꞌa huteꞌa huꞌa faipa huꞌa neꞌataya vayaꞌeꞌmo magokepi lokaeꞌa itopaleꞌmo oꞌmaige huꞌa neꞌmaiya vayaꞌmogimo Goti aulagaleꞌmo alagepa huꞌa maiꞌnayanageꞌa afaꞌa apamogaga aigae.
 Ani agufa kavaꞌmo nosayaꞌmonanafa Ala kava neꞌmo keꞌaepa geꞌalefekeꞌmo amuse huteꞌa apamogaga neꞌaiye. Apakaemo felugaꞌe haniꞌilagaꞌeꞌmo keꞌaepa geꞌaekeꞌmo apakesa afifi huꞌa neꞌmaiye.
 Apakaemo ani agoꞌnanena folagapiꞌmo fai maleꞌniya yosamoꞌmo alagamo neꞌaeya afinaꞌmo alagamo neꞌaesigenoꞌaeꞌmo haitaꞌamo falu noteya yosagana huꞌa maiꞌnae. Muki aliꞌnaya aliꞌyaꞌapimoꞌmo alagepa huno afole neꞌaiye.
@@ -14041,6 +13959,7 @@ Kalipa mopaletiꞌmo alo nehaya samomo kayotetiꞌmo amagiꞌnageno aino atagino
 Ani ge huꞌniyaꞌmofeꞌmo kini vayaꞌmogitapae, huꞌna, alagepa hutapa afiyo. Ma mopafiꞌmo neꞌyagaiya vayane, huꞌna, ehetapiye.
 Lapakaemo koli nehutapaekeꞌmo Ala kava neꞌmo aliꞌyaꞌamo aliyo. Atete nehutapaekeꞌmo lapamogaga aiyo.
 Mafaꞌneꞌamo haetapa neyo. Fiku yanageno aipamo aiseꞌamo leno lapateteno lapamagisigetapa kateꞌmo asagautapa aigayanagi. Agaepiꞌmo eꞌa fala kiꞌa neꞌmaiya vayaꞌmogimo Goti aulagaleꞌmo alagepa huꞌa maiꞌnayanageꞌa afaꞌa apamogaga aigae.
+
 Ala kava nene, huꞌna, Vaehae, kame vayaꞌnimo magoꞌe magoꞌe huꞌa asole vayaꞌmo afole neꞌaiye. Asole vayaꞌmo natale uꞌa kame huꞌa neꞌnatae.
 Apakaemo nagaefeꞌmo, Gotiꞌa ha oꞌmaegaiye, huꞌa nehae.
 Nehayaꞌmonanafa Ala kava nene, kagaemo haleguꞌnimo maiꞌnane. Kagaekeꞌmo naha maeꞌnanageꞌna aeꞌna neꞌapakasove. Kagaekeꞌmo alika he tika neꞌnatana vekamo maiꞌnane.
@@ -14149,7 +14068,6 @@ Ala kava nene, Ala kava netimogae, huꞌna, ma mopafi muki haopalegatiꞌmo ala 
 
 
 
-
 Nagaemo hakumo alino ataleno yagaino natesiyafeꞌmo Ala kava nepiꞌmo uꞌna fala nekuvaꞌmofeꞌmo na agufa gemo, namagana huka avelegamo halelika kaune ho, hutapa naha paigae.
 Ago, hosu vayaꞌmogimo alagepa apaipa vayaꞌmo hapaesayafeꞌmo atiꞌapimo yagaiteꞌa kevemo aliꞌa yagailiꞌa haniꞌilagamo neꞌvae.
 Faino ateꞌniya yaꞌmo aliꞌa halagape vaiꞌa atalesayana alagepa vayaꞌmogimo na kava hugae.
@@ -14157,6 +14075,7 @@ Gotiꞌa kokuꞌnapiꞌmo maiꞌnenoꞌaeꞌmo aote mono noꞌafiꞌmo fai mai�
 Ala kava neꞌmoꞌa alagepa vayaꞌmo apamalageka nehiyaꞌmonanafa hosu vayanagi vayaꞌmo apamagisayafeꞌmo hapauꞌniya vayaꞌenagi huno aipafatiꞌmo alagi ohauꞌniye.
 Agaemo apakaetegamo ko aigekana huno aneꞌai nofikana yaꞌmo yaga augiye. Atagi atafiꞌmo kae malefa yafanagi amuko yasimogi huno hetamaꞌapimo haneꞌniye.
 Na agufa kavafeꞌmo hauꞌniyanagenoꞌaene. Ala kava neꞌmo fatago vekamo maiꞌnenoꞌaeꞌmo fatago kavafekeꞌmo hauꞌniyaꞌmofeꞌmae. Alagepa kavaꞌmo nehaya vayaꞌmogimo haiꞌa augosafiꞌmo agegae.
+
 Ala kava nene, huꞌna, Hemenimo kagaefekeꞌmo mono nehaya vayaꞌmo oꞌmaiꞌnayaꞌmofeꞌmo laha mao. Ma mopafi vayapatiꞌmo fatago vayaꞌmo ago faliꞌa hano huꞌnae.
 Muki vayaꞌmogimo afa gegeꞌmo hapa nepaiye. Aigofe geletiꞌmo huꞌa hapaoke nehae.
 Ala kava neꞌmoꞌa aigofe gemo huteꞌa huꞌa hapaoke nehaya vayaꞌmo kayoꞌmo apamigiye. Ala apakimo alisayafeꞌmo ge nehaya vayaꞌmo alagi alino hano huno apatalegaiye.
@@ -14165,7 +14084,6 @@ Ala kava neꞌmoꞌa hunoꞌaeꞌmo, apakaemo kagemi yaꞌapimo oꞌmaleꞌnaya 
 Ala kava neꞌmo geꞌamo alagi lama geꞌageꞌmo haneꞌniye. Vayaꞌmogimo siluva yafaꞌmo aliꞌa atafiꞌmo seveni afinaꞌmo kaete kaete huꞌa kaeꞌnagenoꞌaeꞌmo muki oꞌaniꞌya faiꞌniya yaꞌamo leno hano huno ataleꞌnigeno siluva yafaꞌageꞌmo alino afole neꞌaiya kava huno Goti geꞌamo alagi lama geꞌageꞌmo haneꞌniye.
 Ala kava nene, huꞌna, yagaika latesanageta alagepa huta maigune. Muki afinaꞌmo laha maesanageꞌapaeꞌmo hosu vayaꞌmogi olatafaugae.
 Alagi hosu kavaꞌmo nehaya vayaꞌmogimo ala apakimo neꞌaligeꞌapaeꞌmo hosu vayaꞌmogimo muki haopalegamo umenitata nehae.
-
 
 
 
@@ -14210,6 +14128,7 @@ Hapaesayafeꞌmo yagaiꞌa maiꞌnaya laiyonigana huꞌa maige fala kino maiꞌn
 O Ala kava nene, huꞌna, he tika eka apakaeꞌeꞌmo fotu nehukaeꞌmo mopafiꞌmo alika yaga auka apatalo. Kagaemo naipekaletiꞌmo hosu vayaꞌai apayapatiꞌmo nagufamo alika katika nato.
 O Ala kava nene, huꞌna, kayatetiꞌmo ma mopafi vayaꞌai apayapatiꞌmo nagufamo alika katika nato. Ma mopafikeꞌmo hetamaꞌapimo haneꞌniye. Kagaemo fala kino haneꞌniya alagepa yakamo alika neꞌapaminagenoꞌaeꞌmo apakupafiꞌmo havai teꞌniye. Mafaꞌneꞌapimo neꞌyaꞌmoꞌa apamu paeꞌniye. Apakaemo kagemi yaꞌapimo neꞌatalageꞌapaeꞌmo nute mafaꞌneꞌapimogi neꞌaliye.
 Kagemi yaꞌapimo neꞌaliyaꞌmonanafa nagaemo fatago kavakamo aliꞌnovanageꞌna kaugosafiꞌmo kagegauve. Nagaemo naupatiꞌmo he tiꞌna kagaekana huꞌna maiꞌneꞌnaeꞌmo magoꞌe kavafeꞌmo nahaꞌye osugiye.
+
 
 
 
@@ -14331,7 +14250,6 @@ Ala kava neꞌmo kini vekamo maiꞌnenoꞌaeꞌmo muki alu nofi vayaꞌaiteꞌe 
 Ma mopafiꞌmo alagepa huꞌa neꞌmaiya vayaꞌmogimo neꞌyaꞌmo neteꞌa agaefeꞌmo mono hugae. Muki vayaꞌmogi apakaiꞌapimo afaꞌa hapa oꞌmaeꞌa faligefe huꞌnisaya vayaꞌmogi apaleꞌyamo faiꞌa ape huꞌa maigae.
 Afole aisaya vayaꞌmogimo aliꞌyaꞌamo aligae. Vayaꞌmogi aliꞌa oꞌapateꞌnayanageꞌa henagaꞌamo afole aisaya vayaꞌaifeꞌmo Ala kava nefeꞌmo ava gemo huge lagufamo alino katino lateꞌniye huꞌa huge huꞌa maigae.
 <range>
-
 Vayaꞌmogimo sipisipileꞌmo yagaiꞌa neꞌapataya kava huno Ala kava neꞌmoꞌa yagaino neꞌnateyanageꞌna mago yafeꞌmo alagi kafu osuguve.
 Agaemo sipisipi anagaꞌmogimo muki hegafatalili kahaumo neꞌnaya yategamo alino havaeno neꞌnate. Uno hogoteteno navalelino age noꞌaiya ani haigiꞌale ani haigiꞌaleꞌmo neꞌviye.
 Nagupi mafaꞌnemoꞌmo halate alino alagepa huno neꞌate. Agaemo agiꞌalefeꞌmo fatago kavaꞌmo hisuvafeꞌmo alu kate alu kateꞌmo navalelino neꞌviye.
@@ -14487,6 +14405,7 @@ Alagepa vayaꞌmogitapae, huꞌna, Ala kava nefekeꞌmo lapamogaga aitetapa amus
 
 
 
+
 Nagaemo Ala kava nefekeꞌmo muki afinaꞌae afinaꞌaeꞌmo hao ke hegauve. Agiꞌaleꞌmo aliꞌna asaga huge huge huꞌna maiguve.
 Agiꞌaleꞌmo aliꞌna asaga huꞌna atesugeꞌapaeꞌmo apakufamo aliꞌa afepi neꞌataya vayaꞌmogi afiteꞌapaeꞌmo apamogaga aigae.
 Nagaegiꞌeꞌmo hutaeꞌmo, Ala kava neꞌmo ala agi vekamo maiꞌniye, huta magokepi higetao. Agiꞌaleꞌmo magokepi alita asaga higetao.
@@ -14550,7 +14469,6 @@ Maige maige huta maisuna kavaꞌmo aepa vekamo maiꞌnane. Ha le yakamoꞌmo aen
 Kageꞌnaya vayaꞌmo oꞌapataleka magoꞌe huka kahau kayamopafiꞌmo kahaino. Api kavaꞌmo nehaya vayaꞌaitegamo alagepa kavaꞌmo huvo.
 Himuꞌnamuꞌmo nehaya vayaꞌmo nagaetegamo oꞌmesayafeꞌmo esaya kateꞌmo kaꞌmo akani malo. Hosu vayaꞌmogimo aliꞌa nahafaiꞌa oꞌnatalesayafeꞌmo naha mao.
 Ageyo, huꞌna, Gotiꞌa hosu vayaꞌmo apamagiꞌnigeꞌa mopafiꞌmo asagauꞌa aiteꞌa havaeꞌa maiꞌnae. Halate he otigae.
-
 Hosu vayaꞌmogi nehaya kavaꞌapieꞌmo lapakesa alaꞌamo afitetapa lapausoli osiyo. Hosu kavaꞌmo nehaya vayaꞌaifeꞌmo alagepa kavaꞌmo huꞌa neꞌmaiyanageta apakaekana huta maigesune, hutapa osiyo.
 Kahaumo malage huno leno falu neteya kava huꞌa malage huꞌa falu tegae. Aise yosamo neꞌvaiya kava huꞌa vaigae.
 Ala kava nefekeꞌmo lapakesamo afita fatago hutetapa alagepa kavaꞌmo higenoꞌao lapa maesigetapa ma mopafiꞌmo alagepa hutapa maigayanagi.
@@ -14591,6 +14509,7 @@ Lapakaemo alagepa vayaꞌmo aulu hapaetapa apaketetapaeꞌmo fatago vayaꞌmo ap
 gemo amagiꞌa neꞌatalaya vayaꞌmo alagi alino hano huno apatalegaiye.
 Ala kava neꞌmoꞌa fatago vayaꞌai apakufamo alino katino neꞌapateya kavaꞌamo aepa vekamo maiꞌniye. Hanageke yaꞌmo afole neꞌaiya afinaꞌmo himamuꞌaletiꞌmo hapa neꞌmae.
 Apakaemo Ala kava nefekeꞌmo apakesamo afiꞌa fatago nehayaꞌmofeꞌmo hatu maeno apateteno hosu vayaꞌai apayapatiꞌmo apavalelineno apakufamo alino katino neꞌapate.
+
 Ala kava nene, huꞌna, kaipamo leka neꞌnatekaeꞌmo ge oꞌnahauvo. Kaipamo leka neꞌnatekaeꞌmo oꞌnamagiyo.
 Kevekaletiꞌmo nahaeꞌnanageno eno nagufafiꞌmo haniꞌnigekaeꞌmo kayatetiꞌmo namagiꞌnane.
 Kaipamo leka nateꞌnanaꞌmofeꞌmo nagufamoꞌmo alagi kanale nosiye. Hosu kavaꞌmo huꞌnovaꞌmofeꞌmo nayamufaꞌnimoꞌa alagi lokiya noꞌvaiye.
@@ -14779,7 +14698,6 @@ Falisiya afinaꞌmo kagemi yaꞌamo alinino oꞌugiye. Muki konali yaꞌamoꞌa 
 Afaꞌa maiꞌnenoꞌaeꞌmo agaiꞌaeꞌmo alagepa huka maiꞌnananageka afaꞌa kamogaga aigane, huno nehiye. He, lapakaitapimo alagepa hutapa lapa maesageꞌapaeꞌmo vayaꞌmogimo ala lapakitapimo lapamigae.
 Ani vekamoꞌa aginago vayaꞌmo maiꞌnaya kotegamo lamino hanipiꞌmo maiꞌnenoꞌaeꞌmo ha le yaꞌmo oꞌagegaiye.
 Ala apakimo aliteꞌa alagepa huꞌa ageteꞌa oꞌafiꞌnisaya vayaꞌmo afumo nefaliya agufa afugana huꞌa maiꞌnae.
-
 Gotiꞌa Ala kava neꞌmo lokiyaꞌage vekamoꞌa ge huꞌniye. Agaemo yegemo haine neꞌeya kotegamo maiꞌnaya vayaꞌe yegemo lamino nefaleya kotegamo maiꞌnaya vayaꞌefeꞌmo keya aeno ge huꞌniye. Muki ma mopafi vayaꞌaifeꞌmo keya aeno ge huꞌniye.
 Gotiꞌa Saiyoni taonimo hogote konali taonifatiꞌmo aeno ha legaiye.
 Gotitimoꞌa eminenoꞌaeꞌmo ge osuno afaꞌa oꞌmaigiye. Atamo lelino uno hogotetesigeno eminegaiye. Lusi yasimo alige ko aige hulino haopaꞌaleꞌmo egaiye.
@@ -14803,6 +14721,8 @@ Itopaleꞌmo maiꞌnetapaeꞌmo konagatapimogifeꞌmo apakamelaga gemo nehae. La
 Ani agufa kavaꞌmo huꞌnageꞌnaeꞌmo ge osuꞌna afaꞌa maiꞌnove. Lapakaemo nagaefeꞌmo, lagaekana huno maiꞌniye, hutapa lapakesamo afiꞌnayaꞌmonanafa hosu kavaꞌmo huꞌnae, huꞌna lapa paiguve. Nagaemo hosu kavatapimo lapaulagaleꞌmo aliꞌna kale kaeꞌna lapave liguve.
 Gotifeꞌmo lapake kaniꞌnisiya vayaꞌmogitapae, huꞌna, geꞌnieꞌmo lapakesa afifi hutapa maiyo. Fiku yanageꞌna lapaeꞌna katali katalu hisugeꞌapaeꞌmo lapa maesaya vayaꞌmo oꞌmaigae.
 Nagaefeꞌmo, alagepa kavaꞌmo huꞌniye, huꞌa nehaya vayaꞌmogimo ala nagiꞌnimo neꞌnamiye. Nehaya kavaꞌapilefeꞌmo apakesa afifi huꞌa maiꞌnisaya vayaꞌmo Gotiꞌa apakufamo alino katino neꞌapateya kavaꞌamo aliꞌna apave liguve.
+
+
 O Gotiyo, huꞌna, kahau kayamopafiꞌmo kahauꞌnigeka hapa neꞌmana kava huka kahau huka nato. Lusi kava huka kahau huka neꞌapatana kava huka gekamo amagiꞌna neꞌatalova kavaꞌnimo aeka kalo paeka atalo.
 Muki hosu kavaꞌnimo alagi aeka kalo paeka atalo. Hosu kavaꞌnimo alika ataleteka alika alagepa huka nato.
 Nagaemo ma hosu kava huꞌnove, ina hosu kava huꞌnove, huꞌna aeꞌna hakalo nehuve. Nagaemo hosu kavaꞌnimo ageꞌnogenoꞌaeꞌmo muki afinaꞌmo ani hosu kavaꞌnimoꞌmo naulagaleꞌmo afole neꞌaigeꞌna neꞌagove.
@@ -14822,7 +14742,6 @@ Nagaemo ofalinimo kamisuvafeꞌmo kahauꞌniyesinana kamuvesine. Nagaemo afumo a
 Afu ofalinimo kamisuvafeꞌmo okahauꞌnifa naipamo aino atalagausiyafekeꞌmo kahauꞌniye. O Gotiyo, huꞌna, apaipamo aliꞌa afepi ateteꞌa apaipamo aliꞌa afe nelaya kavafeꞌmo kahauꞌniye.
 Saiyoni kotega vayaꞌaifeꞌmo kagesamo afiteka hapa mao. Yulusalemu taonifi yafa lafi kegiꞌyamo halate hisayafeꞌmo hapa mao.
 Ani kava hisanageꞌapaeꞌmo alagepa ofalinimo atafi nekaya ofalinimo kamisageka amuse huka apategane. Ani afinaꞌmo ve pulumakamo amagiꞌa hiꞌyalamuteꞌmo atafiꞌmo kaeꞌa kamigae.
-
 
 
 
@@ -15134,7 +15053,6 @@ Aliꞌyakamo neꞌaliya vayaꞌai apakinago vayaꞌmogi ani mopamo alisageꞌa G
 
 
 
-
 O Gotiyo, huꞌna, kagaemo kini vekamo alagepa aipa agesamo alika amiꞌnegenoꞌao vayakaleꞌmo alagepa huno yagaino apateno. Fatago kavakamo alika kini vekamo mafaꞌneꞌamo amiꞌnegenoꞌao kagemi yaꞌapimo oꞌmaleꞌnisaya vayaꞌaiteꞌmo alagepa huno yagaino apateno.
 <range>
 Fatago kavaꞌaletiꞌmo yagaino apateꞌninageꞌa aise aveleꞌe alopa aveleꞌeꞌmo maiꞌnaya vayaꞌmo alagepa huꞌa maisageno hoyaꞌapifatiꞌmo alagepa neꞌyaꞌmo afole aigiye.
@@ -15400,6 +15318,7 @@ Ateꞌnigeno Neviniꞌa aliꞌyaꞌalefekeꞌmo agesamo afiteno alagepa huno yag
 
 
 
+
 Ala kava nene, huꞌna, muki vayaꞌaiteꞌmo yagaika neꞌapatana vekae. Nagaemo maiꞌnanatega mono nokaeꞌmo lusi kava huno neꞌnahaiye.
 Nokafiꞌmo maisuva yafeꞌmo lusi kava huno naipamoꞌmo nehaiye. Muki nagufamoꞌe naipa nagesafatiꞌeꞌmo afaꞌa neꞌmaiya Gotifekeꞌmo nehaiye.
 Aise nama anagaꞌmogi apanoꞌmo kiteꞌa maiꞌnageꞌapaeꞌmo kisaveꞌyavemogi apanoꞌmo haneꞌnigeꞌa apamuꞌmo maleteꞌa aiꞌa apalo atiteꞌa neꞌyagaiye. Nokafiꞌmo neꞌmaiyaꞌmonanafa muki vayaꞌaiteꞌmo yagaika neꞌapatana vekae, huꞌna, kini vekaꞌnimo Gotiꞌnimogae, huꞌna, nokafiꞌmo oꞌmaiꞌneꞌna ofalinimo kamisuva hiꞌyalamukaleꞌmo ofalinimo nehaya hiꞌyalamukaleꞌe hiꞌyalamukaleꞌefeꞌmo nagesamo neꞌafuve.
@@ -15443,7 +15362,6 @@ Fatago kavaꞌmo hogoteno neꞌvisigenoꞌaeꞌmo agaemo egaiye. Fatago kavaꞌa
 
 
 
-
 Gotiꞌa taoniꞌamo aoteꞌmo hu maleꞌniya aveleꞌale aveleꞌaleꞌmo faino ateꞌniye.
 Ala kava neꞌmoꞌa Yekopu aginago vayaꞌamogimo noꞌapifi noꞌapifiꞌmo apaote apaote huꞌa maiꞌnaya vayaꞌaifeꞌmo hau ayamopafiꞌmo hauꞌniyaꞌmonanafa Saiyoni mono no yafa lafi kegiyafiꞌmo magokepi lokaeꞌa maiꞌnaya vayaꞌaifeꞌmo magoꞌe huno hau ayamopafiꞌmo hauꞌniye.
 Gotiꞌa agaiꞌa taonifatiꞌmo ha le konali yaꞌamo mago vayaꞌmo alino apave liꞌnigeꞌa ageteꞌapaeꞌmo ava gemo nehae.
@@ -15451,6 +15369,7 @@ Nagaemo, Isipi kotega maiꞌnaya vayaꞌe Mamiloni kotega maiꞌnaya vayaꞌmogi
 Apakaemo, ani vayaꞌe ani vayaꞌeꞌmo Gotiꞌa taoniꞌafiꞌmo apavaleno apateꞌniye, huꞌa hugae. Anaga hogote vekamoꞌmo agaiꞌamo ani taonimo alino lokiya vaino atesigeno afaꞌa hanege hanege huno hanegaiye.
 Ala kava neꞌmoꞌa agaiꞌa taonifiꞌmo apavaleno apateꞌniya vayaꞌai apakiꞌapimo mukufiꞌmo avoꞌmo kae malegaiye.
 Yokemo huꞌnaya vayaꞌmogimo, muki yaꞌamo aepa vekamo maiꞌnanagetaeꞌmo kagaetegatikeꞌmo muki yaꞌamo neꞌalune, huꞌa yokemo nehae.
+
 
 
 
@@ -15522,7 +15441,6 @@ Ala kava nene, huꞌna, Hogoteka Nevinifeꞌmo kahau kayamopafiꞌmo kahauꞌnig
 Ala kava nene, huꞌna, aliꞌyakamo neꞌaliya vayakaeꞌmo huꞌa faipa huꞌa neꞌapataya kavafeꞌmo kage okanika kagesamo afiyo. Muki asole vayaꞌmogimo huꞌa faipa huꞌa nelatageꞌnaeꞌmo naipamoꞌmo lusi kava huno kana nehiye.
 O Ala kava nene, huꞌna, kame vayakamogi huꞌa faipa huꞌa lateꞌnae. Apakaemo uvelimo faleka ateꞌnana vekamoꞌa nehiya kavafeꞌmo huꞌa faipa huꞌa ateꞌnae.
 Ala kava neꞌmo alagepa huno maino. He, Lama ge. Lama ge.
-
 Ala kava nene, huꞌna, lagaemo afole aige afole aige huta neꞌmaunagekaeꞌmo kagaemo muki afinaꞌmo notigana huka maiꞌnane.
 Akeyaꞌvilaga aveꞌe ma mopaꞌeꞌmo alo osuꞌnana afinaꞌmo hogoteka maiꞌnananageka maige maige huka alagi maigane.
 Kagaemo vayaꞌaifeꞌmo, halate mopamo alita hamaleyo, huka huteka nefaligekaeꞌmo mopamo alika hamaleka neꞌapatane.
@@ -17687,7 +17605,6 @@ Lapavamusamo neꞌaiya vayaꞌmogitapae, huꞌna, Ala kava neꞌmo agiꞌaleꞌm
 
 
 
-
 Mani yokemo Salomoniꞌa avoꞌmo kae maleꞌniya yokemoꞌmo muki yokeꞌamo ago aeno agaseꞌniye.
 Nagaefeꞌmo kahau kayamopafiꞌmo kahauꞌniya kavaꞌmoꞌa alagepa nofi alagafati aniꞌmoꞌa nehiya agufa hagaꞌamo ago aeno agaseꞌniyaꞌmofeꞌmo yafayaꞌmo huka natesanafeꞌmo neꞌnahaiye.
 Asole alagepa atumo neꞌaiya uveliletiꞌmo kagufaleꞌmo fale maleꞌnanageno kagufalegatiꞌmo alagepa atumo neꞌaiye. Kagikamoꞌmo alagepa atuꞌmo neꞌaiya aniꞌmo aino lakiꞌniya anikana huno haneꞌneno alagepa atumo neꞌaiyaꞌmofeꞌmo veꞌeꞌmo magokepi lokaeꞌa ohavaeꞌnaya aꞌmafaꞌne anagaꞌmogimo kagaefeꞌmo hapau apayamopafiꞌmo nehapaiye.
@@ -17777,7 +17694,7 @@ Maiꞌnayaꞌmonanafa kaugoꞌyave namaꞌnimoꞌa aeno apakaseno haino hapaiꞌ
 Aulu neꞌnahaeya a kanomo ina laꞌae. Kaimoꞌa alagepa huno aeno ha lege yegemoꞌa alagepa huno aeno ha lege huno aeno ha neleya kava huno aulu neꞌnahae. Asole ati vayaꞌmogimo asole kalahauꞌmeꞌmo aliniꞌa neꞌvageꞌa apaketeꞌapaeꞌmo hapau neꞌaiya ati vayakana huno maiꞌniye, huno hapa paiꞌniye.
 Nagaemo kagoꞌmufilagatiꞌmo neꞌaeya yosa alagamo agesuvafeꞌmo lamiꞌna alagepa yosamoꞌmo alagamo neꞌaeya yosa hoyafiꞌmo maiꞌnove. Nofiꞌmo alagepa huno haneꞌnifi pamagalanati yosamoꞌa ause heꞌnifi huꞌna agesuvafeꞌmo lamiꞌnove.
 Nagesamo oꞌafiꞌnogenoꞌaeꞌmo malage huno nagupi mafaꞌnemoꞌa alino he tino nateꞌnigeꞌna aliꞌna namalagiteꞌnaeꞌmo visuvafeꞌmo nehuve. Hapauꞌnisiya vayaꞌnilefeꞌmo hosimoꞌmo halaulino neꞌviya talalagana huno alino ha maleno nateꞌniye, huno huꞌniye.
-Yulusalemu a kanomogae, huꞌa, Aika atagi neka eno. Kagaemo atagi neka egetao lagaemo kageno, huꞌa ha paiꞌnae.  
+Yulusalemu a kanomogae, huꞌa, Aika atagi neka eno. Kagaemo atagi neka egetao lagaemo kageno, huꞌa ha paiꞌnae. Yulusalemu a kanomo agesayana na agufa a kanomo agegae. Agaemo lole nofi ati vayakana huno maiꞌniya a kanomo agegae, huno hapa paiꞌniye.
 Kini vekamo aꞌmafaꞌneꞌamogae, huno, kagaemo kaiyaleꞌmo suꞌmo vaika aliꞌnana kaiyaꞌmoꞌmo magoꞌe huno kanale kaiyamo haneꞌniye. Kaumiꞌyamo aeno hapaiꞌniya yaꞌe kaleꞌyamo aeno hapaiꞌniya yaꞌeꞌmo alopa moniletiꞌmo miya nefaiya yafaꞌmo ani kava huno alagepa huno ageꞌniya vekamoꞌa alo huꞌniya yafakana huno haneꞌniye.
 Kagae kaipamo folagapiꞌmo mago kapugana huno haneꞌniye. Ani kapufiꞌmo nofi alagafati aniꞌmo havai teꞌniye. Kaipamo alagepa kanale kaipamoꞌmo ani kava huno vitimo aliniꞌeꞌa magokepi aliꞌa anupa huꞌa maleꞌnaya vitimo yaveyave ausemo folagapiꞌmo haneꞌniya vitigana huno haneꞌniye.
 Kagaemo lole nukalaꞌmoꞌa ani kava huno lole kanale afela afulaꞌmo lagoꞌya afela afulakana huno haneꞌniye.
@@ -17791,7 +17708,6 @@ Nagaemo nahau nayamopafiꞌmo neꞌnahaiya vekaꞌnimo aꞌamo maiꞌnogeno naga
 Nahau nayamopafiꞌmo neꞌnahaiya vekaꞌnimogae, huno, nagaeꞌeꞌmo magokepi lokaeka egetaꞌao malaga uguꞌae. Utaꞌa alu aise taonifiꞌe alu aise taonifiꞌeꞌmo havaegauꞌae.
 Havaetetaꞌaeꞌmo kotilamisiyapiꞌmo he titaꞌa nofi hoyalegamo utaꞌaeꞌmo nofiꞌmoꞌa ago ausisimo aeꞌnisifi auseꞌamo ago aino ata leꞌnisifi pamagalanati yosamoꞌa ago ause heꞌnisifigetaꞌa utaꞌa agegauꞌae. Maiꞌnetaꞌaeꞌmo nahau nayamopafiꞌmo neꞌnahaiya kavaꞌnimo aliꞌna kave liguve.
 Alagepa kahaumo ausemoꞌa alagepa atumo neꞌaiye. Nagaemo alagepa yosa alagamo aliꞌna muki yafa lafi kegiꞌya kate kipaꞌaleꞌmo maleꞌnove. Magoꞌamo akeyaꞌvilaga alige magoꞌamo hemenimo alige huꞌna aliꞌna anupa huꞌna maleꞌnove. Nahau nayamopafiꞌmo neꞌnahaiya vekaꞌnimogae, huno, kagaetefeꞌmo aliꞌna anupa huꞌna maleꞌnove, huno ha paiꞌniye.
-
 Nasaꞌnimoꞌa itaꞌnimo nuꞌaleꞌmo neꞌniya nasaꞌnimogagana huka maisanafeꞌmo nahauꞌniye. Nasaꞌnimogamo maiꞌnanesinana kumatega kageteꞌnaeꞌmo kahaeꞌna neꞌnesugenoꞌaeꞌmo mago vekamoꞌa ani kavafeꞌmo hosu agesamo afaꞌa oꞌafiyesine.
 Inagi nagaemo kagaemo kavaleliꞌna itaꞌnimo notegamo visugekaeꞌmo kagaemo alagepa huka afaꞌa alika naya malegane. Nagaemo nofi alagafati anipiꞌmo alagepa haga nehiya yaꞌmo aliꞌna ateteꞌna alo huꞌna kamiguve, huno ha paiꞌniye.
 Hoga ayatetiꞌmo nageyutega maleꞌneno lamaga ayatetiꞌmo nagufaleꞌmo natafauꞌniye.
@@ -17806,43 +17722,6 @@ Kini vekamo Salomoniꞌa nofi hoyaꞌamo Malihamoni kotega haneꞌniye. Agaemo h
 Hoyaꞌnimo nagaiꞌni hoyamo naulagaleꞌmo haneꞌniye. O Salomonigae, huno, vani tauseni siluva yafaꞌmo alitesanageꞌa hoyaleꞌmo neꞌyagaiya vayaꞌmogi tu hataleti tu hataleti huꞌa aligae.
 Hoyafiꞌmo neꞌmaina aꞌnimogae, huno, kagaeꞌeꞌmo magokepi lokaeꞌa maiꞌnaya vayaꞌmogimo kagemo neꞌafiye. Kagemo aigeꞌna afino, huno ha paiꞌniye.
 Nahau nayamopafiꞌmo neꞌnahaiya vekaꞌnimogae, huno, malage huka emikeno. Mago alagepa afela afumoꞌa alagepa atumo neꞌaiya yaꞌmo havai teno haneꞌniya avelegamo nagu nagu huno haine neꞌeya kava huka emikeno, huno ha paiꞌniye.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -22735,7 +22614,7 @@ Sipifiꞌmo aliꞌya neꞌaliya vayaꞌmogimo ani agiꞌnaleꞌmo visayafeꞌmo 
 Apakaemo Ala kava nefeꞌmo, Ala kava nene, huꞌa, Mani vekamo asagauta anipiꞌmo yaga auta atalegaunaꞌmofeꞌmo ani kavaꞌmo anonaꞌatimo alagi olategeta afaꞌa maino. Vayaꞌmo neꞌapamagiya vayaꞌmo agoti huka neꞌapatana kava huka agoti huka olato. Ala kava nene, Kagaemo ani kavaꞌmo alika lave liꞌnane, huꞌa ha paiteꞌa
 Yonaꞌmo asagauꞌa anipiꞌmo yaga auꞌa ataleꞌnagenoꞌaeꞌmo aniꞌmo aino holakau holakau osuno afaꞌa haneꞌniye.
 Sipifiꞌmo aliꞌya neꞌaliya vayaꞌmogi ani kavaꞌmo ageteꞌapaeꞌmo Ala kava nefeꞌmo lusi kava huꞌa koli huteꞌa afumo amagiꞌa Gotiꞌmo ofalinimo amiteꞌa mago alagepa kavaꞌmo hisayafeꞌmo magoke magoke vayaꞌmogi, ina kava hugune, ma kava hugune, huꞌa hute hute huꞌnae.
-Ala kava neꞌmoꞌa alopa noyamemo alino ateꞌnigeno uno aka huꞌneno Yonaꞌmo alino nakaitalegeno lamino loleꞌe magoꞌe felugaꞌe haniꞌilagaꞌeꞌmo noyamemo agupafiꞌmo maiꞌniye.   
+Ala kava neꞌmoꞌa alopa noyamemo alino ateꞌnigeno uno aka huꞌneno Yonaꞌmo alino nakaitalegeno lamino loleꞌe magoꞌe felugaꞌe haniꞌilagaꞌeꞌmo noyamemo agupafiꞌmo maiꞌniye.
 Yonaꞌa noyamemo agupafiꞌmo maiꞌnenoꞌaeꞌmo Ala kava neꞌmo Gotiꞌamofeꞌmo nunumu huꞌniye.
 Nunumu hunoꞌaeꞌmo, Ala kava nene, Alopa hanageke yaꞌmo aliꞌneꞌna naipafiꞌmo lusi kava huno nagafu kiꞌnigeꞌnaeꞌmo kagaefeꞌmo keya aeꞌna ge huꞌnogekaeꞌmo geꞌnileꞌmo aeka atagaina hukaeꞌmo naha maeꞌnane. Nagaemo faliꞌnaya vayaꞌmo uꞌa maiꞌnaya kotegaeꞌmo agiꞌamo Siyo kotegatiꞌmo, naha mao, huꞌna keya aeꞌna ge huꞌnogekaeꞌmo geꞌnimo afiꞌnane.
 Kagaemo alika yaga auka nataleꞌnanageꞌna emiꞌneꞌna solovala aniꞌmo afepilagamo maiꞌnove. Aniꞌmoꞌa faino ku aiteno alagi aeno nati kaeꞌniye. Aniꞌmoꞌa lusi kava huno ayamukiki huteno aino holakau huno aeno naga seteno aeno nati kaeꞌniye.
@@ -22746,7 +22625,6 @@ Ala kava nene, Falisuva agufa naipamo kaliꞌniye, huꞌna huteꞌna kagaefeke�
 Aigofe gotiꞌapimogifeꞌmo mono nehaya vayaꞌmogi kahau huka apatesana Gotigamo ago kataleꞌnae.
 Kataleꞌnayaꞌmonanafa yokemo huꞌna kagikaleꞌmo aliꞌna asaga huguve. Mago ofalinimo kamigekana huꞌna navayafatiꞌmo kagikaleꞌmo aliꞌna asaga huguve. Ani kava huguve, huꞌna nagoꞌya ataleꞌna kaha paiꞌnova gemo amagiꞌna oꞌatalegauve. Ala kava neꞌmokeꞌmo vayaꞌai apakufamo alino katino neꞌapate, huno nunumu huꞌniye.
 Ala kava neꞌmoꞌa noyameeꞌmo ha paigeno uno ani agiꞌnaleꞌmo Yonaꞌmo mu valino ateꞌniye.
-
 Halate Ala kava neꞌmoꞌa Yonafeꞌmo, Alo huka alopa taonimo Niniva taonifiꞌmo uka ago kaha paiꞌnova gemo aeka hakalo huka hapa paiyo, huno ha paiꞌniye.
 <range>
 Ha paiꞌnigeno Yonaꞌa Ala kava neꞌmo geꞌamo afiteno alo huno Niniva taonifiꞌmo uꞌniye. Niniva taonimo alopa taonimo haneꞌniye. Mago vekamoꞌa ani taonifiꞌmo magokayaga atupalegatiꞌmo usiyana loleꞌe magoꞌe felugaꞌe haniꞌilagaꞌeꞌmo maime maime uno magokayaga atupalegamo avaꞌyi hisiya agufa alopa taonimo haneꞌniye.
@@ -22768,18 +22646,6 @@ Yegemo haineteno leꞌnigenoꞌaeꞌmo Gotiꞌa amuko yasimo alino ateꞌnigeno 
 Gotiꞌa, Nofiꞌmo falu teꞌniyaꞌmofeꞌmo kaipamo leꞌnigeka kanale kavaꞌmo nehapiye, huno afi geꞌnigenoꞌaeꞌmo, he, naipamo lusi kava huno leꞌnigeꞌna alagepa kavaꞌmo nehuve. Afaꞌa faligesuve, huno ha paiꞌniye.
 Ala kava neꞌmoꞌa, Ani nofiteꞌmo yagaika oꞌatege alagepa huno hanesiyafeꞌmo aliꞌyaꞌmo oꞌalige huka maiꞌnane. Ani nofiꞌmo magoke haniꞌilagamo malage huno hageteno alu haniꞌilagamo ago falu teꞌniye. Ani aise nofiꞌmo ina agufa nofifeꞌmo kahau huka neꞌatane.
 Ani kava huꞌna Niniva vayaꞌaifeꞌmo nahau huꞌna neꞌapatove. Niniva taonifiꞌmo lusi asole nute mafaꞌne anagaꞌmo vani hataleti tuveti tauseniꞌamo (120,000) maige asole afumo maige huꞌa maiꞌnae, huno ha paiꞌniye.
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -27825,8 +27691,7 @@ Magoke vekamoꞌa ani kavafeꞌmo haꞌao, huno huteno hega oꞌaegaiyaꞌmofe�
 Ani lole vekalaꞌmoganimo mono nopatiꞌmo kumaya oꞌaliꞌana gotitapimofeꞌmo huꞌana faipa huꞌana oꞌateꞌnaꞌaꞌmonanafa manileꞌmo anavalelitapa eꞌnae.
 Nimitiliyasiꞌe agaeꞌeꞌmo neꞌaliya agufa aliꞌyaꞌmo neꞌaliya vayaꞌeꞌmo agoti huꞌa anategefe hisayana agotimo hisaya afinaꞌmo haneꞌniyanageꞌa agoti gemo neꞌafiya vayaꞌmogimo afigae. Agoti afinaꞌmo afaꞌa aliꞌa api aiꞌa ategae.
 Lapakaetegamo magoꞌe gemo haneꞌnisiyana alitapa anupa huta maisaya afinaꞌmo hisageꞌa aliꞌa alagepa huꞌa ategae.
-Lano aeꞌnonaꞌmofeꞌmo mago hosu yaꞌmo afaꞌa aligune. Lapano aeꞌnaya kavaꞌmo aepaꞌamo ohaneꞌniyanageꞌa loka huꞌa lafi gesagetaeꞌmo getimo afaꞌa ohanegaiye. Afaꞌa ataletapa viyo, huno hapa paiꞌniye.
-Afa'a ataletapa viyo, huno hapa pai'niye.   
+Lano aeꞌnonaꞌmofeꞌmo mago hosu yaꞌmo afaꞌa aligune. Lapano aeꞌnaya kavaꞌmo aepaꞌamo ohaneꞌniyanageꞌa loka huꞌa lafi gesagetaeꞌmo getimo afaꞌa ohanegaiye. Afaꞌa ataletapa viyo, huno hapa paiꞌniye. Afa'a ataletapa viyo, huno hapa pai'niye.
 Apano aeꞌa hano hutageno Poloꞌa Ala kava neꞌmo geꞌamo neꞌafiya vayaꞌaifeꞌmo ge higeꞌa ageno apanu kino alino falu fala huno apatetenoꞌaeꞌmo, maitaleyo, huno hapa paiteno apataleno Masetoniya kotegamo uꞌniye.
 Ani kotega umenitata huno apakesa afiꞌa fatago huꞌnaya vayaꞌmo alu ge alu geletiꞌmo alino lokiya vaino apatemale apatemale huno umenitata huꞌniye. Umenitata hutenoꞌaeꞌmo Galesiya kotegamo uno avaꞌyi huteno
 loleꞌe magoꞌe kaimo maiꞌniye. Agaemo Siliya kotegamo sipifiꞌmo ugefeꞌmo alo huno maiꞌnigeꞌapaeꞌmo Yu vayaꞌmogimo haegaune, huꞌa vegemo huꞌnayaꞌmofeꞌmo Masetoniya kotegamo uꞌna aeꞌna agaseꞌna aiꞌna atagineꞌna egauve, huno agesa afiꞌniye.
@@ -29257,7 +29122,6 @@ Lapakaemo alagepa kavaꞌmo nehisageꞌna lapakaetegamo uꞌnaeꞌmo Ala kava ne
 Konagaꞌnimogitapae, huꞌna, hemenimo geꞌnimo alagi huꞌna hano huvanagi lapamogaga aitapa maiꞌnetapa kavatapimo alita api aitapa maiyo. Hiyo, huꞌna avoꞌmo kaeꞌnova gemo afitetapa akame hiyo. Magoke lapaipa lapakesamo alitetapa maiyo. Alagepa hutapa magokepi lokaetapa maigenoꞌao Gotiꞌa hapau apayamopafiꞌmo hapauꞌnigeꞌa alagepa huꞌa magokepi lokaeꞌa neꞌmaiya kavaꞌmo aepa vekamoꞌa lapakaeꞌeꞌmo magokepi lokaeno maino.
 Konaga kavaꞌmo hutapa lapakaitapimo lapaetapa netetapa maiyo.
 Muki apaote vayaꞌmogimo ge lapamamaeꞌnae.
-Ala kava neꞌmo Yesu Kalaisiꞌa mukiꞌamo fiku lapa maeno lapamino. Gotiꞌa mukiꞌamogitapaeꞌmo hau ayamopafiꞌmo hauꞌniya kavaꞌamo lapaipafiꞌmo haneno. Aote Aunemeꞌamoꞌmo mukiꞌamogitapaꞌeꞌmo afalu afalu huno magokepi lokaeno maino. He, lama ge.   
 Nagaemo Poloꞌnamo Goti apa vekaꞌamo maiꞌneꞌnaeꞌmo avoꞌmo nekaove. Ma mopafi vayaꞌmogi apa aliꞌyateꞌmo lekana paiꞌa oꞌnateꞌnageno Gotiꞌa mago vayaꞌaitetiꞌmo navaleno oꞌnateꞌniye. Yesu Kalaisiꞌe Afotimoꞌmo Yesu Kalaisiꞌa faliꞌniyatetiꞌmo alino he tino ateꞌniya Gotiꞌeꞌmo lekana paiꞌana nateteꞌana apa aliꞌyateꞌmo navaleꞌana nateꞌnaꞌae.
 Nagaeꞌe muki nagaeꞌeꞌmo magokepi lokaeꞌa maiꞌnaya konagatapimogiꞌeꞌmo Galesiya kotega alita anupa hutapa maiꞌnaya siosiꞌale siosiꞌalefeꞌmo ge nelapamamaone.
 Gotiꞌa Afotimoꞌe Ala kava netimo Yesu Kalaisiꞌeꞌmo fiku lapa maeꞌana lapamiꞌanageno lapaipamoꞌmo falu hino.

@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Ísu Káráísitina akúni'a uráan-kwasai. Ísu aíkwá'náma Tévítimani. Tévíti aíkwá'náma Ááváramumani.
 Ááváramu Áísákaamba marankówana Áísáka Yákópomba marankówana Yákópo Yúta-iyai áváráwáínónda matinkówana
 Yúta Pérésinte Sáraante matínkaraimba tinówa Témamani. Pérési Éséronimba marankówana Éséroni Árámumba marankówana
@@ -27825,8 +27691,7 @@ mináímbá íma kanaán-umai karánááovo amápa'a aaiseré'a mé'a íma sáw�
 mindárai mono'-náúmpákémbá íma umóyámbá ésarai kentáásí ísói-inintavai íma simái sáwí'a uráaya'anivo úwoi tí'mae'a maanká'á tiráawe.
 Témítiyasiye kwená mayáí-kwáásíyé aaí simátinkanae sésamo ésa aaimó simátinkai-kanaa úwoi kwáyáiye. anón-kwaasi máyáamba pósa aaí simái kawe'á umátinkanaaowe.
 ánivo keinárawa'o ó'on-aimbo kwáyáina'o é'a amápa-kwaasimo torupamáímo máyáampimba simái kawe'á umásuwanaaowe.
-kesáámó aaivintáámó ménaundaya ívé'o áái'o tiyéta Árómáani-kamaani-kwaasi tésamo tasísaa esayaamo nóinkaken-aira tiyááomo síyata kesáámó sénaunda-ainta íma kwáyáiye.
-aúváímo agayón-kwaasigo simásuwena torupamáímo máyón-kwaasi ti'mátuwowasa kóuraawe.   
+kesáámó aaivintáámó ménaundaya ívé'o áái'o tiyéta Árómáani-kamaani-kwaasi tésamo tasísaa esayaamo nóinkaken-aira tiyááomo síyata kesáámó sénaunda-ainta íma kwáyáiye. aúváímo agayón-kwaasigo simásuwena torupamáímo máyón-kwaasi ti'mátuwowasa kóuraawe.
 miwí táái ánásowana Póro Ísuna aampa'á kun-kwáásí tááyowasa tuwaná miwítí imáyáa simái kawe'á umátinkena séna Ísun-aaiye su'mai maimái tirumpimbá kawe'á oró séna ánivo méwaro séna tiyuwéna Másétóniyaa-marava'a kweémena
 mivá'á naaó'-nao'a kwénaaena Ísuna aampa'á kun-kwáásíyávéna ávááraumai simátíma'maena kwénaauwasa tirumbá kawe'á úwana tiyuwéna Kíríki-marava'a kweémena
 koména kaumbo-kwíyómbá maisuwéna nompí-sípívímbá Síriyaa-marava'a kónáe séna úwasa Yútaa-kwaasi kwená ámááyu-aimba sumbá iséna ivátuwena Másétóniyaa-marava'a marapá'á kónaumne súwasa
@@ -29257,7 +29122,6 @@ kentópa'o kondá sáwí'o kwéontave'a asirayán-áímbá kosimátimunavo sé'a
 kesí kwaásiyono. kawe'á umái mé'a kawer-ámbá kwaré'a súndantemba é'a mimbórá-ímáyáá umái mé'a paru umái máéro. mirámó íyambo éna Áánutu arumbá aména paru umátínkáiwai keinárawate méniye.
 Áánútuna akúní'a kwéontave'a moórá-morawai tiyáámba tíméro.
 Áánútuna kwaási maanká'á máyáawai keinárawatavesa kawe'á umái máéro kwésewe.
-Ísóigo Ísu Káráísiti úwoi kwétuwa'naa-isana Áánútu arumbá kwétimisana kwenamankó keinárawate máyáísa'a mimbóráí'a umái kwémaentave'a námúnaa kwésune.  
 kemá Póro maanáúváí agaimaráúmpo Ísóigona kwaási Kárésiyaa-marava'a máyáawai ísáaro. keséyaamo Ísóigona kwaásimo kesémo máyáawaiye keinárawataveta séta kawe'á umái máéro kwésune. Ísu Káráísitiye Áánútu kentáásivoma Ísumbo pukáimpinkembo usásinankaraiwaiye kentávésarai sésarai aantá-kwaasi-i'a éma kesáái kosimátíma'mae naauwó sésarai si'mákaayamba íma kwaási miwítí imáyáavinkemba si'mákaavo Áánútu kwená imáyáavinkemba si'mákaivo ísáaro.
 <range>
 Áánútu kentáásivowe Ísóigo Ísu Káráísitiye úwoi túwa'naa esarai paru kwéumatinkaayantave'a námúnaa kwésune.

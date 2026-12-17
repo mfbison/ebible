@@ -23211,140 +23211,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Jézus Krisztusnak, Dávid fiának, Ábrahám fiának nemzetségéről szóló könyv.
 Ábrahám nemzette Izsákot, Izsák nemzette Jákóbot, Jákób nemzette Júdát és testvéreit.
 Júda nemzette Fáreszt és Zerahot Támártól, Fáresz nemzette Heszrónt, Heszrón nemzette Arámot.
@@ -27825,8 +27691,7 @@ Mivel ezek ellen senki nem szólhat, szükséges, hogy elcsendesedjetek, és sem
 Mert idehoztátok ezeket az embereket, akik sem nem szentségrontók, sem a ti istenasszonyotok ellen káromlást nem szóltak.
 Ha tehát Demeternek és a hozzátartozó mesterembereknek valaki ellen panaszuk van, vannak törvényszékek, és vannak helytartók, pereljenek ott egymással.
 Ha pedig egyéb dolog miatt van valami panaszotok, a törvényes népgyűlésen majd elintézitek.
-Mert félő, hogy lázadással vádolnak meg a mai nap miatt; ugyanis semmi ok nincs, amellyel számot tudnánk adni ezért a csődületért.“
-Ezeket mondva, feloszlatta a gyűlést.   
+Mert félő, hogy lázadással vádolnak meg a mai nap miatt; ugyanis semmi ok nincs, amellyel számot tudnánk adni ezért a csődületért.“ Ezeket mondva, feloszlatta a gyűlést.
 Miután pedig megszűnt a háborúság, magához hívta Pál a tanítványokat, és tőlük búcsút véve elindult, hogy Macedóniába menjen.
 Miután pedig azokat a tartományokat bejárta, és intette őket számos beszéddel, Görögországba ment.
 Ott töltött három hónapot, és mivel a zsidók cselt szőttek ellene, amint Szíriába készült hajózni, úgy döntött, hogy Macedónián át tér vissza.
@@ -29257,7 +29122,6 @@ Azért írom ezeket távollétemben, hogy jelenlétemben ne kelljen keményen vi
 Végezetül, atyámfiai, legyetek jó egészségben, épüljetek, vigasztalódjatok, egy értelemben legyetek, békességben éljetek és a szeretetnek és békességnek Istene veletek lesz.
 Köszöntsétek egymást szent csókkal. Köszöntenek titeket a szentek mindnyájan.
 Az Úr Jézus Krisztus kegyelme és az Isten szeretete és a Szentlélek közössége legyen mindnyájatokkal. Ámen.
-
 Pál, apostol (nem emberektől, sem nem ember által, hanem Jézus Krisztus által és az Atya Isten által, aki feltámasztotta őt a halálból);
 és a velem levő összes atyafiak, Galácia gyülekezeteinek:
 Kegyelem néktek és békesség az Atya Istentől és a mi Urunk Jézus Krisztustól,

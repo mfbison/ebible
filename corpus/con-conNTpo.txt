@@ -926,7 +926,7 @@ Labán tsa'caen supa ti'tsse qquen afa'je: —Que canjan, va patu boña'cho, toy
 tsu poiyi'cco canjaen'faya ingi va'ttima panshansa'ne. Nane que qui ñani panshamba ni ña gi queni panshamba iyiccoye osha'fambi.
 Chiga Quitsa, tsa que yaya ccashe'ye Abraham, ña yaya ccashe'ye Nacormbe Chiga tsu ingima camba ingi ma'caen tson'chone afaya. Tsa'caen pañamba Jacobja, tise yaya Isaac iñajan'jen'cho Chiga paña'jen'ni tansintsse supa “Ñotssi tsu” qquen afa.
 Tsa'caen tsomba Jacobja ccotta'cconga ansundepa Chiganga afeya'choma oque o'raemba tise antiandeccuma ttu'se cuintsu tseni an'faye. Ansundepa tseni amba cosesi tseniñi poiyi'cco ana'fa.
-Ccaqui a'ta sinte'yi Labánjan jangipa tise jarichondeccu, tise onquengendeccuma'qque mochapa chigambiamba Chiga tise'panga ñotsse tsoña'chove afapa toequi tisu andeni ja.   
+Ccaqui a'ta sinte'yi Labánjan jangipa tise jarichondeccu, tise onquengendeccuma'qque mochapa chigambiamba Chiga tise'panga ñotsse tsoña'chove afapa toequi tisu andeni ja.
 Jacob ti'tsse tisu jayi'ningae jayi'ni Chigama sefacconi'su shondosundeccu tisema cachuiye sombo'fa.
 Jacobja tsendeccuma attepa su: “Vandeccu tsu Chiga sefacconi'su sundarondeccu.” Tsa'caen supa tse'ttima inisian Mahanaim.
 Jacobja condasundeccuma moe Edom ande'su Seir ccotta'cconi cuintsu Esaúma cachuipa conda'faye tise jiña'choma.
@@ -959,7 +959,6 @@ Tsonsi Jacobja ccane'qque iñajampaña: —Ja'ño condaja jongoesu inise qui que
 Afasi Jacobja: “Tayo Chigama cambajunaccu atte'ma gi toya canse”–qquen supa tse'ttima inisian Penuel.
 Chiga sombo ji'ni Jacobja Penuelma panshamba tise tsimbochoccu iñesi ccaré jaye.
 Tsa'cansi tsu ja'ño'su israendeccu'qque aña'cho'su tsimbochoccu'su tsain'fama añe osha'fambi, Chiga Jacobma tsesu'tte tssai'chosi.
-
 Jacobja Esaú cuatrociento a'i'ccu jiña'choma attepa tise du'shuma attufaen tise'pa mamandeccui'ccu, nane Lea, Raquel, toya'caen tsa dos sema'su pushesundeccui'ccu.
 O'tie tsu dos sema'su pushesundeccuma tise'pa dushundeccui'ccu ccutsian. Tsendeccumbe sepaccofanga Leama tise dushundeccui'ccu ccutsian. Tsutopani Raquelmajan tise du'shu Joséi'ccu ccutsian.
 Tsa'caen tsomba tsendeccumbe otufanga japa siete se andenga puntssa'ñacca tise antianga catseye jayi.
@@ -1532,139 +1531,6 @@ tise dutssi'ye Efraíne tercer omba'su dutssi'yema'qque atte. Toya'caen Manasés
 Fae a'ta Joséja tise antiandeccunga su: “Re'ricco tsu shaca ña paya'cho. Tsa'ma Chiga Quitsa tsu jipa que'ima fuite'jeya. Toya'caen tise tsu va ande'ye que'ima somboemba Abrahamnga, Isaacnga, toya'caen Jacobnga afeye su'cho andenga que'ima angaya.”
 Tsa'caen supa Israel dutssiyendeccuma su cuintsu ñoa'metsse su'choi'ccu tise in'janqquia'caen tsoñe qquen su'faye: “Ñoa'me gi su Chiga Quitsa jipa tsu fuiteya. Tsa'caen ashaensi jayi'ta ña tsu'ttama'qque somboemba anga'faya'cho.”
 Joséja ciento diez canqque'fave an'biamba Egiptoni pa. Tsa'caen pasi tise ai'voma tseni'su balsa'mo ñome'bai'ccu onjoemba cafonga ppiña'fa.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -24872,7 +24738,7 @@ iñajampaña'fa: —¿Majan na'su in'jaensi qui queja tsa'caen tsincon? ¿Majan 
 Qquen su'fasi Jesúsja su: —Ña'qque gi que'ima iñajampañaña. Que'i ñanga condasi gi ña'qque condaya ma'caen ña tsincon'choma.
 Juan feti'chota ¿sefacconi'su Chiga mandasi feti'cho ti? Tsambi'ta ¿a'i mandasi feti'cho ti? Conda'faja ñanga.
 Tsonsi asi'ttaemba tisupapora afacco'fa: —¿Jongoesu qquen gi su'faya? “Sefacconi'su Chiga mandasi feti'cho tsu” qquen su'ninda tsu suya “Tsa'ca'nijan ¿micomba qui Juanma pañamba in'jan'fambi?”
-Tsambi'ta “a'i fetiye manda qquen su'ninda” ¿...jm jḿ? Nane poiyi'cco a'i Juanjan ñoa'me Chiga Aya'fama afa'su qquen su'fasi atesupa nasundeccuja dyojo'fa.
+Tsambi'ta “a'i fetiye manda qquen su'ninda” ¿...jm jḿ? Nane poiyi'cco a'i Juanjan ñoa'me Chiga Aya'fama afa'su qquen su'fasi atesupa nasundeccuja dyojo'fa.
 Tsa'camba Jesúsnga su'fa: —Atesu'fambi gi. Tsonsi Jesúsja su: —Jen'da ña'qque que'inga condaya'bi gi majan mandasi ña tsa'caen tsincon'choma.
 Tsa'caen tsomba Jesúsja condase'choi'ccu condaseye ashaemba su: —Fae a'i can'jemba tise andenga tsajaccuve jon. Tsomba tseccuma ttu. Ttupa patu changove ñoña tsaja tsa'ccuma somboeña'chove. Toya'caen se'fatssia tsa'ove'qque tsao'ña tsa'ye tisu caña'jeña'chove. Pa'ccoma ñoñamba na'suja faesu semasundeccunga tsa tsajaccuma afe cuintsu sema'faye. Afepa ccani japa can'jen.
 Tsajaite napisi fa'e tise a'ima manda maña semasundeccuni cuintsu japa tai'fa'choma na'sumbe enttingeve isuye.
@@ -25438,7 +25304,7 @@ Pushesu tsa'caen tsonsi Jesúsma ttuse'su fariseoja attepa tisu injama'choni asi
 Tsonsi Jesúsja fariseo in'jan'choma in'jamba su: —Simón, ñajan quenga condaye in'jan. Simónjan su: —Atesian'su, ¿jongoesuma qui condaye in'jan? Tsonsi Jesúsja tisema su:
 —Na'su tsu dos a'inga shacaen. Fae a'i shacaja quiniento corifin'di. Faesu shacaja cincuenta corifin'di.
 Tsendeccu afepoeñe osha'fambisi na'suja poimbe shacama fi'tti. ¿Majan tsa dos a'i'su tsu na'suma ti'tsse in'jaña?
-Simónjan su: —Jm jḿ. ¿Tsa ti'tsse shacaen'sumbi ti? Tsonsi Jesús tisema su: —Ñotsse qui in'jamba su.
+Simónjan su: —Jm jḿ. ¿Tsa ti'tsse shacaen'sumbi ti? Tsonsi Jesús tisema su: —Ñotsse qui in'jamba su.
 Tsomba piyicamba pushesuma canjaemba Simónma su: —Va pushesuma canjan. Ña que tsa'onga ca'nisi queja tsa'ccuma afembi ña tsu'ttema cashiye. Tsa'ma va pushesuja tise inanzaccui'ccu ña tsu'ttema tssipoemba cashipa tise tosei'ccu ccucha.
 Queja ñama mochapa chigambiambi. Tsa'ma ña tseyi ca'nisi tiseja ánttembe'yi ña tsu'ttema mocha'je.
 Que ña tsovema yayapoembisi tiseja ña tsu'ttema ñome'bai'ccu onjoen.
@@ -27825,8 +27691,7 @@ Tsa'cansi ziya'faja. Me'i'on tsu tsane ccaningae afaya'chove. Nane ñotsse in'ja
 Va que'i vani i'fa'cho tsandiendeccuja chiga Dianane egae afa'fambi ni tise tsa'oma daño'fambi.
 Tsa'cansi Demetrio tisei'ccu ñoñasundeccu'qque majan a'i egae tsincon'choma condaye in'jan'ninda ñoquiansundeccu tsu can'jen'fa maqui a'ta osha'choma pañañe. Tseni japa egae tsincon'chone condasecco'faja.
 Tsa'ma jongoesune ti'tsse condaseye in'jan'da ronda'je'faja maqui a'ta nasundeccu bopa paña'jen'ni afaye.
-Nane ñoa'me ti'tsse'tssia nasundeccu ingi ja'ño a'ta qquejian'choma pañamba ingima iyu'nijan ¿ma'caen gi conda'faya? Jongoesu qquen condaya'chove ingi ja'ño bo'chone me'i'anjan.
-Qquen afa nanimba poiyi'ccoma mandamoen.   
+Nane ñoa'me ti'tsse'tssia nasundeccu ingi ja'ño a'ta qquejian'choma pañamba ingima iyu'nijan ¿ma'caen gi conda'faya? Jongoesu qquen condaya'chove ingi ja'ño bo'chone me'i'anjan. Qquen afa nanimba poiyi'ccoma mandamoen.
 Tsomba qquejian'cho ziya'fasi Pabloja Jesúsve in'jan'chondeccuma ttu'sepa candusian. Candusian nanimba chigambiamba Macedoniani ja.
 Macedonia ande'ye jacamba tseni'su aindeccuma candusian in'jaemba Grecia andeni napi.
 Tseni napipa tres ccovuve can'jen. Tsomba Siriani jaye pan barconga otseye tson'jemba israendeccu tisema fi'ttiye in'jan'fa'choma paña. Tsa'caen pañamba asi'ttaemba sa'ngae toequi Macedoniani jaye in'jan.
@@ -28052,7 +27917,7 @@ Tsa'ma Pabloja su: —Ñajan sumbimbi gi ñotssia Festo. Ña gi ñotsse injancho
 Nane ande na'su Agripa'qque tsu pa'cco vama atesu. Tsa'cansi gi dyombi'tsse afa'je tise paña'jen'ni. Vaja a'tutsse tson'chombi tsu. Tsa'cansi tise'qque pa'ccoma atesu'cho, qquen gi in'jan.
 Na'su Agripa, ¿in'jan ti qui Chiga Aya'fama afasundeccu su'choma? Queta qui in'jan, qquen gi in'jan.
 Tsonsi Agripaja Pablonga su: —¿Junde ti qui ñama in'jaemba Cristo a'ive tsoñe in'jan?
-Tsonsi Pabloja su: —Jm jḿ, junde, tsambi'ta jai'ngae que tsa'caen da'ninda ñotssi tsu. Tsane gi Chigama iñajan'jen quene, toya'caen poiyi'cco ñama ja'ño pañasundeccune'qque cuintsu ña'caeñi da'faye –tsa'ma candename mechoyi.
+Tsonsi Pabloja su: —Jm jḿ, junde, tsambi'ta jai'ngae que tsa'caen da'ninda ñotssi tsu. Tsane gi Chigama iñajan'jen quene, toya'caen poiyi'cco ñama ja'ño pañasundeccune'qque cuintsu ña'caeñi da'faye –tsa'ma candename mechoyi.
 Tsa'caen Pablo susi ande na'su Agripa jangi ccutsu. Governaror, Berenice, tise'pai'ccu fae'ngae dyaisundeccu'qque jangipa
 cca'ttinga condaseccoye jaja'fa. Japa qquen condasecco'fa: —Va a'ija ma'caen paya'chove ni ma'caen piccoyeya'chove jinchoyembi.
 Tsomba Agripa Festoma su: —Va a'ija, César Na'su tise tsincon'choma pañamba afaya'chove in'jambiecan'da tsu fettaya'cho.
@@ -29257,7 +29122,6 @@ Tsa'caen in'jamba gi toya jimbi'te que'inga qquen tevaen'jen. Nane ji'ta gi iyu'
 Tsangaeyi gi que'ima chigambiamba antte. Avujatssi'faja. Cristove ti'tsse in'jamba tise in'janqquia'caen canse'faja. Ña tevaen'jema ñotsse camba ñoqui'faja. Tisupaporai'ccu fae'ngae injanccopa opatsse canse'faja. Chigaja ñotsse tsu injancho. Poiyi'cco opatsse canse'faye tsu in'jan. Tsa'caen in'jansi que'i tsa'caen canse'fa'ninda tsu Tise'qque que'i'ccu can'jeña.
 Faenga'su Cristove in'jan'chondeccui'ccu bopa Chiga in'janqquia'caen tisupapora munsinccopa chigambiancco'faja.
 Vani'su Cristove in'jan'chondeccu'qque que'ima chigambian'fa.
-In'jan gi cuintsu Na'su Jesucristo que'ima ñotsse tsoñe. Toya'caen gi in'jan cuintsu Chiga Quitsa que'ima ñotsse in'jañe. Toya'caen cuintsu Chiga Qquendya'pa que'ini canseye.  
 Ña Pablo gi Jesúsne afa'su. Jesúsne afa'suve a'ija ñama ttu'se'fambi ni ñama tsa'caen moen'fambi. Tsa'ma Jesucristo ñama ttu'sepa moen. Chiga Quitsa Jesúsma pa'cho'ye ccase qquendyaemba ñama ttu'sepa moen.
 Ñajan poiyi'cco ñai'ccu can'jensundeccui'ccu que'i Galacia'su Jesúsve in'jamba bo'fa'chodeccunga tevaemba gi chigambian'fa.
 In'jan gi cuintsu Chiga Quitsa Na'su Jesucristo'qque osha'cho ñotssiama que'inga afesi ñotsse opatsse canse'faye.

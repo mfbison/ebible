@@ -7127,38 +7127,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Tetiamu, Iahova tesa vat xil mei latetutou ni mol‑Isrel xil, vengan xa suv toto nae tehe tovuol tamu tengan valaxat xil mu valepis rin nae xil. E melele nen ak, mae kekaten tei xa eilep tekapis e tan xa mol‑Isrel lateti en. Reitin, us tamus ti aveti xil holu e misak ni anien tovuol e mae di nggat moletin xil. Misak ni, moletin tei te metimal te hal Betlehem e tan na mol‑Sudah xil, xi tehe kantri te hal Moab, hisen Elimelek, e xi texo vatimol xa mahulong na Efrat. Xi teha tetel atou nan, hisen Noume, e tetel horamue lu nalu, hisealu Malon xal Kilion. E xil ba lateti e tan na mol‑Moab xil huram vahis.
 <range>
 E melele xa lateti rute ak, Elimelek temat, ma Noume teta tasen tang tetel horamue nan xalu.
@@ -22630,95 +22598,6 @@ E Obed tehe tame Tiese xa tehe tame suv toto Deved.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 E tan te hal Isrel, provet tei da en, hisen Siona, nat Amitai. Vatei, Iahova misa sepinien tei mini bit,
 “Utemanon uhe taon xa mahulong te hal Nineva, e usel xat moletin xil xa ladi en. Uhiteni mi xil xa sexien nae xil pupuru pupu pe metok.”
 E Siona, ien ti tavei vahusil suse xa be ist tengan ha vasa sepinien na Iahova mi mol‑Nineva xil xa ladi e kantri tei xa de ist. Mak, ma xi biles be wes e suse sav tengan valesae rani. Siona ba duxoh pasis e taon te hal Siopa, e mikamet tuturil tei xa di labue xat xi tengan vahe Spen, kantri tei xa be sotin pilei mak e rin xa wes. Ma xi minggal suse nan e be tuturil ak del boskru xil teni. Di, tuturil ak miloh tengan vahe Spen del Siona xa di milesae ra Iahova.
@@ -22735,7 +22614,7 @@ E boskru xil iexil ti tavei tengan laso Siona vahe tas. Misak ni xil lasak tenga
 Ma di, xil ladakes Iahova labit, “O Iahova, masis minuk li xa onasa pangasien ti mi xamem ve maten na moletin xai. Reitin, onahas xamem ti li vengan xa xouk, Iahova, otepol ni holesok xil ak testal texo hem e tehusil lingxatien nam kestang.”
 Di, lapo rat Siona e laso ni be tas. E vatakes, tas mei bos rilomun.
 Melele xa boskru xil lapusi mak, lamerere ni Iahova himetu. Ma lasa sanien eo tei te memesien mini e xil kekes lapol ni hitxatien nae xil dela.
-E Siona tamat ti. Iahova misil meseo tei xa mahulong mei miromi e Siona meul tang de vang meseo ak melengien tol.<a href="#FN2" class="notemark">✡<span class="popup">Mat 12:40; Luk 11:29</span></a>   
+E Siona tamat ti. Iahova misil meseo tei xa mahulong mei miromi e Siona meul tang de vang meseo ak melengien tol.
 Melele xa Siona de vang meseo ak, xi misis mi Iahova, Hi nan, bit,
 “O Iahova, melele xa longpangasien navan mei mahulong pupu natekei tehat minuk li, e xouk oteteong ni nou e otetutou ni nou. Melele xa natenemi natehit di nabe von maten, natetakesuk, e xouk oteteong ni nou li.
 Xouk oteso nou natehe mesavuol e natemerir natehe huinep te tas. E inggak, tas teta xol nou e tahe xil mun latekilkiles ni nou.
@@ -22746,7 +22625,6 @@ O Iahova, melele xa natelonge texoni ngan xa meulien navan sangas vavus, natenem
 Ngan xil xa di lamot mi nanao votei xil, xil di lastokovein xouk xa obe vatit hosien nae.
 E inou, ti nikikei minuk itel memesien, e nisa sanien eo tei ihat minuk. Naha xa natehit xati minuk tengan nipol ni, nipol sen ni. O Iahova, xouk kestang di oteh meulien e moletin xil.”
 Melele xa Siona misis bus, Iahova misemae ni meseo ak tengan vahe ut. Ma meseo ak ba, miluh rat Siona be suhon.
-
 Iahova misepin vatei mun mi Siona bit,
 “Uhe taon xa mahulong te hal Nineva, e uhit mesen sepinien xa nisa ni minuk mi xil.”
 Ma Siona milong xat Iahova e ba be Nineva. Taon te hal Nineva be mahulong pupu. Xosxa moletin de rin tei e minemi bit vahe rin sav, xi ikakao melengien ihe tol vari.
@@ -22768,18 +22646,6 @@ E melele xa eai bemei nesao, Hi misa votiang tei nggo ist xa mitin pupu. Eai min
 E Hi biteni mini bit, “?Onemi obit momal tang tengan ti iem vakat vamak ve uval ak?” E Siona bit rilomun ni bit, “!Io! Momal tang tengan nalonge mak. !Ieok mikat pupu ve rin ak! !E vahit namat, vahos mak mu!”
 Ma Iahova biteni mini bit, “Uval ak meul bemei nesao e vongien tei tang, di, mat e vongien sav. Xouk otapol ni ti neta ven, e tave xouk ti iaxa opol ni vameul. Tave ti neta xa mak, e xouk di odesi e odang ve maten nan.
 ?Ma midep? ?!Tamal ti tengan inou nipisen esaeen navan mi moletin xil te hal Nineva!? !Ngan xil xa di lameul e taon ak lali taosen be handred tei e hanutap tei mun (120,000) xa latakil ti vari neta xa bos e neta xa misa! E vongoro xil mun xa ladi en labe holu xa labe holu pupu. Siona, momal tevi tengan ieok isae ve meulien na moletin xil ak.”
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -27825,8 +27691,7 @@ Moletin tovuol mikila vahit netak be luvosen. Misak ni, mupol ni nenemien namim 
 Xamim mudel moletin xalu ak lumei inggak, e xalu lutnakan ni ti neta ra nim te moten na hi nar, mu lutnaso ti sepinien xil xa vasa vaha xati.
 Ve rin ak, xosxa Demitrias del moletin te polien sav xil xa di langgusili iexil bei tengan laso sepinien tova xa misa vaha xat rin na moletin tei, xil likila lipol ni sung ixo sexien xa momal teni vengan von koten iaxa be rute xa momal tengan limal ni rin ak en.
 E xosxa iemim bei neta ti mun, ma mutatil melengien xati te totanen nar xa ti imei, e moletin xil te kaonsel te taon ak iaxa limal ni sung.
-!Vengan naha xa di rapol ni xosali ak tamal ti! E vat xil te taon nar likila lileh xir ngasen rihe von koten. E xosxa xil lipol ni imak, ma xir rasakras ravit kila mi xil veneh ma di rapol ni rumen xa eilep xiak.”
-Melele xa misepin bus, klak ak misil rerat moletin xil labe tim sae xil.   
+!Vengan naha xa di rapol ni xosali ak tamal ti! E vat xil te taon nar likila lileh xir ngasen rihe von koten. E xosxa xil lipol ni imak, ma xir rasakras ravit kila mi xil veneh ma di rapol ni rumen xa eilep xiak.” Melele xa misepin bus, klak ak misil rerat moletin xil labe tim sae xil.
 Melele xa rumen te ekaten ak e hal Efeses bus e nenemien na moletin xil be tan, Pol mikes viton Kristin xil e pet rat nenemien nae del sepinien nan. Di, misep ling xil e ba be provins te hal Masedonia.
 E rute xil vus e provins xalu ak, Pol misao ni Kristin xil e misa sepinien te selxatien tengan vatutou ni xil ni. Di, mikakao ba be provins te hal Akea.
 E inggak, Pol ba mikapis e taon xil aveti tol (3). E melele xa di bue xat xi tengan vahe reling rute ak e vatilomun vahe provins te hal Siria, Pol milong kila xa rut Siu xil di lapol ni lingxatien tei tengan lihas vini e suse nan. Misak ni, Pol biles nenemien nan e dilomun nggusil suse nan be provins te hal Masedonia.
@@ -29257,7 +29122,6 @@ Ma, di nadis selxatien xil ak bat mi xamim melele xa nade sotin tamu ra xamim. I
 Tuxoli e hinoxoli hos xil, di nasa selxatien kor xil ak mi xamim: muling kuh holesok xil, muhusil kuh selxatien xil navan, nenemien namim ihe tei takes, e mutit e tomat itel xamim mun tang. Imak, ma Hi te eheien e te tomat iti mi xamim.
 Mupo xat xamim itel eheien na Hi.
 E moletin xil vus na Hi inggak labit ‘bos makoe’ bat mi xamim.
-Eheien hos na Suv Iesu Kristo, eheien na Hi, e vitueien na Ninin Eo iti mi xamim vus.   
 Inou, eloheoh Pol, del Kristin xil e rute ak di masa uvei ak mi xamim, Kristin xil te sias xil e provins te hal Kalesia. E tave vanut moletin xil ti xa latehosei inou tengan nihe eloheoh tei, mu tengan hat nisepin mi xamim. E be Iesu Kristo xal Hi Tamer, xa tesak ni temea rilomun ra maten, iaxa lutehosei inou tengan mei nihe eloheoh nalu.
 <range>
 Nasis tengan eheien hos e tomat na Hi Tamer e Suv Iesu Kristo iti mi xamim.
