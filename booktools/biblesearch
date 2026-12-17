@@ -23,8 +23,10 @@ ansiarray=('\033[48;5;236m[%d] %s\033[0m\n' '\033[48;5;239m[%d] %s\033[0m\n')
 translationsfile=$PROJECTDIRECTORY/../metadata/translations.csv
 #filearg=$1
 #CLIPBOARDCOMMAND='pbcopy||copy.exe||termux-clipboard-set||wl-copy||xclip selection clipboard'
-mapfile -t bibleindex < $PROJECTDIRECTORY/index.txt
+#mapfile -t bibleindex < $PROJECTDIRECTORY/index.txt
+
 awkindex=$PROJECTDIRECTORY/fixedindex.txt
+bibleindex=($(awk -v i=GEN -v e=1 '{if($1!=i){i=$1;e++}} {printf "%03d%03d%03d\n",e,$2,$3}' $awkindex))
 indexmap=("" $(awk '{print $1}' $awkindex|uniq))
 bibleindex=("" "${bibleindex[@]}")
 fingerprintcheck=$(printf "%s" $(whoami)|openssl dgst -sha256|awk '{print $2}')
