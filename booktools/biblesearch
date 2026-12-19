@@ -1,21 +1,20 @@
 #!/usr/bin/env bash
 
+# instructions for use:
+#   on the bash (Bourne Again SHell) command line, and already having cloned the repo (git clone https://github.com/mfbison/ebible)
+#   "cd ebible" to enter into directory
+#   "chmod +x biblesearch" to make file executable (3.8 bash manual)
+#   "./biblesearch or "bash biblesearch"  to execute. (4.1 bash manual, Bourne Shell Builtins "a period")
+
+#2d0
 # argument based search allowing piping to STDOUT, 
 # for example copying a whole book or chapter
 #
-
-# sed -s?
 # paragraph text indent spanning chapters? chapter header..
-## versification
 # chapter map for sed
-# empty initial input enteringg index search
 # format array
-# corpus processor,
-# home transation(s)
 # file delineation
-# select book ch verse menu
 # $0 in zeromutator eval supposedly not best practice
-# accept book nome in select
 
 globals()
 {
